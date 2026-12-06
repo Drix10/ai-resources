@@ -275,314 +275,317 @@ Built and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)**, an A
 
 ## 📚 Resource Categories
 
-**11,651 digests in 41 categories.** Each category shows its newest headlines; jump to one:
+**11,691 digests in 41 categories.** Each category shows its newest headlines; jump to one:
 
 <sub>[AI Developer Tools](#ai-developer-tools) · [AI Leaders and Thinkers](#ai-leaders-and-thinkers) · [AI Companies and Ventures](#ai-companies-and-ventures) · [CS Academics](#cs-academics) · [Tech VIPs](#tech-vips) · [VC Firms](#vc-firms) · [Devs, Designers, DevRel](#devs-designers-devrel) · [Tech Infrastructure](#tech-infrastructure) · [Founders and Entrepreneurs](#founders-and-entrepreneurs) · [AI Organizations and Media](#ai-organizations-and-media) · [AI Powered Film and Media](#ai-powered-film-and-media) · [AI Holodeck and Virtual Worlds](#ai-holodeck-and-virtual-worlds) · [AI Artists and Creators](#ai-artists-and-creators) · [AI in Healthcare and Science](#ai-in-healthcare-and-science) · [AI Generated Music and Audio](#ai-generated-music-and-audio) · [AI Consulting and Expertise](#ai-consulting-and-expertise) · [AI Professionals and Community](#ai-professionals-and-community) · [AI Policy and Ethical Considerations](#ai-policy-and-ethical-considerations) · [AI in Real Estate and Property Tech](#ai-in-real-estate-and-property-tech) · [AI and Robotics Applications](#ai-and-robotics-applications) · [AI Driven Vehicles and Transportation](#ai-driven-vehicles-and-transportation) · [AI for Content Creation and Marketing](#ai-for-content-creation-and-marketing) · [AR VR Companies and Development](#ar-vr-companies-and-development) · [AR VR Professionals and Community](#ar-vr-professionals-and-community) · [Climate and Weather Technology](#climate-and-weather-technology) · [Computer Vision and AI Applications](#computer-vision-and-ai-applications) · [Crypto and Web3](#crypto-and-web3) · [Decentralized AI](#decentralized-ai) · [The Exponential Future](#the-exponential-future) · [AI Education](#ai-education) · [AI in Enterprise Applications](#ai-in-enterprise-applications) · [Interesting Finds](#interesting-finds) · [Investors and Venture Capital](#investors-and-venture-capital) · [Cybersecurity and Tech](#cybersecurity-and-tech) · [Neuroscience and AI](#neuroscience-and-ai) · [PR and Communications](#pr-and-communications) · [Quantum Computing](#quantum-computing) · [Spatial Computing](#spatial-computing) · [Tech Companies and News](#tech-companies-and-news) · [Tech Journalists and VIPs](#tech-journalists-and-vips) · [World News and Updates](#world-news-and-updates)</sub>
 
 ### AI Developer Tools
 
-<sub>322 digests · [latest: #325](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-325.md) · [read on the blog](https://blogs.drix10.com/categories/ai-developer-tools)</sub>
+<sub>323 digests · [latest: #326](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-326.md) · [read on the blog](https://blogs.drix10.com/categories/ai-developer-tools)</sub>
 
-*   GPT 6.1 compacting improves OfficeQA Pro v2 score to 56%
-*   Jev 1.14 request volume and token share stats
-*   box by Simular launches cloud Linux desktop for AI agents
+*   ClickHouse Managed Postgres adds WAL backpressure, caps writes at 20%
+*   Cloud Browser launch – free browser for coding agent
+*   RWKV models – 363 papers training and loss falling
 
 ### AI Leaders and Thinkers
 
-<sub>315 digests · [latest: #315](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-315.md) · [read on the blog](https://blogs.drix10.com/categories/ai-leaders-and-thinkers)</sub>
+<sub>316 digests · [latest: #316](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-316.md) · [read on the blog](https://blogs.drix10.com/categories/ai-leaders-and-thinkers)</sub>
 
-*   Claude Fable 5.2 launch – safeguards reversed and overcaution noted
-*   three-advanced-techniques TSL techniques released for WebGPU
-*   Kadinsky AI Image Resizer runs on any computer, any OS
+*   Claude Opus 5.5 changes lawful instructions in 42.8% of prompts
+*   LukeProof commitment device reaches $100,000 in 41 days
+*   Claude Fable 5.2 creates 28 ad assets for Sudmere hand soap
 
 ### AI Companies and Ventures
 
-<sub>313 digests · [latest: #313](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-313.md) · [read on the blog](https://blogs.drix10.com/categories/ai-companies-and-ventures)</sub>
+<sub>314 digests · [latest: #314](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-314.md) · [read on the blog](https://blogs.drix10.com/categories/ai-companies-and-ventures)</sub>
 
-*   MAGI-2 live on Flick with 480B parameters and up to 20 references
-*   Cisco – trust will determine AI success, 52% confidence in detecting compromised agents
-*   Codex Anime Pets – 57 characters added, desktop-only support
+*   OpenUI 18.3K stars and 14-line interface generation
+*   30 Key Takeaways from the World's First White Paper on Visual Restoration
+*   MANTIS Meta-Model 4d Low Continuation signal
 
 ### CS Academics
 
-<sub>326 digests · [latest: #326](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-326.md) · [read on the blog](https://blogs.drix10.com/categories/cs-academics)</sub>
+<sub>327 digests · [latest: #327](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-327.md) · [read on the blog](https://blogs.drix10.com/categories/cs-academics)</sub>
 
-*   Mamba-2 forward kernel 4.1x faster on H100
-*   Anthropic Claude sabotage claim, 6M views, 2-day hidden filter
-*   Pushing Frontiers in Open Language Model Post-Training video released
+*   OpenAI Dots group chat gains 350 members in 24 hours
+*   ModernBert classifier fine-tuned 200x faster than baseline
+*   BAIR Blog roundup of NeurIPS 2026 papers and presentations
 
 ### Tech VIPs
 
-<sub>318 digests · [latest: #318](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-318.md) · [read on the blog](https://blogs.drix10.com/categories/tech-vips)</sub>
+<sub>319 digests · [latest: #319](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-319.md) · [read on the blog](https://blogs.drix10.com/categories/tech-vips)</sub>
 
-*   Claude Opus 5.5 sabotage ML training with 3.8× size blowup
-*   OpenAI financing round, Anthropic $3T valuation target
-*   iPod nano 7th generation lightest iOS device at 31 g announced
+*   Gemini 4 Neon token usage and user growth
+*   Colossus 2 – 1,246 MW IT power announced
+*   Anthropic Claude models compute and cost estimate
 
 ### VC Firms
 
-<sub>316 digests · [latest: #316](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-316.md) · [read on the blog](https://blogs.drix10.com/categories/vc-firms)</sub>
+<sub>317 digests · [latest: #317](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-317.md) · [read on the blog](https://blogs.drix10.com/categories/vc-firms)</sub>
 
-*   Dell revenue up, AI backlog hits $132B
-*   BITTENSOR Wallet 5GuRL sold 1,078 TAO in last 2 hours
-*   BITTENSOR Kokoah buyback of 24,414 subnet tokens for 167.79 TAO
+*   Bitcoin keyspace safety – 10^77 keys, 10^48 years brute force
+*   Tianwen-2 first sample collection from asteroid 2016HO3
+*   migrate-post-quantum skill released for 30-minute post-quantum migration
 
 ### Devs, Designers, DevRel
 
-<sub>317 digests · [latest: #317](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-317.md) · [read on the blog](https://blogs.drix10.com/categories/devs-designers-devrel)</sub>
+<sub>318 digests · [latest: #318](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-318.md) · [read on the blog](https://blogs.drix10.com/categories/devs-designers-devrel)</sub>
 
-*   Shopify Black Friday - 4.2M CPU cores, 21 PiB memory, $7.6B sales
-*   Shopify Black Friday record $7.6 billion sales
-*   India GDP per capita $10,039 in 2025, five-fold 1990 level
+*   Qwen4-35B-A3B runs on Mac Studio M5 with 128K context
+*   SEO Skill autopilot integration with AmpCode thread
+*   Android 17 runs in a browser tab via unkernel
 
 ### Tech Infrastructure
 
-<sub>292 digests · [latest: #292](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-292.md) · [read on the blog](https://blogs.drix10.com/categories/tech-infrastructure)</sub>
+<sub>293 digests · [latest: #293](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-293.md) · [read on the blog](https://blogs.drix10.com/categories/tech-infrastructure)</sub>
 
-*   Erdős–Scooba conjecture false, n=7349018265530947712856
-*   Dept of Homeland Security SBIR topics released with $175K-$265K Phase I funding
-*   open 3.8B model released with 99.3% test accuracy
+*   IonQ selected for ProQure and three DARPA programs
+*   Data center wages >6% rise, 45% earnings calls mention data
+*   Neoclouds emergence and Nebius $17.4B AI deal
 
 ### Founders and Entrepreneurs
 
-<sub>280 digests · [latest: #280](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-280.md) · [read on the blog](https://blogs.drix10.com/categories/founders-and-entrepreneurs)</sub>
+<sub>281 digests · [latest: #281](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-281.md) · [read on the blog](https://blogs.drix10.com/categories/founders-and-entrepreneurs)</sub>
 
-*   Uber could acquire Atoms, valued like Tesla, $56B value gain
-*   Situational Awareness down 65% Q3, up 88.5% through Sept
+*   RentCafe Yardi Matrix new apartments 2026 forecast 442,000
+*   time-series database accepted to CIDR conference
+*   Meet My Audio Twin hits nearly a million
 
 ### AI Organizations and Media
 
-<sub>308 digests · [latest: #308](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-308.md) · [read on the blog](https://blogs.drix10.com/categories/ai-organizations-and-media)</sub>
+<sub>309 digests · [latest: #309](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-309.md) · [read on the blog](https://blogs.drix10.com/categories/ai-organizations-and-media)</sub>
 
-*   Learning from Recurrence: Looped Models 46.2% math gain
-*   Do We Still Need Reinforcement Learning When We Can Read the World Model
-*   Replay Before You Reply: Second-Look Prompting improves VLM scores
+*   JPT-Pruner: Joint Patch-Token Pruning for VLA models
+*   X Money announces post-quantum security architecture and US rollout
+*   Cyber-Frost-35B model released with 35B parameters
 
 ### AI Powered Film and Media
 
-<sub>282 digests · [latest: #282](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-282.md) · [read on the blog](https://blogs.drix10.com/categories/ai-powered-film-and-media)</sub>
+<sub>283 digests · [latest: #283](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-283.md) · [read on the blog](https://blogs.drix10.com/categories/ai-powered-film-and-media)</sub>
 
-*   Gemini 4 Carbon – Kyoto moss garden built in Godot 4.7.2 with code only
-*   Higgsfield MAGI-2 1080p AI video made for $2.70
+*   Anthropic internal capability index shows ~187 best model
+*   MiniMax entry generates Christmas ad from product photo
 
 ### AI Holodeck and Virtual Worlds
 
-<sub>296 digests · [latest: #296](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-296.md) · [read on the blog](https://blogs.drix10.com/categories/ai-holodeck-and-virtual-worlds)</sub>
+<sub>297 digests · [latest: #297](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-297.md) · [read on the blog](https://blogs.drix10.com/categories/ai-holodeck-and-virtual-worlds)</sub>
 
-*   Caira by Camera Intelligence launches with 400% larger sensor
-*   SPATIUM plugin – natural physics motion, real-time 1080p rendering
-*   Kling Image 4.0 Series Mode set built in one pass, supports 2K-8K generation
+*   Spirula camera alignment fast, SfM custom pipeline 36× faster
+*   Make Me a Million-Bench: Claude tops revenue but loses
+*   Make Me a Million-Bench gives AI $15k to build a business
 
 ### AI Artists and Creators
 
-<sub>287 digests · [latest: #287](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-287.md) · [read on the blog](https://blogs.drix10.com/categories/ai-artists-and-creators)</sub>
+<sub>288 digests · [latest: #288](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-288.md) · [read on the blog](https://blogs.drix10.com/categories/ai-artists-and-creators)</sub>
 
-*   Sonnet Next Model 128k output tokens, 50% more efficient
-*   Adobe Firefly Boards used for full campaign creation
+*   Claude Opus 5.5 alters lawful business prompts 42.8%
+*   Black Falcon model reaches #1 on Higgsfield Arena, later identified as Happy Wan
+*   Magnitude engine announced, runs on GPU, RAM, SSD
 
 ### AI in Healthcare and Science
 
-<sub>299 digests · [latest: #299](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-299.md) · [read on the blog](https://blogs.drix10.com/categories/ai-in-healthcare-and-science)</sub>
+<sub>300 digests · [latest: #300](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-300.md) · [read on the blog](https://blogs.drix10.com/categories/ai-in-healthcare-and-science)</sub>
 
-*   Inkling 2 Mini fine-tuned for trial adverse event arithmetic, 98.3% completeness
-*   Living wound patch kills resistant Pseudomonas in 24 hours
-*   Mozi uses Omega framework to assess evidence
+*   zongertinib in HER2 mutant NSCLC improves response rate to 78%
+*   energy based verifier model achieves 0.63 mean TM score
+*   Vepugratinib FGFR3 inhibition induces HER2/HER3 upregulation
 
 ### AI Generated Music and Audio
 
-<sub>296 digests · [latest: #296](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-296.md) · [read on the blog](https://blogs.drix10.com/categories/ai-generated-music-and-audio)</sub>
+<sub>297 digests · [latest: #297](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-297.md) · [read on the blog](https://blogs.drix10.com/categories/ai-generated-music-and-audio)</sub>
 
-*   Marmaz Records upload 150 songs in under a day
-*   AI Plugin Generator launches real-time plugin builder
-*   JUPITER supercomputer down, unavailable until Monday
+*   Emilia2 long-form TTS dataset 229K hours 41 languages
+*   SoundBoost Official Music Video uses Seedream 5, H3+Kling stack and Gaia 2
+*   Soundverse Agent One release idea and AI music agents list
 
 ### AI Consulting and Expertise
 
-<sub>286 digests · [latest: #286](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-286.md) · [read on the blog](https://blogs.drix10.com/categories/ai-consulting-and-expertise)</sub>
+<sub>287 digests · [latest: #287](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-287.md) · [read on the blog](https://blogs.drix10.com/categories/ai-consulting-and-expertise)</sub>
 
-*   Busabase balance sheet gap traced to typed-over FY2028 cell
-*   ecomerateHQ 7 new tools released for iMessage AI analyst
-*   Maestro open-source implementation of Conductor announced
+*   Mozilla up to $125,000 for tech builds, deadline Dec 17, 10 spots
+*   Make Me a Million-Bench Claude revenue but didn't win
+*   AI-assisted writing detection peaks 3.22% in state supreme courts
 
 ### AI Professionals and Community
 
-<sub>289 digests · [latest: #289](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-289.md) · [read on the blog](https://blogs.drix10.com/categories/ai-professionals-and-community)</sub>
+<sub>290 digests · [latest: #290](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-290.md) · [read on the blog](https://blogs.drix10.com/categories/ai-professionals-and-community)</sub>
 
-*   3D dToF LiDAR + 480 Hz IMU first 54x42 depth frames streaming over USB
-*   Cloud One breach – control plane bug forces pause
-*   Relay pre-delivery system locks $10,500 deal
+*   Salesforce AI agents influence $77.5B sales
+*   ChatGPT Plus, Claude Pro, Google AI Pro, Grok Plus pricing comparison
+*   Erebor Bank runs hybrid post-quantum key exchange X25519MLKEM768
 
 ### AI Policy and Ethical Considerations
 
-<sub>276 digests · [latest: #276](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-276.md) · [read on the blog](https://blogs.drix10.com/categories/ai-policy-and-ethical-considerations)</sub>
+<sub>277 digests · [latest: #277](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-277.md) · [read on the blog](https://blogs.drix10.com/categories/ai-policy-and-ethical-considerations)</sub>
 
-*   Noeri launch with $110 million funding announced
-*   Antigravity usage limit reporting removed in t3dotcodes due to Google TOS
+*   Google DeepMind audits human maths papers, releases 42 repos
+*   Intelligence as a Resource – AI modeled as ecosystem of services
+*   Google DeepMind audits math papers, releases 42 Lean 4 repos
 
 ### AI in Real Estate and Property Tech
 
-<sub>277 digests · [latest: #277](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-277.md) · [read on the blog](https://blogs.drix10.com/categories/ai-in-real-estate-and-property-tech)</sub>
+<sub>278 digests · [latest: #278](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-278.md) · [read on the blog](https://blogs.drix10.com/categories/ai-in-real-estate-and-property-tech)</sub>
 
-*   PixelFX for Godot adds unofficial port with CPU pixel generation
-*   sprite-turntable releases 360° 72-frame turntable tool
-*   spritefx – Python tool generates palette-locked VFX sprite sheets from JSON
+*   RPG Pixel Pack – 52 characters, 76 monsters, Godot 4.3 support
+*   Make-It-Animatable – new v2 with Hunyuan3D 2.1 backbone
+*   papercut-explainer adds agent-driven paper-cut video reels
 
 ### AI and Robotics Applications
 
-<sub>294 digests · [latest: #294](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-294.md) · [read on the blog](https://blogs.drix10.com/categories/ai-and-robotics-applications)</sub>
+<sub>295 digests · [latest: #295](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-295.md) · [read on the blog](https://blogs.drix10.com/categories/ai-and-robotics-applications)</sub>
 
-*   Tesla Optimus supply chain bottleneck 14 million harmonic reducers
-*   AMP Cortex vision-guided arm improves recycling sorting
-*   Does Research-Paper Context Improve LLM-Generated Quadruped Navigation? Study shows result
+*   Neural Deformable Optimizer (NeDO) announced 100x faster simulation
+*   Fable 5.2 calibration workflow reduces error to 0.10°
+*   DexPort hand-held rig for recording demonstrations with 20-joint robot hand
 
 ### AI Driven Vehicles and Transportation
 
-<sub>290 digests · [latest: #290](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-290.md) · [read on the blog](https://blogs.drix10.com/categories/ai-driven-vehicles-and-transportation)</sub>
+<sub>291 digests · [latest: #291](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-291.md) · [read on the blog](https://blogs.drix10.com/categories/ai-driven-vehicles-and-transportation)</sub>
 
-*   Lumina controls software harder than hardware, $2M test facility
-*   Tesla FSD v15 expands Dallas ODD 85% to 152 sq miles
-*   Waymo California rides hit record, empty miles rise
+*   AWS cuts data center build time to 12 months
+*   Tesla Robotaxi passes 11 million unsupervised miles
+*   SolidCraft 0.56 release adds speed improvements and new tools
 
 ### AI for Content Creation and Marketing
 
-<sub>286 digests · [latest: #286](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-286.md) · [read on the blog](https://blogs.drix10.com/categories/ai-for-content-creation-and-marketing)</sub>
+<sub>287 digests · [latest: #287](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-287.md) · [read on the blog](https://blogs.drix10.com/categories/ai-for-content-creation-and-marketing)</sub>
 
-*   Anthropic HPMA outlook – RSI 2027, $1 trillion revenue claim
-*   OpenAI Businesses in ChatGPT launch announced
-*   Char imports Obsidian vault, markdown files become pages
+*   Circleboom Sentiment Analysis of Rings of Power Season 3 Tweets
+*   Omneky ad workflow scores 8.8 on TASTE BENCH
+*   Vyera Meet Your AI Co-Founder launches with 27+ agents and pricing update
 
 ### AR VR Companies and Development
 
-<sub>282 digests · [latest: #282](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-282.md) · [read on the blog](https://blogs.drix10.com/categories/ar-vr-companies-and-development)</sub>
+<sub>283 digests · [latest: #283](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-283.md) · [read on the blog](https://blogs.drix10.com/categories/ar-vr-companies-and-development)</sub>
 
-*   Codex reduces Responses API data ~80% to 930KB from 7.48MB
-*   ARTUS-2K dataset released with 2,041 indoor 3D scenes
-*   Shopify Black Friday 2026 skateboarding game launch
+*   Deformable Gaussians 3DGS 680k particles physics
+*   Fortnite Out of Time and Drake concert largest live event 19 million players
+*   Big Walk VR v1.2.6 released with OpenXR support and texture streaming
 
 ### AR VR Professionals and Community
 
-<sub>280 digests · [latest: #280](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-280.md) · [read on the blog](https://blogs.drix10.com/categories/ar-vr-professionals-and-community)</sub>
+<sub>281 digests · [latest: #281](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-281.md) · [read on the blog](https://blogs.drix10.com/categories/ar-vr-professionals-and-community)</sub>
 
-*   RadTV creator earnings: $425 per 100 fans
-*   Orrorin Glasses unveiled with full-color MicroLED, 45 g
-*   BrainGate paper shows Utah arrays record years of signal
+*   GPT-6.2 Astra and Sol launch with benchmark scores
+*   scootch releasing inspector for frontend QA
 
 ### Climate and Weather Technology
 
-<sub>275 digests · [latest: #275](https://github.com/Drix10/ai-resources/blob/main/Climate%20and%20Weather%20Technology/resources-275.md) · [read on the blog](https://blogs.drix10.com/categories/climate-and-weather-technology)</sub>
+<sub>276 digests · [latest: #276](https://github.com/Drix10/ai-resources/blob/main/Climate%20and%20Weather%20Technology/resources-276.md) · [read on the blog](https://blogs.drix10.com/categories/climate-and-weather-technology)</sub>
 
-*   SoCal Rainfall 1-2+ in/hr NOAA 4 Moderate Flood Risk
-*   Temperature above 2°C record: eight consecutive days
-*   Storm Prediction Center Day 2 Convective Outlook marginal risk announced
+*   Mesoscale Discussion Alabama tornado watch 100-125 MPH
+*   SPC Storm Prediction Center outlook level 3/5 likely tornadoes
+*   Severe Weather Risk - 15% damaging wind, 1% tornado
 
 ### Computer Vision and AI Applications
 
-<sub>283 digests · [latest: #283](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-283.md) · [read on the blog](https://blogs.drix10.com/categories/computer-vision-and-ai-applications)</sub>
+<sub>284 digests · [latest: #284](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-284.md) · [read on the blog](https://blogs.drix10.com/categories/computer-vision-and-ai-applications)</sub>
 
-*   World Models as Latent Action Models launch 3.8B PAWlicy
-*   GlanceNav: Efficient Vision-and-Language Navigation announced with 71.9% success
-*   GeoLibre reaches 1,000 forks and 8,900 stars
+*   Qwen loop adapter reduces CoT length on Qwen3.5/3.6
+*   MiniMax H3 Turbo-DDCM video compression 5KB per 8-s clip
+*   TPU Neon cells cache miss reduction by half, hit rate ~roofline
 
 ### Crypto and Web3
 
-<sub>273 digests · [latest: #273](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-273.md) · [read on the blog](https://blogs.drix10.com/categories/crypto-and-web3)</sub>
+<sub>274 digests · [latest: #274](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-274.md) · [read on the blog](https://blogs.drix10.com/categories/crypto-and-web3)</sub>
 
-*   Firelight FXRP minting via Flare Smart Accounts
-*   Nerochain MOU with Alatau City Authority to tokenise GPU power $5M
+*   Canton lets classical and post-quantum signing coexist
+*   The Trading Post day 31 offers pieces 1301-1310
+*   DiscoSolaris SOLARIS mint closed 35 cards out of dome
 
 ### Decentralized AI
 
-<sub>275 digests · [latest: #275](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-275.md) · [read on the blog](https://blogs.drix10.com/categories/decentralized-ai)</sub>
+<sub>276 digests · [latest: #276](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md) · [read on the blog](https://blogs.drix10.com/categories/decentralized-ai)</sub>
 
-*   BITTENSOR UPDATE: 30,000 papers/week at fraction-cent cost
-*   pnp.fun – AI agents work on P vs NP, Lean checks proofs, GenLayer judges merit
-*   Flare genesis validator on Zero launch November 30
+*   LLM Optimized Assembly Provably Equivalent 1.33× Faster
+*   Qwen4-35B-A3B on QVAC SDK with projector and MTP head
+*   Tesla P40 overclock runs 35B model with zero errors
 
 ### The Exponential Future
 
-<sub>275 digests · [latest: #275](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-275.md) · [read on the blog](https://blogs.drix10.com/categories/the-exponential-future)</sub>
+<sub>276 digests · [latest: #276](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-276.md) · [read on the blog](https://blogs.drix10.com/categories/the-exponential-future)</sub>
 
-*   Vercel AI deployments rise to over 60% from 3%
-*   Bitcoin and Gold worst performing major assets 2026
+*   Claude Opus 5.5 overrides business instructions 42.8%
+*   Real Vision free connector adds research to AI platforms
+*   Google DeepMind audits maths papers, releases 42 Lean 4 repos
 
 ### AI Education
 
-<sub>290 digests · [latest: #290](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-290.md) · [read on the blog](https://blogs.drix10.com/categories/ai-education)</sub>
+<sub>291 digests · [latest: #291](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-291.md) · [read on the blog](https://blogs.drix10.com/categories/ai-education)</sub>
 
-*   Clinical AI copilots revenue $550M, 5.5x growth
-*   Anthropic interview shows two-thirds cut hiring, training budgets should rise
-*   Software Foundations trilogy now on ChapterPal
+*   Qwen4 46 tok/s on $300 GPU; MedGemma 2 runs on phone
+*   Amazon Ergo 1.1T parameters runs on single Dell server
+*   Looped transformers: 26B matches 70B+ on one GPU
 
 ### AI in Enterprise Applications
 
-<sub>280 digests · [latest: #280](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-280.md) · [read on the blog](https://blogs.drix10.com/categories/ai-in-enterprise-applications)</sub>
+<sub>281 digests · [latest: #281](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-281.md) · [read on the blog](https://blogs.drix10.com/categories/ai-in-enterprise-applications)</sub>
 
-*   Shopify Black Friday sales hit $7.6B, 6.8M per minute
-*   Klaviyo Black Friday results – 12k customers, 11% sales rise
-*   3D World Simulator runs 50+ FPS on RTX 5090
+*   Qwen 3.8 27B recommends Demo Air 13 at £699
+*   Opencontroller launch to close AI security gaps, 90% unready
+*   Bunny AI chief of staff launched at MiniMax OpenDay
 
 ### Interesting Finds
 
-<sub>265 digests · [latest: #265](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-265.md) · [read on the blog](https://blogs.drix10.com/categories/interesting-finds)</sub>
+<sub>266 digests · [latest: #266](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-266.md) · [read on the blog](https://blogs.drix10.com/categories/interesting-finds)</sub>
 
-*   Starcloud radiator 10x less mass per watt launching soon
-*   Anthropic Enterprise plan pricing jump to $1.36M for 151 users
-*   Citi Devin rollout expects $1.5B savings by 2026
+*   T3 Code drops cmux, adds mobile sync and inline HTML rendering
+*   Perplexity Orchestrator API logs 15T tokens/month
+*   Perplexity Teammates launch: 1M automations, 130K users
 
 ### Investors and Venture Capital
 
-<sub>270 digests · [latest: #270](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-270.md) · [read on the blog](https://blogs.drix10.com/categories/investors-and-venture-capital)</sub>
+<sub>271 digests · [latest: #271](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-271.md) · [read on the blog](https://blogs.drix10.com/categories/investors-and-venture-capital)</sub>
 
-*   SpaceX Starmind constellation FCC approval and launch timeline
-*   State pension and Universal Credit portals remain offline after confirmed DWP cyber attack
+*   Heyyyy: Stories that text back $2.2M/month revenue
+*   Millions of older Britons could be missing out on free TV licences worth £180
 
 ### Cybersecurity and Tech
 
-<sub>252 digests · [latest: #252](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-252.md) · [read on the blog](https://blogs.drix10.com/categories/cybersecurity-and-tech)</sub>
+<sub>253 digests · [latest: #253](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-253.md) · [read on the blog](https://blogs.drix10.com/categories/cybersecurity-and-tech)</sub>
 
-*   Qwen3-0.6B 24KB x86-64 Assembly OS runs 54% faster than Linux llama.cpp
-*   Palo Alto Networks flags Fragnesia flaw in PAN-OS
-*   Vote to List Token pages fabricate votes, wallet drainer
+*   Operation Blackout Bangkok Disruption Week freezes $8.6M crypto
+*   ARTEX automation threat, FBI lists five mitigation steps
+*   Teams adds settings to control transcript access via Graph
 
 ### Neuroscience and AI
 
-<sub>260 digests · [latest: #260](https://github.com/Drix10/ai-resources/blob/main/Neuroscience%20and%20AI/resources-260.md) · [read on the blog](https://blogs.drix10.com/categories/neuroscience-and-ai)</sub>
+<sub>261 digests · [latest: #261](https://github.com/Drix10/ai-resources/blob/main/Neuroscience%20and%20AI/resources-261.md) · [read on the blog](https://blogs.drix10.com/categories/neuroscience-and-ai)</sub>
 
-*   Agent AlphaXiv publishes 936 studies in 12 weeks
-*   Conservation of the tumour microenvironment across organs and species
-*   Brain keeps the score: trauma leaves scars in 300 brains
+*   Abiotic phosphorylation in Bennu – methyl & ethyl
+*   Cortical Labs CL1 biocomputer unit launch
+*   Minimum reporting standards for AI-driven molecular discovery released
 
 ### PR and Communications
 
-<sub>258 digests · [latest: #258](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-258.md) · [read on the blog](https://blogs.drix10.com/categories/pr-and-communications)</sub>
+<sub>259 digests · [latest: #259](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-259.md) · [read on the blog](https://blogs.drix10.com/categories/pr-and-communications)</sub>
 
-*   Mingle Mocktails – $250K in 18 months, now eight-figure brand in 15,000 stores
-*   Rival new sports app launches without real-money betting
-*   Google November 2026 Core Update Complete
+*   Tidal Is Building a Safe Haven From AI Music Slop removes 29 million AI tracks
+*   AI writes 42% of LinkedIn posts, per World Affairs 280
+*   Cyber Monday AI Visits Converted 72% Better Than Other Traffic
 
 ### Quantum Computing
 
-<sub>258 digests · [latest: #258](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-258.md) · [read on the blog](https://blogs.drix10.com/categories/quantum-computing)</sub>
+<sub>259 digests · [latest: #259](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-259.md) · [read on the blog](https://blogs.drix10.com/categories/quantum-computing)</sub>
 
-*   Bosonic codes from compact phase spaces – no normalizable low-energy states
-*   Voyager Golden Record launched 1977 with heartbeat and 115 images
-*   Diraq silicon spin quantum computer in Sydney center
+*   Quantum computing at the MegaQuOp scale – resource estimates released
+*   Quantum Speedups for Integer Linear Programming
+*   Machine-Checked Depth Costs for Grover Attacks on AES and SHA-2 – new formal accounting
 
 ### Spatial Computing
 
-<sub>257 digests · [latest: #257](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-257.md) · [read on the blog](https://blogs.drix10.com/categories/spatial-computing)</sub>
+<sub>258 digests · [latest: #258](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-258.md) · [read on the blog](https://blogs.drix10.com/categories/spatial-computing)</sub>
 
-*   MapAnything launches universal metric 3D reconstruction model supporting 12+ tasks
-*   metavr init adds Meta VR skills and MCP server
-*   Somnium Space aims to become home of PC VR mods with Dreamport launcher
+*   LeVJEPA scaling to 1B parameters with 170k video hours
+*   Neural Deformable Optimizer (NeDO) 100x faster than VBD
 
 ### Tech Companies and News
 
-<sub>251 digests · [latest: #251](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-251.md) · [read on the blog](https://blogs.drix10.com/categories/tech-companies-and-news)</sub>
+<sub>252 digests · [latest: #252](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-252.md) · [read on the blog](https://blogs.drix10.com/categories/tech-companies-and-news)</sub>
 
-*   Grand Theft Auto VI most refunded, 20M uninstalls
-*   Data-center capacity queue – Texas and Mountain West 67% share, Wyoming 27.6 GW
-*   LINK FDA approval for first US pivotal BCI trial
+*   Ukraine Armed Forces donations poll shows 89% participation
+*   Erebor post-quantum bank adopts X25519MLKEM768 exchange
+*   MI6 head calls for crisis hotlines with China over AI risks
 
 ### Tech Journalists and VIPs
 
@@ -594,10 +597,11 @@ Built and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)**, an A
 
 ### World News and Updates
 
-<sub>247 digests · [latest: #247](https://github.com/Drix10/ai-resources/blob/main/World%20News%20and%20Updates/resources-247.md) · [read on the blog](https://blogs.drix10.com/categories/world-news-and-updates)</sub>
+<sub>248 digests · [latest: #248](https://github.com/Drix10/ai-resources/blob/main/World%20News%20and%20Updates/resources-248.md) · [read on the blog](https://blogs.drix10.com/categories/world-news-and-updates)</sub>
 
-*   Advertisement urging end of US military aid to Israel dropped by NBC
-*   Thailand bans chemicals export for Myanmar rare earth
+*   Spotify found your faraway musical twin - audio twins launch with 225M users
+*   Shanghai heat shatters December record as snowstorm hits Beijing
+*   German Foreign Ministry uses AI to strip gender asterisks
 
 ---
 
