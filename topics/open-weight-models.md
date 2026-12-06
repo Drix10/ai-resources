@@ -1,11 +1,13 @@
 # Open-weight models
 
-Models whose weights anyone can download. The 100 newest of 346 briefings that mention it, from every category, newest first.
+Models whose weights anyone can download. The 100 newest of 348 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-06 | [StepFun AI ranks #4 on FrontierCS 2 benchmark](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-284.md#-stepfun-ai-ranks-4-on-frontiercs-2-benchmark) | Computer Vision and AI Applications |
+| 2026-12-06 | [Step 5 ranks #4 open-source model in FrontierCS 2](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-284.md#-step-5-ranks-4-open-source-model-in-frontiercs-2) | Computer Vision and AI Applications |
 | 2026-11-28 | [Replay Before You Reply: Second-Look Prompting improves VLM scores](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-308.md#-replay-before-you-reply-second-look-prompting-improves-vlm-scores) | AI Organizations and Media |
 | 2026-11-24 | [Hy-MT3 third-generation model launch expands languages to 102](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-323.md#-hy-mt3-third-generation-model-launch-expands-languages-to-102) | AI Developer Tools |
 | 2026-11-24 | [Aethir Mesh runs 40 open-weight models on one endpoint](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-273.md#-aethir-mesh-runs-40-open-weight-models-on-one-endpoint) | Decentralized AI |
@@ -104,5 +106,3 @@ Models whose weights anyone can download. The 100 newest of 346 briefings that m
 | 2026-09-18 | [New Open Weights Model](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-245.md#-new-open-weights-model) | AI Consulting and Expertise |
 | 2026-09-17 | [AI - Open-Weight Architecture](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-244.md#-ai---open-weight-architecture) | Founders and Entrepreneurs |
 | 2026-09-16 | [AI Development - The Brake Pedal](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-246.md#-ai-development---the-brake-pedal) | AI Education |
-| 2026-09-16 | [Jev: Continuous Diffusion Model](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-241.md#-jev-continuous-diffusion-model) | AI Consulting and Expertise |
-| 2026-09-16 | [AI - DeepMind's Alpha-Fold and Open-Source Model](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-241.md#-ai---deepminds-alpha-fold-and-open-source-model) | AI Driven Vehicles and Transportation |

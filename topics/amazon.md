@@ -1,11 +1,15 @@
 # Amazon & AWS
 
-Amazon, AWS, Bedrock and Alexa. The 100 newest of 418 briefings that mention it, from every category, newest first.
+Amazon, AWS, Bedrock and Alexa. The 100 newest of 422 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-06 | [Colossus 2 – 1,246 MW IT power announced](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-319.md#-colossus-2--1246-mw-it-power-announced) | Tech VIPs |
+| 2026-12-06 | [AWS cuts data center build time to 12 months](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-291.md#-aws-cuts-data-center-build-time-to-12-months) | AI Driven Vehicles and Transportation |
+| 2026-12-06 | [Anthropic surpasses Meta and Tesla in market cap, 9th most valuable at $1.7t](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md#-anthropic-surpasses-meta-and-tesla-in-market-cap-9th-most-valuable-at-17t) | Decentralized AI |
+| 2026-12-05 | [Amazon Ergo 1.1T parameters runs on single Dell server](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-291.md#-amazon-ergo-11t-parameters-runs-on-single-dell-server) | AI Education |
 | 2026-11-28 | [Runlayer panel at AWS re:Invent on agents production](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-313.md#-runlayer-panel-at-aws-reinvent-on-agents-production) | AI Companies and Ventures |
 | 2026-11-26 | [Amazon SageMaker HyperPod adds NCCL profiling support](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-291.md#-amazon-sagemaker-hyperpod-adds-nccl-profiling-support) | Tech Infrastructure |
 | 2026-11-26 | [AWS Device Farm supports Android emulators and iOS simulators](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-291.md#-aws-device-farm-supports-android-emulators-and-ios-simulators) | Tech Infrastructure |
@@ -102,7 +106,3 @@ Amazon, AWS, Bedrock and Alexa. The 100 newest of 418 briefings that mention it,
 | 2026-09-05 | [Tools - AWS Billing Micro-Transactions](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-260.md#-tools---aws-billing-micro-transactions) | Devs, Designers, DevRel |
 | 2026-09-05 | [Tools - Oracle AI Database](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-234.md#-tools---oracle-ai-database) | Tech Infrastructure |
 | 2026-09-03 | [CoreWeave](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-254.md#-coreweave) | AI Developer Tools |
-| 2026-09-03 | [Audio - Research Papers](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-236.md#-audio---research-papers) | AI Generated Music and Audio |
-| 2026-09-01 | [Security - Amazon Ring Doorbell Encryption](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-203.md#-security---amazon-ring-doorbell-encryption) | Quantum Computing |
-| 2026-08-31 | [MCP Release](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-234.md#-mcp-release) | AI Powered Film and Media |
-| 2026-08-31 | [Anthropic](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-230.md#-anthropic) | AI in Real Estate and Property Tech |

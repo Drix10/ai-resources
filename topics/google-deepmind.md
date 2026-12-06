@@ -1,11 +1,19 @@
 # Google DeepMind
 
-Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 1,009 briefings that mention it, from every category, newest first.
+Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 1,017 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-06 | [ChatGPT Plus, Claude Pro, Google AI Pro, Grok Plus pricing comparison](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-290.md#-chatgpt-plus-claude-pro-google-ai-pro-grok-plus-pricing-comparison) | AI Professionals and Community |
+| 2026-12-06 | [Google DeepMind audits math papers, releases 42 Lean 4 repos](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-277.md#-google-deepmind-audits-math-papers-releases-42-lean-4-repos) | AI Policy and Ethical Considerations |
+| 2026-12-06 | [Microsoft paper on frontier agents and harness design](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md#-microsoft-paper-on-frontier-agents-and-harness-design) | Decentralized AI |
+| 2026-12-06 | [Antigravity reaches 5 million weekly active users](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md#-antigravity-reaches-5-million-weekly-active-users) | Decentralized AI |
+| 2026-12-06 | [Google DeepMind audits maths papers, releases 42 Lean 4 repos](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-276.md#-google-deepmind-audits-maths-papers-releases-42-lean-4-repos) | The Exponential Future |
+| 2026-12-06 | [DeepMind auditing math papers, 42 GitHub repos released](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-266.md#-deepmind-auditing-math-papers-42-github-repos-released) | Interesting Finds |
+| 2026-12-05 | [Gemini 4 Neon token usage and user growth](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-319.md#-gemini-4-neon-token-usage-and-user-growth) | Tech VIPs |
+| 2026-12-05 | [Google DeepMind audits human maths papers, releases 42 repos](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-277.md#-google-deepmind-audits-human-maths-papers-releases-42-repos) | AI Policy and Ethical Considerations |
 | 2026-11-28 | [Google Antigravity Orchestrator adds model pairing](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-325.md#-google-antigravity-orchestrator-adds-model-pairing) | AI Developer Tools |
 | 2026-11-28 | [Topics desktop workspace adds git worktree per task](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-325.md#-topics-desktop-workspace-adds-git-worktree-per-task) | AI Developer Tools |
 | 2026-11-28 | [Replay Before You Reply: Second-Look Prompting improves VLM scores](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-308.md#-replay-before-you-reply-second-look-prompting-improves-vlm-scores) | AI Organizations and Media |
@@ -98,11 +106,3 @@ Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 
 | 2026-10-16 | [Gemini 4 Argon (High) lands #5 in Agent Arena with +13.2% net improvement](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-285.md#-gemini-4-argon-high-lands-5-in-agent-arena-with-132-net-improvement) | AI Companies and Ventures |
 | 2026-10-16 | [Gemini 4 Argon sets new SoTA on WANDR, now in Perplexity](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-266.md#-gemini-4-argon-sets-new-sota-on-wandr-now-in-perplexity) | AI Driven Vehicles and Transportation |
 | 2026-10-16 | [Glimpse visual thinking model launch announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-265.md#-glimpse-visual-thinking-model-launch-announced) | AI Consulting and Expertise |
-| 2026-10-16 | [Gemini 4 Argon recreates interactive lens lab demo in three.js – 45 minutes](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-257.md#-gemini-4-argon-recreates-interactive-lens-lab-demo-in-threejs--45-minutes) | AR VR Professionals and Community |
-| 2026-10-15 | [Gemini 4 Argon claims 15% hallucination rate, 1M context](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-282.md#-gemini-4-argon-claims-15-hallucination-rate-1m-context) | AI Organizations and Media |
-| 2026-10-15 | [Gemini-4 Argon hits 81.9% on RoboVista robotics benchmark](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-267.md#-gemini-4-argon-hits-819-on-robovista-robotics-benchmark) | AI Professionals and Community |
-| 2026-10-15 | [Gemini 4 launch with faster error decoder and 100x cheaper arcsin circuit](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-235.md#-gemini-4-launch-with-faster-error-decoder-and-100x-cheaper-arcsin-circuit) | Quantum Computing |
-| 2026-10-14 | [ESMO 2026 AI-native KOL insights collection 373 posts 185 accounts](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-274.md#-esmo-2026-ai-native-kol-insights-collection-373-posts-185-accounts) | AI in Healthcare and Science |
-| 2026-10-14 | [Circleboom AI search visits and revenue 1.6%](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-261.md#-circleboom-ai-search-visits-and-revenue-16) | AI for Content Creation and Marketing |
-| 2026-10-12 | [Added /v1/responses and rebuilt Play with shareable inputs](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-258.md#-added-v1responses-and-rebuilt-play-with-shareable-inputs) | AR VR Companies and Development |
-| 2026-10-11 | [Google DeepMind FNV3 forecasts Isaias up to 11 days ahead](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-264.md#-google-deepmind-fnv3-forecasts-isaias-up-to-11-days-ahead) | AI Driven Vehicles and Transportation |

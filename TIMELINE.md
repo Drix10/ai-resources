@@ -2,6 +2,18 @@
 
 Model and product releases by the companies in [topics](topics/README.md), newest first: the latest 200, each linked to its briefing.
 
+## December 2026
+
+- **Dec 6** · [SolidCraft 0.56 release adds speed improvements and new tools](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-291.md#-solidcraft-056-release-adds-speed-improvements-and-new-tools) <sub>AI Driven Vehicles and Transportation</sub>
+- **Dec 6** · [Big Walk VR v1.2.6 released with OpenXR support and texture streaming](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-283.md#-big-walk-vr-v126-released-with-openxr-support-and-texture-streaming) <sub>AR VR Companies and Development</sub>
+- **Dec 6** · [GPT-6.2 Astra and Sol launch with benchmark scores](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-281.md#-gpt-62-astra-and-sol-launch-with-benchmark-scores) <sub>AR VR Professionals and Community</sub>
+- **Dec 6** · [Google DeepMind audits math papers, releases 42 Lean 4 repos](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-277.md#-google-deepmind-audits-math-papers-releases-42-lean-4-repos) <sub>AI Policy and Ethical Considerations</sub>
+- **Dec 6** · [Google DeepMind audits maths papers, releases 42 Lean 4 repos](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-276.md#-google-deepmind-audits-maths-papers-releases-42-lean-4-repos) <sub>The Exponential Future</sub>
+- **Dec 6** · [Perplexity Teammates launch: 1M automations, 130K users](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-266.md#-perplexity-teammates-launch-1m-automations-130k-users) <sub>Interesting Finds</sub>
+- **Dec 6** · [DeepMind auditing math papers, 42 GitHub repos released](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-266.md#-deepmind-auditing-math-papers-42-github-repos-released) <sub>Interesting Finds</sub>
+- **Dec 5** · [Google DeepMind audits human maths papers, releases 42 repos](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-277.md#-google-deepmind-audits-human-maths-papers-releases-42-repos) <sub>AI Policy and Ethical Considerations</sub>
+- **Dec 5** · [Aside 2.0 launch and $6M seed round announced](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-266.md#-aside-20-launch-and-6m-seed-round-announced) <sub>Interesting Finds</sub>
+
 ## November 2026
 
 - **Nov 28** · [Claude Fable 5.2 launch – safeguards reversed and overcaution noted](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-315.md#-claude-fable-52-launch--safeguards-reversed-and-overcaution-noted) <sub>AI Leaders and Thinkers</sub>
@@ -198,15 +210,3 @@ Model and product releases by the companies in [topics](topics/README.md), newes
 - **Oct 7** · [OpenAI Decision Model Router launches with Luna model](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-258.md#-openai-decision-model-router-launches-with-luna-model) <sub>AI for Content Creation and Marketing</sub>
 - **Oct 7** · [Claude Haiku 5.5 rolls out on Zapier with early AutomationBench boost](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-256.md#-claude-haiku55-rolls-out-on-zapier-with-early-automationbench-boost) <sub>AR VR Companies and Development</sub>
 - **Oct 7** · [Perplexity releases pplx-embed-v2-late embedding models](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-255.md#-perplexity-releases-pplx-embed-v2-late-embedding-models) <sub>Computer Vision and AI Applications</sub>
-- **Oct 7** · [OpenAI launches GPT-6 in ChatGPT with Intelligent UI](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-231.md#-openai-launches-gpt-6-in-chatgpt-with-intelligent-ui) <sub>PR and Communications</sub>
-- **Oct 7** · [Haiku 5.5 released on Claude Platform, 75% cheaper than 4.5](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-229.md#-haiku-55-released-on-claude-platform-75-cheaper-than-45) <sub>Spatial Computing</sub>
-- **Oct 6** · [Minerva MCP launches in ChatGPT, Claude, Muse and adds Personas](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-285.md#-minerva-mcp-launches-in-chatgpt-claude-muse-and-adds-personas) <sub>VC Firms</sub>
-- **Oct 6** · [RealityHD v5.0 released for native RealityKit Vision Pro apps](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-229.md#-realityhd-v50-released-for-native-realitykit-vision-pro-apps) <sub>Spatial Computing</sub>
-- **Oct 5** · [GLM 5.3 Flash NVFP4-QAD Release](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-252.md#-glm-53-flash-nvfp4-qad-release) <sub>AR VR Professionals and Community</sub>
-
-## September 2026
-
-- **Sep 30** · [Open-Source Security - GLM-5.3 Vulnerability Defense](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-277.md#-open-source-security---glm-53-vulnerability-defense) <sub>AI Companies and Ventures</sub>
-- **Sep 29** · [AI Research - OpenAI Releases](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-252.md#-ai-research---openai-releases) <sub>Computer Vision and AI Applications</sub>
-- **Sep 21** · [Article Galaxy Now Available in ChatGPT's Plugin Directory](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-253.md#-article-galaxy-now-available-in-chatgpts-plugin-directory) <sub>AI Education</sub>
-- **Sep 21** · [Origami Launches ChatGPT-6 Astra for Sales](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-253.md#-origami-launches-chatgpt-6-astra-for-sales) <sub>AI Education</sub>

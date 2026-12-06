@@ -1,11 +1,16 @@
 # Robotics
 
-Robots, humanoids and robot learning. The 100 newest of 2,550 briefings that mention it, from every category, newest first.
+Robots, humanoids and robot learning. The 100 newest of 2,555 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-06 | [GPT-6 Astra robot arms demonstration of tabletop task](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-317.md#-gpt-6-astra-robot-arms-demonstration-of-tabletop-task) | VC Firms |
+| 2026-12-06 | [DexPort hand-held rig for recording demonstrations with 20-joint robot hand](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-295.md#-dexport-hand-held-rig-for-recording-demonstrations-with-20-joint-robot-hand) | AI and Robotics Applications |
+| 2026-12-06 | [MOSS robot learns litter pickup with GPT-6.2 Astra](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-295.md#-moss-robot-learns-litter-pickup-with-gpt-62-astra) | AI and Robotics Applications |
+| 2026-12-06 | [AnyShot – 100% accuracy over 50 multi-spot shots](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-284.md#-anyshot--100-accuracy-over-50-multi-spot-shots) | Computer Vision and AI Applications |
+| 2026-12-06 | [AI writes 42% of LinkedIn posts, per World Affairs 280](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-259.md#-ai-writes-42-of-linkedin-posts-per-world-affairs-280) | PR and Communications |
 | 2026-11-28 | [Gatherer robot launch by Autom Robotics for site cleanup](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-294.md#-gatherer-robot-launch-by-autom-robotics-for-site-cleanup) | AI and Robotics Applications |
 | 2026-11-28 | [Sydekick Robotics model local training, 99% success](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-280.md#-sydekick-robotics-model-local-training-99-success) | AI in Enterprise Applications |
 | 2026-11-27 | [Tesla Optimus supply chain bottleneck 14 million harmonic reducers](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-294.md#-tesla-optimus-supply-chain-bottleneck-14-million-harmonic-reducers) | AI and Robotics Applications |
@@ -101,8 +106,3 @@ Robots, humanoids and robot learning. The 100 newest of 2,550 briefings that men
 | 2026-11-06 | [AIR humanoid launch by EmbodiedAI in Switzerland](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-281.md#-air-humanoid-launch-by-embodiedai-in-switzerland) | AI and Robotics Applications |
 | 2026-11-06 | [SimReady assets reach 1 million downloads on HuggingFace](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-278.md#-simready-assets-reach-1-million-downloads-on-huggingface) | AI Professionals and Community |
 | 2026-11-06 | [HALO — Perceptive Humanoid Motion released, 91% success](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-270.md#-halo--perceptive-humanoid-motion-released-91-success) | Computer Vision and AI Applications |
-| 2026-11-06 | [Ctrl-F Force as an Interface for Humanoid Loco-Manipulation announced](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-270.md#-ctrl-f-force-as-an-interface-for-humanoid-loco-manipulation-announced) | Computer Vision and AI Applications |
-| 2026-11-05 | [frax.ik high-performance humanoid retargeting library announced, >100k FPS](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-310.md#-fraxik-high-performance-humanoid-retargeting-library-announced-100k-fps) | CS Academics |
-| 2026-11-05 | [VFlash delivers 12x faster decoding, 5.1x robot speedup](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-302.md#-vflash-delivers-12x-faster-decoding-51x-robot-speedup) | Tech VIPs |
-| 2026-11-05 | [Humble Robotics Series A $51M funding round](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-300.md#-humble-robotics-series-a-51m-funding-round) | VC Firms |
-| 2026-11-05 | [Anchor 1 Precise and Stable Humanoid Control – 30–80% error reduction](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-280.md#-anchor-1-precise-and-stable-humanoid-control--3080-error-reduction) | AI and Robotics Applications |

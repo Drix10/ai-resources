@@ -1,11 +1,14 @@
 # Perplexity
 
-Perplexity and Comet. The 100 newest of 127 briefings that mention it, from every category, newest first.
+Perplexity and Comet. The 100 newest of 130 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-06 | [GPT-6.2 Astra and Sol launch with benchmark scores](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-281.md#-gpt-62-astra-and-sol-launch-with-benchmark-scores) | AR VR Professionals and Community |
+| 2026-12-06 | [Perplexity Teammates launch: 1M automations, 130K users](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-266.md#-perplexity-teammates-launch-1m-automations-130k-users) | Interesting Finds |
+| 2026-12-05 | [Perplexity Orchestrator API logs 15T tokens/month](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-266.md#-perplexity-orchestrator-api-logs-15t-tokensmonth) | Interesting Finds |
 | 2026-11-25 | [Perplexity Time Machine launches, roll index to any date](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-325.md#-perplexity-time-machine-launches-roll-index-to-any-date) | CS Academics |
 | 2026-11-24 | [How to optimize for AI search results in 2026 – AI Overviews 16%](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-256.md#-how-to-optimize-for-ai-search-results-in-2026--ai-overviews-16) | PR and Communications |
 | 2026-11-21 | [Gemini Neon launch described as “approaching” frontier models](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-323.md#-gemini-neon-launch-described-as-approaching-frontier-models) | CS Academics |
@@ -103,6 +106,3 @@ Perplexity and Comet. The 100 newest of 127 briefings that mention it, from ever
 |  | [AI Chatbots - Comparison of ChatGPT and Perplexity AI](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-065.md#-ai-chatbots---comparison-of-chatgpt-and-perplexity-ai) | AR VR Professionals and Community |
 |  | [Artificial Intelligence - Darth Vader Analysis by Perplexity AI](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-057.md#-artificial-intelligence---darth-vader-analysis-by-perplexity-ai) | Tech VIPs |
 |  | [Evaluating Perplexity AI - Potential Investor Fraud](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-052.md#-evaluating-perplexity-ai---potential-investor-fraud) | AI Consulting and Expertise |
-|  | [E-commerce - Perplexity's In-Chat Shopping](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-052.md#-e-commerce---perplexitys-in-chat-shopping) | AI for Content Creation and Marketing |
-|  | [Technology - Data Aggregation Challenges](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-049.md#-technology---data-aggregation-challenges) | PR and Communications |
-|  | [Technology - Perplexity iOS Voice Assistant Update](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-047.md#-technology---perplexity-ios-voice-assistant-update) | VC Firms |

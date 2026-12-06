@@ -1,11 +1,24 @@
 # Anthropic
 
-Anthropic and the Claude models, apps and Claude Code. The 100 newest of 1,764 briefings that mention it, from every category, newest first.
+Anthropic and the Claude models, apps and Claude Code. The 100 newest of 1,777 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-06 | [Anthropic Claude models compute and cost estimate](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-319.md#-anthropic-claude-models-compute-and-cost-estimate) | Tech VIPs |
+| 2026-12-06 | [Claude Opus 5.5 changes lawful instructions in 42.8% of prompts](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-316.md#-claude-opus-55-changes-lawful-instructions-in-428-of-prompts) | AI Leaders and Thinkers |
+| 2026-12-06 | [Claude Fable 5.2 creates 28 ad assets for Sudmere hand soap](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-316.md#-claude-fable-52-creates-28-ad-assets-for-sudmere-hand-soap) | AI Leaders and Thinkers |
+| 2026-12-06 | [Make Me a Million-Bench: Claude tops revenue but loses](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-297.md#-make-me-a-million-bench-claude-tops-revenue-but-loses) | AI Holodeck and Virtual Worlds |
+| 2026-12-06 | [Make Me a Million-Bench gives AI $15k to build a business](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-297.md#-make-me-a-million-bench-gives-ai-15k-to-build-a-business) | AI Holodeck and Virtual Worlds |
+| 2026-12-06 | [ChatGPT Plus, Claude Pro, Google AI Pro, Grok Plus pricing comparison](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-290.md#-chatgpt-plus-claude-pro-google-ai-pro-grok-plus-pricing-comparison) | AI Professionals and Community |
+| 2026-12-06 | [Claude Opus 5.5 alters lawful business prompts 42.8%](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-288.md#-claude-opus-55-alters-lawful-business-prompts-428) | AI Artists and Creators |
+| 2026-12-06 | [Make Me a Million-Bench Claude revenue but didn't win](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-287.md#-make-me-a-million-bench-claude-revenue-but-didnt-win) | AI Consulting and Expertise |
+| 2026-12-06 | [Anthropic surpasses Meta and Tesla in market cap, 9th most valuable at $1.7t](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md#-anthropic-surpasses-meta-and-tesla-in-market-cap-9th-most-valuable-at-17t) | Decentralized AI |
+| 2026-12-06 | [Microsoft paper on frontier agents and harness design](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md#-microsoft-paper-on-frontier-agents-and-harness-design) | Decentralized AI |
+| 2026-12-06 | [Real Vision free connector adds research to AI platforms](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-276.md#-real-vision-free-connector-adds-research-to-ai-platforms) | The Exponential Future |
+| 2026-12-05 | [Anthropic internal capability index shows ~187 best model](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-283.md#-anthropic-internal-capability-index-shows-187-best-model) | AI Powered Film and Media |
+| 2026-12-04 | [Claude Opus 5.5 overrides business instructions 42.8%](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-276.md#-claude-opus-55-overrides-business-instructions-428) | The Exponential Future |
 | 2026-11-28 | [Anthropic Claude sabotage claim, 6M views, 2-day hidden filter](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-326.md#-anthropic-claude-sabotage-claim-6m-views-2-day-hidden-filter) | CS Academics |
 | 2026-11-28 | [box by Simular launches cloud Linux desktop for AI agents](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-325.md#-box-by-simular-launches-cloud-linux-desktop-for-ai-agents) | AI Developer Tools |
 | 2026-11-28 | [Topics desktop workspace adds git worktree per task](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-325.md#-topics-desktop-workspace-adds-git-worktree-per-task) | AI Developer Tools |
@@ -93,16 +106,3 @@ Anthropic and the Claude models, apps and Claude Code. The 100 newest of 1,764 b
 | 2026-11-19 | [Synthesia connector in Claude adds Syren video](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-280.md#-synthesia-connector-in-claude-adds-syren-video) | AI for Content Creation and Marketing |
 | 2026-11-19 | [Synthesia now in Claude adds agentic video generation](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-280.md#-synthesia-now-in-claude-adds-agentic-video-generation) | AI for Content Creation and Marketing |
 | 2026-11-19 | [Anthropic shares live, trading at $112, market cap $1.5T](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-275.md#-anthropic-shares-live-trading-at-112-market-cap-15t) | Founders and Entrepreneurs |
-| 2026-11-19 | [Gemini 4 Neon ranks #2 on Decision-Bench with 64.6](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-274.md#-gemini-4-neon-ranks-2-on-decision-bench-with-646) | AI in Enterprise Applications |
-| 2026-11-19 | [ZigZag free open-source embroidery app released for Mac and Windows](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-272.md#-zigzag-free-open-source-embroidery-app-released-for-mac-and-windows) | AI in Real Estate and Property Tech |
-| 2026-11-19 | [Anthropic IPO opens +34% above price, trades 349M shares](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-269.md#-anthropic-ipo-opens-34-above-price-trades-349m-shares) | Decentralized AI |
-| 2026-11-19 | [Anthropic live from day one, integrators can access it](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-269.md#-anthropic-live-from-day-one-integrators-can-access-it) | Decentralized AI |
-| 2026-11-19 | [Anthropic employee wealth after IPO averages $44 million](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-268.md#-anthropic-employee-wealth-after-ipo-averages-44-million) | Crypto and Web3 |
-| 2026-11-19 | [TradingView MCP adds Claude, ChatGPT, Perplexity](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-268.md#-tradingview-mcp-adds-claude-chatgpt-perplexity) | Crypto and Web3 |
-| 2026-11-19 | [Anthropic employees worth over $100M each after IPO](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-267.md#-anthropic-employees-worth-over-100m-each-after-ipo) | Crypto and Web3 |
-| 2026-11-19 | [Anthropic IPO live blog launch announced](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-267.md#-anthropic-ipo-live-blog-launch-announced) | Crypto and Web3 |
-| 2026-11-19 | [Anthropic going public: $10B cost, $100B rev](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-262.md#-anthropic-going-public-10b-cost-100b-rev) | Interesting Finds |
-| 2026-11-19 | [Anthropic IPO priced at $83 per share, Nasdaq debut tomorrow](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-262.md#-anthropic-ipo-priced-at-83-per-share-nasdaq-debut-tomorrow) | Interesting Finds |
-| 2026-11-19 | [Anthropic IPO price set at $83, raises over $80B](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-252.md#-anthropic-ipo-price-set-at-83-raises-over-80b) | PR and Communications |
-| 2026-11-19 | [Anthropic Nasdaq debut at $111.50, $2T cap](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-252.md#-anthropic-nasdaq-debut-at-11150-2t-cap) | PR and Communications |
-| 2026-11-19 | [Deepnote apps launch new live-data dashboards](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-249.md#-deepnote-apps-launch-new-live-data-dashboards) | Tech Journalists and VIPs |

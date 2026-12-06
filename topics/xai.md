@@ -1,11 +1,15 @@
 # xAI
 
-xAI and Grok. The 100 newest of 653 briefings that mention it, from every category, newest first.
+xAI and Grok. The 100 newest of 657 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-06 | [MiniMax launches Bunny agent, runs on M4 model in MCode](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-326.md#-minimax-launches-bunny-agent-runs-on-m4-model-in-mcode) | AI Developer Tools |
+| 2026-12-06 | [Applied Materials and Lam boom with +53% and +54% YoY growth](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-317.md#-applied-materials-and-lam-boom-with-53-and-54-yoy-growth) | VC Firms |
+| 2026-12-06 | [ChatGPT Plus, Claude Pro, Google AI Pro, Grok Plus pricing comparison](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-290.md#-chatgpt-plus-claude-pro-google-ai-pro-grok-plus-pricing-comparison) | AI Professionals and Community |
+| 2026-12-06 | [Real Vision free connector adds research to AI platforms](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-276.md#-real-vision-free-connector-adds-research-to-ai-platforms) | The Exponential Future |
 | 2026-11-27 | [Grok Bot and agentic AI role in Black Friday, Tin Can phone sales up 4x](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-318.md#-grok-bot-and-agentic-ai-role-in-black-friday-tin-can-phone-sales-up-4x) | Tech VIPs |
 | 2026-11-25 | [Grok Bot saved the day, found $200,000 in lost payments](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-274.md#-grok-bot-saved-the-day-found-200000-in-lost-payments) | The Exponential Future |
 | 2026-11-24 | [Muse app 3Billion Wonder tokens for 139usd/month, Grok Bot adds teach-a-Task](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-281.md#-muse-app-3billion-wonder-tokens-for-139usdmonth-grok-bot-adds-teach-a-task) | AI Powered Film and Media |
@@ -102,7 +106,3 @@ xAI and Grok. The 100 newest of 653 briefings that mention it, from every catego
 | 2026-09-14 | [Omneky - AI Growth Agent](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-237.md#-omneky---ai-growth-agent) | AI for Content Creation and Marketing |
 | 2026-09-14 | [Grok Bot - Twitter Access](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-235.md#-grok-bot---twitter-access) | Computer Vision and AI Applications |
 | 2026-09-13 | [Firecrawl Developer Index](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-263.md#-firecrawl-developer-index) | AI Developer Tools |
-| 2026-09-13 | [Tech Infrastructure - Grok Bot Routing](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-229.md#-tech-infrastructure---grok-bot-routing) | Crypto and Web3 |
-| 2026-09-11 | [AI/ML - Claude vs Grok](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-240.md#-aiml---claude-vs-grok) | AI Professionals and Community |
-| 2026-09-10 | [AI & Tech News - Grok Bot](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-252.md#-ai--tech-news---grok-bot) | AI Leaders and Thinkers |
-| 2026-09-08 | [Neural Texturing MLP Sizes](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-263.md#-neural-texturing-mlp-sizes) | Devs, Designers, DevRel |

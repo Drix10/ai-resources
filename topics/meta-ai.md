@@ -1,11 +1,14 @@
 # Meta AI
 
-Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 658 briefings that mention it, from every category, newest first.
+Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 661 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-06 | [DexPort hand-held rig for recording demonstrations with 20-joint robot hand](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-295.md#-dexport-hand-held-rig-for-recording-demonstrations-with-20-joint-robot-hand) | AI and Robotics Applications |
+| 2026-12-06 | [Anthropic surpasses Meta and Tesla in market cap, 9th most valuable at $1.7t](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md#-anthropic-surpasses-meta-and-tesla-in-market-cap-9th-most-valuable-at-17t) | Decentralized AI |
+| 2026-12-05 | [SEC Championship – 8K 180° VR on Meta Quest 3 & 3S](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-283.md#-sec-championship--8k-180-vr-on-meta-quest-3--3s) | AR VR Companies and Development |
 | 2026-11-28 | [metavr init adds Meta VR skills and MCP server](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-257.md#-metavr-init-adds-meta-vr-skills-and-mcp-server) | Spatial Computing |
 | 2026-11-27 | [Texas vs Texas A&M immersive 180° broadcast on Meta Quest](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-282.md#-texas-vs-texas-am-immersive-180-broadcast-on-meta-quest) | AR VR Companies and Development |
 | 2026-11-25 | [Praxis-1 runs 1.7x faster on ExecuTorch with TensorRT](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-281.md#-praxis-1-runs-17x-faster-on-executorch-with-tensorrt) | AR VR Companies and Development |
@@ -103,6 +106,3 @@ Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 658 brie
 | 2026-09-29 | [AI & ML - World Models](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-287.md#-ai--ml---world-models) | Devs, Designers, DevRel |
 | 2026-09-29 | [Meta Reality Labs and Anthropic AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-263.md#-meta-reality-labs-and-anthropic-ai) | AI Artists and Creators |
 | 2026-09-29 | [Tech News - Meta VR Glasses](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-250.md#-tech-news---meta-vr-glasses) | AR VR Professionals and Community |
-| 2026-09-29 | [Tech News - Meta XR Simulator](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-250.md#-tech-news---meta-xr-simulator) | AR VR Professionals and Community |
-| 2026-09-28 | [Replit: Latest Features and Integrations](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-284.md#-replit-latest-features-and-integrations) | AI Developer Tools |
-| 2026-09-28 | [AI Research - Meta's Team Proposes DCE + SRCL as an Alternative to On-Policy Self-Distillation](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-260.md#-ai-research---metas-team-proposes-dce--srcl-as-an-alternative-to-on-policy-self-distillation) | AI Professionals and Community |
