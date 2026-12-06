@@ -1,11 +1,12 @@
 # Video generation
 
-Models and tools that make video. The 100 newest of 841 briefings that mention it, from every category, newest first.
+Models and tools that make video. The 100 newest of 842 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-04 | [SoundBoost Official Music Video uses Seedream 5, H3+Kling stack and Gaia 2](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-297.md#-soundboost-official-music-video-uses-seedream-5-h3kling-stack-and-gaia-2) | AI Generated Music and Audio |
 | 2026-11-28 | [Syllaby Mobile App – launch on App Store & Google Play](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-286.md#-syllaby-mobile-app--launch-on-app-store--google-play) | AI for Content Creation and Marketing |
 | 2026-11-27 | [Kling Image 4.0 Series Mode set built in one pass, supports 2K-8K generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-296.md#-kling-image-40-series-mode-set-built-in-one-pass-supports-2k-8k-generation) | AI Holodeck and Virtual Worlds |
 | 2026-11-26 | [FAA ground stop at Miami Airport after FedEx jet overshoot](https://github.com/Drix10/ai-resources/blob/main/World%20News%20and%20Updates/resources-246.md#-faa-ground-stop-at-miami-airport-after-fedex-jet-overshoot) | World News and Updates |
@@ -105,4 +106,3 @@ Models and tools that make video. The 100 newest of 841 briefings that mention i
 | 2026-09-03 | [AI - MiniMax H3 Max](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-238.md#-ai---minimax-h3-max) | AI Holodeck and Virtual Worlds |
 | 2026-09-01 | [Seedance 2.5 - AI Video Generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-237.md#-seedance-25---ai-video-generation) | AI Holodeck and Virtual Worlds |
 | 2026-09-01 | [Ultra Annual Plan](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-235.md#-ultra-annual-plan) | AI Powered Film and Media |
-| 2026-08-28 | [Video Generation - Gemini Omni 1.1 Flash Update](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-244.md#-video-generation---gemini-omni-11-flash-update) | AI Companies and Ventures |

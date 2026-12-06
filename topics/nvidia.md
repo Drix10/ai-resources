@@ -1,11 +1,15 @@
 # NVIDIA
 
-NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 858 briefings that mention it, from every category, newest first.
+NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 862 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-06 | [NVIDIA StudyFetch partnership extends K-career pathways](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-291.md#-nvidia-studyfetch-partnership-extends-k-career-pathways) | AI Education |
+| 2026-12-06 | [Tesla P40 overclock runs 35B model with zero errors](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md#-tesla-p40-overclock-runs-35b-model-with-zero-errors) | Decentralized AI |
+| 2026-12-05 | [Amazon Ergo 1.1T parameters runs on single Dell server](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-291.md#-amazon-ergo-11t-parameters-runs-on-single-dell-server) | AI Education |
+| 2026-12-05 | [Magnitude engine announced, runs on GPU, RAM, SSD](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-288.md#-magnitude-engine-announced-runs-on-gpu-ram-ssd) | AI Artists and Creators |
 | 2026-11-28 | [Inkling 2 Mini fine-tuned for trial adverse event arithmetic, 98.3% completeness](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-299.md#-inkling-2-mini-fine-tuned-for-trial-adverse-event-arithmetic-983-completeness) | AI in Healthcare and Science |
 | 2026-11-26 | [Nvidia CEO Jensen Huang re-appointment plan under Defense Production Act](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-317.md#-nvidia-ceo-jensen-huang-re-appointment-plan-under-defense-production-act) | Tech VIPs |
 | 2026-11-26 | [Polymarket pricing on-demand compute for Nvidia H100s B200s B300s out to 2028](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-315.md#-polymarket-pricing-on-demand-compute-for-nvidia-h100s-b200s-b300s-out-to-2028) | VC Firms |
@@ -102,7 +106,3 @@ NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 858 briefin
 | 2026-11-05 | [MAG 7 ARE DOWN $800 BILLION so far today](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-261.md#-mag-7-are-down-800-billion-so-far-today) | Decentralized AI |
 | 2026-11-04 | [Ripple-65B Preview release new 65B dense LLM](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-310.md#-ripple-65b-preview-release-new-65b-dense-llm) | CS Academics |
 | 2026-11-03 | [J2.3 model upgrade and comparison to Nvidia FLORA](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-307.md#-j23-model-upgrade-and-comparison-to-nvidia-flora) | AI Developer Tools |
-| 2026-11-03 | [Revolut moves 2,000 engineers to self-hosted GLM, uses 56 Nvidia B200s](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-297.md#-revolut-moves-2000-engineers-to-self-hosted-glm-uses-56-nvidia-b200s) | AI Leaders and Thinkers |
-| 2026-11-03 | [Brooklyn AI-Native 6G Summit live AI-RAN demo](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-283.md#-brooklyn-ai-native-6g-summit-live-ai-ran-demo) | AI in Healthcare and Science |
-| 2026-11-03 | [Revolut moves 2k engineers to self-hosted GLM](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-275.md#-revolut-moves-2k-engineers-to-self-hosted-glm) | Tech Infrastructure |
-| 2026-11-03 | [Nvidia data centre policy caps China compute at 49%](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-267.md#-nvidia-data-centre-policy-caps-china-compute-at-49) | Founders and Entrepreneurs |

@@ -1,11 +1,14 @@
 # Funding & acquisitions
 
-Rounds, raises and deals. The 100 newest of 1,252 briefings that mention it, from every category, newest first.
+Rounds, raises and deals. The 100 newest of 1,255 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-06 | [Rocket .new and Anything AI app builders shut down after $25M & $19M](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-316.md#-rocket-new-and-anything-ai-app-builders-shut-down-after-25m--19m) | AI Leaders and Thinkers |
+| 2026-12-06 | [MoonPay 7 acquisition deals, wallet for AI agents and US bank charter application](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-274.md#-moonpay-7-acquisition-deals-wallet-for-ai-agents-and-us-bank-charter-application) | Crypto and Web3 |
+| 2026-12-05 | [Aside 2.0 launch and $6M seed round announced](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-266.md#-aside-20-launch-and-6m-seed-round-announced) | Interesting Finds |
 | 2026-11-25 | [Deepmind minority stake in EVE Online studio announced](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-316.md#-deepmind-minority-stake-in-eve-online-studio-announced) | Devs, Designers, DevRel |
 | 2026-11-24 | [Insmed acquisition announced with two marketed medicines](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-297.md#-insmed-acquisition-announced-with-two-marketed-medicines) | AI in Healthcare and Science |
 | 2026-11-24 | [Uber could acquire Atoms, valued like Tesla, $56B value gain](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-280.md#-uber-could-acquire-atoms-valued-like-tesla-56b-value-gain) | Founders and Entrepreneurs |
@@ -103,6 +106,3 @@ Rounds, raises and deals. The 100 newest of 1,252 briefings that mention it, fro
 | 2026-10-29 | [Mochatradeapp raises $5.5M seed funding](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-293.md#-mochatradeapp-raises-55m-seed-funding) | VC Firms |
 | 2026-10-29 | [Bites raises $40M Series A to expand AI training platform](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-292.md#-bites-raises-40m-series-a-to-expand-ai-training-platform) | AI Companies and Ventures |
 | 2026-10-29 | [wabi raises $55M at $1.25B valuation round](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-292.md#-wabi-raises-55m-at-125b-valuation-round) | AI Leaders and Thinkers |
-| 2026-10-29 | [wabi raises $55M Series A at $1.25B valuation](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-292.md#-wabi-raises-55m-series-a-at-125b-valuation) | AI Leaders and Thinkers |
-| 2026-10-29 | [Dream introduces new models and raises $17M seed](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-291.md#-dream-introduces-new-models-and-raises-17m-seed) | AI Leaders and Thinkers |
-| 2026-10-29 | [Cohere Series E funding up to CAD $7B at $35.7B valuation](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-291.md#-cohere-series-e-funding-up-to-cad-7b-at-357b-valuation) | AI Leaders and Thinkers |

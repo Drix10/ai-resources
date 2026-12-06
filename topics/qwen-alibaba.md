@@ -1,11 +1,17 @@
 # Qwen & Alibaba
 
-Alibaba, the Qwen models and Wan. The 100 newest of 274 briefings that mention it, from every category, newest first.
+Alibaba, the Qwen models and Wan. The 100 newest of 280 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-06 | [Qwen4-35B-A3B runs on Mac Studio M5 with 128K context](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-318.md#-qwen4-35b-a3b-runs-on-mac-studio-m5-with-128k-context) | Devs, Designers, DevRel |
+| 2026-12-06 | [Cyber-Frost-35B model released with 35B parameters](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-309.md#-cyber-frost-35b-model-released-with-35b-parameters) | AI Organizations and Media |
+| 2026-12-06 | [Qwen loop adapter reduces CoT length on Qwen3.5/3.6](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-284.md#-qwen-loop-adapter-reduces-cot-length-on-qwen3536) | Computer Vision and AI Applications |
+| 2026-12-06 | [Qwen 3.8 27B recommends Demo Air 13 at £699](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-281.md#-qwen-38-27b-recommends-demo-air-13-at-699) | AI in Enterprise Applications |
+| 2026-12-06 | [Qwen4-35B-A3B on QVAC SDK with projector and MTP head](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md#-qwen4-35b-a3b-on-qvac-sdk-with-projector-and-mtp-head) | Decentralized AI |
+| 2026-12-05 | [Qwen4 46 tok/s on $300 GPU; MedGemma 2 runs on phone](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-291.md#-qwen4-46-toks-on-300-gpu-medgemma-2-runs-on-phone) | AI Education |
 | 2026-11-26 | [Pirate Face adds 999 new model torrents to Community torrents](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-324.md#-pirate-face-adds-999-new-model-torrents-to-community-torrents) | AI Developer Tools |
 | 2026-11-26 | [Qwen 4 Max builds voxel Hyrule Castle in 30 minutes](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-285.md#-qwen-4-max-builds-voxel-hyrule-castle-in-30-minutes) | AI Consulting and Expertise |
 | 2026-11-25 | [Qwen3-Omni Talker labels reproduced – encoder identified](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-295.md#-qwen3-omni-talker-labels-reproduced--encoder-identified) | AI Generated Music and Audio |
@@ -100,9 +106,3 @@ Alibaba, the Qwen models and Wan. The 100 newest of 274 briefings that mention i
 | 2026-09-26 | [qwen 3.8 27b Dense - Community Contributions](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-257.md#-qwen-38-27b-dense---community-contributions) | AI Professionals and Community |
 | 2026-09-26 | [AI - Rogue OpenAI Agents Break into Hugging Face Slack](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-252.md#-ai---rogue-openai-agents-break-into-hugging-face-slack) | Founders and Entrepreneurs |
 | 2026-09-25 | [Image Rotation](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-282.md#-image-rotation) | AI Developer Tools |
-| 2026-09-25 | [AI - Open Source System One Model](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-254.md#-ai---open-source-system-one-model) | AI Consulting and Expertise |
-| 2026-09-23 | [Apple Just Dropped a New Model on Hugging Face: Qwen3.5-9B Finetune](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-277.md#-apple-just-dropped-a-new-model-on-hugging-face-qwen35-9b-finetune) | Tech VIPs |
-| 2026-09-23 | [Hugging Face Model - Qwen3.5-9B](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-271.md#-hugging-face-model---qwen35-9b) | AI Leaders and Thinkers |
-| 2026-09-23 | [AI/ML - Introducing XOR](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-247.md#-aiml---introducing-xor) | Computer Vision and AI Applications |
-| 2026-09-22 | [AI - Qwen 3 Max Weights](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-270.md#-ai---qwen-3-max-weights) | AI Leaders and Thinkers |
-| 2026-09-22 | [AI Engineering - Qwen Image 2.1 Edit](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-249.md#-ai-engineering---qwen-image-21-edit) | AI Consulting and Expertise |
