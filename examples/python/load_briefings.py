@@ -24,12 +24,60 @@ API = "https://blogs.drix10.com/api/articles"
 # links empty and skip the author's closing section.
 
 # %%
+INLINE_MARKER = (
+    r"(?:🔗[ \t]*)?(?:resources|sources|source links):(?=[ \t]*(?:[-*•]|\[|https?://|$))"
+    r"|key points:"
+)
+
+
+def split_inline_markers(markdown):
+    # Newer digests run "Key Points:", "🔗 Resources:" and bullets together on one
+    # line. Put each marker and bullet on its own line so they parse as sections.
+    lines = []
+    for line in markdown.splitlines():
+        if not line.startswith("#"):
+            line = re.sub(rf"(?i)[ \t]*(?<!\S)({INLINE_MARKER})(?!\*)[ \t]*", r"\n\1\n", line)
+            line = re.sub(r"(?<=\S)[ \t]+- (?=\*\*)", "\n- ", line)
+        lines.append(line)
+    return "\n".join(lines)
+
+
+def parse_section(body):
+    summary, points, links = [], [], []
+    section = "summary"
+    for raw in body.splitlines():
+        line = raw.strip()
+        if not line or line == "---":
+            continue
+        label = line.strip("# *:🔗").casefold()
+        if label == "key points":
+            section = "points"
+        elif label in {"resources", "sources", "source links"}:
+            section = "links"
+        elif re.fullmatch(r"(?:[^\w\s]+\s*)?implementation", label):
+            section = "other"
+        elif section == "summary":
+            summary.append(line)
+        elif section == "points" and line.startswith(("- ", "• ", "* ")):
+            points.append(line[2:])
+        if section == "links":
+            if line.startswith("!"):
+                continue
+            links.extend(re.findall(r"(?<!!)\[[^\]]*\]\((https?://[^\s)]+)\)", line))
+
+            # Some older entries give the source as a plain URL after a bullet.
+            links.extend(re.findall(r"(?:^|\s)(https?://[^\s<>]+)", line))
+    return " ".join(summary), points, list(dict.fromkeys(links))
+
+
 def parse_digest(markdown, category, digest):
     # Some digests write "### 🔗 Resources:" or "### Key Points:" as headings;
-    # those belong to the item above, so they must not start a new row.
+    # those belong to the item above, so they must not start a new row. The same
+    # goes for a heading that is only "### 🚀 Implementation".
     sections = re.split(
-        r"(?im)^###[ \t]+(?!(?:🔗\s*)?(?:resources|sources|source links|key points)\b)([^\n]+)\n",
-        markdown,
+        r"(?im)^###[ \t]+(?!(?:🔗\s*)?(?:resources|sources|source links|key points)\b"
+        r"|(?:[^\w\s]+[ \t]*)?implementation[ \t:]*$)([^\n]+)\n",
+        split_inline_markers(markdown) + "\n",
     )
     for headline, body in zip(sections[1::2], sections[2::2]):
         if headline.strip(" ⭐️🌐").casefold() in {
@@ -37,35 +85,19 @@ def parse_digest(markdown, category, digest):
         }:
             continue
 
-        summary, points, links = [], [], []
-        section = "summary"
-        for raw in body.splitlines():
-            line = raw.strip()
-            if not line or line == "---":
-                continue
-            label = line.strip("# *:🔗").casefold()
-            if label == "key points":
-                section = "points"
-            elif label in {"resources", "sources", "source links"}:
-                section = "links"
-            elif label.removeprefix("🚀 ") == "implementation":
-                section = "other"
-            elif section == "summary":
-                summary.append(line)
-            elif section == "points" and line.startswith(("- ", "• ", "* ")):
-                points.append(line[2:])
-            if section == "links":
-                if line.startswith("!"):
-                    continue
-                links.extend(re.findall(r"(?<!!)\[[^\]]*\]\((https?://[^\s)]+)\)", line))
+        # A "###" container may hold numbered "#### Article N: title" items. Each
+        # article is its own row; an empty container is not a row.
+        intro, *articles = re.split(r"(?im)^####[ \t]+Article[ \t]+\d+:[ \t]*([^\n]+)\n", body)
+        items = [
+            (title, text) for title, text in zip(articles[::2], articles[1::2])
+            if any(line.strip() not in {"", "---"} for line in text.splitlines())
+        ]
+        if not items or intro.strip() not in {"", "---"}:
+            items.insert(0, (headline, intro))
 
-                # Some older entries give the source as a plain URL after a bullet.
-                links.extend(re.findall(r"(?:^|\s)(https?://[^\s<>]+)", line))
-
-        yield (
-            category, digest, headline.strip(), " ".join(summary),
-            points, list(dict.fromkeys(links)),
-        )
+        for title, text in items:
+            summary, points, links = parse_section(text)
+            yield category, digest, title.strip(), summary, points, links
 
 
 def read_digest(path):
@@ -116,7 +148,7 @@ def latest_briefings(limit=3):
 
 try:
     latest = latest_briefings()
-except requests.RequestException as error:
+except (requests.RequestException, ValueError, KeyError, TypeError, IndexError) as error:
     print(f"Live API unavailable: {error}")
 else:
     print(latest[["category", "digest", "headline"]].head().to_string(index=False))
