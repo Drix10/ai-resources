@@ -25,7 +25,12 @@ API = "https://blogs.drix10.com/api/articles"
 
 # %%
 def parse_digest(markdown, category, digest):
-    sections = re.split(r"(?m)^###\s+([^\n]+)\n", markdown)
+    # Some digests write "### 🔗 Resources:" or "### Key Points:" as headings;
+    # those belong to the item above, so they must not start a new row.
+    sections = re.split(
+        r"(?im)^###[ \t]+(?!(?:🔗\s*)?(?:resources|sources|source links|key points)\b)([^\n]+)\n",
+        markdown,
+    )
     for headline, body in zip(sections[1::2], sections[2::2]):
         if headline.strip(" ⭐️🌐").casefold() in {
             "support", "read more & connect", "read on the ai knowledge hub & connect"
