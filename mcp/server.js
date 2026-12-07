@@ -46,15 +46,68 @@ function formatList(data, pageUrl, page = 1) {
 }
 
 // All tools read the public JSON API of the blog (see the repository README).
-export function createServer({ base = process.env.AI_RESOURCES_API_URL || DEFAULT_BASE, fetchImpl = globalThis.fetch } = {}) {
+// AI_RESOURCES_CACHE_TTL in seconds; 0 disables the cache. Invalid or missing values give the default.
+export function cacheTtlMs(value) {
+  const n = value === undefined || String(value).trim() === '' ? NaN : Number(value);
+  return (Number.isFinite(n) && n >= 0 ? n : 300) * 1000;
+}
+
+const CACHE_MAX = 200;
+const RETRIES = 2;
+const RETRY_AFTER_MAX_MS = 3000;
+
+// Retry-After in seconds (the form the API sends), capped; null when absent or not a number of seconds.
+function retryAfterMs(res) {
+  const v = res.headers?.get?.('Retry-After');
+  const n = v === null || v === undefined ? NaN : Number(v);
+  return Number.isFinite(n) && n >= 0 ? Math.min(n * 1000, RETRY_AFTER_MAX_MS) : null;
+}
+
+export function createServer({
+  base = process.env.AI_RESOURCES_API_URL || DEFAULT_BASE,
+  fetchImpl = globalThis.fetch,
+  cacheTtl = cacheTtlMs(process.env.AI_RESOURCES_CACHE_TTL),
+  now = Date.now,
+  sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
+} = {}) {
   base = base.replace(/\/+$/, '');
+  // Successful API bodies by full request URL; a Map keeps insertion order, so the first key is the oldest.
+  const cache = new Map();
+
+  function cacheSet(key, body) {
+    if (!cacheTtl) return;
+    if (cache.has(key)) cache.delete(key);
+    else if (cache.size >= CACHE_MAX) cache.delete(cache.keys().next().value);
+    cache.set(key, { body, expires: now() + cacheTtl });
+  }
+
+  // One GET with up to RETRIES more tries on network errors, 429 and 5xx. Returns the response or throws the last error.
+  async function fetchWithRetry(url, init) {
+    for (let attempt = 0; ; attempt++) {
+      let res;
+      try {
+        res = await fetchImpl(url, init);
+      } catch (e) {
+        if (attempt >= RETRIES) throw e;
+        await sleep(500 * (attempt + 1));
+        continue;
+      }
+      if (!(res.status === 429 || res.status >= 500) || attempt >= RETRIES) return res;
+      await sleep(retryAfterMs(res) ?? 500 * (attempt + 1));
+    }
+  }
 
   async function api(path, params = {}) {
     const url = new URL(path, `${base}/`);
     for (const [k, v] of Object.entries(params)) if (v !== undefined && v !== '') url.searchParams.set(k, String(v));
-    const res = await fetchImpl(url, { headers: { Accept: 'application/json', 'User-Agent': `ai-resources-mcp/${VERSION}` } });
+    const key = url.href;
+    const hit = cache.get(key);
+    if (hit && hit.expires > now()) return hit.body;
+    cache.delete(key);
+    const res = await fetchWithRetry(url, { headers: { Accept: 'application/json', 'User-Agent': `ai-resources-mcp/${VERSION}` } });
     const body = await res.json().catch(() => ({}));
     if (!res.ok) throw new Error(body.error || `HTTP ${res.status} from ${url}`);
+    cacheSet(key, body);
     return body;
   }
 
