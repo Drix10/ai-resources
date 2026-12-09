@@ -51,31 +51,26 @@ const blogCategoryUrl = (name) => {
   return `${base}/categories/${slug}`;
 };
 
-// One category's README section: its newest digest, the newest headlines in it and the digest count.
+// Text for one table cell: no link brackets, no HTML, and pipes escaped so the row stays one row.
+const tableCell = (text) => String(text).replace(/[[\]]/g, "").replace(/</g, "&lt;").replace(/\|/g, "\\|");
+
+// One category's row in the README table: the folder, its digest count and its newest headline, linked to the newest digest.
 const renderCategorySection = (folder, files, headlines = []) => {
-  let out = `### ${folder.name}\n\n`;
-  if (!files.length) return `${out}*   No resources yet.\n\n`;
+  const name = `[${tableCell(folder.name)}](${encodeURI(folder.name)}/)`;
+  if (!files.length) return `| ${name} | 0 | No resources yet |\n`;
   const latest = files[0];
   const number = String(latest.number).padStart(3, "0");
-  const about = folder.description ? `${folder.description} · ` : "";
   const blog = blogCategoryUrl(folder.name);
-  out += `<sub>${about}${files.length} digests · [latest: #${number}](${latest.url})${blog ? ` · [read on the blog](${blog})` : ""}</sub>\n\n`;
-  if (headlines.length) out += headlines.map((h) => `*   ${h.replace(/[[\]]/g, "").replace(/</g, "&lt;")}`).join("\n") + "\n";
-  else out += `*   [Latest Update (#${number})](${latest.url})\n`;
-  return `${out}\n`;
+  const newest = `[${headlines.length ? tableCell(headlines[0]) : `Digest #${number}`}](${latest.url})`;
+  return `| ${name} | ${files.length.toLocaleString("en-US")} | ${newest}${blog ? ` · [blog](${blog})` : ""} |\n`;
 };
 
-// GitHub's heading anchor: lowercase, punctuation dropped, spaces to hyphens ("Devs, Designers, DevRel" -> "devs-designers-devrel").
-const headingAnchor = (name) => String(name).toLowerCase().replace(/[^\p{L}\p{N} _-]/gu, "").replace(/ /g, "-");
-
-// The line under the categories heading: the live digest total and a jump link to every category.
+// The line under the categories heading (the live digest total) and the table's header rows.
 const renderCategoryIndex = (sections) => {
   const total = sections.reduce((sum, s) => sum + (s.count || 0), 0);
-  const links = sections.map((s) => `[${s.name}](#${headingAnchor(s.name)})`).join(" · ");
-  return `**${total.toLocaleString("en-US")} digests in ${sections.length} categories.** Each category shows its newest headlines; jump to one:\n\n<sub>${links}</sub>\n\n`;
+  return `**${total.toLocaleString("en-US")} digests in ${sections.length} categories.** Each row links the folder, then its newest briefing.\n\n| Category | Digests | Newest briefing |\n| --- | ---: | --- |\n`;
 };
 
-// Kept under the regenerated category list on every run (the list replaces everything below the heading).
 const readmeFooter = (owner, repo) => {
   const home = `https://github.com/${owner}/${repo}`;
   const by = config.author?.name ? ` © ${config.author.name}` : "";
@@ -558,23 +553,19 @@ class GithubService {
           const sectionContent = renderCategorySection(folder, files, headlines);
           return { name: folder.name, content: sectionContent, count: files.length };
         } catch (error) {
-          let sectionContent = `### ${folder.name}\n\n`;
-          if (error.status === 404) {
-            sectionContent += `*   No resources yet.\n\n`;
-          } else {
-            logger.error(`Error getting content for ${decodedFolder}:`, error);
-            sectionContent += `*   Error loading resources.\n\n`;
-          }
-          return { name: folder.name, content: sectionContent };
+          // Rows only: any other line would end the table.
+          if (error.status === 404) return { name: folder.name, content: renderCategorySection(folder, []), count: 0 };
+          logger.error(`Error getting content for ${decodedFolder}:`, error);
+          return { name: folder.name, content: `| ${tableCell(folder.name)} | – | Could not be read this run |\n` };
         }
       });
 
       // Sort results to maintain order from config
       const ordered = config.folders.map(folder =>
-        folderResults.find(r => r.name === folder.name) || { name: folder.name, content: "", count: 0 }
+        folderResults.find(r => r.name === folder.name) || { name: folder.name, content: renderCategorySection(folder, []), count: 0 }
       );
 
-      updatesContent += renderCategoryIndex(ordered) + ordered.map((r) => r.content).join("");
+      updatesContent += renderCategoryIndex(ordered) + ordered.map((r) => r.content).join("") + "\n";
 
       const newContent = headerContent + updatesContent + readmeFooter(owner, repo);
 
@@ -792,4 +783,4 @@ class GithubService {
 }
 
 module.exports = new GithubService();
-module.exports.readme = { digestHeadlines, renderCategorySection, renderCategoryIndex, blogCategoryUrl, readmeFooter, README_CATEGORIES_HEADING };
+module.exports.readme = { digestHeadlines, renderCategorySection, renderCategoryIndex, tableCell, blogCategoryUrl, readmeFooter, README_CATEGORIES_HEADING };
