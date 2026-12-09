@@ -6,7 +6,7 @@ import { SITE_URL } from '@/lib/site';
 // Search result pages are an endless space of thin URLs, so they are not crawled.
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: [{ userAgent: '*', allow: '/', disallow: ['/api/', '/search'] }],
+    rules: [{ userAgent: '*', allow: '/', disallow: ['/search'] }],
     sitemap: `${SITE_URL}/sitemap.xml`,
     host: SITE_URL,
   };
