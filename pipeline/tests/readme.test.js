@@ -6,7 +6,7 @@ const config = require("../config");
 const helpers = require("../src/utils/helpers");
 for (const t of helpers.logger.transports) t.silent = true;
 
-const { digestHeadlines, renderCategorySection, readmeFooter, README_CATEGORIES_HEADING } = github.readme;
+const { digestHeadlines, renderCategorySection, tableCell, readmeFooter, README_CATEGORIES_HEADING } = github.readme;
 const README_FOOTER = readmeFooter("Drix10", "ai-resources");
 
 const digest = [
@@ -30,20 +30,25 @@ test("digest headlines drop the leading emoji and stop at three", () => {
   assert.deepEqual(digestHeadlines("### One\n### Read More & Connect"), ["One"]);
 });
 
-test("a category section names the newest digest, its headlines and the count", () => {
+test("a category row links the folder, counts the digests and links the newest headline", () => {
   const files = [{ name: "resources-012.md", number: 12, url: "https://x/12" }, { name: "resources-011.md", number: 11, url: "https://x/11" }];
   const out = renderCategorySection({ name: "AI Developer Tools" }, files, digestHeadlines(digest));
-  assert.match(out, /^### AI Developer Tools\n\n/);
-  assert.match(out, /2 digests · \[latest: #012\]\(https:\/\/x\/12\)/);
-  assert.match(out, /\*   Bito adds &lt;Bitbucket> review/);
-  assert.equal(renderCategorySection({ name: "Empty" }, []), "### Empty\n\n*   No resources yet.\n\n");
-  assert.match(renderCategorySection({ name: "A" }, files, []), /\[Latest Update \(#012\)\]\(https:\/\/x\/12\)/);
+  assert.match(out, /^\| \[AI Developer Tools\]\(AI%20Developer%20Tools\/\) \| 2 \| \[Nemotron 3\.5 Super VL runs at 500\+ tokens\/sec\]\(https:\/\/x\/12\)/);
+  assert.ok(out.endsWith(" |\n") && out.split("\n").length === 2, "exactly one row");
+  assert.equal(renderCategorySection({ name: "Empty" }, []), "| [Empty](Empty/) | 0 | No resources yet |\n");
+  assert.match(renderCategorySection({ name: "A" }, files, []), /\[Digest #012\]\(https:\/\/x\/12\)/);
 });
 
-test("the category index totals the digests and links GitHub's heading anchors", () => {
+test("table cells escape pipes, brackets and HTML so a row stays one row", () => {
+  assert.equal(tableCell("[Bito] adds <Bitbucket> | GitLab"), "Bito adds &lt;Bitbucket> \\| GitLab");
+  const row = renderCategorySection({ name: "A" }, [{ number: 1, url: "https://x/1" }], ["Llama | Qwen [beta]"]);
+  assert.equal(row.split(" | ").length, 3, "the escaped pipe does not add a column");
+});
+
+test("the category index totals the digests and opens the table", () => {
   const out = github.readme.renderCategoryIndex([{ name: "Devs, Designers, DevRel", count: 1200 }, { name: "AR VR Companies and Development", count: 3 }]);
   assert.match(out, /^\*\*1,203 digests in 2 categories\.\*\*/);
-  assert.match(out, /\(#devs-designers-devrel\) · \[AR VR Companies and Development\]\(#ar-vr-companies-and-development\)/);
+  assert.ok(out.endsWith("| Category | Digests | Newest briefing |\n| --- | ---: | --- |\n"));
 });
 
 test("the README keeps the owner's text, rebuilds the list and ends with the footer once", async () => {
@@ -61,6 +66,7 @@ test("the README keeps the owner's text, rebuilds the list and ends with the foo
         if (files[path]) return { data: { encoding: "base64", content: b64(files[path]) } };
         const inFolder = Object.keys(files).filter((k) => k.startsWith(`${path}/`)).map((k) => ({ name: k.slice(path.length + 1) }));
         if (inFolder.length) return { data: inFolder };
+        if (path === "Broken") throw Object.assign(new Error("Server Error"), { status: 500 });
         throw Object.assign(new Error("Not Found"), { status: 404 });
       },
       createOrUpdateFileContents: async ({ content }) => {
@@ -71,17 +77,20 @@ test("the README keeps the owner's text, rebuilds the list and ends with the foo
     },
   };
   const folders = config.folders;
-  config.folders = [{ name: "AI Developer Tools" }, { name: "Nothing Here" }];
+  config.folders = [{ name: "AI Developer Tools" }, { name: "Broken" }, { name: "Nothing Here" }];
   try {
     await github.updateReadmeWithNewFile(owner, repo);
     assert.equal(commits, 1);
     assert.ok(readme.startsWith(head + README_CATEGORIES_HEADING));
     assert.ok(!readme.includes("stale"));
-    assert.match(readme, /2 digests · \[latest: #002\]/);
-    assert.match(readme, /\*   Nemotron 3\.5 Super VL runs at 500\+ tokens\/sec/);
-    assert.match(readme, /### Nothing Here\n\n\*   No resources yet\./);
-    assert.match(readme, /\*\*2 digests in 2 categories\.\*\*/);
-    assert.match(readme, /\[AI Developer Tools\]\(#ai-developer-tools\) · \[Nothing Here\]\(#nothing-here\)/);
+    assert.match(readme, /\*\*2 digests in 3 categories\.\*\*/);
+    // The table is one unbroken block: header, separator, then one row per folder, failed reads included.
+    const table = readme.slice(readme.indexOf("| Category |")).split("\n\n")[0].split("\n");
+    assert.equal(table.length, 5);
+    assert.ok(table.every((line) => line.startsWith("| ")));
+    assert.match(table[2], /\| 2 \| \[Nemotron 3\.5 Super VL runs at 500\+ tokens\/sec\]\(https:\/\/github\.com\/Drix10\/ai-resources\/blob\/main\/AI%20Developer%20Tools\/resources-002\.md\)/);
+    assert.equal(table[3], "| Broken | – | Could not be read this run |");
+    assert.equal(table[4], "| [Nothing Here](Nothing%20Here/) | 0 | No resources yet |");
     assert.ok(readme.endsWith(README_FOOTER));
     assert.equal(readme.split("Star the repo").length, 2, "footer appears once");
     await github.updateReadmeWithNewFile(owner, repo);
