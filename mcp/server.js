@@ -110,6 +110,24 @@ export function createServer({ base = process.env.AI_RESOURCES_API_URL || DEFAUL
   );
 
   server.registerTool(
+    'latest_by_company',
+    {
+      title: 'Latest briefings about one company',
+      description: 'The newest AI briefings that mention one company, lab or product (e.g. "Mistral", "OpenAI", "Cursor"), within the last N days. Use for "what did X ship lately?" questions about one company, lab or product; it works out the date range itself.',
+      inputSchema: {
+        company: z.string().min(1).max(100).describe('Company, lab or product name, e.g. "Mistral"'),
+        days: z.number().int().min(1).max(365).optional().describe('How many days back to look (1-365, default 30)'),
+        limit,
+      },
+    },
+    guard(async ({ company, days = 30, limit = 10 }) => {
+      const since = new Date(Date.now() - days * 86400000).toISOString().slice(0, 10);
+      const data = await api('api/articles', { q: company, since, limit });
+      return formatList(data, `${base}/search?q=${encodeURIComponent(company)}`);
+    }),
+  );
+
+  server.registerTool(
     'get_briefing',
     {
       title: 'Read one briefing',

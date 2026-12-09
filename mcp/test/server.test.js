@@ -39,10 +39,38 @@ async function connect(routes) {
 
 const list = { '/api/articles': [200, { items: [ITEM], total: 7 }] };
 
-test('lists the four tools', async () => {
+test('lists the tools', async () => {
   const { client } = await connect({});
   const { tools } = await client.listTools();
-  assert.deepEqual(tools.map((t) => t.name).sort(), ['get_briefing', 'latest', 'list_categories', 'search_briefings', 'trending_movements']);
+  assert.deepEqual(tools.map((t) => t.name).sort(), ['get_briefing', 'latest', 'latest_by_company', 'list_categories', 'search_briefings', 'trending_movements']);
+});
+
+test('latest_by_company sends q, since (today minus days) and limit', async () => {
+  const { call, calls } = await connect(list);
+  const r = await call('latest_by_company', { company: 'Mistral', days: 7, limit: 4 });
+  assert.equal(r.isError, undefined);
+  const p = calls[0].searchParams;
+  const since = new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10);
+  assert.deepEqual([p.get('q'), p.get('since'), p.get('limit')], ['Mistral', since, '4']);
+  assert.match(r.text, /1 of 7 briefings/);
+  assert.match(r.text, /Sources: https:\/\/x\.com\/a\/status\/1/);
+  assert.ok(r.text.trimEnd().endsWith(DATA_LINE));
+});
+
+test('latest_by_company defaults to 30 days and 10 results', async () => {
+  const { call, calls } = await connect(list);
+  await call('latest_by_company', { company: 'OpenAI' });
+  const since = new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10);
+  assert.equal(calls[0].searchParams.get('since'), since);
+  assert.equal(calls[0].searchParams.get('limit'), '10');
+});
+
+test('latest_by_company reports an empty result', async () => {
+  const { call } = await connect({ '/api/articles': [200, { items: [], total: 0 }] });
+  const r = await call('latest_by_company', { company: 'Nobody Labs' });
+  assert.equal(r.isError, undefined);
+  assert.match(r.text, /No briefings found/);
+  assert.ok(r.text.trimEnd().endsWith(DATA_LINE));
 });
 
 test('search_briefings passes the query and ends with the source line', async () => {
