@@ -133,3 +133,20 @@ test("a rebase conflict is aborted cleanly rather than leaving the checkout mid-
   assert.equal(git(remote, "rev-parse", "main"), remoteBefore, "nothing pushed on conflict");
   assert.ok(!fs.existsSync(path.join(work, ".git", "rebase-merge")) && !fs.existsSync(path.join(work, ".git", "rebase-apply")), "no rebase left in progress");
 });
+
+test("an unstaged edit to a file the remote also changed makes the sync wait instead of pulling over it", { timeout: 120000 }, async () => {
+  const { work, clone, remote } = sandbox();
+  const other = clone("other");
+  write(other, "other/keep.txt", "remote edit");
+  git(other, "add", "-A");
+  git(other, "commit", "-m", "remote edits keep.txt");
+  git(other, "push", "origin", "main");
+
+  write(work, "other/keep.txt", "my unsaved work"); // tracked, modified, not staged: porcelain " M other/keep.txt"
+  write(work, "blog/content/Cat/b.md", "### B\nbody");
+  const remoteBefore = git(remote, "rev-parse", "main");
+  await syncBlogToGit(work);
+  assert.equal(git(remote, "rev-parse", "main"), remoteBefore, "nothing pulled or pushed while the clash stands");
+  assert.equal(fs.readFileSync(path.join(work, "other/keep.txt"), "utf8"), "my unsaved work", "the edit is untouched");
+  assert.equal(git(work, "stash", "list"), "", "no autostash left behind");
+});
