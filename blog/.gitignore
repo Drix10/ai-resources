@@ -1,0 +1,20 @@
+# Next.js build & cache
+.next/
+out/
+.turbo/
+
+# Node dependencies
+node_modules/
+
+# Environment files
+.env*.local
+
+# Logs
+*.log
+
+# Local secrets (only .env.example is committed)
+.env
+.env.*
+!.env.example
+
+*.tsbuildinfo

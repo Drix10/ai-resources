@@ -1,0 +1,101 @@
+### ✨ Entertainment - Yo-Yo's Role in Martin
+
+This article delves into the experience of actress Yo-Yo, specifically her initial apprehension regarding her role as Keylolo in the television series Martin. It explores the reasons behind her concerns.
+
+Key Points:
+
+• Yo-Yo discussed her role as Keylolo
+
+• Revealed initial fear about playing the character
+
+• The discussion pertains to the TV show Martin
+
+• Insights provided by BuzzFeed
+
+🔗 Resources:
+
+• [BuzzFeed](https://x.com/BuzzFeed) - Entertainment news and interviews
+
+• [Yo-Yo Interview](https://x.com/BuzzFeed/status/2023549620446454067) - Original tweet source
+
+---
+### 🤖 Satellite Technology - Starlink Deployment Confirmation
+
+This article confirms the recent successful deployment of Starlink satellites into orbit. It details the number of satellites involved in this latest mission, managed by SpaceX.
+
+Key Points:
+
+• Confirmed deployment of 29 Starlink satellites
+
+• Mission conducted by SpaceX for global connectivity
+
+• Starlink is a satellite internet constellation
+
+• This expands global internet coverage
+
+🔗 Resources:
+
+• [SpaceX](https://x.com/SpaceX) - Updates on space missions and launches
+
+• [Starlink](https://x.com/Starlink) - Satellite internet service information
+
+• [Deployment Confirmation](https://x.com/SpaceX/status/2023323548866261442) - Original tweet source
+
+---
+### 🚀 Image Editing - Qwen-Image-Layered Functionality
+
+This article introduces Qwen-Image-Layered, an innovative tool that transforms images into editable RGBA layers. It highlights how users can gain fine-grained control over individual elements within a picture.
+
+Key Points:
+
+• Qwen-Image-Layered provides editable RGBA layers
+
+• Enables individual fine-tuning of image elements
+
+• Allows modifications to text, color, and size
+
+• Offers enhanced image editing control for users
+
+🔗 Resources:
+
+• [Alibaba Group](https://x.com/AlibabaGroup) - Information on Qwen-Image-Layered
+
+• [Qwen-Image-Layered Info](https://x.com/AlibabaGroup/status/2023306352043471048) - Original tweet source
+
+---
+### ✨ Celebrity News - Public Cheating Scandals
+
+This article compiles a list of prominent celebrity cheating scandals that garnered widespread public attention. It focuses on instances that unfolded publicly, drawing global interest.
+
+Key Points:
+
+• Explores 13 notable celebrity cheating scandals
+
+• These incidents were widely publicized globally
+
+• Impacted public perception of involved celebrities
+
+• Content provided by BuzzFeed
+
+🔗 Resources:
+
+• [BuzzFeed](https://x.com/BuzzFeed) - Celebrity and entertainment news
+
+• [Celebrity Scandals Article](https://t.co/03AEixAbBX) - Detailed list of celebrity scandals
+
+• [Scandal Overview](https://x.com/BuzzFeed/status/2023190521074635185) - Original tweet source
+
+---
+
+### Read More & Connect
+
+**Interactive version:** [blogs.drix10.com](https://blogs.drix10.com/articles/cs-academics/entertainment-yo-yos-role-in-martin-172)
+
+Written by **[Drishtant Ghosh (Drix10)](https://drix10.com)**, a technical founder and engineer working across AI systems, developer infrastructure, and cybersecurity.
+
+- **Blog:** [blogs.drix10.com](https://blogs.drix10.com)
+- **Portfolio:** [drix10.com](https://drix10.com)
+- **GitHub:** [github.com/Drix10](https://github.com/Drix10)
+- **LinkedIn:** [linkedin.com/in/drix10](https://www.linkedin.com/in/drix10)
+- **X:** [@DrishtantGhosh](https://x.com/DrishtantGhosh)
+- **Email:** [ggdrishtant@gmail.com](mailto:ggdrishtant@gmail.com)

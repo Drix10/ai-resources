@@ -1,0 +1,35 @@
+{
+  "name": "ai-resources-pipeline",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The pipeline that writes AI Resources: reads hand-picked X lists, writes fact-checked briefings with an LLM, commits them to the knowledge base and publishes the blog, in one run.",
+  "license": "MIT",
+  "author": "Drix10",
+  "homepage": "https://github.com/Drix10/ai-resources/tree/main/pipeline#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Drix10/ai-resources.git",
+    "directory": "pipeline"
+  },
+  "bugs": {
+    "url": "https://github.com/Drix10/ai-resources/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@huggingface/hub": "^2.17.10",
+    "@octokit/rest": "^22.0.1",
+    "cheerio": "^1.2.0",
+    "dotenv": "^16.4.5",
+    "hyparquet-writer": "^0.18.0",
+    "selenium-webdriver": "^4.47.0",
+    "winston": "^3.17.0",
+    "wordlist-english": "^1.2.1"
+  },
+  "scripts": {
+    "start": "node start-app.js",
+    "test": "node --require ./tests/_env.js --test tests/*.test.js",
+    "seo:audit": "node scripts/seo-audit.mjs"
+  }
+}

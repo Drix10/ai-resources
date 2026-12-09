@@ -1,0 +1,56 @@
+### 🤖 AI-Native Assets - Customization Methods
+
+Polyfork assets function as small, AI-native programs. These assets offer customization options via a website editor or direct code manipulation.
+
+Key Points:
+
+• Assets are structured as AI-native programs.
+
+• Customization is available through a web-based editor.
+
+• Direct code manipulation supports further asset configuration.
+
+---
+### 🤖 AR/VR Hardware - Eye Tracking Constraints
+
+Eye tracking systems in headsets require consistent positioning for accurate data collection. Recalibration is necessary if headset placement changes, which presents a challenge for smaller form factors like smart glasses.
+
+Key Points:
+
+• Eye tracking accuracy depends on consistent headset positioning.
+
+• Headset recalibration is needed if its position changes.
+
+• This requirement creates challenges for compact glasses form factors.
+
+• The absence of eye tracking in certain products may stem from these constraints.
+
+---
+### 🤖 AI Models - Inkling-Small Release
+
+Inkling-Small is a new AI model variant, quarter the size of the original Inkling. Its weights are open-source and available for fine-tuning on the Tinker platform.
+
+Key Points:
+
+• Inkling-Small is a smaller version of the Inkling model.
+
+• It is approximately one-fourth the size of the original model.
+
+• Model weights are open-source.
+
+• Users can fine-tune the model on the Tinker platform.
+
+---
+
+### Read More & Connect
+
+**Interactive version:** [blogs.drix10.com](https://blogs.drix10.com/articles/ar-vr-professionals-and-community/native-assets-customization-methods-214)
+
+Written by **[Drishtant Ghosh (Drix10)](https://drix10.com)**, a technical founder and engineer working across AI systems, developer infrastructure, and cybersecurity.
+
+- **Blog:** [blogs.drix10.com](https://blogs.drix10.com)
+- **Portfolio:** [drix10.com](https://drix10.com)
+- **GitHub:** [github.com/Drix10](https://github.com/Drix10)
+- **LinkedIn:** [linkedin.com/in/drix10](https://www.linkedin.com/in/drix10)
+- **X:** [@DrishtantGhosh](https://x.com/DrishtantGhosh)
+- **Email:** [ggdrishtant@gmail.com](mailto:ggdrishtant@gmail.com)
