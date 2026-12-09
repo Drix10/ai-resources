@@ -30,6 +30,7 @@ test('starts index.js over stdio and lists the registered tools', { timeout: 5_0
   assert.deepEqual(tools.map((tool) => tool.name).sort(), [
     'get_briefing',
     'latest',
+    'latest_by_company',
     'list_categories',
     'search_briefings',
     'trending_movements',
