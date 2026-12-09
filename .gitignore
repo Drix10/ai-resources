@@ -26,3 +26,6 @@ pipeline/.processed-tweet-ids.json*
 .idea/
 .DS_Store
 Thumbs.db
+
+# Host-specific deploy scripts (kept locally, not published)
+blog/deploy/
