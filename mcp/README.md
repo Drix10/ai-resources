@@ -51,6 +51,8 @@ On Windows, if a client cannot start `npx`, use `"command": "cmd", "args": ["/c"
 
 `AI_RESOURCES_API_URL`: base URL of the API (default `https://blogs.drix10.com`). Node 18 or later.
 
+`AI_RESOURCES_CACHE_TTL`: seconds to keep successful API responses in memory (default `300`; `0` turns the cache off). Network errors, HTTP 429 and 5xx responses are retried twice with a short backoff; `Retry-After` is honoured, capped at 3 seconds.
+
 ## The API underneath
 
 Usable without MCP, from any HTTP client (CORS open, JSON):

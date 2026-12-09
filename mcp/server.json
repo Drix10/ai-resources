@@ -23,6 +23,12 @@
           "description": "Base URL of the briefings API (default https://blogs.drix10.com)",
           "isRequired": false,
           "isSecret": false
+        },
+        {
+          "name": "AI_RESOURCES_CACHE_TTL",
+          "description": "Seconds to cache successful API responses in memory (default 300; 0 disables the cache)",
+          "isRequired": false,
+          "isSecret": false
         }
       ]
     }
