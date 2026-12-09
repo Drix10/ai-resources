@@ -1,11 +1,13 @@
 # Meta AI
 
-Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 661 briefings that mention it, from every category, newest first.
+Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 663 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-09 | [Universal Brain Model Base released with 0.1B params and 113k hours pretraining](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-310.md#-universal-brain-model-base-released-with-01b-params-and-113k-hours-pretraining) | AI Organizations and Media |
+| 2026-12-09 | [Perfect Intelligent Media raises $70M seed round](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-291.md#-perfect-intelligent-media-raises-70m-seed-round) | AI Professionals and Community |
 | 2026-12-06 | [DexPort hand-held rig for recording demonstrations with 20-joint robot hand](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-295.md#-dexport-hand-held-rig-for-recording-demonstrations-with-20-joint-robot-hand) | AI and Robotics Applications |
 | 2026-12-06 | [Anthropic surpasses Meta and Tesla in market cap, 9th most valuable at $1.7t](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md#-anthropic-surpasses-meta-and-tesla-in-market-cap-9th-most-valuable-at-17t) | Decentralized AI |
 | 2026-12-05 | [SEC Championship – 8K 180° VR on Meta Quest 3 & 3S](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-283.md#-sec-championship--8k-180-vr-on-meta-quest-3--3s) | AR VR Companies and Development |
@@ -104,5 +106,3 @@ Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 661 brie
 | 2026-09-30 | [Community - Meta Developer Ecosystem](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-228.md#-community---meta-developer-ecosystem) | Spatial Computing |
 | 2026-09-30 | [AI Tools - Immersal's VPS and Ray-Ban Meta Display](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-227.md#-ai-tools---immersals-vps-and-ray-ban-meta-display) | Spatial Computing |
 | 2026-09-29 | [AI & ML - World Models](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-287.md#-ai--ml---world-models) | Devs, Designers, DevRel |
-| 2026-09-29 | [Meta Reality Labs and Anthropic AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-263.md#-meta-reality-labs-and-anthropic-ai) | AI Artists and Creators |
-| 2026-09-29 | [Tech News - Meta VR Glasses](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-250.md#-tech-news---meta-vr-glasses) | AR VR Professionals and Community |

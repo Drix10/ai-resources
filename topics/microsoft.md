@@ -1,11 +1,14 @@
 # Microsoft
 
-Microsoft, Copilot, Azure AI and the Phi models. The 100 newest of 624 briefings that mention it, from every category, newest first.
+Microsoft, Copilot, Azure AI and the Phi models. The 100 newest of 627 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-09 | [Windows SSH server bug lets network code run](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-254.md#-windows-ssh-server-bug-lets-network-code-run) | Cybersecurity and Tech |
+| 2026-12-08 | [Microsoft .NET Framework vulnerability patched after AI discovery](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-328.md#-microsoft-net-framework-vulnerability-patched-after-ai-discovery) | CS Academics |
+| 2026-12-08 | [Maester – open-source Microsoft 365 security testing, 939 built-in checks](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-254.md#-maester--open-source-microsoft-365-security-testing-939-built-in-checks) | Cybersecurity and Tech |
 | 2026-12-06 | [Neoclouds emergence and Nebius $17.4B AI deal](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-293.md#-neoclouds-emergence-and-nebius-174b-ai-deal) | Tech Infrastructure |
 | 2026-12-06 | [Microsoft paper on frontier agents and harness design](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md#-microsoft-paper-on-frontier-agents-and-harness-design) | Decentralized AI |
 | 2026-12-05 | [Teams adds settings to control transcript access via Graph](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-253.md#-teams-adds-settings-to-control-transcript-access-via-graph) | Cybersecurity and Tech |
@@ -103,6 +106,3 @@ Microsoft, Copilot, Azure AI and the Phi models. The 100 newest of 624 briefings
 | 2026-10-05 | [Tools - GitHub Copilot](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-286.md#-tools---github-copilot) | Tech VIPs |
 | 2026-10-05 | [AI - AI-Driven Code Generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-279.md#-ai---ai-driven-code-generation) | AI Companies and Ventures |
 | 2026-10-05 | [AI - AI-Driven Code Optimization](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-279.md#-ai---ai-driven-code-optimization) | AI Companies and Ventures |
-| 2026-09-29 | [Enterprise AI - Microsoft's Autopilot Agents](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-262.md#-enterprise-ai---microsofts-autopilot-agents) | AI Education |
-| 2026-09-29 | [Security - JadePuffer (Storm-3168) Deployed Agentic AI to Automate Azure Attacks](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-260.md#-security---jadepuffer-storm-3168-deployed-agentic-ai-to-automate-azure-attacks) | Tech Infrastructure |
-| 2026-09-28 | [Copilot: The Main Reason for Slow AI Adoption](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-286.md#-copilot-the-main-reason-for-slow-ai-adoption) | Devs, Designers, DevRel |

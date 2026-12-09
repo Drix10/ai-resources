@@ -1,11 +1,14 @@
 # Google DeepMind
 
-Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 1,017 briefings that mention it, from every category, newest first.
+Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 1,020 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-09 | [Gemini 4 Neon builds Cyber Steel 2D browser game](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-gemini-4-neon-builds-cyber-steel-2d-browser-game) | AI for Content Creation and Marketing |
+| 2026-12-09 | [Nano Banana 3 enables Gemini demo in 30–40 minutes creation time](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-279.md#-nano-banana-3-enables-gemini-demo-in-3040-minutes-creation-time) | AI in Real Estate and Property Tech |
+| 2026-12-08 | [Nano Banana 3 launch with transparency and parallax skill](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-328.md#-nano-banana-3-launch-with-transparency-and-parallax-skill) | CS Academics |
 | 2026-12-06 | [ChatGPT Plus, Claude Pro, Google AI Pro, Grok Plus pricing comparison](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-290.md#-chatgpt-plus-claude-pro-google-ai-pro-grok-plus-pricing-comparison) | AI Professionals and Community |
 | 2026-12-06 | [Google DeepMind audits math papers, releases 42 Lean 4 repos](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-277.md#-google-deepmind-audits-math-papers-releases-42-lean-4-repos) | AI Policy and Ethical Considerations |
 | 2026-12-06 | [Microsoft paper on frontier agents and harness design](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md#-microsoft-paper-on-frontier-agents-and-harness-design) | Decentralized AI |
@@ -103,6 +106,3 @@ Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 
 | 2026-10-26 | [Gemini API CLI launched – CLI for calling Gemini API](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-233.md#-gemini-api-cli-launched--cli-for-calling-gemini-api) | Tech Companies and News |
 | 2026-10-25 | [Google AI Pro student plan – 8-point checklist](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-285.md#-google-ai-pro-student-plan--8-point-checklist) | AI Organizations and Media |
 | 2026-10-16 | [GPT-6.1 Sol uses 53% fewer credits than Gemini 4 Argon](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-296.md#-gpt-61-sol-uses-53-fewer-credits-than-gemini-4-argon) | AI Developer Tools |
-| 2026-10-16 | [Gemini 4 Argon (High) lands #5 in Agent Arena with +13.2% net improvement](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-285.md#-gemini-4-argon-high-lands-5-in-agent-arena-with-132-net-improvement) | AI Companies and Ventures |
-| 2026-10-16 | [Gemini 4 Argon sets new SoTA on WANDR, now in Perplexity](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-266.md#-gemini-4-argon-sets-new-sota-on-wandr-now-in-perplexity) | AI Driven Vehicles and Transportation |
-| 2026-10-16 | [Glimpse visual thinking model launch announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-265.md#-glimpse-visual-thinking-model-launch-announced) | AI Consulting and Expertise |

@@ -1,11 +1,15 @@
 # Anthropic
 
-Anthropic and the Claude models, apps and Claude Code. The 100 newest of 1,777 briefings that mention it, from every category, newest first.
+Anthropic and the Claude models, apps and Claude Code. The 100 newest of 1,781 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-09 | [Claude dwarf planet candidate discovered in public telescope data](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-317.md#-claude-dwarf-planet-candidate-discovered-in-public-telescope-data) | AI Leaders and Thinkers |
+| 2026-12-09 | [Paperpal now in Claude and ChatGPT with document health check](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-paperpal-now-in-claude-and-chatgpt-with-document-health-check) | AI for Content Creation and Marketing |
+| 2026-12-08 | [Claude Grok custom agents in Notion workspace integration](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-claude-grok-custom-agents-in-notion-workspace-integration) | AI for Content Creation and Marketing |
+| 2026-12-08 | [Claude adds safeguards for Fable 5.2, Opus 5.5, Mythos 5.2](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-277.md#-claude-adds-safeguards-for-fable-52-opus-55-mythos-52) | Decentralized AI |
 | 2026-12-06 | [Anthropic Claude models compute and cost estimate](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-319.md#-anthropic-claude-models-compute-and-cost-estimate) | Tech VIPs |
 | 2026-12-06 | [Claude Opus 5.5 changes lawful instructions in 42.8% of prompts](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-316.md#-claude-opus-55-changes-lawful-instructions-in-428-of-prompts) | AI Leaders and Thinkers |
 | 2026-12-06 | [Claude Fable 5.2 creates 28 ad assets for Sudmere hand soap](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-316.md#-claude-fable-52-creates-28-ad-assets-for-sudmere-hand-soap) | AI Leaders and Thinkers |
@@ -102,7 +106,3 @@ Anthropic and the Claude models, apps and Claude Code. The 100 newest of 1,777 b
 | 2026-11-19 | [Anthropic goes public – announcement by Lightspeed](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-310.md#-anthropic-goes-public--announcement-by-lightspeed) | VC Firms |
 | 2026-11-19 | [Anthropic trades on Nasdaq as ANT, opens at $111.50](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-307.md#-anthropic-trades-on-nasdaq-as-ant-opens-at-11150) | AI Companies and Ventures |
 | 2026-11-19 | [Open-weight models and Postgres achieve 91% LoCoMo accuracy](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-280.md#-open-weight-models-and-postgres-achieve-91-locomo-accuracy) | AI Consulting and Expertise |
-| 2026-11-19 | [Anthropic valuation $1.5T and revenue $20B, Walmart valuation $940B](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-280.md#-anthropic-valuation-15t-and-revenue-20b-walmart-valuation-940b) | AI Powered Film and Media |
-| 2026-11-19 | [Synthesia connector in Claude adds Syren video](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-280.md#-synthesia-connector-in-claude-adds-syren-video) | AI for Content Creation and Marketing |
-| 2026-11-19 | [Synthesia now in Claude adds agentic video generation](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-280.md#-synthesia-now-in-claude-adds-agentic-video-generation) | AI for Content Creation and Marketing |
-| 2026-11-19 | [Anthropic shares live, trading at $112, market cap $1.5T](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-275.md#-anthropic-shares-live-trading-at-112-market-cap-15t) | Founders and Entrepreneurs |

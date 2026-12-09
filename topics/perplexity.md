@@ -1,11 +1,12 @@
 # Perplexity
 
-Perplexity and Comet. The 100 newest of 130 briefings that mention it, from every category, newest first.
+Perplexity and Comet. The 100 newest of 131 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-08 | [Perplexity Teammates work across security stack, read tools](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-292.md#-perplexity-teammates-work-across-security-stack-read-tools) | AI Education |
 | 2026-12-06 | [GPT-6.2 Astra and Sol launch with benchmark scores](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-281.md#-gpt-62-astra-and-sol-launch-with-benchmark-scores) | AR VR Professionals and Community |
 | 2026-12-06 | [Perplexity Teammates launch: 1M automations, 130K users](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-266.md#-perplexity-teammates-launch-1m-automations-130k-users) | Interesting Finds |
 | 2026-12-05 | [Perplexity Orchestrator API logs 15T tokens/month](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-266.md#-perplexity-orchestrator-api-logs-15t-tokensmonth) | Interesting Finds |
@@ -105,4 +106,3 @@ Perplexity and Comet. The 100 newest of 130 briefings that mention it, from ever
 |  | [AI Reliability - Fact-Checking Perplexity](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-065.md#-ai-reliability---fact-checking-perplexity) | AI in Enterprise Applications |
 |  | [AI Chatbots - Comparison of ChatGPT and Perplexity AI](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-065.md#-ai-chatbots---comparison-of-chatgpt-and-perplexity-ai) | AR VR Professionals and Community |
 |  | [Artificial Intelligence - Darth Vader Analysis by Perplexity AI](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-057.md#-artificial-intelligence---darth-vader-analysis-by-perplexity-ai) | Tech VIPs |
-|  | [Evaluating Perplexity AI - Potential Investor Fraud](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-052.md#-evaluating-perplexity-ai---potential-investor-fraud) | AI Consulting and Expertise |

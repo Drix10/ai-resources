@@ -1,11 +1,13 @@
 # MCP
 
-The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 465 briefings that mention it, from every category, newest first.
+The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 467 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-09 | [Loadpath desktop FEA app launched, no subscription](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-310.md#-loadpath-desktop-fea-app-launched-no-subscription) | AI Organizations and Media |
+| 2026-12-09 | [Flare MCP Builder Workshop announced with live AI demo](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-277.md#-flare-mcp-builder-workshop-announced-with-live-ai-demo) | Decentralized AI |
 | 2026-11-28 | [effect ui + effect cluster on rivet – new grok bot alternative announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-325.md#-effect-ui--effect-cluster-on-rivet--new-grok-bot-alternative-announced) | AI Developer Tools |
 | 2026-11-28 | [metavr init adds Meta VR skills and MCP server](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-257.md#-metavr-init-adds-meta-vr-skills-and-mcp-server) | Spatial Computing |
 | 2026-11-26 | [ffmpeg-skill adds local FFmpeg tools for Claude, Cursor, Codex 42](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-272.md#-ffmpeg-skill-adds-local-ffmpeg-tools-for-claude-cursor-codex-42) | Crypto and Web3 |
@@ -104,5 +106,3 @@ The Model Context Protocol: servers, clients and the tools built on it. The 100 
 | 2026-09-25 | [Desearch MCP Exposes Public JS SDK](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-243.md#-desearch-mcp-exposes-public-js-sdk) | Decentralized AI |
 | 2026-09-24 | [AI Model Training - Realtime Demo](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-258.md#-ai-model-training---realtime-demo) | AI Artists and Creators |
 | 2026-09-24 | [AI Tools - MCP Integration](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-247.md#-ai-tools---mcp-integration) | AI for Content Creation and Marketing |
-| 2026-09-24 | [AI/ML - Skills vs MCP vs RAG vs Memory](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-247.md#-aiml---skills-vs-mcp-vs-rag-vs-memory) | Computer Vision and AI Applications |
-| 2026-09-23 | [Notion MCP](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-246.md#-notion-mcp) | AI for Content Creation and Marketing |

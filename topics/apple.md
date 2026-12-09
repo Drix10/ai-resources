@@ -1,11 +1,12 @@
 # Apple
 
-Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 701 briefings that mention it, from every category, newest first.
+Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 702 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-09 | [Apple Vision Pro immersive video study with Hakuhodo DY](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-259.md#-apple-vision-pro-immersive-video-study-with-hakuhodo-dy) | Spatial Computing |
 | 2026-12-05 | [Magnitude engine announced, runs on GPU, RAM, SSD](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-288.md#-magnitude-engine-announced-runs-on-gpu-ram-ssd) | AI Artists and Creators |
 | 2026-11-28 | [Siri AI request limits drop to 20/day free, 140/day 2TB](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-292.md#-siri-ai-request-limits-drop-to-20day-free-140day-2tb) | Tech Infrastructure |
 | 2026-11-28 | [Cloud One breach – control plane bug forces pause](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-289.md#-cloud-one-breach--control-plane-bug-forces-pause) | AI Professionals and Community |
@@ -105,4 +106,3 @@ Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 701 br
 | 2026-09-25 | [Intel Macs - x86_64 Support](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-272.md#-intel-macs---x86_64-support) | AI Companies and Ventures |
 | 2026-09-25 | [Adweek Ads](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-225.md#-adweek-ads) | PR and Communications |
 | 2026-09-24 | [Apple Home Hub and Siri AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-259.md#-apple-home-hub-and-siri-ai) | AI Generated Music and Audio |
-| 2026-09-24 | [Gardening - Apple Trees Ready to Plant](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-248.md#-gardening---apple-trees-ready-to-plant) | AR VR Companies and Development |

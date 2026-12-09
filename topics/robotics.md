@@ -1,11 +1,19 @@
 # Robotics
 
-Robots, humanoids and robot learning. The 100 newest of 2,555 briefings that mention it, from every category, newest first.
+Robots, humanoids and robot learning. The 100 newest of 2,563 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-09 | [Hoid.ai 3 new robotics investments and £3 million raised](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-318.md#-hoidai-3-new-robotics-investments-and-3-million-raised) | VC Firms |
+| 2026-12-09 | [DexWAM learns hands from 50k video, 80% success](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-296.md#-dexwam-learns-hands-from-50k-video-80-success) | AI and Robotics Applications |
+| 2026-12-09 | [UMA_Robots humanoid hand lifts 20kg with 23 DoF](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-296.md#-uma_robots-humanoid-hand-lifts-20kg-with-23-dof) | AI and Robotics Applications |
+| 2026-12-09 | [Robot cost gap China vs US 10x lower price](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-296.md#-robot-cost-gap-china-vs-us-10x-lower-price) | AI and Robotics Applications |
+| 2026-12-09 | [CURRY – humanoid can dribble, catch and throw basketball](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-296.md#-curry--humanoid-can-dribble-catch-and-throw-basketball) | AI and Robotics Applications |
+| 2026-12-09 | [BJC Robotics Japan deal with UBTECH and Daimon](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-296.md#-bjc-robotics-japan-deal-with-ubtech-and-daimon) | AI and Robotics Applications |
+| 2026-12-09 | [Microduck robots combined into 4-legged dog prototype](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-291.md#-microduck-robots-combined-into-4-legged-dog-prototype) | AI Professionals and Community |
+| 2026-12-09 | [Fiber robot ultrasound control for minimally invasive work](https://github.com/Drix10/ai-resources/blob/main/Neuroscience%20and%20AI/resources-262.md#-fiber-robot-ultrasound-control-for-minimally-invasive-work) | Neuroscience and AI |
 | 2026-12-06 | [GPT-6 Astra robot arms demonstration of tabletop task](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-317.md#-gpt-6-astra-robot-arms-demonstration-of-tabletop-task) | VC Firms |
 | 2026-12-06 | [DexPort hand-held rig for recording demonstrations with 20-joint robot hand](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-295.md#-dexport-hand-held-rig-for-recording-demonstrations-with-20-joint-robot-hand) | AI and Robotics Applications |
 | 2026-12-06 | [MOSS robot learns litter pickup with GPT-6.2 Astra](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-295.md#-moss-robot-learns-litter-pickup-with-gpt-62-astra) | AI and Robotics Applications |
@@ -98,11 +106,3 @@ Robots, humanoids and robot learning. The 100 newest of 2,555 briefings that men
 | 2026-11-07 | [Social Humanoid framework deployed on Unitree G1](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-312.md#-social-humanoid-framework-deployed-on-unitree-g1) | CS Academics |
 | 2026-11-07 | [Social Humanoid framework deployed on Unitree G1 robot](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-294.md#-social-humanoid-framework-deployed-on-unitree-g1-robot) | AI Organizations and Media |
 | 2026-11-07 | [Energy-Based Policy Orchestration paper announced at CoRL 2026](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-294.md#-energy-based-policy-orchestration-paper-announced-at-corl-2026) | AI Organizations and Media |
-| 2026-11-07 | [Theseus Robotics restocks shelves, picks orders by day](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-241.md#-theseus-robotics-restocks-shelves-picks-orders-by-day) | Tech Companies and News |
-| 2026-11-06 | [Walker C1 debut at ZEISS Innovation Summit 2026](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-300.md#-walker-c1-debut-at-zeiss-innovation-summit-2026) | AI Companies and Ventures |
-| 2026-11-06 | [Shinkei AI robot spikes fish brains to extend shelf life 3x](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-300.md#-shinkei-ai-robot-spikes-fish-brains-to-extend-shelf-life-3x) | AI Leaders and Thinkers |
-| 2026-11-06 | [Agentic robot control runs 2.5 h after 30 s recharge](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-281.md#-agentic-robot-control-runs-25-h-after-30-s-recharge) | AI and Robotics Applications |
-| 2026-11-06 | [Reflex humanoid control catches objects without falling, 1.6M rendered steps](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-281.md#-reflex-humanoid-control-catches-objects-without-falling-16m-rendered-steps) | AI and Robotics Applications |
-| 2026-11-06 | [AIR humanoid launch by EmbodiedAI in Switzerland](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-281.md#-air-humanoid-launch-by-embodiedai-in-switzerland) | AI and Robotics Applications |
-| 2026-11-06 | [SimReady assets reach 1 million downloads on HuggingFace](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-278.md#-simready-assets-reach-1-million-downloads-on-huggingface) | AI Professionals and Community |
-| 2026-11-06 | [HALO — Perceptive Humanoid Motion released, 91% success](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-270.md#-halo--perceptive-humanoid-motion-released-91-success) | Computer Vision and AI Applications |

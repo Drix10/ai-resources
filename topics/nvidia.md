@@ -1,11 +1,15 @@
 # NVIDIA
 
-NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 862 briefings that mention it, from every category, newest first.
+NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 866 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-09 | [Megaspeed indictment links firm to chip diversion](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-278.md#-megaspeed-indictment-links-firm-to-chip-diversion) | AI Policy and Ethical Considerations |
+| 2026-12-09 | [Elizabeth Warren AI, Nvidia, US-China talk moderation](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-278.md#-elizabeth-warren-ai-nvidia-us-china-talk-moderation) | AI Policy and Ethical Considerations |
+| 2026-12-09 | [Nvidia buying Hugging Face, keep models on Hippius Hub](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-275.md#-nvidia-buying-hugging-face-keep-models-on-hippius-hub) | Crypto and Web3 |
+| 2026-12-08 | [RadicalAI runs 2.7M-atom simulation on 64 GPUs](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-301.md#-radicalai-runs-27m-atom-simulation-on-64-gpus) | AI in Healthcare and Science |
 | 2026-12-06 | [NVIDIA StudyFetch partnership extends K-career pathways](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-291.md#-nvidia-studyfetch-partnership-extends-k-career-pathways) | AI Education |
 | 2026-12-06 | [Tesla P40 overclock runs 35B model with zero errors](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md#-tesla-p40-overclock-runs-35b-model-with-zero-errors) | Decentralized AI |
 | 2026-12-05 | [Amazon Ergo 1.1T parameters runs on single Dell server](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-291.md#-amazon-ergo-11t-parameters-runs-on-single-dell-server) | AI Education |
@@ -102,7 +106,3 @@ NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 862 briefin
 | 2026-11-05 | [Moonshot seeks Nvidia Blackwell access in Europe, 8,000+ GPUs](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-276.md#-moonshot-seeks-nvidia-blackwell-access-in-europe-8000-gpus) | AI Driven Vehicles and Transportation |
 | 2026-11-05 | [Meta Quest Link driver freeze fixed in NVIDIA v621.01](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-269.md#-meta-quest-link-driver-freeze-fixed-in-nvidia-v62101) | AR VR Companies and Development |
 | 2026-11-05 | [DGX Spark rack shows 8-node configuration with mixed vendors](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-266.md#-dgx-spark-rack-shows-8-node-configuration-with-mixed-vendors) | AR VR Professionals and Community |
-| 2026-11-05 | [Voice AI Benchmarks - Cekura Bench launched for STT/TTS](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-262.md#-voice-ai-benchmarks---cekura-bench-launched-for-stttts) | The Exponential Future |
-| 2026-11-05 | [MAG 7 ARE DOWN $800 BILLION so far today](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-261.md#-mag-7-are-down-800-billion-so-far-today) | Decentralized AI |
-| 2026-11-04 | [Ripple-65B Preview release new 65B dense LLM](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-310.md#-ripple-65b-preview-release-new-65b-dense-llm) | CS Academics |
-| 2026-11-03 | [J2.3 model upgrade and comparison to Nvidia FLORA](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-307.md#-j23-model-upgrade-and-comparison-to-nvidia-flora) | AI Developer Tools |

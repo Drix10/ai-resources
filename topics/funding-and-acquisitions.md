@@ -1,11 +1,16 @@
 # Funding & acquisitions
 
-Rounds, raises and deals. The 100 newest of 1,255 briefings that mention it, from every category, newest first.
+Rounds, raises and deals. The 100 newest of 1,260 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-09 | [WeRide GENESIS 2.0 adds 500% scenario coverage boost](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-292.md#-weride-genesis-20-adds-500-scenario-coverage-boost) | AI Driven Vehicles and Transportation |
+| 2026-12-09 | [Perfect Intelligent Media raises $70M seed round](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-291.md#-perfect-intelligent-media-raises-70m-seed-round) | AI Professionals and Community |
+| 2026-12-09 | [Lightcell Energy raises $13 million Series A](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-288.md#-lightcell-energy-raises-13-million-series-a) | AI Consulting and Expertise |
+| 2026-12-09 | [Archer Aviation cuts 20% workforce after Boeing unit acquisition](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-277.md#-archer-aviation-cuts-20-workforce-after-boeing-unit-acquisition) | Decentralized AI |
+| 2026-12-08 | [D-Wave agreement to acquire Davidson Technologies](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-260.md#-d-wave-agreement-to-acquire-davidson-technologies) | Quantum Computing |
 | 2026-12-06 | [Rocket .new and Anything AI app builders shut down after $25M & $19M](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-316.md#-rocket-new-and-anything-ai-app-builders-shut-down-after-25m--19m) | AI Leaders and Thinkers |
 | 2026-12-06 | [MoonPay 7 acquisition deals, wallet for AI agents and US bank charter application](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-274.md#-moonpay-7-acquisition-deals-wallet-for-ai-agents-and-us-bank-charter-application) | Crypto and Web3 |
 | 2026-12-05 | [Aside 2.0 launch and $6M seed round announced](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-266.md#-aside-20-launch-and-6m-seed-round-announced) | Interesting Finds |
@@ -101,8 +106,3 @@ Rounds, raises and deals. The 100 newest of 1,255 briefings that mention it, fro
 | 2026-10-31 | [GrokBot.Rocks directory launch with 8,230 public bots](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-259.md#-grokbotrocks-directory-launch-with-8230-public-bots) | The Exponential Future |
 | 2026-10-31 | [Binance replenishes 90% of assets withdrawals Nov 1](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-257.md#-binance-replenishes-90-of-assets-withdrawals-nov-1) | Crypto and Web3 |
 | 2026-10-29 | [Serval raises $150M Series C at $3B valuation, expands team 10x](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-301.md#-serval-raises-150m-series-c-at-3b-valuation-expands-team-10x) | AI Developer Tools |
-| 2026-10-29 | [Serval Series C funding $150M at $3B valuation](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-298.md#-serval-series-c-funding-150m-at-3b-valuation) | Devs, Designers, DevRel |
-| 2026-10-29 | [Wealthsimple growth funding round at CAD $13.8B valuation](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-295.md#-wealthsimple-growth-funding-round-at-cad-138b-valuation) | VC Firms |
-| 2026-10-29 | [Mochatradeapp raises $5.5M seed funding](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-293.md#-mochatradeapp-raises-55m-seed-funding) | VC Firms |
-| 2026-10-29 | [Bites raises $40M Series A to expand AI training platform](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-292.md#-bites-raises-40m-series-a-to-expand-ai-training-platform) | AI Companies and Ventures |
-| 2026-10-29 | [wabi raises $55M at $1.25B valuation round](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-292.md#-wabi-raises-55m-at-125b-valuation-round) | AI Leaders and Thinkers |
