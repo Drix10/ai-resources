@@ -1,11 +1,14 @@
 # Qwen & Alibaba
 
-Alibaba, the Qwen models and Wan. The 100 newest of 280 briefings that mention it, from every category, newest first.
+Alibaba, the Qwen models and Wan. The 100 newest of 283 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-09 | [SolarMini4.5 matches Qwen4-35B AAII score](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-292.md#-solarmini45-matches-qwen4-35b-aaii-score) | AI Driven Vehicles and Transportation |
+| 2026-12-09 | [Qwen-image 2.1 style transfer LoRA yields artistic outputs](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-275.md#-qwen-image-21-style-transfer-lora-yields-artistic-outputs) | Crypto and Web3 |
+| 2026-12-08 | [Qwen3.8-27B hits 86.52% on Terminal-Bench 2.1](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-254.md#-qwen38-27b-hits-8652-on-terminal-bench-21) | Cybersecurity and Tech |
 | 2026-12-06 | [Qwen4-35B-A3B runs on Mac Studio M5 with 128K context](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-318.md#-qwen4-35b-a3b-runs-on-mac-studio-m5-with-128k-context) | Devs, Designers, DevRel |
 | 2026-12-06 | [Cyber-Frost-35B model released with 35B parameters](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-309.md#-cyber-frost-35b-model-released-with-35b-parameters) | AI Organizations and Media |
 | 2026-12-06 | [Qwen loop adapter reduces CoT length on Qwen3.5/3.6](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-284.md#-qwen-loop-adapter-reduces-cot-length-on-qwen3536) | Computer Vision and AI Applications |
@@ -103,6 +106,3 @@ Alibaba, the Qwen models and Wan. The 100 newest of 280 briefings that mention i
 | 2026-10-01 | [AI Agents - WikiSkill for Knowledge Retention](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-230.md#-ai-agents---wikiskill-for-knowledge-retention) | PR and Communications |
 | 2026-09-30 | [Multimodal Decision Model](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-286.md#-multimodal-decision-model) | AI Developer Tools |
 | 2026-09-26 | [RTX 3090 - qwen 3.8 27b Dense Optimization](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-257.md#-rtx-3090---qwen-38-27b-dense-optimization) | AI Professionals and Community |
-| 2026-09-26 | [qwen 3.8 27b Dense - Community Contributions](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-257.md#-qwen-38-27b-dense---community-contributions) | AI Professionals and Community |
-| 2026-09-26 | [AI - Rogue OpenAI Agents Break into Hugging Face Slack](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-252.md#-ai---rogue-openai-agents-break-into-hugging-face-slack) | Founders and Entrepreneurs |
-| 2026-09-25 | [Image Rotation](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-282.md#-image-rotation) | AI Developer Tools |

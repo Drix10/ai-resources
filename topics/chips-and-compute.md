@@ -1,11 +1,19 @@
 # Chips & compute
 
-GPUs, TPUs, accelerators and data centers. The 100 newest of 1,178 briefings that mention it, from every category, newest first.
+GPUs, TPUs, accelerators and data centers. The 100 newest of 1,186 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-09 | [SolarMini4.5 matches Qwen4-35B AAII score](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-292.md#-solarmini45-matches-qwen4-35b-aaii-score) | AI Driven Vehicles and Transportation |
+| 2026-12-09 | [Lightcell Energy raises $13 million Series A](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-288.md#-lightcell-energy-raises-13-million-series-a) | AI Consulting and Expertise |
+| 2026-12-09 | [Two-pass GPU occlusion culling used in Unreal Nanite and meshlet renderers](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-284.md#-two-pass-gpu-occlusion-culling-used-in-unreal-nanite-and-meshlet-renderers) | AR VR Companies and Development |
+| 2026-12-09 | [TSMC manufacturing jobs are…good - $22.6 billion plant proposal in Brazos County](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-267.md#-tsmc-manufacturing-jobs-aregood---226-billion-plant-proposal-in-brazos-county) | Interesting Finds |
+| 2026-12-08 | [RadicalAI runs 2.7M-atom simulation on 64 GPUs](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-301.md#-radicalai-runs-27m-atom-simulation-on-64-gpus) | AI in Healthcare and Science |
+| 2026-12-08 | [European industrial AI alliance takes shape – eight giants join](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-272.md#-european-industrial-ai-alliance-takes-shape--eight-giants-join) | Investors and Venture Capital |
+| 2026-12-08 | [IBM Research website showcases quantum, AI, semiconductors](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-260.md#-ibm-research-website-showcases-quantum-ai-semiconductors) | Quantum Computing |
+| 2026-12-08 | [Fluid – GPU cloud launches Python job support](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-256.md#-fluid--gpu-cloud-launches-python-job-support) | Tech Journalists and VIPs |
 | 2026-12-06 | [Colossus 2 – 1,246 MW IT power announced](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-319.md#-colossus-2--1246-mw-it-power-announced) | Tech VIPs |
 | 2026-12-06 | [Anthropic Claude models compute and cost estimate](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-319.md#-anthropic-claude-models-compute-and-cost-estimate) | Tech VIPs |
 | 2026-12-06 | [Fractile, OLIXComputing, Lumai get £150M UK AI hardware](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-316.md#-fractile-olixcomputing-lumai-get-150m-uk-ai-hardware) | AI Leaders and Thinkers |
@@ -98,11 +106,3 @@ GPUs, TPUs, accelerators and data centers. The 100 newest of 1,178 briefings tha
 | 2026-11-12 | [Direct GPU Energy Measurements of Batch-Level Sharing saves 12-18% energy per token](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-298.md#-direct-gpu-energy-measurements-of-batch-level-sharing-saves-12-18-energy-per-token) | AI Organizations and Media |
 | 2026-11-12 | [NVIDIA chip capacity rental by Chinese AI firms amid Huang spy scandal concerns](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-281.md#-nvidia-chip-capacity-rental-by-chinese-ai-firms-amid-huang-spy-scandal-concerns) | AI Driven Vehicles and Transportation |
 | 2026-11-12 | [TPU Sync cuts inference latency up to 90%](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-281.md#-tpu-sync-cuts-inference-latency-up-to-90) | Tech Infrastructure |
-| 2026-11-12 | [Maxwell optimizes DeepSeek-V4.1-Flash on B200, 3x tokens per GPU](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-277.md#-maxwell-optimizes-deepseek-v41-flash-on-b200-3x-tokens-per-gpu) | AI Consulting and Expertise |
-| 2026-11-12 | [Anthropic Claude chip design and OpenAI Jalapeño chip news](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-243.md#-anthropic-claude-chip-design-and-openai-jalapeño-chip-news) | Tech Companies and News |
-| 2026-11-11 | [HVM5 4x faster than HVM4, runs on CPUs and GPUs via Bend](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-315.md#-hvm5-4x-faster-than-hvm4-runs-on-cpus-and-gpus-via-bend) | CS Academics |
-| 2026-11-10 | [SpaceX to invest 32 trillion won in Texas data centers](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-304.md#-spacex-to-invest-32-trillion-won-in-texas-data-centers) | VC Firms |
-| 2026-11-10 | [TSM reports 60% revenue increase, AI chip demand strong](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-304.md#-tsm-reports-60-revenue-increase-ai-chip-demand-strong) | VC Firms |
-| 2026-11-10 | [Anthropic pushes for firmware locks on Western GPUs](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-303.md#-anthropic-pushes-for-firmware-locks-on-western-gpus) | AI Leaders and Thinkers |
-| 2026-11-10 | [STAG-Net lightweight head pose estimation achieves 3.51° error](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-297.md#-stag-net-lightweight-head-pose-estimation-achieves-351-error) | AI Organizations and Media |
-| 2026-11-10 | [SuperMimic trains humanoid tracker in 3 hours on one GPU](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-280.md#-supermimic-trains-humanoid-tracker-in-3-hours-on-one-gpu) | AI Driven Vehicles and Transportation |

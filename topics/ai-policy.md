@@ -1,11 +1,12 @@
 # AI policy
 
-Laws, regulators and governments on AI. The 100 newest of 948 briefings that mention it, from every category, newest first.
+Laws, regulators and governments on AI. The 100 newest of 949 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-09 | [EPR2 reactors cost $8,400/kW; Macron adds eight for 23.4 GW](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-272.md#-epr2-reactors-cost-8400kw-macron-adds-eight-for-234-gw) | Investors and Venture Capital |
 | 2026-12-05 | [Qwen4 46 tok/s on $300 GPU; MedGemma 2 runs on phone](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-291.md#-qwen4-46-toks-on-300-gpu-medgemma-2-runs-on-phone) | AI Education |
 | 2026-11-24 | [Reverso Therapeutics receives CHF 40,000 from Venture Kick – Stage II funding](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-314.md#-reverso-therapeutics-receives-chf-40000-from-venture-kick--stage-ii-funding) | VC Firms |
 | 2026-11-24 | [PFerrinX Brazil lactoferrin Q4 2027 100 metric tons](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-314.md#-pferrinx-brazil-lactoferrin-q4-2027-100-metric-tons) | VC Firms |
@@ -105,4 +106,3 @@ Laws, regulators and governments on AI. The 100 newest of 948 briefings that men
 | 2026-09-18 | [AI Regulation - A Hammer Analogy](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-236.md#-ai-regulation---a-hammer-analogy) | The Exponential Future |
 | 2026-09-18 | [Finance - Stablecoins for Enterprise Adoption](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-234.md#-finance---stablecoins-for-enterprise-adoption) | Crypto and Web3 |
 | 2026-09-18 | [Politics - Democratic Party Platform](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-234.md#-politics---democratic-party-platform) | Crypto and Web3 |
-| 2026-09-18 | [Tech News - CFTC Crypto Rulemaking](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-233.md#-tech-news---cftc-crypto-rulemaking) | Interesting Finds |

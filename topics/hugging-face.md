@@ -1,11 +1,13 @@
 # Hugging Face
 
-Hugging Face: the Hub, its libraries and the models shared there. The 100 newest of 237 briefings that mention it, from every category, newest first.
+Hugging Face: the Hub, its libraries and the models shared there. The 100 newest of 239 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-09 | [Nvidia buying Hugging Face, keep models on Hippius Hub](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-275.md#-nvidia-buying-hugging-face-keep-models-on-hippius-hub) | Crypto and Web3 |
+| 2026-12-08 | [Theta model release – sizes 200M, 1B, 3B](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-288.md#-theta-model-release--sizes-200m-1b-3b) | AI Consulting and Expertise |
 | 2026-11-28 | [MapAnything launches universal metric 3D reconstruction model supporting 12+ tasks](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-257.md#-mapanything-launches-universal-metric-3d-reconstruction-model-supporting-12-tasks) | Spatial Computing |
 | 2026-11-25 | [Inkling 2 Mini – local availability announced with partner support](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-316.md#-inkling-2-mini--local-availability-announced-with-partner-support) | Devs, Designers, DevRel |
 | 2026-11-25 | [SenseNova U1.6 Studio launches on Hugging Face](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-282.md#-sensenova-u16-studio-launches-on-hugging-face) | Computer Vision and AI Applications |
@@ -104,5 +106,3 @@ Hugging Face: the Hub, its libraries and the models shared there. The 100 newest
 | 2026-03-05 | [AI Data Transparency - Guide Labs Interpretability Dataset](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-159.md#-ai-data-transparency---guide-labs-interpretability-dataset) | AI Developer Tools |
 | 2026-03-05 | [AI Datasets - Guide Labs Dataset Components](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-159.md#-ai-datasets---guide-labs-dataset-components) | AI Developer Tools |
 | 2026-02-21 | [Machine Learning - Model Exploration](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-164.md#-machine-learning---model-exploration) | Devs, Designers, DevRel |
-| 2026-02-10 | [Hugging Face Hackathon - Build with TRL](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-158.md#-hugging-face-hackathon---build-with-trl) | AI Developer Tools |
-| 2026-01-09 | [AI Agents - Hugging Face CLI Tools](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-139.md#-ai-agents---hugging-face-cli-tools) | AI Consulting and Expertise |

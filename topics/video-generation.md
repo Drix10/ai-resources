@@ -1,11 +1,15 @@
 # Video generation
 
-Models and tools that make video. The 100 newest of 842 briefings that mention it, from every category, newest first.
+Models and tools that make video. The 100 newest of 846 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-09 | [HappyWan out but audio sync issues reported, Mirelo fixes music](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-298.md#-happywan-out-but-audio-sync-issues-reported-mirelo-fixes-music) | AI Generated Music and Audio |
+| 2026-12-08 | [HappyWanAI video model creates 40-second coffee ad from one prompt](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-298.md#-happywanai-video-model-creates-40-second-coffee-ad-from-one-prompt) | AI Holodeck and Virtual Worlds |
+| 2026-12-07 | [HappyWan on Dzine launches 45-second video generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-298.md#-happywan-on-dzine-launches-45-second-video-generation) | AI Holodeck and Virtual Worlds |
+| 2026-12-07 | [HappyWan AI New Video Model – features and capabilities](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-288.md#-happywan-ai-new-video-model--features-and-capabilities) | AI Consulting and Expertise |
 | 2026-12-04 | [SoundBoost Official Music Video uses Seedream 5, H3+Kling stack and Gaia 2](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-297.md#-soundboost-official-music-video-uses-seedream-5-h3kling-stack-and-gaia-2) | AI Generated Music and Audio |
 | 2026-11-28 | [Syllaby Mobile App – launch on App Store & Google Play](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-286.md#-syllaby-mobile-app--launch-on-app-store--google-play) | AI for Content Creation and Marketing |
 | 2026-11-27 | [Kling Image 4.0 Series Mode set built in one pass, supports 2K-8K generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-296.md#-kling-image-40-series-mode-set-built-in-one-pass-supports-2k-8k-generation) | AI Holodeck and Virtual Worlds |
@@ -102,7 +106,3 @@ Models and tools that make video. The 100 newest of 842 briefings that mention i
 | 2026-09-04 | [Minimax H3 Runs Locally](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-239.md#-minimax-h3-runs-locally) | AI Generated Music and Audio |
 | 2026-09-03 | [DreamX-Creator: 7B Native Audio-Video Generator](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-248.md#-dreamx-creator-7b-native-audio-video-generator) | AI Companies and Ventures |
 | 2026-09-03 | [AI & Art - Chinese Mythology](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-239.md#-ai--art---chinese-mythology) | AI Holodeck and Virtual Worlds |
-| 2026-09-03 | [AI & Video - Runway Ruby](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-239.md#-ai--video---runway-ruby) | AI Holodeck and Virtual Worlds |
-| 2026-09-03 | [AI - MiniMax H3 Max](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-238.md#-ai---minimax-h3-max) | AI Holodeck and Virtual Worlds |
-| 2026-09-01 | [Seedance 2.5 - AI Video Generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-237.md#-seedance-25---ai-video-generation) | AI Holodeck and Virtual Worlds |
-| 2026-09-01 | [Ultra Annual Plan](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-235.md#-ultra-annual-plan) | AI Powered Film and Media |

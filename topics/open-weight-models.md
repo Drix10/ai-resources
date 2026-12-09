@@ -1,11 +1,15 @@
 # Open-weight models
 
-Models whose weights anyone can download. The 100 newest of 348 briefings that mention it, from every category, newest first.
+Models whose weights anyone can download. The 100 newest of 352 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-09 | [Nanbeige 4.3-3B scores 15 on AAII, new Pareto point](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-327.md#-nanbeige-43-3b-scores-15-on-aaii-new-pareto-point) | AI Developer Tools |
+| 2026-12-09 | [MedGemma 2 26B params, 4B active, open-weight release](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-292.md#-medgemma-2-26b-params-4b-active-open-weight-release) | AI Education |
+| 2026-12-08 | [Atlas model – 72-page technical report released](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-285.md#-atlas-model--72-page-technical-report-released) | Computer Vision and AI Applications |
+| 2026-12-08 | [Ollama runs AI models on laptops; 10M devs, 16 staff](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-256.md#-ollama-runs-ai-models-on-laptops-10m-devs-16-staff) | Tech Journalists and VIPs |
 | 2026-12-06 | [StepFun AI ranks #4 on FrontierCS 2 benchmark](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-284.md#-stepfun-ai-ranks-4-on-frontiercs-2-benchmark) | Computer Vision and AI Applications |
 | 2026-12-06 | [Step 5 ranks #4 open-source model in FrontierCS 2](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-284.md#-step-5-ranks-4-open-source-model-in-frontiercs-2) | Computer Vision and AI Applications |
 | 2026-11-28 | [Replay Before You Reply: Second-Look Prompting improves VLM scores](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-308.md#-replay-before-you-reply-second-look-prompting-improves-vlm-scores) | AI Organizations and Media |
@@ -102,7 +106,3 @@ Models whose weights anyone can download. The 100 newest of 348 briefings that m
 | 2026-09-21 | [Security - Altar-1 Open-Weight Security Model](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-220.md#-security---altar-1-open-weight-security-model) | Cybersecurity and Tech |
 | 2026-09-20 | [AI Model Decision Making - Laya and Elixir Integration](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-239.md#-ai-model-decision-making---laya-and-elixir-integration) | AR VR Professionals and Community |
 | 2026-09-20 | [HYRE: A New AI Agent for Calling Tools](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-237.md#-hyre-a-new-ai-agent-for-calling-tools) | Crypto and Web3 |
-| 2026-09-18 | [AI - Open-Weight Models](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-246.md#-ai---open-weight-models) | Tech Infrastructure |
-| 2026-09-18 | [New Open Weights Model](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-245.md#-new-open-weights-model) | AI Consulting and Expertise |
-| 2026-09-17 | [AI - Open-Weight Architecture](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-244.md#-ai---open-weight-architecture) | Founders and Entrepreneurs |
-| 2026-09-16 | [AI Development - The Brake Pedal](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-246.md#-ai-development---the-brake-pedal) | AI Education |

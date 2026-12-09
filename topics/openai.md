@@ -1,11 +1,14 @@
 # OpenAI
 
-OpenAI, ChatGPT, GPT models, Sora and Codex. The 100 newest of 2,388 briefings that mention it, from every category, newest first.
+OpenAI, ChatGPT, GPT models, Sora and Codex. The 100 newest of 2,391 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-09 | [Perfect Intelligent Media raises $70M seed round](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-291.md#-perfect-intelligent-media-raises-70m-seed-round) | AI Professionals and Community |
+| 2026-12-09 | [Paperpal now in Claude and ChatGPT with document health check](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-paperpal-now-in-claude-and-chatgpt-with-document-health-check) | AI for Content Creation and Marketing |
+| 2026-12-08 | [Microsoft .NET Framework vulnerability patched after AI discovery](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-328.md#-microsoft-net-framework-vulnerability-patched-after-ai-discovery) | CS Academics |
 | 2026-12-06 | [Colossus 2 – 1,246 MW IT power announced](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-319.md#-colossus-2--1246-mw-it-power-announced) | Tech VIPs |
 | 2026-12-06 | [Applied Materials and Lam boom with +53% and +54% YoY growth](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-317.md#-applied-materials-and-lam-boom-with-53-and-54-yoy-growth) | VC Firms |
 | 2026-12-06 | [GPT-6 Astra robot arms demonstration of tabletop task](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-317.md#-gpt-6-astra-robot-arms-demonstration-of-tabletop-task) | VC Firms |
@@ -103,6 +106,3 @@ OpenAI, ChatGPT, GPT models, Sora and Codex. The 100 newest of 2,388 briefings t
 | 2026-11-18 | [GPT-6.2 Astra recreates Science World in Vancouver](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-251.md#-gpt-62-astra-recreates-science-world-in-vancouver) | Spatial Computing |
 | 2026-11-18 | [Mercury Books connects via MCP for in-app bookkeeping](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-246.md#-mercury-books-connects-via-mcp-for-in-app-bookkeeping) | Tech Companies and News |
 | 2026-11-17 | [Code2Video Arena launch with benchmark and leaderboard](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-319.md#-code2video-arena-launch-with-benchmark-and-leaderboard) | CS Academics |
-| 2026-11-17 | [FrontierHarness v1.1 shows 4.4x variance, 64% failures](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-318.md#-frontierharness-v11-shows-44x-variance-64-failures) | AI Developer Tools |
-| 2026-11-17 | [HappyCAD AI teammate claims 10× faster hardware design](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-309.md#-happycad-ai-teammate-claims-10-faster-hardware-design) | VC Firms |
-| 2026-11-16 | [GPT-6 Astra develops candidate lattice definition of the Standard Model](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-318.md#-gpt-6-astra-develops-candidate-lattice-definition-of-the-standard-model) | CS Academics |
