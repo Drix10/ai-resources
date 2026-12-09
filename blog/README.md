@@ -7,8 +7,8 @@ The public site of the AI Resources pipeline ([`../pipeline`](../pipeline)): [bl
 - **Content** lives in `content/<domain>/*.md` (plain Markdown). `content/LinkedIn Insights/` holds long-form posts and `content/Personal/` the author's own essays, pinned first.
 - **Search index.** `lib/articles-index.json` is a pre-tokenized index of every article that the site loads for instant client-side search. The pipeline rebuilds it after each run (`rebuildBlogIndex` in `pipeline/src/utils/helpers.js`) and commits it with the new content.
 - **Slides.** Each post's companion card is served from `public/slides/`.
-- **Deploys.** The pipeline builds the site and pushes only when the build passes. The server (any Linux box with Node 24 and Caddy; `deploy/vps-setup.sh` sets it up once, as root) pulls `main` every 2 minutes and, only when `blog/` changed, builds the new version beside the running one and switches over (`deploy/update.sh`); a failed build changes nothing. Pages never revalidate, since content only changes with a deploy. Node 24 (`engines`).
-- **Settings** (`/srv/blogs/.env` on the server, read at build time): `CANONICAL_BASE_URL`, the site's public address for canonicals and the sitemap (default `https://blogs.drix10.com`; the pipeline's `.env` uses the same name); `NEXT_PUBLIC_PORTFOLIO_URL`, the portfolio it links to (default `https://drix10.com`); optional `GOOGLE_SITE_VERIFICATION` and `BING_SITE_VERIFICATION`.
+- **Deploys.** The pipeline builds the site and pushes only when the build passes; the host deploys `main` (`npm ci && npm run build && npm start`). Pages never revalidate, since content only changes with a deploy. Node 24 (`engines`).
+- **Settings** (environment, read at build time): `CANONICAL_BASE_URL`, the site's public address for canonicals and the sitemap (default `https://blogs.drix10.com`; the pipeline's `.env` uses the same name); `NEXT_PUBLIC_PORTFOLIO_URL`, the portfolio it links to (default `https://drix10.com`); optional `GOOGLE_SITE_VERIFICATION` and `BING_SITE_VERIFICATION`.
 
 ## Local development
 
