@@ -1,4 +1,5 @@
 import { getAllArticles, type ArticleSummary } from './markdown';
+import { searchTerms } from './terms';
 
 export type SortOption = 'newest' | 'quick' | 'alphabetical';
 
@@ -25,13 +26,12 @@ const all = getAllArticles();
 // so a shared URL and the API always agree.
 export function searchArticles({ q = '', category = '', sort = 'newest', page = 1, limit = 20, since = '' }: SearchParams): SearchResult {
   const safeLimit = Number.isInteger(limit) && limit > 0 ? Math.min(100, limit) : 20;
-  // The index text is stripped to letters and digits, so the query gets the same treatment.
-  const terms = q.toLowerCase().slice(0, 100).replace(/[^a-z0-9]+/g, ' ').split(' ').filter(Boolean).slice(0, 8);
+  const terms = searchTerms(q);
 
-  let list = all;
+  let list = terms ? all : [];
   if (/^\d{4}-\d{2}-\d{2}$/.test(since)) list = list.filter((a) => a.date >= since);
   if (category) list = list.filter((a) => a.category === category || a.categorySlug === category);
-  if (terms.length) {
+  if (terms?.length) {
     list = list.filter((a) => {
       const hay = (a.searchKeywords || `${a.title} ${a.category} ${a.description}`).toLowerCase();
       return terms.every((t) => hay.includes(t));

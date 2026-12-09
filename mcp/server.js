@@ -1,7 +1,7 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 
-export const VERSION = '1.1.0';
+export const VERSION = '1.2.0';
 export const DATA_LINE = 'Data: github.com/Drix10/ai-resources (CC BY 4.0)';
 export const DEFAULT_BASE = 'https://blogs.drix10.com';
 const REPO = 'Drix10/ai-resources';
@@ -12,6 +12,8 @@ const DIGEST = /^([^./\\][^/\\]*)\/resources-\d+\.md$/;
 
 const text = (s) => ({ content: [{ type: 'text', text: s }] });
 const fail = (s) => ({ ...text(`${s}\n${DATA_LINE}`), isError: true });
+// The API searches English letters and digits only; a query without any would match nothing useful.
+const unsearchable = (q) => (/[a-z0-9]/i.test(q) ? null : fail(`"${q}" has no English letters or digits to search for. Try the English name (e.g. "Japan", "cpp").`));
 
 // Repo path of a digest given as a GitHub blob/raw link or a bare path; null for anything else.
 export function digestPath(id) {
@@ -142,6 +144,8 @@ export function createServer({
       inputSchema: { query: z.string().min(1).max(100).describe('Keywords, e.g. "anthropic claude" or "series a"'), category, limit, since: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().describe('Only briefings on or after this date (YYYY-MM-DD)'), page },
     },
     guard(async ({ query, category, limit = 10, since, page }) => {
+      const bad = unsearchable(query);
+      if (bad) return bad;
       const data = await api('api/articles', { q: query, category, limit, since, page });
       return formatList(data, `${base}/search?q=${encodeURIComponent(query)}`, page);
     }),
@@ -174,6 +178,8 @@ export function createServer({
       },
     },
     guard(async ({ company, days = 30, limit = 10 }) => {
+      const bad = unsearchable(company);
+      if (bad) return bad;
       const since = new Date(Date.now() - days * 86400000).toISOString().slice(0, 10);
       const data = await api('api/articles', { q: company, since, limit });
       return formatList(data, `${base}/search?q=${encodeURIComponent(company)}`);

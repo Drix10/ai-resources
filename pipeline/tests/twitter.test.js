@@ -321,3 +321,19 @@ test("X login and account-access pages are classified as unavailable", () => {
   assert.equal(classifyXUrl("https://x.com/i/lists/123"), null);
   assert.equal(classifyXUrl("https://x.com/loginbot/status/1"), null);
 });
+
+test("a failed browser start keeps its real error and its retry (no TypeError on the missing driver)", async () => {
+  const dir = tmpDir();
+  try {
+    const service = new TwitterService({ storePath: path.join(dir, "ids.json") });
+    let starts = 0;
+    service.ensureDriverConnected = async () => { starts++; service.driver = null; throw new Error("chrome not reachable"); };
+    await assert.rejects(
+      service.fetchTweets({ folder: { name: "F", lists: ["1"] }, maxRetries: 2, retryDelay: 1, reinitializeOnFailure: false }),
+      (err) => err.message === "chrome not reachable",
+    );
+    assert.equal(starts, 2, "the second attempt ran");
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});

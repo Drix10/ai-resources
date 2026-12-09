@@ -282,7 +282,9 @@ const publishBlog = async (root) => {
     if (fetched.status !== 0) return fail("git fetch", fetched);
     // Upstream changes to a file you are editing would make the autostash conflict: wait instead.
     const dirty = await inRepo("git", ["status", "--porcelain", "--untracked-files=no"], { timeout: 30000 });
-    const dirtyFiles = new Set(lines(dirty).map((l) => l.slice(3).replace(/^"|"$/g, "")));
+    // Porcelain lines are "XY path" (or "XY old -> new"): untrimmed, since X is a space for unstaged edits.
+    const dirtyFiles = new Set(String(dirty.out || "").split("\n").filter((l) => l.trim())
+      .map((l) => l.replace(/\r$/, "").slice(3).split(" -> ").pop().replace(/^"|"$/g, "")));
     const incoming = await inRepo("git", ["diff", "--name-only", `HEAD...origin/${branch}`], { timeout: 30000 });
     const clash = lines(incoming).filter((f) => dirtyFiles.has(f));
     if (clash.length) {

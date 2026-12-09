@@ -842,7 +842,8 @@ class TwitterService {
           throw error;
         }
         // X showing only its loading screen is throttling: a minute's rest before the next try (a stop cuts it short).
-        const blank = await this.driver.executeScript("return !(document.body && document.body.innerText.trim());").catch(() => false);
+        // (a failed init leaves no driver: `?.` keeps the real error and the retry instead of a TypeError)
+        const blank = await this.driver?.executeScript("return !(document.body && document.body.innerText.trim());").catch(() => false);
         const wait = blank ? STALL_WAIT_MS : retryDelay;
         logger.info(`Retrying in ${wait / 1000} seconds${blank ? " (X shows only its loading screen)" : ""}...`);
         for (const end = Date.now() + wait; Date.now() < end && !shouldStop();) await sleep(Math.min(1000, end - Date.now()));

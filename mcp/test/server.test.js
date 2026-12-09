@@ -65,6 +65,25 @@ test('latest_by_company defaults to 30 days and 10 results', async () => {
   assert.equal(calls[0].searchParams.get('limit'), '10');
 });
 
+test('a query with no English letters or digits is an error, not the whole archive', async () => {
+  const { call, calls } = await connect(list);
+  for (const [tool, args] of [['search_briefings', { query: '日本' }], ['search_briefings', { query: '!!!' }], ['latest_by_company', { company: '   ' }]]) {
+    const r = await call(tool, args);
+    assert.equal(r.isError, true, `${tool} ${JSON.stringify(args)}`);
+    assert.match(r.text, /no English letters or digits/);
+  }
+  assert.equal(calls.length, 0, 'the API is not called');
+  assert.equal((await call('search_briefings', { query: 'C++' })).isError, undefined, 'one letter is enough');
+});
+
+test('package.json, server.json and VERSION carry the same version', async () => {
+  const { readFile } = await import('node:fs/promises');
+  const { VERSION } = await import('../server.js');
+  const read = async (f) => JSON.parse(await readFile(new URL(`../${f}`, import.meta.url), 'utf8'));
+  const [pkg, reg] = [await read('package.json'), await read('server.json')];
+  assert.deepEqual([pkg.version, reg.version, ...reg.packages.map((p) => p.version)], [VERSION, VERSION, VERSION]);
+});
+
 test('latest_by_company reports an empty result', async () => {
   const { call } = await connect({ '/api/articles': [200, { items: [], total: 0 }] });
   const r = await call('latest_by_company', { company: 'Nobody Labs' });
