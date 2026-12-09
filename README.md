@@ -56,6 +56,7 @@ Or just read it on **[blogs.drix10.com](https://blogs.drix10.com)**, with search
 | --- | --- |
 | `search_briefings(query, category?, limit?, since?)` | Keyword search, newest first |
 | `latest(category?, limit?)` | The newest briefings, overall or for one category |
+| `latest_by_company(company, days?, limit?)` | What one company, lab or product shipped lately |
 | `get_briefing(id)` | One briefing in full, with every source link |
 | `list_categories()` | Every category with its count |
 | `trending_movements(limit?)` | Topics whose coverage is climbing week over week |
