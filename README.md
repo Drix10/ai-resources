@@ -238,6 +238,8 @@ flowchart LR
     D --> E["blogs.drix10.com: search, topic pages, RSS, llms.txt"]
 ```
 
+The pipeline and the blog are both in this repository, MIT-licensed: [`pipeline/`](pipeline) (run your own copy on your own lists) and [`blog/`](blog).
+
 **Known limits:** briefings are machine-written from public posts and can still be wrong; check the linked source before you rely on a number. Part of the older archive (2024 to mid-2026) predates source links. Coverage follows the hand-picked lists, blind spots included. Inclusion is not endorsement.
 
 ## Contribute
@@ -248,7 +250,7 @@ A pipeline writes the briefings. People pick the sources and fix what it gets wr
 - **[Suggest a source](https://github.com/Drix10/ai-resources/issues/new?template=suggest-source.yml)** (an X account, list or site) or **[report a wrong fact](https://github.com/Drix10/ai-resources/issues/new?template=wrong-fact.yml)** with the briefing link.
 - **Ask, share what you built, or float an idea** in [Discussions](https://github.com/Drix10/ai-resources/discussions).
 
-[CONTRIBUTING.md](CONTRIBUTING.md) has the details, including what not to edit by hand. Content is CC BY 4.0; the MCP server code is MIT. If you use the archive in research, [CITATION.cff](CITATION.cff) has the citation.
+[CONTRIBUTING.md](CONTRIBUTING.md) has the details, including what not to edit by hand. Content is CC BY 4.0; the code (the MCP server, the pipeline and the blog) is MIT. If you use the archive in research, [CITATION.cff](CITATION.cff) has the citation.
 
 ## Star history
 

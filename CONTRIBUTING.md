@@ -2,8 +2,8 @@
 
 AI Resources has two kinds of content, and each takes help in its own way:
 
-- **Generated digests** (`<Category>/resources-NNN.md` and the category list in the README) are written by an automated pipeline and refreshed several times a day. Help here comes mostly through **issues**: better sources, wrong facts, new categories.
-- **Everything else** (the [MCP server](mcp/), the [ai-news Skill](skills/ai-news/), [USE-WITH-AI.md](USE-WITH-AI.md), these docs, examples and guides) is written by hand. **Pull requests are welcome.**
+- **Generated digests** (`<Category>/resources-NNN.md`, `blog/content/` and the category list in the README) are written by the automated [pipeline](pipeline/) and refreshed several times a day. Help here comes mostly through **issues**: better sources, wrong facts, new categories.
+- **Everything else** (the [pipeline](pipeline/) and the [blog](blog/) code, the [MCP server](mcp/), the [ai-news Skill](skills/ai-news/), [USE-WITH-AI.md](USE-WITH-AI.md), these docs, examples and guides) is written by hand. **Pull requests are welcome.**
 
 New here? Start with an issue labelled [`good first issue`](https://github.com/Drix10/ai-resources/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22). Questions and ideas go to [Discussions](https://github.com/Drix10/ai-resources/discussions).
 
@@ -53,7 +53,7 @@ npm test          # node:test with a stubbed fetch, no network needed
 ## Licence
 
 - **Content** (the digests, briefings and docs) is [CC BY 4.0](LICENSE). By contributing text you agree to license it the same way.
-- **Code** in `mcp/` is [MIT](mcp/LICENSE). By contributing code there you agree to license it under MIT.
+- **Code** in `mcp/`, `pipeline/` and `blog/` is MIT ([mcp](mcp/LICENSE), [pipeline](pipeline/LICENSE), [blog](blog/LICENSE)). By contributing code there you agree to license it under MIT.
 
 ## Conduct
 

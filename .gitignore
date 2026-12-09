@@ -1,1 +1,28 @@
+# Dependencies
 node_modules/
+
+# Secrets: every .env variant holds keys; only the template is versioned
+.env
+.env.*
+!.env.example
+
+# Builds
+.next/
+out/
+.turbo/
+.vercel/
+*.tsbuildinfo
+
+# The pipeline's run state, logs and failure screenshots (machine-local)
+pipeline/data/
+pipeline/logs/
+pipeline/*.log
+pipeline/.pipeline.lock*
+pipeline/.processed-tweet-ids.json*
+*.tmp
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
