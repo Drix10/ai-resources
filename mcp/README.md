@@ -60,6 +60,7 @@ Usable without MCP, from any HTTP client (CORS open, JSON):
 - `GET /api/articles?q=&category=&since=&limit=&page=`: `{ items: [{ title, url, slug, category, categorySlug, date, description, headlines, sources: [{ title, url }] }], total, page, limit, totalPages, license }`
 - `GET /api/articles?slug=<slug or URL>`: one item, plus `content` (full Markdown)
 - `GET /api/categories`: `{ items: [{ name, slug, count, url, llms }] }`
+- `GET /api/signals?category=&limit=`: `{ builtOn, movements: [{ key, title, category, stage, ladder, briefings, days, latest, samples }] }`, topics accelerating week over week
 - `GET /llms.txt` and `GET /llms/<category-slug>.txt`: the latest 50 briefings of a category in llms.txt form
 
 ## Develop
