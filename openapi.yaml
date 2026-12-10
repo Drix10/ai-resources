@@ -55,17 +55,19 @@ paths:
           example: ai-developer-tools
         - name: since
           in: query
-          description: Only briefings published on or after this day.
+          description: Only briefings published on or after this day (YYYY-MM-DD; any other value is ignored).
           schema:
             type: string
             format: date
           example: '2026-10-01'
         - name: limit
           in: query
-          description: Maximum number of briefings per page.
+          description: Briefings per page, 1-100 (default 20; values above 100 are capped, invalid ones use 20).
           schema:
             type: integer
             minimum: 1
+            maximum: 100
+            default: 20
           example: 5
         - name: page
           in: query
@@ -81,8 +83,10 @@ paths:
             type: string
           example: cs-academics/dex-dagger-improves-hand-success-from-29-to-69-329
       responses:
-        '400':
-          description: A parameter is malformed, for example an invalid date in `since`.
+        '404':
+          description: No briefing matches `slug`.
+        '429':
+          description: Rate limit exceeded (180 requests a minute per client); retry after 60 seconds.
         '200':
           description: A page of briefings, or one briefing in full when `slug` is given.
           content:
@@ -126,8 +130,6 @@ paths:
         Slugs are the value to pass to the `category` parameter of the other
         endpoints.
       responses:
-        '400':
-          description: A parameter is malformed.
         '200':
           description: The category catalog.
           content:
@@ -141,12 +143,12 @@ paths:
                     items:
                       - name: AI Developer Tools
                         slug: ai-developer-tools
-                        count: 412
+                        count: 91
                         url: https://blogs.drix10.com/categories/ai-developer-tools
                         llms: https://blogs.drix10.com/llms/ai-developer-tools.txt
                       - name: CS Academics
                         slug: cs-academics
-                        count: 388
+                        count: 77
                         url: https://blogs.drix10.com/categories/cs-academics
                         llms: https://blogs.drix10.com/llms/cs-academics.txt
                     total: 41
@@ -170,14 +172,16 @@ paths:
           example: ai-developer-tools
         - name: limit
           in: query
-          description: Maximum number of movements.
+          description: Maximum number of movements, 1-100 (default 20; invalid values use 20).
           schema:
             type: integer
             minimum: 1
+            maximum: 100
+            default: 20
           example: 5
       responses:
-        '400':
-          description: A parameter is malformed, for example a limit below 1.
+        '429':
+          description: Rate limit exceeded (180 requests a minute per client); retry after 60 seconds.
         '200':
           description: The current movements.
           content:
@@ -194,12 +198,14 @@ paths:
                         title: Dex-DAgger
                         category: CS Academics
                         stage: rising
-                        ladder: 2
-                        briefings: 5
-                        days: 7
+                        ladder: [1, 2, 4]
+                        briefings: 7
+                        days: 6
                         latest: '2026-12-10'
                         samples:
-                          - title: Dex-DAgger improves hand success from 29% to 69%
+                          - headline: Dex-DAgger improves hand success from 29% to 69%
+                            date: '2026-12-10'
+                            category: CS Academics
                             url: https://blogs.drix10.com/articles/cs-academics/dex-dagger-improves-hand-success-from-29-to-69-329
                     license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
 components:
@@ -319,9 +325,9 @@ components:
       required: [builtOn, movements, license]
       properties:
         builtOn:
-          type: string
+          type: [string, 'null']
           format: date
-          description: The day the movement computation was last run.
+          description: The day the movement computation was last run; null (with no movements) before the first one.
         movements:
           type: array
           description: Accelerating topics, may be empty.
@@ -345,22 +351,44 @@ components:
           description: Category the topic belongs to.
         stage:
           type: string
+          enum: [rising, watch]
           description: '`rising` when the topic accelerates week over week, `watch` when it is hot for a single week.'
         ladder:
-          type: integer
-          description: Rank of the topic within its stage.
+          type: array
+          description: Briefings per week over the last three weeks, oldest first.
+          items:
+            type: integer
+          minItems: 3
+          maxItems: 3
         briefings:
           type: integer
           description: Number of briefings covering the topic.
         days:
           type: integer
-          description: Number of days the topic has been tracked.
+          description: Number of distinct days with a briefing on the topic.
         latest:
           type: string
           format: date
           description: Publication day of the newest briefing covering the topic.
         samples:
           type: array
-          description: Sample headlines with source links.
+          description: Sample briefings on the topic, to cite why it is moving.
           items:
-            $ref: '#/components/schemas/Source'
+            $ref: '#/components/schemas/MovementSample'
+    MovementSample:
+      type: object
+      required: [headline, date, category, url]
+      properties:
+        headline:
+          type: string
+          description: Headline of the news item.
+        date:
+          type: string
+          format: date
+          description: Publication day of the briefing.
+        category:
+          type: string
+          description: Category of the briefing.
+        url:
+          type: string
+          description: Link to the briefing or original post; may be empty.
