@@ -319,10 +319,17 @@ const markPublished = (collections) => {
 
 // Called with each batch's committed files (one run). A duplicate of another folder's post is marked
 // only once the file holding that post commits; if the post's file never lands, it stays available.
+// `.defer` takes the duplicates of a folder whose file did not ship (or failed): same rule, no file.
 const createDuplicateClaims = (mark) => {
   const committedKeys = new Set();
   const awaitingOriginal = new Map();
-  return (committed) => {
+  const defer = (deferredDuplicates) => {
+    for (const d of deferredDuplicates || []) {
+      if (committedKeys.has(d.duplicateOf)) mark([d.raw]);
+      else awaitingOriginal.set(d.duplicateOf, [...(awaitingOriginal.get(d.duplicateOf) || []), d.raw]);
+    }
+  };
+  const commit = (committed) => {
     // Committed posts and pages first, so a duplicate in this same batch finds its original.
     for (const item of committed) {
       for (const k of item.claimKeys || []) {
@@ -334,12 +341,10 @@ const createDuplicateClaims = (mark) => {
     }
     for (const item of committed) {
       mark(item.tweets);
-      for (const d of item.deferredDuplicates || []) {
-        if (committedKeys.has(d.duplicateOf)) mark([d.raw]);
-        else awaitingOriginal.set(d.duplicateOf, [...(awaitingOriginal.get(d.duplicateOf) || []), d.raw]);
-      }
+      defer(item.deferredDuplicates);
     }
   };
+  return Object.assign(commit, { defer });
 };
 
 // Signal rows for the movements layer (P1): one JSONL row per published briefing,
@@ -365,7 +370,8 @@ const fetchFolder = (folder) => withSite("x", () => {
 
 // `prefetched`: this folder's fetch, already started (its first attempt); `onFetched` runs once the
 // sources are in, before the writer starts (the run fetches the next folder meanwhile).
-const runDataPipeline = async (folder, { prefetched = null, onFetched = () => {} } = {}) => {
+// `onDeferred` receives the duplicates of another folder's post that a failed or rejected attempt handed back.
+const runDataPipeline = async (folder, { prefetched = null, onFetched = () => {}, onDeferred = () => {} } = {}) => {
   let tweets = null;
   for (let retryCount = 0; retryCount < MAX_RETRIES; retryCount++) {
     try {
@@ -414,6 +420,9 @@ const runDataPipeline = async (folder, { prefetched = null, onFetched = () => {}
         signals: Array.isArray(signals) ? signals : [],
       };
     } catch (error) {
+      // Duplicates of another folder's post are not dropped on a failed attempt: they are marked
+      // once that post's file commits (this run), and stay available if it never does.
+      if (Array.isArray(error.deferredTweets) && error.deferredTweets.length) onDeferred(error.deferredTweets);
       if (error.code === "MARKDOWN_QUALITY_REJECTED") {
         // The writer judged these sources (thin, off-topic, rejected): mark them so the next run
         // does not spend calls on them again. The error carries them, so log only its message.
@@ -535,6 +544,7 @@ const processAllFolders = async () => {
     // A batch whose commit failed (a GitHub blip) is retried once at the end of the run, with the
     // paths it was given: if the failed attempt landed after all, the retry finds it on the branch.
     const failedBatches = [];
+    // One instance for the run: a duplicate deferred by any folder, failed or committed, is marked once its original commits.
     const markCommittedClaims = createDuplicateClaims(markPublished);
     const flushBatch = async ({ retry = false, prepared = null } = {}) => {
       if (pendingBatch.length === 0) return;
@@ -623,7 +633,7 @@ const processAllFolders = async () => {
             prefetch.promise.catch(() => {}); // handled when its folder's turn comes
           };
           try {
-            const prepared = await runDataPipeline(folder, { prefetched, onFetched });
+            const prepared = await runDataPipeline(folder, { prefetched, onFetched, onDeferred: markCommittedClaims.defer });
             consecutiveFailures = 0;
             if (prepared) {
               logger.info(

@@ -1244,9 +1244,13 @@ ${feedback.length ? `\nYour previous attempt was rejected. Fix this:\n${feedback
     // Duplicates are not judged on these paths: nothing ships here, so their originals do not commit, and
     // a duplicate must stay available until its original's file does (cron marks it then).
     const judged = entries.filter((_, i) => outcomes[i] === "rejected").map((e) => e.raw);
+    // Every duplicate, with the key it duplicates. On the failure paths nothing ships, so all of them are
+    // handed back: cron marks each one only if its original's file has committed by then.
+    const duplicates = entries.flatMap((e, i) => (outcomes[i] === "duplicate" ? [{ raw: e.raw, duplicateOf: contexts[i]?.duplicateOf }] : []));
     if (failure) {
       if (failure.providerDown) failure.code = "LLM_UNAVAILABLE"; // writer down: cron stops the X phase
       failure.usedTweets = judged; // nothing is published, but thin sources were judged
+      failure.deferredTweets = duplicates;
       throw failure;
     }
     const count = (o) => outcomes.filter((x) => x === o).length;
@@ -1255,18 +1259,19 @@ ${feedback.length ? `\nYour previous attempt was rejected. Fix this:\n${feedback
       const error = new Error(`Only ${articles.length}/${entries.length} sources produced a publishable article (minimum ${MIN_ARTICLES_PER_FILE}).`);
       error.code = "MARKDOWN_QUALITY_REJECTED";
       error.usedTweets = judged;
+      error.deferredTweets = duplicates;
       throw error;
     }
     // A duplicate of an article in this same batch commits with it. A duplicate of another folder's
     // article is handed back instead: it is used up only once that article's file commits.
     const batchKeys = new Set(articles.flatMap((a) => contexts[a.i]?.keys || []));
     const usedTweets = [];
-    const deferredTweets = [];
     entries.forEach((e, i) => {
       if (!outcomes[i] || outcomes[i] === "failed") return;
-      if (outcomes[i] === "duplicate" && !batchKeys.has(contexts[i]?.duplicateOf)) deferredTweets.push({ raw: e.raw, duplicateOf: contexts[i]?.duplicateOf });
-      else usedTweets.push(e.raw);
+      if (outcomes[i] === "duplicate" && !batchKeys.has(contexts[i]?.duplicateOf)) return;
+      usedTweets.push(e.raw);
     });
+    const deferredTweets = duplicates.filter((d) => !batchKeys.has(d.duplicateOf));
     const keys = articles.flatMap((a) => contexts[a.i]?.keys || []);
     // Signals accrue only for shipped articles (same fate as published keys: a file
     // that does not ship publishes nothing, so its rows must never exist).

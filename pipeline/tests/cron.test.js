@@ -402,3 +402,38 @@ test("a duplicate of another folder's post is marked only once that post's file 
   landed([{ claimKeys: ["post:1"], tweets: [{ id: "1" }], deferredDuplicates: [] }]);
   assert.deepEqual(marked, ["6", "5", "1"], "the duplicate is marked once its original commits");
 });
+
+test("a failed batch hands its shared-page duplicate back: it is marked once A's committed post is there", { timeout: 60000 }, async () => {
+  // A's file commits first (post 1 and its page). B's only fresh sources are a duplicate of that page
+  // and one more, and B's batch then fails: the duplicate is still marked, because its original landed.
+  const marked = [];
+  const mark = (raws) => marked.push(...raws.map((r) => r.id));
+  const claims = cron.createDuplicateClaims(mark);
+  claims([{ claimKeys: ["post:1", "page:shared"], tweets: [{ id: "1" }], deferredDuplicates: [] }]);
+  const generate = state.generate;
+  const failWith = (code) => (t) => { throw Object.assign(new Error(`B failed (${code})`), { code, usedTweets: [], deferredTweets: [{ raw: { id: "5" }, duplicateOf: "page:shared" }] }); };
+  try {
+    for (const code of ["MARKDOWN_QUALITY_REJECTED", "LLM_UNAVAILABLE"]) {
+      state.generate = failWith(code);
+      await cron.runDataPipeline({ name: "B" }, { onDeferred: claims.defer }).catch((e) => assert.equal(e.code, code));
+    }
+    assert.deepEqual(marked, ["1", "5", "5"], "the committed post (1), then the duplicate on each failed attempt: its original is already committed");
+  } finally {
+    state.generate = generate;
+  }
+});
+
+test("a failed batch's duplicate stays available while its original's file never commits", { timeout: 60000 }, async () => {
+  const marked = [];
+  const claims = cron.createDuplicateClaims((raws) => marked.push(...raws.map((r) => r.id)));
+  const generate = state.generate;
+  state.generate = () => { throw Object.assign(new Error("B rejected"), { code: "MARKDOWN_QUALITY_REJECTED", usedTweets: [], deferredTweets: [{ raw: { id: "5" }, duplicateOf: "page:shared" }] }); };
+  try {
+    await cron.runDataPipeline({ name: "B" }, { onDeferred: claims.defer });
+    assert.deepEqual(marked, [], "not used up: A's file has not committed");
+    claims([{ claimKeys: ["page:shared"], tweets: [{ id: "1" }], deferredDuplicates: [] }]);
+    assert.deepEqual(marked, ["5", "1"], "marked once A's file does commit, in a later batch of this run (the commit itself marks post 1)");
+  } finally {
+    state.generate = generate;
+  }
+});
