@@ -1241,7 +1241,9 @@ ${feedback.length ? `\nYour previous attempt was rejected. Fix this:\n${feedback
       contexts.forEach((ctx, i) => outcomes[i] === "published" && (ctx?.keys || []).forEach((k) => unshipped.add(k)));
       for (const k of unshipped) run.published.delete(k);
     }
-    const judged = entries.filter((_, i) => outcomes[i] === "rejected" || (outcomes[i] === "duplicate" && !unshipped.has(contexts[i]?.duplicateOf))).map((e) => e.raw);
+    // Duplicates are not judged on these paths: nothing ships here, so their originals do not commit, and
+    // a duplicate must stay available until its original's file does (cron marks it then).
+    const judged = entries.filter((_, i) => outcomes[i] === "rejected").map((e) => e.raw);
     if (failure) {
       if (failure.providerDown) failure.code = "LLM_UNAVAILABLE"; // writer down: cron stops the X phase
       failure.usedTweets = judged; // nothing is published, but thin sources were judged
@@ -1255,12 +1257,22 @@ ${feedback.length ? `\nYour previous attempt was rejected. Fix this:\n${feedback
       error.usedTweets = judged;
       throw error;
     }
-    const usedTweets = entries.filter((_, i) => outcomes[i] && outcomes[i] !== "failed").map((e) => e.raw);
+    // A duplicate of an article in this same batch commits with it. A duplicate of another folder's
+    // article is handed back instead: it is used up only once that article's file commits.
+    const batchKeys = new Set(articles.flatMap((a) => contexts[a.i]?.keys || []));
+    const usedTweets = [];
+    const deferredTweets = [];
+    entries.forEach((e, i) => {
+      if (!outcomes[i] || outcomes[i] === "failed") return;
+      if (outcomes[i] === "duplicate" && !batchKeys.has(contexts[i]?.duplicateOf)) deferredTweets.push({ raw: e.raw, duplicateOf: contexts[i]?.duplicateOf });
+      else usedTweets.push(e.raw);
+    });
+    const keys = articles.flatMap((a) => contexts[a.i]?.keys || []);
     // Signals accrue only for shipped articles (same fate as published keys: a file
     // that does not ship publishes nothing, so its rows must never exist).
     const mdJoined = articles.map((a) => a.md).join("\n\n---\n\n");
     const signals = articles.map((a) => this.buildSignalRow(a.md, contexts[a.i], entries[a.i]?.raw)).filter(Boolean);
-    return { markdown: mdJoined, expectedArticleCount: articles.length, usedTweets, signals };
+    return { markdown: mdJoined, expectedArticleCount: articles.length, usedTweets, deferredTweets, keys, signals };
   }
 
   // One signal row per published briefing. Pure (no I/O): cron appends the rows

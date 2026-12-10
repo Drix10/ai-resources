@@ -384,3 +384,21 @@ test("a failing add-on pass or cleanup never fails the run; without an add-on th
     cron.useAddon(addon);
   }
 });
+
+test("a duplicate of another folder's post is marked only once that post's file commits", () => {
+  const marked = [];
+  const mark = (raws) => marked.push(...raws.map((r) => r.id));
+  const dup = { raw: { id: "5" }, duplicateOf: "post:1" };
+
+  // Folder B commits first with a duplicate of A's post; A's batch then fails and never commits.
+  const failedA = cron.createDuplicateClaims(mark);
+  failedA([{ claimKeys: ["post:2"], tweets: [{ id: "6" }], deferredDuplicates: [dup] }]);
+  assert.deepEqual(marked, ["6"], "the duplicate is not used up while its original is uncommitted");
+
+  // The same batch order, but A's file lands in a later batch: the duplicate is marked then.
+  const landed = cron.createDuplicateClaims(mark);
+  marked.length = 0;
+  landed([{ claimKeys: ["post:2"], tweets: [{ id: "6" }], deferredDuplicates: [dup] }]);
+  landed([{ claimKeys: ["post:1"], tweets: [{ id: "1" }], deferredDuplicates: [] }]);
+  assert.deepEqual(marked, ["6", "5", "1"], "the duplicate is marked once its original commits");
+});
