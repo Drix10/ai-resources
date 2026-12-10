@@ -24,7 +24,7 @@ Code in [`mcp/`](mcp/). Tools:
 | `search_briefings(query, category?, limit?, since?, page?)` | Keyword search, newest first. All words must match. `since` is `YYYY-MM-DD`. `page` (1-1000) reads further pages; the result says `More:` when there are more. |
 | `latest(category?, limit?, page?)` | The newest briefings, overall or for one category. `page` (1-1000) reads further pages. |
 | `latest_by_company(company, days?, limit?)` | The newest briefings that mention one company, lab or product, within the last `days` (1-365, default 30). Use for "what did X ship lately?". |
-| `get_briefing(id)` | Full Markdown of one briefing (URL or slug), with every source link. Also takes a GitHub digest link (`github.com/Drix10/ai-resources/blob/main/<Category>/resources-<N>.md`, the `raw.githubusercontent.com` form, or the bare `<Category>/resources-<N>.md` path); other GitHub or web URLs are not fetched. |
+| `get_briefing(id)` | Full Markdown of one briefing (URL or slug), with every source link. Also takes a GitHub digest link (`https://github.com/Drix10/ai-resources/blob/main/<Category>/resources-<N>.md`, the `https://raw.githubusercontent.com/...` form, or the bare `<Category>/resources-<N>.md` path); other GitHub or web URLs are not fetched. |
 | `list_categories()` | Every category slug with its briefing count. |
 | `trending_movements(limit?)` | Topics accelerating week over week (rising) or hot for one week (watch), with sample headlines and source links. |
 
@@ -84,7 +84,7 @@ Base URL `https://blogs.drix10.com`. JSON, CORS open, no key. It covers the brie
 
 | Request | Returns |
 | --- | --- |
-| `GET /api/articles?q=<words>&category=<slug>&since=YYYY-MM-DD&limit=<n>&page=<n>` | `{ items, total, page, limit, totalPages, license }`, newest first. All words in `q` must match, but only English letters and digits are searched; every parameter is optional. |
+| `GET /api/articles?q=<words>&category=<slug>&since=YYYY-MM-DD&limit=<n>&page=<n>` | `{ items, total, page, limit, totalPages, license }`, newest first. All words in `q` must match, but only English letters and digits are searched, and only the first 8 words (first 100 characters) count; every parameter is optional. |
 | `GET /api/articles?slug=<slug or article URL>` | One item, plus `content` (the full Markdown). |
 | `GET /api/categories` | `{ items: [{ name, slug, count, url, llms }] }` |
 | `GET /api/signals?category=<slug>&limit=<n>` | `{ builtOn, movements: [{ key, title, category, stage, ladder, briefings, days, latest, samples }] }` — topics accelerating week over week, computed from counts only. |
