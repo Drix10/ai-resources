@@ -510,7 +510,8 @@ test("several posts sharing one launch page become one article per run, across f
     // Another folder in the same run: the shared page is still taken.
     const b = await llm.generateMarkdownBatched([shared(5), collection(6), collection(7)], "B", 3);
     assert.equal(b.expectedArticleCount, 2);
-    assert.deepEqual(b.usedTweets.map(idOf), ["5", "6", "7"]);
+    assert.deepEqual(b.usedTweets.map(idOf), ["6", "7"], "the duplicate waits for A's commit");
+    assert.deepEqual(b.deferredTweets.map((d) => idOf(d.raw)), ["5"]);
     assert.equal(prompts.length, 4);
     // A new run may write about it again.
     llm.beginRun();
@@ -533,6 +534,7 @@ test("a file that does not ship frees its posts and pages, and keeps their dupli
     const rejected = await llm.generateMarkdownBatched([shared(1), shared(2)], "A", 2).catch((e) => e);
     assert.equal(rejected.code, "MARKDOWN_QUALITY_REJECTED");
     assert.deepEqual(rejected.usedTweets, [], "neither the unshipped article nor its duplicate is consumed");
+    assert.deepEqual(rejected.deferredTweets.map((d) => idOf(d.raw)), ["2"], "the duplicate is handed back, not dropped");
     const next = await llm.generateMarkdownBatched([shared(2), collection(3)], "B", 2);
     assert.equal(next.expectedArticleCount, 2, "the page is free again");
   } finally {
@@ -549,10 +551,56 @@ test("the same post in two folders of one run is written once", async () => {
     assert.equal(a.expectedArticleCount, 2);
     const b = await llm.generateMarkdownBatched([collection(1), collection(3)], "B", 2).catch((e) => e);
     assert.equal(b.code, "MARKDOWN_QUALITY_REJECTED");
-    assert.deepEqual(b.usedTweets.map(idOf), ["1"]);
+    assert.deepEqual(b.usedTweets, [], "the duplicate stays available: A's file has not committed");
     assert.equal(prompts.length, 3);
   });
   llm.beginRun();
+});
+
+test("a duplicate of another folder's post is not consumed until that post commits", async () => {
+  // Folder A writes the shared post; folder B's copy of it must stay available if A's batch never lands.
+  const shared = (i) => collection(i, { links: ["https://t.co/shared"] });
+  const orig = { text: llm.generateArticleText, page: llm.fetchLinkedPage };
+  llm.generateArticleText = async () => GOOD;
+  llm.fetchLinkedPage = async (tweets) => (tweets[0].links.length ? PAGE : null);
+  llm.beginRun();
+  try {
+    const a = await llm.generateMarkdownBatched([shared(1), collection(2)], "A", 2);
+    assert.equal(a.expectedArticleCount, 2);
+    const b = await llm.generateMarkdownBatched([shared(5), collection(6), collection(7)], "B", 3);
+    assert.equal(b.expectedArticleCount, 2);
+    assert.deepEqual(b.usedTweets.map(idOf), ["6", "7"], "the duplicate is not used up by B");
+    assert.deepEqual(b.deferredTweets.map((d) => idOf(d.raw)), ["5"], "it is handed back to be marked once A commits");
+  } finally {
+    llm.generateArticleText = orig.text;
+    llm.fetchLinkedPage = orig.page;
+    llm.beginRun();
+  }
+});
+
+test("a batch that fails hands its duplicates of another folder's post back too", async () => {
+  // Folder A commits the shared page; folder B's batch then stops on its second source. B's duplicate
+  // of A's page is still handed back, so cron can mark it once A's file commits.
+  const shared = (i) => collection(i, { links: ["https://t.co/shared"] });
+  const orig = { text: llm.generateArticleText, page: llm.fetchLinkedPage };
+  llm.generateArticleText = async (p) => {
+    if (/Run 6\./.test(p)) throw Object.assign(new Error("the pipeline is stopping"), { code: "CLAUDE_STOPPED" });
+    return GOOD;
+  };
+  llm.fetchLinkedPage = async (tweets) => (tweets[0].links.length ? PAGE : null);
+  llm.beginRun();
+  try {
+    const a = await llm.generateMarkdownBatched([shared(1), collection(2)], "A", 2);
+    assert.equal(a.expectedArticleCount, 2);
+    const b = await llm.generateMarkdownBatched([shared(5), collection(6)], "B", 1).catch((e) => e);
+    assert.equal(b.code, "CLAUDE_STOPPED");
+    assert.deepEqual(b.usedTweets, [], "nothing of B ships, so nothing is used up");
+    assert.deepEqual(b.deferredTweets.map((d) => idOf(d.raw)), ["5"], "the duplicate is handed back");
+  } finally {
+    llm.generateArticleText = orig.text;
+    llm.fetchLinkedPage = orig.page;
+    llm.beginRun();
+  }
 });
 
 test("a writer that is down stops the run with LLM_UNAVAILABLE instead of calling every source thin", async () => {

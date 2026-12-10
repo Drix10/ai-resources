@@ -1241,10 +1241,16 @@ ${feedback.length ? `\nYour previous attempt was rejected. Fix this:\n${feedback
       contexts.forEach((ctx, i) => outcomes[i] === "published" && (ctx?.keys || []).forEach((k) => unshipped.add(k)));
       for (const k of unshipped) run.published.delete(k);
     }
-    const judged = entries.filter((_, i) => outcomes[i] === "rejected" || (outcomes[i] === "duplicate" && !unshipped.has(contexts[i]?.duplicateOf))).map((e) => e.raw);
+    // Duplicates are not judged on these paths: nothing ships here, so their originals do not commit, and
+    // a duplicate must stay available until its original's file does (cron marks it then).
+    const judged = entries.filter((_, i) => outcomes[i] === "rejected").map((e) => e.raw);
+    // Every duplicate, with the key it duplicates. On the failure paths nothing ships, so all of them are
+    // handed back: cron marks each one only if its original's file has committed by then.
+    const duplicates = entries.flatMap((e, i) => (outcomes[i] === "duplicate" ? [{ raw: e.raw, duplicateOf: contexts[i]?.duplicateOf }] : []));
     if (failure) {
       if (failure.providerDown) failure.code = "LLM_UNAVAILABLE"; // writer down: cron stops the X phase
       failure.usedTweets = judged; // nothing is published, but thin sources were judged
+      failure.deferredTweets = duplicates;
       throw failure;
     }
     const count = (o) => outcomes.filter((x) => x === o).length;
@@ -1253,14 +1259,25 @@ ${feedback.length ? `\nYour previous attempt was rejected. Fix this:\n${feedback
       const error = new Error(`Only ${articles.length}/${entries.length} sources produced a publishable article (minimum ${MIN_ARTICLES_PER_FILE}).`);
       error.code = "MARKDOWN_QUALITY_REJECTED";
       error.usedTweets = judged;
+      error.deferredTweets = duplicates;
       throw error;
     }
-    const usedTweets = entries.filter((_, i) => outcomes[i] && outcomes[i] !== "failed").map((e) => e.raw);
+    // A duplicate of an article in this same batch commits with it. A duplicate of another folder's
+    // article is handed back instead: it is used up only once that article's file commits.
+    const batchKeys = new Set(articles.flatMap((a) => contexts[a.i]?.keys || []));
+    const usedTweets = [];
+    entries.forEach((e, i) => {
+      if (!outcomes[i] || outcomes[i] === "failed") return;
+      if (outcomes[i] === "duplicate" && !batchKeys.has(contexts[i]?.duplicateOf)) return;
+      usedTweets.push(e.raw);
+    });
+    const deferredTweets = duplicates.filter((d) => !batchKeys.has(d.duplicateOf));
+    const keys = articles.flatMap((a) => contexts[a.i]?.keys || []);
     // Signals accrue only for shipped articles (same fate as published keys: a file
     // that does not ship publishes nothing, so its rows must never exist).
     const mdJoined = articles.map((a) => a.md).join("\n\n---\n\n");
     const signals = articles.map((a) => this.buildSignalRow(a.md, contexts[a.i], entries[a.i]?.raw)).filter(Boolean);
-    return { markdown: mdJoined, expectedArticleCount: articles.length, usedTweets, signals };
+    return { markdown: mdJoined, expectedArticleCount: articles.length, usedTweets, deferredTweets, keys, signals };
   }
 
   // One signal row per published briefing. Pure (no I/O): cron appends the rows
