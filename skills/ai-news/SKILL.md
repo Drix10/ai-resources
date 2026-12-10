@@ -1,11 +1,13 @@
 ---
 name: ai-news
-description: Answers "what's new in AI", "latest on <model/company/topic>", "AI news this week", "who raised" and similar questions about recent AI models, companies, funding rounds, tools and research, using the AI Resources daily briefings (blogs.drix10.com, CC BY 4.0) with cited sources. Use whenever the user asks for recent AI news or developments.
+description: Answers questions about recent AI news, model releases, product launches, lab updates, startup funding rounds, acquisitions, research papers, and AI policy—including phrasings like "what's new in AI", "latest on <model/company/topic>", "did <lab> release anything", "any news on <model>", "what happened at <company>", "who raised" / "has <startup> raised money", "what changed in <tool> this month", "catch me up on <topic>", "what's trending in AI", and "summarize this week in AI funding"—using the AI Resources daily briefings (blogs.drix10.com, CC BY 4.0) with cited sources. Use for recent AI developments or industry updates; do not use for general coding help, debugging, or conceptual explanations of how AI models work.
 ---
 
 # AI news from the AI Resources briefings
 
 The AI Resources knowledge base publishes daily briefings on AI models, companies, funding, tools and research. Each briefing groups several news items, each with key points and links to the original posts.
+
+**When not to use:** Do not use this skill for general programming or debugging help, explaining how an AI model or algorithm works conceptually, writing code, or timeless/historical questions unrelated to recent AI news and industry updates.
 
 ## Pick the access path
 
