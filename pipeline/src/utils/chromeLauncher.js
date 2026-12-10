@@ -166,7 +166,8 @@ const onXLoginFlow = async (driver) => {
 // within ~12 s (code X_UNAVAILABLE): an unattended run never sits on a login wall. Any other page
 // that has not shown the timeline yet (a slow load) is polled for up to 5 min.
 async function waitForXLogin(driver, label = "pipeline") {
-  const homeLink = By.css('[data-testid="AppTabBar_Home_Link"]');
+  // Old X web app, then the 2026-12 rebuild (no data-testid markers): the signed-in sidebar's Home link.
+  const homeLink = By.css('[data-testid="AppTabBar_Home_Link"], nav[aria-label="Primary"] a[href="/home"]');
   await driver.get("https://x.com/home");
   await sleep(3000);
   try {

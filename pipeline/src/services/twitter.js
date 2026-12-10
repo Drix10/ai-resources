@@ -287,7 +287,7 @@ function withTimeout(promise, ms, label) {
 // Full-page failures only: a single "Something went wrong" cell inside a working
 // timeline is not one, so pages that still show posts pass.
 function detectXErrorPage() {
-  if (document.querySelector('article[data-testid="tweet"]')) return "";
+  if (document.querySelector("article")) return "";
   const body = ((document.body && document.body.innerText) || "").slice(0, 5000);
   const match = body.match(/Something went wrong\. Try reloading\.|Rate limit exceeded|over the daily limit|temporarily (?:restricted|limited)|account (?:is )?(?:suspended|locked)/i);
   if (match) return match[0];
@@ -297,58 +297,72 @@ function detectXErrorPage() {
 }
 
 // Runs in the page: every post on screen, with its own text, the text it quotes, its links and
-// whether it is cut short, promoted or a reply.
+// whether it is cut short, promoted or a reply. Reads both X web apps: the old one (data-testid
+// markers, <time>) and the 2026-12 rebuild (no markers: text in div[lang], quoted posts as nested
+// <article>s, no <time>).
 function readPosts() {
-  const articles = Array.from(document.querySelectorAll('article[data-testid="tweet"]'));
+  // A quoted post is an <article> nested in the outer one on the new site: only top-level ones are posts.
+  const articles = Array.from(document.querySelectorAll("article")).filter((a) => !(a.parentElement && a.parentElement.closest("article")));
+  const TEXT = '[data-testid="tweetText"], div[lang]';
   const list = [];
   for (const el of articles) {
     try {
-      // A quoted post sits in a [role=link] card inside the article. Anything in
-      // that card belongs to the quoted post, never to the outer one.
+      // A quoted post sits in a [role=link] card inside the article (holding its own <article> on the new
+      // site). Anything in that card belongs to the quoted post, never to the outer one.
       const inQuote = (node) => {
         const card = node.closest('[role="link"]');
-        return !!card && card !== el && el.contains(card);
+        return (!!card && card !== el && el.contains(card)) || node.closest("article") !== el;
       };
 
-      // The permalink wrapping the first <time> is the post's own; fall back to
-      // the first status link. Normalised so /photo/1 or /analytics never leak in.
-      const timeEl = el.querySelector("time");
-      const statusA = (timeEl && timeEl.closest('a[href*="/status/"]')) || el.querySelector('a[href*="/status/"]');
+      // The permalink wrapping the first <time> is the post's own; else the first status link outside a
+      // quote. Normalised so /photo/1 or /analytics never leak in.
+      const timeEl = Array.from(el.querySelectorAll("time")).find((t) => !inQuote(t));
+      const statusA = (timeEl && timeEl.closest('a[href*="/status/"]'))
+        || Array.from(el.querySelectorAll('a[href*="/status/"]')).find((a) => !inQuote(a));
       const rawUrl = statusA ? statusA.href : "";
       const idMatch = rawUrl.match(/\/status\/(\d+)/);
       const tweetId = idMatch ? idMatch[1] : "";
       if (!tweetId) continue;
       const url = rawUrl.replace(/(\/status\/\d+).*$/, "$1");
-      const timestamp = timeEl ? timeEl.getAttribute("datetime") || "" : "";
+      // Without a <time> (new site), the post ID itself carries its creation time (X's snowflake epoch).
+      const timestamp = (timeEl && timeEl.getAttribute("datetime"))
+        || new Date(Number((BigInt(tweetId) >> 22n) + 1288834974657n)).toISOString();
 
-      const textNodes = Array.from(el.querySelectorAll('[data-testid="tweetText"]'));
+      // Old site: the tweetText blocks. New site: div[lang] (the "Show more" button inside it is a <button>).
+      const textNodes = el.querySelector('[data-testid="tweetText"]')
+        ? Array.from(el.querySelectorAll('[data-testid="tweetText"]'))
+        : Array.from(el.querySelectorAll("div[lang]"));
+      const textOf = (n) => (n.innerText || "").replace(/\s*\n?Show more\s*$/, "").trim();
       const mainNodes = textNodes.filter((n) => !inQuote(n));
       const quoteNodes = textNodes.filter((n) => inQuote(n));
       // Without a quote card, the first text block is the post's own; later ones are quoted.
       const ownNodes = mainNodes.length ? mainNodes.slice(0, 1) : [];
       const quotedNodes = mainNodes.length ? quoteNodes.concat(mainNodes.slice(1)) : quoteNodes;
-      const mainText = ownNodes.map((n) => (n.innerText || "").trim()).join("\n").trim();
+      const mainText = ownNodes.map(textOf).join("\n").trim();
       // The language X tagged the post's own text with ("en", "und" for too little text to tell).
       const lang = ownNodes.length ? ownNodes[0].getAttribute("lang") || "" : "";
-      const quotedText = quotedNodes.map((n) => (n.innerText || "").trim()).filter(Boolean).join("\n\n");
+      const quotedText = quotedNodes.map(textOf).filter(Boolean).join("\n\n");
       let text = mainText;
       if (quotedText) text += "\n\nQuoted Tweet:\n" + quotedText;
 
       // "Show more" means the visible text is cut; an article from half a post is not safe.
-      const showMore = Array.from(el.querySelectorAll('[data-testid="tweet-text-show-more-link"]'));
+      // (Old site: its own link; new site: a "Show more" button inside the text block.)
+      const showMore = Array.from(el.querySelectorAll('[data-testid="tweet-text-show-more-link"], div[lang] button'))
+        .filter((n) => n.matches('[data-testid="tweet-text-show-more-link"]') || /^Show more$/i.test((n.textContent || "").trim()));
       const truncated = showMore.some((n) => !inQuote(n));
 
       // Promoted posts: a bare "Ad"/"Promoted" label outside the text. Not placementTracking:
       // X wraps every organic video player in it, so it would drop all video demos.
-      const isAd = Array.from(el.querySelectorAll("span")).some((s) => !s.closest('[data-testid="tweetText"]') && /^(Ad|Promoted)$/.test((s.textContent || "").trim()));
+      const isAd = Array.from(el.querySelectorAll("span")).some((s) => !s.closest(TEXT) && /^(Ad|Promoted)$/.test((s.textContent || "").trim()));
 
-      // The author's handle, from the first profile link in its name block (not the quoted post's).
-      const nameBlock = Array.from(el.querySelectorAll('[data-testid="User-Name"]')).find((n) => !inQuote(n));
-      const profileA = nameBlock && Array.from(nameBlock.querySelectorAll("a[href]")).find((a) => /^https?:\/\/(?:x|twitter)\.com\/\w{1,15}\/?$/.test(a.href));
-      const handle = profileA ? profileA.href.replace(/\/$/, "").split("/").pop() : "";
+      // The author's handle: the post's own "@handle" label (both sites show one in the header), not a
+      // mention inside the text and not the quoted post's.
+      const handleEl = Array.from(el.querySelectorAll("span, div")).find((n) => !inQuote(n) && !n.closest(TEXT)
+        && n.children.length === 0 && /^@\w{1,15}$/.test((n.textContent || "").trim()));
+      const handle = handleEl ? handleEl.textContent.trim().slice(1) : "";
 
       const isReply = Array.from(el.querySelectorAll("div")).some((n) => !inQuote(n)
-        && !n.closest('[data-testid="tweetText"]') && /^Replying to\b/.test((n.textContent || "").trim()));
+        && !n.closest(TEXT) && /^Replying to\b/.test((n.textContent || "").trim()));
 
       const links = [];
       const anchors = Array.from(el.querySelectorAll("a[href]"));
@@ -364,7 +378,7 @@ function readPosts() {
       }
 
       const images = [];
-      const imgEls = Array.from(el.querySelectorAll('[data-testid="tweetPhoto"] img'));
+      const imgEls = Array.from(el.querySelectorAll('[data-testid="tweetPhoto"] img, a[href*="/photo/"] img'));
       for (const img of imgEls) {
         if (img.src) images.push(img.src);
       }
@@ -668,7 +682,7 @@ class TwitterService {
 
       this.pruneProcessedIds();
 
-      const articleLocator = By.css('article[data-testid="tweet"]');
+      const articleLocator = By.css("article");
       try {
         await this.driver.wait(until.elementLocated(articleLocator), INITIAL_LOAD_TIMEOUT);
       } catch (error) {
