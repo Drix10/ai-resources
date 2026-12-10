@@ -82,6 +82,8 @@ Other agents that read `SKILL.md` folders work the same way; for chat apps witho
 
 Base URL `https://blogs.drix10.com`. JSON, CORS open, no key. It covers the briefings published on the blog (over 3,000, growing with every run); the full archive is in this repository.
 
+Machine-readable spec: [`openapi.yaml`](openapi.yaml) (OpenAPI 3.1) — import it into a custom GPT Action, Postman or a client generator.
+
 | Request | Returns |
 | --- | --- |
 | `GET /api/articles?q=<words>&category=<slug>&since=YYYY-MM-DD&limit=<n>&page=<n>` | `{ items, total, page, limit, totalPages, license }`, newest first. All words in `q` must match, but only English letters and digits are searched, and only the first 8 words (first 100 characters) count; every parameter is optional. |
