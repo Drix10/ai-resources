@@ -76,6 +76,29 @@ test("validateArticle allows months, weekdays, acronyms and pronouns that the po
   assert.doesNotMatch(llm.validateArticle(said, post).join(" "), /names are not in the post/);
 });
 
+test("validateArticle treats hyphenated compound numbers as one count", () => {
+  const post = "Acme says its twenty-four research teams use the new product to review papers and share scientific results.";
+  const article = (count) => ({
+    title: "Acme research teams use the new product to review and share results",
+    summary: `Acme says its ${count} research teams use the new product to review papers and share scientific results.`,
+    points: [{ label: "Teams", text: `Its ${count} research teams review papers and share scientific results.` }],
+  });
+  assert.deepEqual(llm.validateArticle(article("24"), post), []);
+  for (const wrong of ["4", "20"]) {
+    assert.match(llm.validateArticle(article(wrong), post).join(" "), /The number/, wrong);
+  }
+});
+
+test("validateArticle preserves spelled number words for name grounding", () => {
+  const post = "Researchers say Six teams use shared review queues.";
+  const article = {
+    title: "Researchers say Six teams use shared review queues",
+    summary: "Researchers say Six teams use shared review queues.",
+    points: [{ label: "Teams", text: "Six teams use shared review queues." }],
+  };
+  assert.doesNotMatch(llm.validateArticle(article, post).join(" "), /names are not in the post: Six/);
+});
+
 test("validateArticle reads ordinary words in labels and units after numbers as words, never names", () => {
   const post = "Greptile now donates 1% of its revenue to open source maintainers every month. Its review runner needs 24GB of memory.";
   const a = {
@@ -685,4 +708,34 @@ test("the writer sees what readers on X did with the post, as interest for VALUE
     await llm.generateArticle(tweet(), { run: null });
     assert.doesNotMatch(prompts[1], /Readers on X/, "no counts, no line");
   });
+});
+
+const FACT_GATE_POST = "Acme released Fooql 2.0 with 3x faster joins on React v19. Benchmarks show 120 ms per query on 24GB of memory with GPT-4. Acme reports 5 teams use it. It ships today under the MIT license.";
+const factGateArticle = (summary) => ({ title: "Acme Fooql 2.0 makes joins 3x faster", summary, points: [{ label: "Speed", text: "joins are 3x faster on React v19" }] });
+const FACT_GATE_OK = "Acme released Fooql 2.0 with joins three times faster on React 19. Benchmarks show 120 ms per query on 24GB of memory with GPT-4. Acme reports 5 teams use it.";
+test("validateArticle matches number words, multipliers, v-prefixed versions, units and version case against the post", () => {
+  assert.deepEqual(llm.validateArticle(factGateArticle(FACT_GATE_OK), FACT_GATE_POST), []);
+  const errs = (summary) => llm.validateArticle(factGateArticle(summary), FACT_GATE_POST).join(" | ");
+  assert.match(errs(FACT_GATE_OK.replace("three times", "ten times")), /The number 10 is not in the post/, "ten times faster");
+  assert.match(errs(FACT_GATE_OK.replace("120 ms", "120 seconds")), /"120 seconds" does not match the post/, "120 seconds for 120 ms");
+  assert.match(errs(FACT_GATE_OK.replace("24GB", "24TB")), /"24TB" does not match the post/, "24TB for 24GB");
+  assert.match(errs(FACT_GATE_OK.replace("GPT-4", "gpt-5")), /"gpt-5" is not in the post/, "lowercase gpt-5 for GPT-4");
+  // Prose is not checked: a spelled-out count and a verb "doubles" are not rejected for lacking a digit.
+  assert.doesNotMatch(errs(FACT_GATE_OK.replace("5 teams", "five teams and three key points")), /The number 3/, "three key points is prose");
+  assert.doesNotMatch(errs(FACT_GATE_OK.replace("Acme reports", "Usage doubles and acme reports")), /2x|number 2/, "the cost doubles is prose");
+  // A lowercase single-letter version name is checked: "o3" for the post's "o1".
+  const oPost = "Acme's o1 model reached 3 million users.";
+  const oErrs = (summary) => llm.validateArticle({ title: "Acme o1 reaches users", summary, points: [{ label: "Users", text: "o1 reached 3 million users" }] }, oPost).join(" | ");
+  assert.match(oErrs("Acme's o3 model reached 3 million users."), /"o3" is not in the post/, "o3 for o1");
+});
+
+test("validateArticle reads a lone v as a release prefix: v0.32 for the post's v0.32.0 passes, v0.31 does not", () => {
+  const post = "vLLM (v0.32.0) adds faster prefill for long prompts, cutting first-token latency for large batches on H100 GPUs.";
+  const article = (v) => ({
+    title: "vLLM adds faster prefill for long prompts",
+    summary: `vLLM (${v}) adds faster prefill for long prompts, cutting first-token latency for large batches on H100 GPUs.`,
+    points: [{ label: "Prefill", text: "Faster prefill for long prompts on H100 GPUs." }],
+  });
+  assert.deepEqual(llm.validateArticle(article("v0.32"), post), []);
+  assert.match(llm.validateArticle(article("v0.31"), post).join(" "), /The number 0\.31 is not in the post/);
 });

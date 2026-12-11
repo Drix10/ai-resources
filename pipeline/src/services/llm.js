@@ -112,9 +112,30 @@ const CURRENCY = { $: "$", usd: "$", dollars: "$", "€": "€", eur: "€", eur
 const MAGNITUDE_SCALE = { "": 1, k: 1e3, m: 1e6, b: 1e9, t: 1e12 };
 const quantityValue = (q) => (q.unit in MAGNITUDE_SCALE ? Number((Number(q.num) * MAGNITUDE_SCALE[q.unit]).toPrecision(12)) : null);
 
+// Number words and multipliers become digits in the post, so "three times faster" and "3x faster" compare equal ("one" is left out: too common).
+// In the briefing only "N times" is converted: "the cost doubles" and "three key points" are prose, not checked numbers.
+const NUMBER_WORDS = { two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, dozen: 12, twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90 };
+const MULTIPLIER_WORDS = { doubled: 2, doubles: 2, tripled: 3, triples: 3 };
+const NUMBER_WORD_RE = Object.keys(NUMBER_WORDS).join("|");
+const NUMBER_TENS_RE = Object.keys(NUMBER_WORDS).filter((word) => NUMBER_WORDS[word] >= 20).join("|");
+const COMPOUND_NUMBER_UNITS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9 };
+const COMPOUND_NUMBER_RE = new RegExp(`\\b(${NUMBER_TENS_RE})[-‐‑‒–—](${Object.keys(COMPOUND_NUMBER_UNITS).join("|")})(?:\\s+times)?\\b`, "gi");
+function articleNormalizeNumbers(text, { body = false } = {}) {
+  const out = String(text || "")
+    .replace(COMPOUND_NUMBER_RE, (m, tens, unit) => {
+      const value = NUMBER_WORDS[tens.toLowerCase()] + COMPOUND_NUMBER_UNITS[unit.toLowerCase()];
+      return /\s+times$/i.test(m) ? `${value}x` : String(value);
+    })
+    .replace(new RegExp(`\\b(${NUMBER_WORD_RE})\\s+times\\b`, "gi"), (m, w) => `${NUMBER_WORDS[w.toLowerCase()]}x`);
+  if (body) return out;
+  return out
+    .replace(/\b(doubled|doubles|tripled|triples)\b/gi, (m, w) => `${MULTIPLIER_WORDS[w.toLowerCase()]}x`)
+    .replace(new RegExp(`\\b(${NUMBER_WORD_RE})\\b`, "gi"), (m, w) => String(NUMBER_WORDS[w.toLowerCase()]));
+}
+
 // Every number with the magnitude/unit and currency around it: "$10 million" -> { num: "10", unit: "m", cur: "$" }.
-function articleQuantities(text) {
-  const norm = String(text || "").replace(/(\d),(?=\d)/g, "$1");
+function articleQuantities(text, opts) {
+  const norm = articleNormalizeNumbers(text, opts).replace(/(\d),(?=\d)/g, "$1");
   const re = /(?:(US\$|\$|€|£|¥|\busd|\beur|\bgbp)\s?)?(?<![\d.])(\d+(?:\.\d+)?)(?:\s?(%|×)|(k|m|mn|b|bn|t|tn|x)\b|\s?(thousand|million|billion|trillion|percent|times)\b)?(?:\s(dollars|euros|pounds|yen|usd|eur|gbp)\b)?/gi;
   const out = [];
   for (const m of norm.matchAll(re)) {
@@ -125,12 +146,22 @@ function articleQuantities(text) {
   return out;
 }
 
-// Name+number pairs such as "GPT-4", "Llama 3.1", "Falcon 2", keyed without the separator.
-function articleVersionedNames(text, { capitalOnly = false } = {}) {
-  const re = capitalOnly ? /\b([A-Z][A-Za-z0-9]*?)[- ]?(v?\d+(?:\.\d+)*[a-z]?)\b/g : /\b([A-Za-z][A-Za-z0-9]*?)[- ]?(v?\d+(?:\.\d+)*[a-z]?)\b/gi;
+// Name+number pairs such as "GPT-4", "Llama 3.1", "Falcon 2", keyed without the separator and without a leading "v" ("React v19" is "React 19").
+function articleVersionedNames(text) {
+  const re = /\b([A-Za-z][A-Za-z0-9]*?)[- ]?(v?\d+(?:\.\d+)*[a-z]?)\b/gi;
   return [...String(text || "").matchAll(re)]
-    .filter((m) => /[a-z]{2}/i.test(m[1]))
-    .map((m) => ({ name: m[1].toLowerCase(), key: `${m[1]}${m[2]}`.toLowerCase(), shown: m[0] }));
+    // A lone "v" is a release prefix ("vLLM v0.32"), not a model name: the number check covers its release line.
+    .filter((m) => m[1].length > 1 || (!ENGLISH_WORDS.has(m[1].toLowerCase()) && m[1].toLowerCase() !== "v"))
+    .map((m) => ({ name: m[1].toLowerCase(), key: `${m[1]}${m[2].replace(/^v/i, "")}`.toLowerCase(), shown: m[0] }));
+}
+
+// Time and size units after a number: "120 ms", "24GB". Each unit is kept in one form ("GiB" is "gb").
+const UNIT_CANON = { ms: "ms", millisecond: "ms", milliseconds: "ms", s: "s", sec: "s", secs: "s", second: "s", seconds: "s", min: "min", mins: "min", minute: "min", minutes: "min", h: "h", hr: "h", hrs: "h", hour: "h", hours: "h", day: "day", days: "day", week: "week", weeks: "week", gb: "gb", gib: "gb", mb: "mb", mib: "mb", tb: "tb", tib: "tb" };
+const UNIT_WORD_RE = Object.keys(UNIT_CANON).sort((a, b) => b.length - a.length).join("|");
+function articleUnits(text) {
+  const re = new RegExp(String.raw`(?<![\d.])(\d+(?:\.\d+)?)\s?(${UNIT_WORD_RE})\b`, "gi");
+  return [...articleNormalizeNumbers(text).replace(/(\d),(?=\d)/g, "$1").matchAll(re)]
+    .map((m) => ({ num: m[1], unit: UNIT_CANON[m[2].toLowerCase()], shown: m[0] }));
 }
 
 // Sentences split further at "and", "but", ";" so a negation is compared with the claim it belongs to.
@@ -728,14 +759,15 @@ class LLMService {
     if (banned) errors.push(`Do not use the word "${banned}".`);
     if (/^(this|the (?:post|page|blog|article|author|study|report|thread)|in this)\b|\bengineers (?:should|will) (?:care|note)\b/i.test(summary)) errors.push("SUMMARY must start with the subject (no 'The post', 'This', 'The author') and must not say engineers should care.");
 
-    const sourceNorm = String(sourceText).replace(/(\d),(?=\d)/g, "$1").replace(/[\u2019]/g, "'").toLowerCase();
-    const numbers = body.replace(/(\d),(?=\d)/g, "$1").match(/\d+(?:\.\d+)?/g) || [];
+    const sourceNorm = String(sourceText || "").replace(/(\d),(?=\d)/g, "$1").replace(/[\u2019]/g, "'").toLowerCase();
+    const sourceNumberNorm = articleNormalizeNumbers(sourceText).replace(/(\d),(?=\d)/g, "$1").replace(/[\u2019]/g, "'").toLowerCase();
+    const numbers = articleNormalizeNumbers(body, { body: true }).replace(/(\d),(?=\d)/g, "$1").match(/\d+(?:\.\d+)?/g) || [];
     // (a release line is the post's own: "0.32" for its "v0.32.0"; a whole number never is: "2" is not its "2.5")
-    const inSource = (n) => new RegExp(`(?<![\\d.])${n.replace(/\./g, "\\.")}(?!\\d|\\.\\d)`).test(sourceNorm)
-      || (n.includes(".") && new RegExp(`(?<![\\d.])${n.replace(/\./g, "\\.")}\\.\\d+(?!\\.?\\d)`).test(sourceNorm));
+    const inSource = (n) => new RegExp(`(?<![\\d.])${n.replace(/\./g, "\\.")}(?!\\d|\\.\\d)`).test(sourceNumberNorm)
+      || (n.includes(".") && new RegExp(`(?<![\\d.])${n.replace(/\./g, "\\.")}\\.\\d+(?!\\.?\\d)`).test(sourceNumberNorm));
     // (a number written with another magnitude is the post's own: "22k" for its "22,000", "22,000" for its "22K")
     const sourceQty = articleQuantities(sourceText);
-    const bodyQty = articleQuantities(body);
+    const bodyQty = articleQuantities(body, { body: true });
     // (only across a magnitude: a version's "2" is still not the post's "2.0")
     const sameValue = (q, s) => (MAGNITUDE_SCALE[q.unit] > 1 || MAGNITUDE_SCALE[s.unit] > 1) && quantityValue(q) !== null && quantityValue(q) === quantityValue(s);
     const badNum = numbers.find((n) => !inSource(n) && !bodyQty.some((q) => q.num === n && sourceQty.some((s) => sameValue(q, s))));
@@ -745,9 +777,15 @@ class LLMService {
     if (badQty) errors.push(`"${badQty.shown}" does not match the post: keep each number with the post's own unit and currency.`);
     // A versioned name must carry the post's version: "GPT-6" when the post says "GPT-4".
     const sourceVersions = articleVersionedNames(sourceText);
-    const badVersion = articleVersionedNames(body, { capitalOnly: true })
-      .find((v) => !sourceVersions.some((s) => s.key === v.key) && sourceVersions.some((s) => s.name === v.name));
+    // (a lowercase ordinary word before a number is prose: "from v0.32", "top 5")
+    const badVersion = articleVersionedNames(body)
+      .filter((v) => /^[A-Z]/.test(v.shown) || !ENGLISH_WORDS.has(v.name))
+      .find((v) =>!sourceVersions.some((s) => s.key === v.key) && sourceVersions.some((s) => s.name === v.name));
     if (badVersion) errors.push(`"${badVersion.shown}" is not in the post. Use the exact model and version names it gives.`);
+    // A unit is part of the number: "120 seconds" is not the post's "120 ms" (a number the post gives with no unit is not checked here).
+    const sourceUnits = articleUnits(sourceText);
+    const badUnit = articleUnits(body).find((u) => sourceUnits.some((s) => s.num === u.num) && !sourceUnits.some((s) => s.num === u.num && s.unit === u.unit));
+    if (badUnit) errors.push(`"${badUnit.shown}" does not match the post: keep each number with the post's own unit.`);
 
     // Grounding covers every field the reader sees: the prose, and separately the title and
     // labels (minus generic label words such as "Speed" or "License").
