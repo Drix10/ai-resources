@@ -1,7 +1,7 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 
-export const VERSION = '1.2.0';
+export const VERSION = '1.3.0';
 export const DATA_LINE = 'Data: github.com/Drix10/ai-resources (CC BY 4.0)';
 export const DEFAULT_BASE = 'https://blogs.drix10.com';
 const REPO = 'Drix10/ai-resources';
@@ -203,22 +203,25 @@ export function createServer({
   );
 
   server.registerTool(
-    'trending_movements',
+    'trending',
     {
       title: 'What is accelerating in AI',
-      description: 'Topics whose briefing coverage climbs week over week (rising) or had one hot week (watch), each with sample headlines and source links. Use for "what is trending / heating up in AI" questions. Computed from counts only; trajectories, not predictions.',
+      description: 'The names (models, companies, products) covered well above their usual level this week, each with its weekly story counts and sample headlines with source links, plus the most covered names. Use for "what is trending / heating up in AI" questions. Counted from the briefings, updated daily; not predictions.',
       inputSchema: { limit },
     },
     guard(async ({ limit = 10 }) => {
       const data = await api('api/signals');
-      if (!data || !Array.isArray(data.movements)) return fail(`unexpected /api/signals response shape${data && data.builtOn ? ` (built ${data.builtOn})` : ''}`);
-      const items = data.movements.slice(0, limit);
-      if (!items.length) return text(`No movement is accelerating right now (computed ${data.builtOn || 'recently'}.)\nSource: ${base}/signals\n${DATA_LINE}`);
-      const body = items.map((m, i) => [
-        `${i + 1}. [${String(m.stage).toUpperCase()}] ${m.title} (${m.category}, ${m.briefings} briefings over ${m.days}d, weeks [${(m.ladder || []).join(', ')}])`,
-        ...m.samples.map((sm) => `   ${sm.date} \u2014 ${sm.headline}${sm.url ? `\n   ${sm.url}` : ''}`),
-      ].join('\n')).join('\n\n');
-      return text(`${items.length} topic(s) accelerating or on watch, computed ${data.builtOn}: \n\n${body}\n\nSource: ${base}/signals\n${DATA_LINE}`);
+      if (!data || !Array.isArray(data.rising) || !Array.isArray(data.mostCovered)) return fail('unexpected /api/signals response shape');
+      if (!data.asOf) return text(`No signals yet: the first daily build has not run.\nSource: ${base}/signals\n${DATA_LINE}`);
+      const items = data.rising.slice(0, limit);
+      const rising = items.length
+        ? items.map((s, i) => [
+          `${i + 1}. ${s.name}${s.stage === 'new' ? ' (new)' : ''}: ${s.stories} stories this week, usually ${s.expected}; weeks ${(s.weeks || []).join(' \u2192 ')}; ${s.accounts} accounts`,
+          ...(s.samples || []).map((sm) => `   ${sm.date} \u2014 ${sm.headline}${sm.url ? `\n   ${sm.url}` : ''}`),
+        ].join('\n')).join('\n\n')
+        : 'Nothing is covered well above its usual level this week.';
+      const covered = data.mostCovered.map((m) => `${m.name} (${m.stories})`).join(', ');
+      return text(`Rising in AI, week to ${data.asOf} (${data.stories} stories):\n\n${rising}\n\nMost covered this week: ${covered || 'none'}\n\nSource: ${base}/signals\n${DATA_LINE}`);
     }),
   );
 

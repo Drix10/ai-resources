@@ -1,5 +1,4 @@
-const { logger, handleError, sleep, REPO_ROOT, CHECKOUT_ROOT, blogDir } = require("../utils/helpers");
-const { runMovements } = require("../../scripts/movements");
+const { logger, handleError, sleep, REPO_ROOT, CHECKOUT_ROOT } = require("../utils/helpers");
 const fs = require("fs");
 const path = require("path");
 const config = require("../../config");
@@ -10,7 +9,7 @@ const kbTopics = require("./kbTopics");
 const GithubService = require("./github");
 const llmService = require("./llm");
 
-const BLOG_PATHS = ["blog/content", "blog/lib/articles-index.json", "blog/lib/movements.json"];
+const BLOG_PATHS = ["blog/content", "blog/lib/articles-index.json"];
 const BLOG_SYNC_SUBJECT = "feat(blog): sync new curated AI resource guides";
 // The only branch the blog sync commits to and pushes (the one the blog server deploys from).
 const BLOG_DEPLOY_BRANCH = process.env.BLOG_DEPLOY_BRANCH || "main";
@@ -263,7 +262,7 @@ const publishBlog = async (root) => {
       if (build.status !== 0) return fail("blog build", build);
       logger.info("Cycle End: blog build passed.");
 
-      // A path that does not exist (no movements.json yet) would fail the whole add.
+      // A path that does not exist (no index yet) would fail the whole add.
       const paths = BLOG_PATHS.filter((p) => fs.existsSync(path.join(root, p)));
       const added = await inRepo("git", ["add", "--", ...paths], { timeout: 30000 });
       if (added.status !== 0) return fail("git add", added);
@@ -347,21 +346,6 @@ const createDuplicateClaims = (mark) => {
   return Object.assign(commit, { defer });
 };
 
-// Signal rows for the movements layer (P1): one JSONL row per published briefing,
-// appended only for committed files. A failed append is logged, never fatal:
-// the rows are derived data and the next runs re-accrue them.
-const SIGNALS_PATH = () => process.env.SIGNALS_PATH || path.join(REPO_ROOT, "data", "signals.jsonl");
-const appendSignals = (rows) => {
-  const clean = (Array.isArray(rows) ? rows : []).filter(Boolean);
-  if (!clean.length) return;
-  try {
-    fs.mkdirSync(path.dirname(SIGNALS_PATH()), { recursive: true });
-    fs.appendFileSync(SIGNALS_PATH(), clean.map((r) => JSON.stringify(r)).join("\n") + "\n", "utf8");
-  } catch (e) {
-    logger.warn(`Could not append ${clean.length} signal row(s): ${e.message}`);
-  }
-};
-
 // Two tries inside (it reattaches the browser on a session error) times runDataPipeline's three.
 const fetchFolder = (folder) => withSite("x", () => {
   logger.info(`Fetching tweets for folder: ${folder.name}...`);
@@ -401,7 +385,7 @@ const runDataPipeline = async (folder, { prefetched = null, onFetched = () => {}
         onFetched();
       }
 
-      const { markdown: markdownContent, usedTweets, deferredTweets, keys, signals } = await llmService.generateMarkdownBatched(tweets, folder?.name);
+      const { markdown: markdownContent, usedTweets, deferredTweets, keys } = await llmService.generateMarkdownBatched(tweets, folder?.name);
 
       return {
         folder,
@@ -415,9 +399,6 @@ const runDataPipeline = async (folder, { prefetched = null, onFetched = () => {}
         claimKeys: Array.isArray(keys) ? keys : [],
         markdownContent,
         fileBuffer: Buffer.from(markdownContent),
-        // Signal rows accrue only here: a folder whose file ships. A file that never
-        // commits (quality reject, failed batch) leaves no rows, like unshipped keys.
-        signals: Array.isArray(signals) ? signals : [],
       };
     } catch (error) {
       // Duplicates of another folder's post are not dropped on a failed attempt: they are marked
@@ -571,11 +552,7 @@ const processAllFolders = async () => {
             prepared,
             // Only a confirmed GitHub commit consumes the source IDs, and they are marked the moment
             // it lands, before anything else: a kill afterwards never leaves committed items unmarked.
-            // Signal rows land the same way: committed files only, never judged-but-unshipped sources.
-            onCommitted: (committed) => {
-              markCommittedClaims(committed);
-              appendSignals(committed.flatMap((item) => item.signals || []));
-            },
+            onCommitted: (committed) => markCommittedClaims(committed),
           }
         );
 
@@ -719,29 +696,11 @@ const processAllFolders = async () => {
       config.github.owner,
       config.github.repo
     );
-    // Daily: topic pages and TIMELINE.md, committed on the run's branch so the merge below takes them too.
+    // Daily: topic pages, TIMELINE.md and the signals, committed on the run's branch so the merge below takes them too.
     try {
       await kbTopics.runKbTopics({ shouldStop: stopping });
     } catch (topicsErr) {
       logger.warn(`Cycle End: topic pages failed (non-fatal): ${topicsErr?.message ?? topicsErr}`);
-    }
-    // Weekly: movements (what's accelerating), committed on the run's branch the same way.
-    // The local blog copy rides the blog sync below, feeding the /signals page and API.
-    try {
-      const moved = await runMovements({ shouldStop: stopping });
-      if (moved.ran && moved.changed && moved.json) {
-        try {
-          fs.mkdirSync(path.join(blogDir(), "lib"), { recursive: true });
-          fs.writeFileSync(path.join(blogDir(), "lib", "movements.json"), moved.json, "utf8");
-          logger.info(`Cycle End: movements refreshed (${moved.movements} topic(s) accelerating).`);
-        } catch (blogErr) {
-          logger.warn(`Cycle End: local movements copy failed (non-fatal): ${blogErr.message}`);
-        }
-      } else {
-        logger.info(`Cycle End: movements ${moved.ran ? "unchanged" : `skipped (${moved.reason})`}.`);
-      }
-    } catch (movementsErr) {
-      logger.warn(`Cycle End: movements failed (non-fatal): ${movementsErr?.message ?? movementsErr}`);
     }
     // The run's commits (and any an earlier run left on its branch) go into main through a merged pull request.
     await GithubService.finishRunBranches(config.github.owner, config.github.repo);

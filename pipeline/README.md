@@ -24,7 +24,7 @@ flowchart TD
     B --> C["Fact gates: numbers, units, versions and names must be in the post; links copied by code; secrets redacted"]
     C -->|"fails: one rewrite, then dropped"| B
     C --> D["Batched commits to a run branch (1-8 digests each), merged by a pull request; the README category list refreshed"]
-    D --> E["Topic pages, TIMELINE.md, movements and the weekly Hugging Face dataset"]
+    D --> E["Topic pages, TIMELINE.md, signals and the weekly Hugging Face dataset"]
     D --> F["Blog: search index rebuilt, site built, pushed only if the build passes; the blog server picks it up"]
     D --> G["Optional: DEV.to copies with the blog as canonical"]
 ```
@@ -98,9 +98,9 @@ where the add-on has any of:
 index.js, start-app.js   entry points: one run; the Chrome check before it (launch({ addon }) for wrappers)
 config/                  settings (config/index.js) and the topic pages' list (config/topics.js)
 src/services/            cron.js (the run), twitter.js (X lists), llm.js (writer + fact gates), github.js,
-                         kbTopics.js, hfDataset.js, syndication.js, claude.js
+                         kbTopics.js, signals.js, hfDataset.js, syndication.js, claude.js
 src/utils/               helpers (logging, blog index), pageFetch, chromeLauncher
-scripts/                 movements.js (what's accelerating), pipeline-lock.js, seo-audit.mjs
+scripts/                 pipeline-lock.js, seo-audit.mjs
 tests/                   node:test suites (offline; tests/_env.js isolates state)
 data/                    machine-local run state (git-ignored)
 ```

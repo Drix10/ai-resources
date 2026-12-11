@@ -9,7 +9,7 @@ An MCP server that gives any AI agent the [AI Resources](https://github.com/Drix
 | `latest_by_company(company, days?, limit?)` | The newest briefings that mention one company, lab or product, within the last `days` (1-365, default 30). Use for "what did X ship lately?". |
 | `get_briefing(id)` | Full Markdown of one briefing (URL or slug), with every source link. Also takes a GitHub digest link (`https://github.com/Drix10/ai-resources/blob/main/<Category>/resources-<N>.md`, the `https://raw.githubusercontent.com/...` form, or the bare `<Category>/resources-<N>.md` path); other GitHub or web URLs are not fetched. |
 | `list_categories()` | Every category slug with its briefing count. |
-| `trending_movements(limit?)` | Topics accelerating week over week (rising) or hot for one week (watch), with sample headlines and source links. |
+| `trending(limit?)` | The names covered well above their usual level this week (models, companies, products), with weekly counts and sample headlines with source links, plus the most covered names. Updated daily. |
 
 Every result ends with its source link and `Data: github.com/Drix10/ai-resources (CC BY 4.0)`, so answers stay citable.
 
@@ -60,7 +60,7 @@ Usable without MCP, from any HTTP client (CORS open, JSON):
 - `GET /api/articles?q=&category=&since=&limit=&page=`: `{ items: [{ title, url, slug, category, categorySlug, date, description, headlines, sources: [{ title, url }] }], total, page, limit, totalPages, license }`
 - `GET /api/articles?slug=<slug or URL>`: one item, plus `content` (full Markdown)
 - `GET /api/categories`: `{ items: [{ name, slug, count, url, llms }] }`
-- `GET /api/signals?category=&limit=`: `{ builtOn, movements: [{ key, title, category, stage, ladder, briefings, days, latest, samples }] }`, topics accelerating week over week
+- `GET /api/signals?category=&limit=`: `{ asOf, stories, rising: [{ name, stage, stories, expected, weeks, accounts, categories, samples }], mostCovered: [{ name, stories, weeks }] }`, the names rising this week (updated daily)
 - `GET /llms.txt` and `GET /llms/<category-slug>.txt`: the latest 50 briefings of a category in llms.txt form
 
 ## Develop

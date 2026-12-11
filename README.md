@@ -59,7 +59,7 @@ Or just read it on **[blogs.drix10.com](https://blogs.drix10.com)**, with search
 | `latest_by_company(company, days?, limit?)` | What one company, lab or product shipped lately |
 | `get_briefing(id)` | One briefing in full, with every source link |
 | `list_categories()` | Every category with its count |
-| `trending_movements(limit?)` | Topics whose coverage is climbing week over week |
+| `trending(limit?)` | The names rising this week, with their sources |
 
 Every result ends with its source link and `Data: github.com/Drix10/ai-resources (CC BY 4.0)`, so answers stay citable. Cursor, VS Code, Windsurf and Claude Desktop setup, the [Agent Skill](skills/ai-news/SKILL.md), the JSON API, llms.txt and RSS are all in **[USE-WITH-AI.md](USE-WITH-AI.md)**.
 
@@ -70,7 +70,7 @@ Every result ends with its source link and `Data: github.com/Drix10/ai-resources
   <img src=".github/readme/pipeline-light.png" alt="The pipeline: read hand-picked X lists for 41 categories, write one briefing per strong post, check it against the fact gates, then commit it here by pull request. Read it on the blog, through the MCP server, Agent Skill, JSON API, llms.txt, RSS or as a Hugging Face dataset." width="100%">
 </picture>
 
-Nobody types these. The [pipeline](pipeline) and the [blog](blog) both live in this repository under MIT, so you can run your own copy on your own lists. Weekly [signals](https://blogs.drix10.com/signals) ([`MOVEMENTS.md`](MOVEMENTS.md)) count which topics are accelerating, from briefing counts alone.
+Nobody types these. The [pipeline](pipeline) and the [blog](blog) both live in this repository under MIT, so you can run your own copy on your own lists. Daily [signals](https://blogs.drix10.com/signals) ([`SIGNALS.md`](SIGNALS.md)) count which names are covered well above their usual level, from the briefings alone.
 
 **Known limits.** Briefings are machine-written from public posts and can still be wrong, so check the linked source before you rely on a number. Older briefings (2024 to mid-2026) predate source links. Coverage follows the hand-picked lists, blind spots included. [COMPARISONS.md](COMPARISONS.md) says when an awesome list or a newsletter fits better.
 

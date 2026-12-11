@@ -1,11 +1,13 @@
 import type { Metadata } from 'next';
-import { getMovements, type Movement } from '@/lib/movements';
+import Link from 'next/link';
+import { briefingHref, getSignals, type RisingSignal } from '@/lib/signals';
 import { absolute } from '@/lib/site';
+import { formatDate } from '@/lib/markdown';
 
 export const metadata: Metadata = {
   title: 'Signals: what is accelerating in AI',
   description:
-    'Computed weekly from thousands of dated AI briefings: the topics whose coverage climbs three weeks running, each linked to its sources. Trajectories, not predictions.',
+    'The names covered well above their usual level this week, counted from thousands of dated AI briefings, each with its sources. Updated every day; counts, not predictions.',
   alternates: {
     canonical: absolute('/signals'),
   },
@@ -13,23 +15,51 @@ export const metadata: Metadata = {
 
 export const revalidate = false;
 
-function MovementCard({ m }: { m: Movement }) {
+// Four weekly counts as bars, oldest first; the text beside them carries the numbers.
+function WeekBars({ weeks }: { weeks: number[] }) {
+  const max = Math.max(1, ...weeks);
+  return (
+    <span className="inline-flex h-5 items-end gap-[3px] align-middle" aria-hidden="true">
+      {weeks.map((w, i) => (
+        <span
+          key={i}
+          className={`w-[6px] rounded-[1px] ${i === weeks.length - 1 ? 'bg-ink' : 'bg-faint'}`}
+          style={{ height: `${Math.max(2, Math.round((w / max) * 20))}px` }}
+        />
+      ))}
+    </span>
+  );
+}
+
+function SignalCard({ s }: { s: RisingSignal }) {
   return (
     <article className="mt-8 border-t border-rule pt-6">
-      <h2 className="display text-[1.5rem] font-semibold leading-tight text-ink">{m.title}</h2>
-      <p className="mt-1 text-[0.9375rem] text-faint">
-        {m.category} · {m.briefings} briefings over {m.days} days · latest {m.latest} · weeks [{m.ladder.join(', ')}]
+      <h3 className="display text-[1.5rem] font-semibold leading-tight text-ink">
+        {s.name}
+        {s.stage === 'new' && (
+          <span className="ml-3 align-middle text-[0.75rem] font-semibold uppercase tracking-wide text-faint">new</span>
+        )}
+      </h3>
+      <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.9375rem] text-faint">
+        <WeekBars weeks={s.weeks} />
+        <span>
+          {s.stories} stories this week · usually {s.expected} · {s.accounts} accounts · weeks {s.weeks.join(' → ')}
+        </span>
       </p>
       <ul className="mt-3 space-y-2">
-        {m.samples.map((s, i) => (
+        {s.samples.map((x, i) => (
           <li key={i} className="font-serif text-[1.0625rem] leading-[1.55] text-body">
-            <span className="text-faint">{s.date} · </span>
-            {s.url ? (
-              <a href={s.url} target="_blank" rel="noopener noreferrer" className="link">
-                {s.headline}
-              </a>
-            ) : (
-              s.headline
+            <span className="text-faint">{formatDate(x.date)} · </span>
+            <Link href={briefingHref(x)} className="link">
+              {x.headline}
+            </Link>
+            {x.url && (
+              <>
+                {' '}
+                <a href={x.url} target="_blank" rel="noopener noreferrer" className="text-[0.875rem] text-faint hover:text-ink">
+                  post ↗
+                </a>
+              </>
             )}
           </li>
         ))}
@@ -39,48 +69,54 @@ function MovementCard({ m }: { m: Movement }) {
 }
 
 export default function SignalsPage() {
-  const file = getMovements();
-  const rising = (file?.movements || []).filter((m) => m.stage === 'rising');
-  const watch = (file?.movements || []).filter((m) => m.stage !== 'rising');
+  const file = getSignals();
 
   return (
     <div>
       <header className="max-w-[44rem]">
         <h1 className="display text-[clamp(2.4rem,7vw,4.5rem)] font-bold leading-[1.02] text-ink">Signals</h1>
         <p className="mt-5 max-w-[54ch] font-serif text-[1.25rem] leading-[1.6] text-body">
-          What is accelerating in AI — computed weekly from the briefing archive, not written by a model. A movement is
-          3+ briefings from 2+ sources whose weekly counts climb three weeks running.
+          What is accelerating in AI: the names covered well above their usual level this week, counted from the
+          briefing archive and updated every day. Counts, not predictions, and nothing here is written by a model.
         </p>
         {file && (
           <p className="mt-2 text-[0.9375rem] text-faint">
-            Computed {file.builtOn} from the archive. Trajectories, not predictions.
+            Week to {formatDate(file.asOf)} · {file.stories.toLocaleString('en-US')} stories
           </p>
         )}
       </header>
 
-      {!file || (!rising.length && !watch.length) ? (
+      {!file ? (
         <p className="mt-12 max-w-[54ch] font-serif text-[1.1875rem] leading-[1.6] text-body">
-          No movement is accelerating right now. The baseline keeps accruing with every run; check back after the next
-          refreshes.
+          The first signals appear after the next daily build.
         </p>
       ) : (
         <>
-          {rising.length > 0 && (
-            <section className="mt-12">
-              <h2 className="display text-[1.125rem] font-semibold uppercase tracking-wide text-ink">Rising</h2>
-              {rising.map((m) => (
-                <MovementCard key={m.key} m={m} />
-              ))}
-            </section>
-          )}
-          {watch.length > 0 && (
-            <section className="mt-12">
-              <h2 className="display text-[1.125rem] font-semibold uppercase tracking-wide text-ink">
-                Watch <span className="font-normal normal-case text-faint">— one hot week, needs a second to confirm</span>
-              </h2>
-              {watch.map((m) => (
-                <MovementCard key={m.key} m={m} />
-              ))}
+          <section className="mt-12">
+            <h2 className="display text-[1.125rem] font-semibold uppercase tracking-wide text-ink">Rising</h2>
+            {file.rising.length ? (
+              file.rising.map((s) => <SignalCard key={s.name} s={s} />)
+            ) : (
+              <p className="mt-4 max-w-[54ch] font-serif text-[1.0625rem] leading-[1.6] text-body">
+                Nothing is covered well above its usual level this week.
+              </p>
+            )}
+          </section>
+
+          {file.mostCovered.length > 0 && (
+            <section className="mt-12 border-t border-rule pt-8">
+              <h2 className="display text-[1.125rem] font-semibold uppercase tracking-wide text-ink">Most covered this week</h2>
+              <ul className="mt-4 max-w-[40rem] divide-y divide-rule">
+                {file.mostCovered.map((m) => (
+                  <li key={m.name} className="flex items-center justify-between gap-4 py-2 text-[1rem] text-body">
+                    <span className="font-medium text-ink">{m.name}</span>
+                    <span className="flex items-center gap-3 text-[0.9375rem] text-faint">
+                      <WeekBars weeks={m.weeks} />
+                      {m.stories} stories
+                    </span>
+                  </li>
+                ))}
+              </ul>
             </section>
           )}
         </>
@@ -89,10 +125,16 @@ export default function SignalsPage() {
       <section className="mt-12 border-t border-rule pt-8">
         <h2 className="display text-[1.125rem] font-semibold uppercase tracking-wide text-ink">Method</h2>
         <ul className="mt-3 max-w-[54ch] list-disc space-y-2 pl-5 font-serif text-[1.0625rem] leading-[1.6] text-body">
-          <li>One briefing = one vote. VALUE scores and engagement are publish filters, never weights.</li>
-          <li>Clusters share a rare subject pair; generic frames (launches, raises, star milestones) can never form one.</li>
-          <li>Rising means three consecutive weeks, each hotter, spread over 5+ days. A 0→N explosion caps at watch.</li>
-          <li>Scores are computed from counts only. Nothing here is written by a model and nothing is a forecast.</li>
+          <li>A story is one source post: the same post briefed in several categories counts once.</li>
+          <li>A name is a capitalised or versioned word in a headline (DeepMind, GPT-6.2), shown as the fullest name it appears in.</li>
+          <li>
+            Rising: at least twice the stories its share of the eight weeks before predicts, more than in any of the last three
+            weeks, from two or more accounts on two or more days. New: barely seen in those eight weeks.
+          </li>
+          <li>Shares, not raw counts, so a quiet week with fewer runs does not read as a fall.</li>
+          <li>
+            The same data as JSON: <a href="/api/signals" className="link">/api/signals</a>.
+          </li>
         </ul>
       </section>
     </div>

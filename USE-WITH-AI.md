@@ -26,7 +26,7 @@ Code in [`mcp/`](mcp/). Tools:
 | `latest_by_company(company, days?, limit?)` | The newest briefings that mention one company, lab or product, within the last `days` (1-365, default 30). Use for "what did X ship lately?". |
 | `get_briefing(id)` | Full Markdown of one briefing (URL or slug), with every source link. Also takes a GitHub digest link (`https://github.com/Drix10/ai-resources/blob/main/<Category>/resources-<N>.md`, the `https://raw.githubusercontent.com/...` form, or the bare `<Category>/resources-<N>.md` path); other GitHub or web URLs are not fetched. |
 | `list_categories()` | Every category slug with its briefing count. |
-| `trending_movements(limit?)` | Topics accelerating week over week (rising) or hot for one week (watch), with sample headlines and source links. |
+| `trending(limit?)` | The names covered well above their usual level this week (models, companies, products), with weekly counts and sample headlines with source links, plus the most covered names. Updated daily. |
 
 It is on npm as [`ai-resources-mcp`](https://www.npmjs.com/package/ai-resources-mcp) and in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.Drix10/ai-resources) as `io.github.Drix10/ai-resources`. It needs Node.js 18 or newer; no key, no account.
 
@@ -89,7 +89,7 @@ Machine-readable spec: [`openapi.yaml`](openapi.yaml) (OpenAPI 3.1) — import i
 | `GET /api/articles?q=<words>&category=<slug>&since=YYYY-MM-DD&limit=<n>&page=<n>` | `{ items, total, page, limit, totalPages, license }`, newest first. All words in `q` must match, but only English letters and digits are searched, and only the first 8 words (first 100 characters) count; every parameter is optional. |
 | `GET /api/articles?slug=<slug or article URL>` | One item, plus `content` (the full Markdown). |
 | `GET /api/categories` | `{ items: [{ name, slug, count, url, llms }] }` |
-| `GET /api/signals?category=<slug>&limit=<n>` | `{ builtOn, movements: [{ key, title, category, stage, ladder, briefings, days, latest, samples }] }` — topics accelerating week over week, computed from counts only. |
+| `GET /api/signals?category=<slug>&limit=<n>` | `{ asOf, stories, rising: [{ name, stage, stories, expected, weeks, accounts, categories, samples }], mostCovered: [{ name, stories, weeks }] }`: the names covered well above their usual level this week (`new` or `rising`) and the most covered names, counted from the briefings and updated daily. `?category=` keeps the rising names covered in that category. |
 
 Each item: `title`, `url`, `slug`, `category`, `categorySlug`, `date`, `description`, `headlines` (every news item in the briefing) and `sources` (`[{ title, url }]`, the original posts).
 

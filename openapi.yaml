@@ -25,7 +25,7 @@ tags:
   - name: categories
     description: The category catalog.
   - name: signals
-    description: Topics accelerating week over week.
+    description: The names rising in AI this week.
 paths:
   /api/articles:
     get:
@@ -157,22 +157,26 @@ paths:
     get:
       operationId: listSignals
       tags: [signals]
-      summary: Topics accelerating week over week (rising) or hot for one week (watch).
+      summary: The names (models, companies, products) covered well above their usual level this week.
       description: |
-        Movements are computed from briefing counts only: a topic is `rising`
-        when it accelerates week over week, `watch` when it is hot for a single
-        week. Each movement carries sample headlines and source links, so an
-        agent can cite why the topic is moving.
+        Counted from the briefings and updated daily; nothing is written by a
+        model. A story is one source post. A name is `rising` when this week's
+        stories are at least twice what its share of the eight weeks before
+        predicts and more than in any of the last three weeks, from 2+ accounts
+        on 2+ days; `new` when it was barely seen in those eight weeks. Each
+        rising name carries sample headlines with links, so an agent can cite
+        why it is moving. `mostCovered` lists the names with the most stories
+        this week. Method: https://github.com/Drix10/ai-resources/blob/main/SIGNALS.md
       parameters:
         - name: category
           in: query
-          description: Restrict movements to one category slug.
+          description: Keep the rising names covered in this category (slug or name). `mostCovered` is not filtered.
           schema:
             type: string
           example: ai-developer-tools
         - name: limit
           in: query
-          description: Maximum number of movements, 1-100 (default 20; invalid values use 20).
+          description: Maximum number of rising names, 1-100 (default 20; invalid values use 20).
           schema:
             type: integer
             minimum: 1
@@ -183,30 +187,35 @@ paths:
         '429':
           description: Rate limit exceeded (180 requests a minute per client); retry after 60 seconds.
         '200':
-          description: The current movements.
+          description: This week's signals.
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/SignalList'
+                $ref: '#/components/schemas/Signals'
               examples:
                 sample:
-                  summary: A one-movement list
+                  summary: One rising name
                   value:
-                    builtOn: '2026-11-14'
-                    movements:
-                      - key: dex-dagger
-                        title: Dex-DAgger
-                        category: CS Academics
+                    asOf: '2026-12-10'
+                    stories: 563
+                    rising:
+                      - name: Nano Banana
                         stage: rising
-                        ladder: [1, 2, 4]
-                        briefings: 7
-                        days: 6
-                        latest: '2026-12-10'
+                        stories: 16
+                        expected: 0.2
+                        weeks: [0, 0, 0, 16]
+                        accounts: 16
+                        categories: [AI Companies and Ventures, CS Academics]
                         samples:
-                          - headline: Dex-DAgger improves hand success from 29% to 69%
+                          - headline: Nano Banana 3 adds object swap, 8K output
                             date: '2026-12-10'
-                            category: CS Academics
-                            url: https://blogs.drix10.com/articles/cs-academics/dex-dagger-improves-hand-success-from-29-to-69-329
+                            category: AI Companies and Ventures
+                            url: https://x.com/PixVerse/status/2131006735326626277
+                            briefing: https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-316.md#-nano-banana-3-adds-object-swap-8k-output
+                    mostCovered:
+                      - name: Claude
+                        stories: 17
+                        weeks: [15, 26, 6, 17]
                     license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
 components:
   schemas:
@@ -320,64 +329,70 @@ components:
           type: string
           format: uri
           description: llms.txt URL with the 50 newest briefings of the category.
-    SignalList:
+    Signals:
       type: object
-      required: [builtOn, movements, license]
+      required: [asOf, stories, rising, mostCovered, license]
       properties:
-        builtOn:
+        asOf:
           type: [string, 'null']
           format: date
-          description: The day the movement computation was last run; null (with no movements) before the first one.
-        movements:
+          description: The last day of the week counted (the newest briefing's day); null, with empty lists, before the first build.
+        stories:
+          type: integer
+          description: Stories (source posts) briefed in the week.
+        rising:
           type: array
-          description: Accelerating topics, may be empty.
+          description: The names covered well above their usual level, strongest first; may be empty.
           items:
-            $ref: '#/components/schemas/Movement'
+            $ref: '#/components/schemas/RisingName'
+        mostCovered:
+          type: array
+          description: The names with the most stories this week (up to 10).
+          items:
+            $ref: '#/components/schemas/CoveredName'
         license:
           type: string
           description: The attribution line to show with the data.
-    Movement:
+    RisingName:
       type: object
-      required: [key, title, category, stage, ladder, briefings, days, latest, samples]
+      required: [name, stage, stories, expected, weeks, accounts, categories, samples]
       properties:
-        key:
+        name:
           type: string
-          description: Stable key of the topic.
-        title:
-          type: string
-          description: Display title of the topic.
-        category:
-          type: string
-          description: Category the topic belongs to.
+          description: The name as most often written this week, e.g. "Nano Banana".
         stage:
           type: string
-          enum: [rising, watch]
-          description: '`rising` when the topic accelerates week over week, `watch` when it is hot for a single week.'
-        ladder:
+          enum: [new, rising]
+          description: '`new` when barely seen in the eight weeks before, else `rising`.'
+        stories:
+          type: integer
+          description: Stories naming it this week.
+        expected:
+          type: number
+          description: Stories its share of the eight weeks before predicts for this week.
+        weeks:
           type: array
-          description: Briefings per week over the last three weeks, oldest first.
+          description: Stories naming it in each of the last four weeks, oldest first (the last is this week).
           items:
             type: integer
-          minItems: 3
-          maxItems: 3
-        briefings:
+          minItems: 4
+          maxItems: 4
+        accounts:
           type: integer
-          description: Number of briefings covering the topic.
-        days:
-          type: integer
-          description: Number of distinct days with a briefing on the topic.
-        latest:
-          type: string
-          format: date
-          description: Publication day of the newest briefing covering the topic.
+          description: Distinct X accounts among this week's stories.
+        categories:
+          type: array
+          description: Categories whose briefings named it this week.
+          items:
+            type: string
         samples:
           type: array
-          description: Sample briefings on the topic, to cite why it is moving.
+          description: Up to five of this week's stories, newest first.
           items:
-            $ref: '#/components/schemas/MovementSample'
-    MovementSample:
+            $ref: '#/components/schemas/SignalSample'
+    SignalSample:
       type: object
-      required: [headline, date, category, url]
+      required: [headline, date, category, url, briefing]
       properties:
         headline:
           type: string
@@ -385,10 +400,31 @@ components:
         date:
           type: string
           format: date
-          description: Publication day of the briefing.
+          description: Day of the source post.
         category:
           type: string
           description: Category of the briefing.
         url:
           type: string
-          description: Link to the briefing or original post; may be empty.
+          description: The source post; may be empty.
+        briefing:
+          type: string
+          format: uri
+          description: The briefing in the repository (GitHub digest link with the item's anchor).
+    CoveredName:
+      type: object
+      required: [name, stories, weeks]
+      properties:
+        name:
+          type: string
+          description: The name as most often written this week.
+        stories:
+          type: integer
+          description: Stories naming it this week.
+        weeks:
+          type: array
+          description: Stories naming it in each of the last four weeks, oldest first.
+          items:
+            type: integer
+          minItems: 4
+          maxItems: 4

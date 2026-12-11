@@ -1,0 +1,79 @@
+require("./_env"); // isolated even when run on its own
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const { computeSignals, signalsMarkdown, nameRuns, vocabulary } = require("../src/services/signals");
+
+// Rows as hfDataset.parseTar gives them: one per briefing item.
+let n = 0;
+const row = (title, date, handle = `acc${n}`, category = "AI Developer Tools") => {
+  n += 1;
+  return { title, date, category, source_urls: [`https://x.com/${handle}/status/${1000 + n}`], github_url: `https://github.com/o/r/blob/main/x/resources-${n}.md`, anchor: "" };
+};
+const day = (d) => `2026-12-${String(d).padStart(2, "0")}`;
+
+// Eight quiet weeks of background, then this week (Dec 5-11).
+const corpus = () => {
+  n = 0;
+  const rows = [];
+  for (let w = 1; w <= 8; w++) {
+    const date = new Date(Date.parse("2026-12-11") - w * 7 * 864e5 - 864e5).toISOString().slice(0, 10);
+    for (let i = 0; i < 10; i++) rows.push(row(`Background item ${w}-${i} about servers`, date));
+    for (let i = 0; i < 4; i++) rows.push(row("Update for Claude on servers", date)); // steady: four a week
+  }
+  for (let i = 0; i < 10; i++) rows.push(row(`Background item now-${i} about servers`, day(9)));
+  for (let i = 0; i < 4; i++) rows.push(row("Update for Claude on servers", day(9 + (i % 2))));
+  // New this week: five accounts on two days, written as "Nano Banana" and once as "Banana".
+  rows.push(
+    row("Nano Banana 3 adds object swap", day(9), "pix"),
+    row("Nano Banana 3 lands in Scenario", day(10), "scen"),
+    row("Krea adds Nano Banana 3", day(10), "krea"),
+    row("Nano Banana 3 review: 8K output", day(11), "rev"),
+    row("Banana model tops image arena", day(11), "arena"),
+  );
+  // One post carried by two categories is one story; one account alone is no trend.
+  const dup = row("Zorp engine launches", day(10), "zorp");
+  rows.push(dup, { ...dup, category: "Tech VIPs" });
+  for (let i = 0; i < 4; i++) rows.push(row(`Solo Thing update ${i}`, day(9 + (i % 2)), "solo"));
+  return rows;
+};
+
+test("a name barely seen before, from several accounts on several days, is new; its parts are one signal", () => {
+  const sig = computeSignals(corpus());
+  assert.equal(sig.asOf, "2026-12-11", "as of the newest briefing, so an unchanged corpus gives the same output");
+  assert.equal(sig.rising.length, 1);
+  const [nano] = sig.rising;
+  assert.equal(nano.name, "Nano Banana");
+  assert.equal(nano.stage, "new");
+  assert.equal(nano.stories, 5);
+  assert.equal(nano.accounts, 5);
+  assert.deepEqual(nano.weeks, [0, 0, 0, 5]);
+  assert.equal(nano.samples[0].date, "2026-12-11", "newest first");
+  assert.ok(nano.samples[0].url.startsWith("https://x.com/"));
+});
+
+test("steady names are covered but not rising; one account alone is no trend; a shared post counts once", () => {
+  const sig = computeSignals(corpus());
+  const names = sig.mostCovered.map((m) => m.name);
+  assert.ok(names.includes("Claude") && !sig.rising.some((r) => r.name === "Claude"));
+  assert.ok(!names.some((m) => /Solo/.test(m)), "four stories from one account");
+  assert.ok(!names.includes("Zorp"), "one post in two categories is one story");
+  assert.equal(sig.stories, 10 + 4 + 5 + 1 + 4);
+});
+
+test("names: sentence-case openers and ordinary words are not names; versions and inner capitals are", () => {
+  const vocab = vocabulary([{ title: "Users love Krea" }, { title: "Teams adopt Krea" }]);
+  assert.deepEqual(nameRuns("Background item about servers", vocab), []);
+  assert.deepEqual(nameRuns("Krea adds GPT-6.2 to DeepMind tools", vocab), [["Krea"], ["GPT-6.2"], ["DeepMind"]]);
+  assert.deepEqual(nameRuns("New Nano Banana 3 in December", vocab), [["Nano", "Banana"]], "New, 3 and months are not names");
+});
+
+test("SIGNALS.md lists rising names with their sources, the most covered and the method", () => {
+  const md = signalsMarkdown(computeSignals(corpus()));
+  assert.match(md, /^# Signals: what is accelerating in AI\n/);
+  assert.ok(md.includes("### Nano Banana · new"));
+  assert.ok(md.includes("5 stories this week (usual: 0) · 5 accounts · 0 → 0 → 0 → 5 stories a week"));
+  assert.ok(md.includes("| Claude | 4 | 4 → 4 → 4 → 4 |"));
+  assert.ok(md.includes("## Method"));
+  const quiet = signalsMarkdown({ asOf: "2026-12-11", stories: 0, rising: [], mostCovered: [] });
+  assert.ok(quiet.includes("_Nothing is covered well above its usual level this week._"));
+});

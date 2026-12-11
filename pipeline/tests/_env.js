@@ -45,7 +45,6 @@ process.env.PIPELINE_LOCK_PATH = path.join(dir, ".pipeline.lock");
 process.env.SYNDICATION_QUEUE_PATH = path.join(dir, "data", "syndication-queue.json");
 process.env.HF_DATASET_STATE_PATH = path.join(dir, "data", "hf-dataset.json");
 process.env.KB_TOPICS_STATE_PATH = path.join(dir, "data", "kb-topics.json");
-process.env.SIGNALS_PATH = path.join(dir, "data", "signals.jsonl");
 // Neither exists: the blog index rebuild and the blog's git sync find nothing to do.
 process.env.BLOG_DIR = path.join(dir, "blog");
 process.env.BLOG_REPO_DIR = path.join(dir, "no-repo");

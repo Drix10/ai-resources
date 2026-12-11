@@ -1,8 +1,7 @@
 const config = require("../../config");
 const path = require("path");
 const { spawn } = require("child_process");
-const { logger, sleep, redactSecrets, localDate } = require("../utils/helpers");
-const { signalRow } = require("../../scripts/movements");
+const { logger, sleep, redactSecrets } = require("../utils/helpers");
 const { fetchPage, resolveShortLink } = require("../utils/pageFetch");
 const englishWords = require("wordlist-english");
 const claude = require("./claude");
@@ -1276,29 +1275,7 @@ ${feedback.length ? `\nYour previous attempt was rejected. Fix this:\n${feedback
     // Signals accrue only for shipped articles (same fate as published keys: a file
     // that does not ship publishes nothing, so its rows must never exist).
     const mdJoined = articles.map((a) => a.md).join("\n\n---\n\n");
-    const signals = articles.map((a) => this.buildSignalRow(a.md, contexts[a.i], entries[a.i]?.raw)).filter(Boolean);
-    return { markdown: mdJoined, expectedArticleCount: articles.length, usedTweets, deferredTweets, keys, signals };
-  }
-
-  // One signal row per published briefing. Pure (no I/O): cron appends the rows
-  // only after the batch commit confirms them, mirroring markPublished.
-  buildSignalRow(md, ctx, raw) {
-    const line = String(md || "").split("\n").find((l) => l.startsWith("### ")) || "";
-    const headline = line.replace(/^###\s+\S+\s+/, "").trim();
-    if (!headline) logger.warn(`LLMService: published briefing with no parseable headline (section ${ctx?.section || "?"}) — no signal row recorded.`);
-    const t0 = raw?.tweets?.[0] || {};
-    const ts = Date.parse(t0.timestamp || "");
-    // The handle is the independence signal: three posts by one account are one voice.
-    const authorHandle = t0.handle || String(t0.url || raw?.url || "").split("/").filter(Boolean).slice(-3, -2)[0] || "";
-    return signalRow({
-      date: localDate(new Date()),
-      category: ctx?.section || "",
-      headline,
-      claimKeys: ctx?.keys || [],
-      ageHours: Number.isFinite(ts) ? Math.round(((Date.now() - ts) / 3600000) * 10) / 10 : null,
-      url: t0.url || raw?.url || "",
-      authorHandle,
-    });
+    return { markdown: mdJoined, expectedArticleCount: articles.length, usedTweets, deferredTweets, keys };
   }
 
   normalizeCollectedThreads(collections) {
