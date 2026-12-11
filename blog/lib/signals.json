@@ -1,0 +1,280 @@
+{
+  "asOf": "2026-12-10",
+  "stories": 563,
+  "rising": [
+    {
+      "name": "Nano Banana",
+      "stage": "rising",
+      "stories": 16,
+      "expected": 0.2,
+      "weeks": [
+        0,
+        0,
+        0,
+        16
+      ],
+      "accounts": 16,
+      "categories": [
+        "AI Companies and Ventures",
+        "AI Holodeck and Virtual Worlds",
+        "Computer Vision and AI Applications",
+        "AI Developer Tools",
+        "AI in Enterprise Applications",
+        "AI in Real Estate and Property Tech",
+        "CS Academics"
+      ],
+      "samples": [
+        {
+          "headline": "Nano Banana 3 adds object swap, 8K output",
+          "date": "2026-12-10",
+          "category": "AI Companies and Ventures",
+          "url": "https://x.com/PixVerse/status/2131006735326626277",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-316.md#-nano-banana-3-adds-object-swap-8k-output"
+        },
+        {
+          "headline": "Nano Banana 3 adds layer editing in Scenario MCP",
+          "date": "2026-12-10",
+          "category": "AI Holodeck and Virtual Worlds",
+          "url": "https://x.com/Scenario_gg/status/2130993260680130741",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-299.md#-nano-banana-3-adds-layer-editing-in-scenario-mcp"
+        },
+        {
+          "headline": "Vox Style fully unlocked, Nano Banana 3 live",
+          "date": "2026-12-10",
+          "category": "AI Holodeck and Virtual Worlds",
+          "url": "https://x.com/vidguyai/status/2130984721949897062",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-299.md#-vox-style-fully-unlocked-nano-banana-3-live"
+        },
+        {
+          "headline": "Nano Banana camera – world's first announced",
+          "date": "2026-12-10",
+          "category": "AI Holodeck and Virtual Worlds",
+          "url": "https://x.com/camera_int/status/2130996759572722081",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-299.md#-nano-banana-camera--worlds-first-announced"
+        },
+        {
+          "headline": "Nano Banana 3 visual perception capability added",
+          "date": "2026-12-10",
+          "category": "Computer Vision and AI Applications",
+          "url": "https://x.com/Mi_Niemeyer/status/2130958475274641462",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-286.md#-nano-banana-3-visual-perception-capability-added"
+        }
+      ]
+    },
+    {
+      "name": "HappyWan",
+      "stage": "new",
+      "stories": 11,
+      "expected": 0,
+      "weeks": [
+        0,
+        0,
+        0,
+        11
+      ],
+      "accounts": 11,
+      "categories": [
+        "AI Companies and Ventures",
+        "AI Generated Music and Audio",
+        "AI for Content Creation and Marketing",
+        "AI Artists and Creators",
+        "AI Consulting and Expertise",
+        "AI Holodeck and Virtual Worlds"
+      ],
+      "samples": [
+        {
+          "headline": "imgnAI Katana API adds HappyWan with 45-second video output",
+          "date": "2026-12-10",
+          "category": "AI Companies and Ventures",
+          "url": "https://x.com/imgn_ai/status/2131011056470221043",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-316.md#-imgnai-katana-api-adds-happywan-with-45-second-video-output"
+        },
+        {
+          "headline": "HappyWan on Freebeat adds up to 70 references",
+          "date": "2026-12-10",
+          "category": "AI Generated Music and Audio",
+          "url": "https://x.com/freebeat_ai/status/2130829865695735818",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-299.md#-happywan-on-freebeat-adds-up-to-70-references"
+        },
+        {
+          "headline": "HappyWan AI Video Generator launch with 45-second video support",
+          "date": "2026-12-10",
+          "category": "AI for Content Creation and Marketing",
+          "url": "https://x.com/HIX_AI_/status/2130962359141478499",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-289.md#-happywan-ai-video-generator-launch-with-45-second-video-support"
+        },
+        {
+          "headline": "HappyWan + Blender new default for short films",
+          "date": "2026-12-09",
+          "category": "AI Artists and Creators",
+          "url": "https://x.com/Scenario_gg/status/2130602948417720730",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-289.md#-happywan--blender-new-default-for-short-films"
+        },
+        {
+          "headline": "Dreamina adds HappyWan, cuts cost 33% vs Seedance 2.5, $0.015/s price",
+          "date": "2026-12-09",
+          "category": "AI Consulting and Expertise",
+          "url": "https://x.com/AngryTomtweets/status/2130580132767440927",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-288.md#-dreamina-adds-happywan-cuts-cost-33-vs-seedance-25-0015s-price"
+        }
+      ]
+    },
+    {
+      "name": "Notion",
+      "stage": "rising",
+      "stories": 4,
+      "expected": 0.5,
+      "weeks": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "accounts": 4,
+      "categories": [
+        "AI for Content Creation and Marketing",
+        "AI in Enterprise Applications"
+      ],
+      "samples": [
+        {
+          "headline": "Claude Grok custom agents in Notion workspace integration",
+          "date": "2026-12-08",
+          "category": "AI for Content Creation and Marketing",
+          "url": "https://x.com/akothari/status/2130450074354450764",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-claude-grok-custom-agents-in-notion-workspace-integration"
+        },
+        {
+          "headline": "Notion Custom Blocks contest launch with January prize",
+          "date": "2026-12-08",
+          "category": "AI for Content Creation and Marketing",
+          "url": "https://x.com/8pq/status/2130425787824357777",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-notion-custom-blocks-contest-launch-with-january-prize"
+        },
+        {
+          "headline": "Notion Custom Blocks now in beta launch for users",
+          "date": "2026-12-08",
+          "category": "AI for Content Creation and Marketing",
+          "url": "https://x.com/_jwngr/status/2130386623473041812",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-notion-custom-blocks-now-in-beta-launch-for-users"
+        },
+        {
+          "headline": "Notis AI – Manage Notion Projects From WhatsApp Guide Released",
+          "date": "2026-12-06",
+          "category": "AI in Enterprise Applications",
+          "url": "https://x.com/notis_ai/status/2129524127950127114",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-281.md#-notis-ai--manage-notion-projects-from-whatsapp-guide-released"
+        }
+      ]
+    },
+    {
+      "name": "Google DeepMind",
+      "stage": "rising",
+      "stories": 4,
+      "expected": 0.5,
+      "weeks": [
+        1,
+        1,
+        0,
+        4
+      ],
+      "accounts": 4,
+      "categories": [
+        "AI Policy and Ethical Considerations",
+        "Interesting Finds",
+        "The Exponential Future"
+      ],
+      "samples": [
+        {
+          "headline": "Google DeepMind audits math papers, releases 42 Lean 4 repos",
+          "date": "2026-12-06",
+          "category": "AI Policy and Ethical Considerations",
+          "url": "https://x.com/jdlichtman/status/2129447774823604460",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-277.md#-google-deepmind-audits-math-papers-releases-42-lean-4-repos"
+        },
+        {
+          "headline": "Google DeepMind audits maths papers, releases 42 Lean 4 repos",
+          "date": "2026-12-06",
+          "category": "The Exponential Future",
+          "url": "https://x.com/beffjezos/status/2129493732840120794",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-276.md#-google-deepmind-audits-maths-papers-releases-42-lean-4-repos"
+        },
+        {
+          "headline": "Google DeepMind audits human maths papers, releases 42 repos",
+          "date": "2026-12-05",
+          "category": "AI Policy and Ethical Considerations",
+          "url": "https://x.com/LuminaBench/status/2129244341763785093",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-277.md#-google-deepmind-audits-human-maths-papers-releases-42-repos"
+        },
+        {
+          "headline": "DeepMind auditing math papers, 42 GitHub repos released",
+          "date": "2026-12-06",
+          "category": "Interesting Finds",
+          "url": "https://x.com/eladgil/status/2129447458589823133",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-266.md#-deepmind-auditing-math-papers-42-github-repos-released"
+        }
+      ]
+    }
+  ],
+  "mostCovered": [
+    {
+      "name": "Claude",
+      "stories": 17,
+      "weeks": [
+        15,
+        26,
+        6,
+        17
+      ]
+    },
+    {
+      "name": "Nano Banana",
+      "stories": 16,
+      "weeks": [
+        0,
+        0,
+        0,
+        16
+      ]
+    },
+    {
+      "name": "HappyWan",
+      "stories": 11,
+      "weeks": [
+        0,
+        0,
+        0,
+        11
+      ]
+    },
+    {
+      "name": "Google",
+      "stories": 11,
+      "weeks": [
+        11,
+        9,
+        4,
+        11
+      ]
+    },
+    {
+      "name": "Tesla",
+      "stories": 5,
+      "weeks": [
+        12,
+        8,
+        2,
+        5
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "stories": 5,
+      "weeks": [
+        28,
+        12,
+        6,
+        5
+      ]
+    }
+  ]
+}

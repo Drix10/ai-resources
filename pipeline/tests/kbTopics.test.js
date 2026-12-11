@@ -82,6 +82,21 @@ test("the timeline keeps dated releases by a known lab or of a versioned product
   assert.ok(!timeline.includes("pre-launch"));
 });
 
+test("the timeline lists a release once when several accounts post it, but keeps other versions apart", () => {
+  const other = item("Anthropic ships Claude Opus 5.5 model", "Another account, same release.", statusId("2026-10-27T09:00:00Z"))
+    + item("Fern 0.2 release with 10M context", "The next version.", SEP)
+    + item("Anthropic launches Claude Code", "One product.", OCT)
+    + item("Anthropic launches Claude Cowork", "Another product.", statusId("2026-10-27T09:00:00Z"));
+  const pages = pagesOf(tar([{ path: "Tech VIPs/resources-002.md", content: other }]));
+  const timeline = pages["TIMELINE.md"];
+  assert.ok(timeline.includes("Anthropic ships Claude Opus 5.5 model") !== timeline.includes("Anthropic launches Claude Opus 5.5"), "one line for the story");
+  assert.ok(timeline.includes("Fern 0.1 release") && timeline.includes("Fern 0.2 release"), "different versions stay apart");
+  assert.ok(timeline.includes("Claude Code") && timeline.includes("Claude Cowork"), "different products stay apart");
+  assert.ok(pages["SIGNALS.md"].startsWith("# Signals"), "the signals ride the same build");
+  assert.equal(pages["signals/signals.json"], pages["blog/lib/signals.json"], "the blog's copy is the repository's");
+  assert.equal(JSON.parse(pages["signals/signals.json"]).asOf, "2026-10-27");
+});
+
 test("the daily build commits only changed pages, at most once a day, and respects switches and stops", async () => {
   const commits = [];
   let corpus = tar();

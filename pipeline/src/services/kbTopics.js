@@ -6,7 +6,10 @@
  *
  * - topics/<slug>.md: the newest briefings that mention one company or theme (config/topics.js), any category.
  * - topics/README.md: the index of those pages.
- * - TIMELINE.md: model and product releases by the labs in config/topics.js, newest first, by month.
+ * - TIMELINE.md: model and product releases by the labs in config/topics.js, newest first, by month; one line per
+ *   story (several accounts posting the same release are one entry).
+ * - SIGNALS.md, signals/signals.json and the blog's copy (blog/lib/signals.json): what is accelerating
+ *   (src/services/signals.js).
  *
  * Source: the run branch's tarball, parsed by hfDataset.js (one download, no per-file API calls). Only pages
  * whose text differs from the tarball's copy are committed, all in one commit on the run's branch, so they
@@ -18,6 +21,7 @@ const path = require("path");
 const config = require("../../config");
 const TOPICS = require("../../config/topics");
 const hf = require("./hfDataset");
+const { computeSignals, signalsMarkdown } = require("./signals");
 const { logger } = require("../utils/helpers");
 
 const PER_TOPIC = 100;
@@ -85,6 +89,38 @@ const indexPage = (pages) => [
   "",
 ].join("\n");
 
+// Two release headlines within three days are one story when most of the shorter one's words are in the other,
+// and so is every number or version ("GPT-6.2" and "GPT-6.3" stay apart) and every capitalised word ("Claude Code"
+// and "Claude Cowork" stay apart).
+const storyWords = (title) => {
+  const all = new Set();
+  const names = new Set();
+  for (const raw of String(title).split(/[^\p{L}\p{N}.-]+/u)) {
+    let w = raw.replace(/^[.-]+|[.-]+$/g, "").toLowerCase();
+    if (w.length < 3 && !/\d/.test(w)) continue;
+    if (w.length > 4 && !/\d/.test(w)) w = w.replace(/(ing|ed|es|s)$/, "");
+    all.add(w);
+    if (/^\p{Lu}/u.test(raw) || /\d/.test(w)) names.add(w);
+  }
+  return { all, names };
+};
+const sameStory = (a, b) => {
+  if (Math.abs(Date.parse(a.date) - Date.parse(b.date)) > 3 * 24 * 3600 * 1000) return false;
+  const [small, big] = [a.words, b.words].sort((x, y) => x.all.size - y.all.size);
+  if (small.all.size < 3) return false;
+  const shared = [...small.all].filter((w) => big.all.has(w));
+  return shared.length >= 0.6 * small.all.size && [...small.names].every((w) => big.all.has(w));
+};
+const oneLinePerStory = (rows, max) => {
+  const kept = [];
+  for (const r of rows) {
+    const entry = { ...r, words: storyWords(r.title) };
+    if (!kept.some((k) => sameStory(entry, k))) kept.push(entry);
+    if (kept.length >= max) break;
+  }
+  return kept;
+};
+
 const timelinePage = (entries) => {
   const out = [
     "# AI release timeline",
@@ -111,8 +147,14 @@ const buildPages = (rows, topics = TOPICS) => {
   const sorted = newestFirst(rows);
   const leads = sorted.map(lead);
   const pages = topics.map((topic) => ({ topic, rows: sorted.filter((_, i) => matches(topic, leads[i])) }));
-  const timeline = sorted.filter((r) => r.date && isRelease(r, topics)).slice(0, TIMELINE_MAX);
+  const timeline = oneLinePerStory(sorted.filter((r) => r.date && isRelease(r, topics)), TIMELINE_MAX);
+  const signals = computeSignals(rows);
+  const signalsJson = `${JSON.stringify(signals, null, 2)}
+`;
   return [
+    { path: "SIGNALS.md", content: signalsMarkdown(signals) },
+    { path: "signals/signals.json", content: signalsJson },
+    { path: "blog/lib/signals.json", content: signalsJson },
     ...pages.map(({ topic, rows: hits }) => ({ path: `topics/${topic.slug}.md`, content: topicPage(topic, hits) })),
     { path: "topics/README.md", content: indexPage(pages) },
     { path: "TIMELINE.md", content: timelinePage(timeline) },
@@ -155,7 +197,7 @@ const runKbTopics = async ({ shouldStop = () => false, now = new Date() } = {}) 
   const current = tarTexts(tar, new Set(files.map((f) => f.path)));
   const changed = files.filter((f) => current.get(f.path) !== f.content);
   if (shouldStop()) return { skipped: "stopping" };
-  if (changed.length) await steps.commit(owner, repo, changed, `🗂️ Topics and timeline: ${changed.length} page(s) refreshed from ${rows.length} briefings`);
+  if (changed.length) await steps.commit(owner, repo, changed, `🗂️ Topics, timeline and signals: ${changed.length} page(s) refreshed from ${rows.length} briefings`);
   writeState({ builtOn: today, rows: rows.length, changed: changed.length });
   logger.info(`KB topics: ${changed.length} of ${files.length} page(s) changed (${rows.length} briefings).`);
   return { built: true, files: files.length, changed: changed.length };

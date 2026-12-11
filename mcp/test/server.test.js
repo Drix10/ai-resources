@@ -42,7 +42,7 @@ const list = { '/api/articles': [200, { items: [ITEM], total: 7 }] };
 test('lists the tools', async () => {
   const { client } = await connect({});
   const { tools } = await client.listTools();
-  assert.deepEqual(tools.map((t) => t.name).sort(), ['get_briefing', 'latest', 'latest_by_company', 'list_categories', 'search_briefings', 'trending_movements']);
+  assert.deepEqual(tools.map((t) => t.name).sort(), ['get_briefing', 'latest', 'latest_by_company', 'list_categories', 'search_briefings', 'trending']);
 });
 
 test('latest_by_company sends q, since (today minus days) and limit', async () => {
@@ -231,32 +231,47 @@ test('empty results and network failures do not throw', async () => {
   assert.match(r.content[0].text, /offline/);
 });
 
-const MOVEMENT = {
-  key: 'gauss+splat', title: 'Gaussian splatting breakthroughs', category: 'cross-category',
-  stage: 'rising', ladder: [1, 2, 4], briefings: 7, days: 19, latest: '2026-11-04',
-  samples: [{ headline: 'QuantumNet ships feature D', date: '2026-11-04', category: 'Dev', url: 'https://x.com/q' }],
+const SIGNALS = {
+  asOf: '2026-12-10', stories: 553,
+  rising: [{
+    name: 'Nano Banana', stage: 'new', stories: 16, expected: 0.2, weeks: [0, 0, 0, 16], accounts: 16, categories: ['Dev'],
+    samples: [{ headline: 'Nano Banana 3 adds object swap', date: '2026-12-10', category: 'Dev', url: 'https://x.com/q', briefing: 'https://github.com/x' }],
+  }],
+  mostCovered: [{ name: 'Claude', stories: 16, weeks: [14, 23, 6, 16] }],
 };
 
-test('trending_movements lists accelerating topics with samples', async () => {
-  const { call } = await connect({ '/api/signals': [200, { builtOn: '2026-11-05', movements: [MOVEMENT] }] });
-  const r = await call('trending_movements', {});
-  assert.match(r.text, /\[RISING\] Gaussian splatting breakthroughs/);
-  assert.match(r.text, /weeks \[1, 2, 4\]/);
+test('trending lists rising names with samples and the most covered', async () => {
+  const { call } = await connect({ '/api/signals': [200, SIGNALS] });
+  const r = await call('trending', {});
+  assert.match(r.text, /week to 2026-12-10 \(553 stories\)/);
+  assert.match(r.text, /1\. Nano Banana \(new\): 16 stories this week, usually 0\.2; weeks 0 → 0 → 0 → 16; 16 accounts/);
   assert.match(r.text, /https:\/\/x\.com\/q/);
+  assert.match(r.text, /Most covered this week \(all categories\): Claude \(16\)/);
+  assert.doesNotMatch(r.text, /Stale/);
   assert.match(r.text, /Source: https:\/\/example\.test\/signals/);
 });
 
-test('trending_movements reports an empty week honestly', async () => {
-  const { call } = await connect({ '/api/signals': [200, { builtOn: '2026-11-05', movements: [] }] });
-  const r = await call('trending_movements', {});
-  assert.match(r.text, /No movement is accelerating right now/);
+test('trending reports a quiet week and a missing first build honestly', async () => {
+  let { call } = await connect({ '/api/signals': [200, { ...SIGNALS, rising: [] }] });
+  assert.match((await call('trending', {})).text, /Nothing was covered well above its usual level this week/);
+  ({ call } = await connect({ '/api/signals': [200, { asOf: null, stories: 0, rising: [], mostCovered: [] }] }));
+  assert.match((await call('trending', {})).text, /No signals yet/);
 });
 
-test('trending_movements rejects a malformed signals response', async () => {
-  for (const body of [{ builtOn: '2026-11-05', movements: 'oops' }, { builtOn: '2026-11-05' }]) {
+test('trending rejects a malformed signals response', async () => {
+  for (const body of [{ asOf: '2026-12-10', rising: 'oops', mostCovered: [] }, { builtOn: '2026-11-05', movements: [] }]) {
     const { call } = await connect({ '/api/signals': [200, body] });
-    const r = await call('trending_movements', {});
+    const r = await call('trending', {});
     assert.equal(r.isError, true);
     assert.match(r.text, /unexpected \/api\/signals response shape/);
   }
+});
+
+test('trending forwards a category and says when the signals are stale', async () => {
+  const { call, calls } = await connect({ '/api/signals': [200, { ...SIGNALS, stale: true }] });
+  const r = await call('trending', { category: 'ai-developer-tools', limit: 3 });
+  assert.equal(calls[0].searchParams.get('category'), 'ai-developer-tools');
+  assert.equal(calls[0].searchParams.get('limit'), '3');
+  assert.match(r.text, /^Stale: no briefings since 2026-12-10/);
+  assert.match(r.text, /16 stories that week/);
 });

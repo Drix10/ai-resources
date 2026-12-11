@@ -49,10 +49,6 @@ stub("src/services/llm.js", { beginRun: () => calls.push("llm-beginRun"), genera
 const hfRuns = [];
 stub("src/services/hfDataset.js", { runHfDataset: async (opts) => { calls.push("hf-dataset"); hfRuns.push(opts); if (state.hfFails) throw new Error("HF down"); return { skipped: "not due" }; } });
 stub("src/services/kbTopics.js", { runKbTopics: async () => { calls.push("kb-topics"); if (state.topicsFail) throw new Error("topics down"); return { skipped: "not due" }; } });
-// The weekly movements compute reads the real 19k-row blog index and commits via
-// the real GitHub API: scripted here like kbTopics so unit runs stay fast and offline.
-const movementRuns = [];
-stub("scripts/movements", { runMovements: async (opts) => { calls.push("movements"); movementRuns.push(opts); if (state.movementsFail) throw new Error("movements down"); return { ran: true, changed: false, movements: 0 }; } });
 stub("src/services/syndication.js", { processQueue: async () => { calls.push("syndication"); return null; } });
 const config = require("../config");
 config.folders = [{ name: "A" }, { name: "B" }, { name: "C" }, { name: "D" }];
