@@ -177,7 +177,7 @@ class GithubService {
         const latestCommitSha = branchRef.data.object.sha;
         // An attempt that reported an error may still have landed (a timeout after GitHub applied the
         // ref update): then the branch already holds these files and a new commit would add them twice.
-        if ((attempt > 1 || reused) && (await this.batchOnBranch(owner, repo, latestCommitSha, preparedItems))) {
+        if (await this.batchOnBranch(owner, repo, latestCommitSha, preparedItems)) {
           newCommitSha = latestCommitSha;
           logger.info(`Batch (${preparedItems.length} files) is already on ${owner}/${repo}@${branch}; not committing it again.`);
           break;
@@ -322,7 +322,7 @@ class GithubService {
       if (folderNumberMap.has(decodedFolder)) {
         nextNumber = folderNumberMap.get(decodedFolder) + 1;
       } else {
-        nextNumber = await this.getNextFileNumber(owner, repo, decodedFolder, branch);
+        nextNumber = await this.getNextFileNumberAcrossRuns(owner, repo, decodedFolder, branch);
       }
       folderNumberMap.set(decodedFolder, nextNumber);
 
@@ -388,6 +388,17 @@ class GithubService {
       present++;
     }
     return present === preparedItems.length;
+  }
+
+  // Past every file on the branch, on main and on each other open run branch: an earlier run's branch that has not
+  // merged into main yet may hold numbers main does not show, and a branch kept after a failed merge may be behind
+  // main (an older run merged after it was cut).
+  async getNextFileNumberAcrossRuns(owner, repo, folder, branch) {
+    const { data: refs } = await this.octokit.git.listMatchingRefs({ owner, repo, ref: `heads/${RUN_BRANCH_PREFIX}` });
+    const names = new Set([branch, "main", ...refs.map((ref) => ref.ref.replace(/^refs\/heads\//, ""))]);
+    let next = 1;
+    for (const name of names) next = Math.max(next, await this.getNextFileNumber(owner, repo, folder, name));
+    return next;
   }
 
   async getNextFileNumber(owner, repo, folder, branch = "main") {
