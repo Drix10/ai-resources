@@ -89,18 +89,27 @@ const indexPage = (pages) => [
   "",
 ].join("\n");
 
-// Two release headlines within three days are one story when most of the shorter one's words are in the other
-// and every number or version in it is too ("GPT-6.2" and "GPT-6.3" stay apart).
-const storyWords = (title) => new Set(
-  String(title).toLowerCase().split(/[^\p{L}\p{N}.-]+/u).map((w) => w.replace(/^[.-]+|[.-]+$/g, ""))
-    .filter((w) => w.length >= 3 || /\d/.test(w)).map((w) => (w.length > 4 && !/\d/.test(w) ? w.replace(/(ing|ed|es|s)$/, "") : w)),
-);
+// Two release headlines within three days are one story when most of the shorter one's words are in the other,
+// and so is every number or version ("GPT-6.2" and "GPT-6.3" stay apart) and every capitalised word ("Claude Code"
+// and "Claude Cowork" stay apart).
+const storyWords = (title) => {
+  const all = new Set();
+  const names = new Set();
+  for (const raw of String(title).split(/[^\p{L}\p{N}.-]+/u)) {
+    let w = raw.replace(/^[.-]+|[.-]+$/g, "").toLowerCase();
+    if (w.length < 3 && !/\d/.test(w)) continue;
+    if (w.length > 4 && !/\d/.test(w)) w = w.replace(/(ing|ed|es|s)$/, "");
+    all.add(w);
+    if (/^\p{Lu}/u.test(raw) || /\d/.test(w)) names.add(w);
+  }
+  return { all, names };
+};
 const sameStory = (a, b) => {
   if (Math.abs(Date.parse(a.date) - Date.parse(b.date)) > 3 * 24 * 3600 * 1000) return false;
-  const [small, big] = [a.words, b.words].sort((x, y) => x.size - y.size);
-  if (small.size < 3) return false;
-  const shared = [...small].filter((w) => big.has(w));
-  return shared.length >= 0.6 * small.size && [...small].every((w) => !/\d/.test(w) || big.has(w));
+  const [small, big] = [a.words, b.words].sort((x, y) => x.all.size - y.all.size);
+  if (small.all.size < 3) return false;
+  const shared = [...small.all].filter((w) => big.all.has(w));
+  return shared.length >= 0.6 * small.all.size && [...small.names].every((w) => big.all.has(w));
 };
 const oneLinePerStory = (rows, max) => {
   const kept = [];

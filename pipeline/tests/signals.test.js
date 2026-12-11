@@ -90,3 +90,16 @@ test("a common word is no signal at four stories, and a name seen often long ago
   const atlas = sig.rising.find((r) => r.name.startsWith("Atlas"));
   assert.ok(!atlas || atlas.stage === "rising", "seen often before the eight weeks: never new");
 });
+
+test("a post briefed in two categories is one story in both; lower-case names like xAI still count", () => {
+  const rows = corpus();
+  for (let i = 0; i < 6; i++) rows.push(row("Users adopt xAI tools", day(9 + (i % 2))));
+  const vocab = vocabulary(rows);
+  assert.deepEqual(nameRuns("Users adopt xAI tools", vocab), [["xAI"]], "xAI is a name, not an ordinary word");
+  const dup = row("Hands-on with Zorbit Mesh", day(10), "zz1");
+  rows.push(dup, { ...dup, category: "Tech VIPs", source_urls: [dup.source_urls[0].replace("x.com", "X.com")] });
+  for (let i = 0; i < 4; i++) rows.push(row("Hands-on with Zorbit Mesh", day(9 + (i % 2)), `zz${i + 2}`));
+  const zorbit = computeSignals(rows).rising.find((r) => r.name === "Zorbit Mesh");
+  assert.equal(zorbit.stories, 5, "the shared post counts once, even with X.com in capitals");
+  assert.ok(zorbit.categories.includes("Tech VIPs") && zorbit.categories.includes("AI Developer Tools"));
+});

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { briefingHref, getSignals, type RisingSignal } from '@/lib/signals';
+import { briefingHref, getSignals, isStale, type RisingSignal } from '@/lib/signals';
 import { absolute } from '@/lib/site';
 import { formatDate } from '@/lib/markdown';
 
@@ -82,6 +82,7 @@ export default function SignalsPage() {
         {file && (
           <p className="mt-2 text-[0.9375rem] text-faint">
             Week to {formatDate(file.asOf)} · {file.stories.toLocaleString('en-US')} stories
+            {isStale(file.asOf) && ' · no newer briefings since then, so these are that week’s signals'}
           </p>
         )}
       </header>

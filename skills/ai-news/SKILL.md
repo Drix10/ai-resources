@@ -21,14 +21,14 @@ The AI Resources knowledge base publishes daily briefings on AI models, companie
    - Latest: `https://blogs.drix10.com/api/articles?limit=10` (add `category=<slug>` for one topic)
    - One briefing in full Markdown: `https://blogs.drix10.com/api/articles?slug=<slug or briefing URL>` (the item's `content`)
    - Categories and slugs: `https://blogs.drix10.com/api/categories`
-   - Rising this week: `https://blogs.drix10.com/api/signals` — the names covered well above their usual level (`rising`, with sample headlines and links) and the most covered names (`mostCovered`), updated daily. Use it for "trending" questions; add `?category=<slug>` for one topic and `?limit=<n>` to see past the default first 20.
+   - Rising this week: `https://blogs.drix10.com/api/signals` — the names covered well above their usual level (`rising`, with sample headlines and links) and the most covered names (`mostCovered`), updated daily. Use it for "trending" questions; add `?category=<slug>` to keep the rising names covered in one category (their counts and samples stay archive-wide, and `mostCovered` is never filtered) and `?limit=<n>` to see past the default first 20. `stale: true` means no newer briefings: say the signals are from the week to `asOf`.
    - Each list item has `title`, `url`, `date`, `category`, `description`, `headlines` (every item in the briefing) and `sources` (`{title, url}`).
 3. **Plain text instead of JSON**: `https://blogs.drix10.com/llms/<category-slug>.txt` lists a category's 50 newest briefings; `https://blogs.drix10.com/llms.txt` links them all.
 4. **API down**: read raw Markdown on GitHub, `https://raw.githubusercontent.com/Drix10/ai-resources/main/<Category Name>/resources-<N>.md` (category folder names with spaces as `%20`; a higher N is newer). List a folder with `https://api.github.com/repos/Drix10/ai-resources/contents/<Category%20Name>`.
 
 ## How to answer
 
-- For "latest"/"this week" questions, use `latest` or `since=` with a date about 7 days back. For "trending"/"heating up" questions, use `trending` (or `/api/signals`, with `?category=` for one topic); give each name's counts (this week vs usual) and say these are coverage counts, not predictions. For a named model, company or person, search its name first, then a broader term if nothing matches.
+- For "latest"/"this week" questions, use `latest` or `since=` with a date about 7 days back. For "trending"/"heating up" questions, use `trending` (or `/api/signals`, with `?category=` for one topic); give each rising name's count this week and its usual count (`expected`; most covered names have no usual count), and say these are coverage counts, not predictions. For a named model, company or person, search its name first, then a broader term if nothing matches.
 - Search matches item titles and each briefing's opening text, so a match may sit in `headlines` rather than the title. Fetch the full briefing (`slug=`) before quoting details from it.
 - Report what the briefings say with their dates. Do not fill gaps from memory; say when the briefings do not cover something.
 - Cite every claim: link the briefing `url`, and the original post from `sources` when there is one.

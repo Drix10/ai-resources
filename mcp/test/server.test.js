@@ -246,13 +246,14 @@ test('trending lists rising names with samples and the most covered', async () =
   assert.match(r.text, /week to 2026-12-10 \(553 stories\)/);
   assert.match(r.text, /1\. Nano Banana \(new\): 16 stories this week, usually 0\.2; weeks 0 → 0 → 0 → 16; 16 accounts/);
   assert.match(r.text, /https:\/\/x\.com\/q/);
-  assert.match(r.text, /Most covered this week: Claude \(16\)/);
+  assert.match(r.text, /Most covered this week \(all categories\): Claude \(16\)/);
+  assert.doesNotMatch(r.text, /Stale/);
   assert.match(r.text, /Source: https:\/\/example\.test\/signals/);
 });
 
 test('trending reports a quiet week and a missing first build honestly', async () => {
   let { call } = await connect({ '/api/signals': [200, { ...SIGNALS, rising: [] }] });
-  assert.match((await call('trending', {})).text, /Nothing is covered well above its usual level this week/);
+  assert.match((await call('trending', {})).text, /Nothing was covered well above its usual level this week/);
   ({ call } = await connect({ '/api/signals': [200, { asOf: null, stories: 0, rising: [], mostCovered: [] }] }));
   assert.match((await call('trending', {})).text, /No signals yet/);
 });
@@ -264,4 +265,13 @@ test('trending rejects a malformed signals response', async () => {
     assert.equal(r.isError, true);
     assert.match(r.text, /unexpected \/api\/signals response shape/);
   }
+});
+
+test('trending forwards a category and says when the signals are stale', async () => {
+  const { call, calls } = await connect({ '/api/signals': [200, { ...SIGNALS, stale: true }] });
+  const r = await call('trending', { category: 'ai-developer-tools', limit: 3 });
+  assert.equal(calls[0].searchParams.get('category'), 'ai-developer-tools');
+  assert.equal(calls[0].searchParams.get('limit'), '3');
+  assert.match(r.text, /^Stale: no briefings since 2026-12-10/);
+  assert.match(r.text, /16 stories that week/);
 });

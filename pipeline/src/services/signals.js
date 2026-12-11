@@ -32,7 +32,7 @@ const GENERIC = new Set(
     "first top best video videos model models tool tools agent agents data research report am pm et est pst utc gmt").split(" "),
 );
 
-const statusOf = (url) => /(?:x|twitter)\.com\/([A-Za-z0-9_]{1,15})\/status\/(\d+)/.exec(String(url || ""));
+const statusOf = (url) => /(?:x|twitter)\.com\/([A-Za-z0-9_]{1,15})\/status\/(\d+)/i.exec(String(url || ""));
 const dayOf = (s) => String(s || "").slice(0, 10);
 const daysBetween = (a, b) => Math.round((Date.parse(`${dayOf(a)}T00:00:00Z`) - Date.parse(`${dayOf(b)}T00:00:00Z`)) / DAY);
 
@@ -57,7 +57,8 @@ function vocabulary(rows) {
   const lower = new Map();
   for (const r of rows) words(r.title).forEach((w, i) => {
     const k = keyOf(w);
-    if (/^\p{Ll}/u.test(w)) lower.set(k, (lower.get(k) || 0) + 1);
+    // "xAI" and "gpt-6" start in lower case but are names, not evidence of an ordinary word.
+    if (/^\p{Ll}/u.test(w) && !strongName(w)) lower.set(k, (lower.get(k) || 0) + 1);
     else if (i > 0 && looksNamed(w)) cap.set(k, (cap.get(k) || 0) + 1);
   });
   const common = (k) => (lower.get(k) || 0) >= 3 && (lower.get(k) || 0) * 2 >= (cap.get(k) || 0);
@@ -83,7 +84,7 @@ function nameRuns(title, { mid, common }) {
  * `history`: the dated stories before them, as a count and the number naming each word.
  */
 function recentStories(rows, asOf, vocab) {
-  const seen = new Set();
+  const seen = new Map(); // story id -> its recent story (or null before the window)
   const out = [];
   const history = { stories: 0, names: new Map() };
   const sorted = rows.filter((r) => r.date).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
@@ -92,23 +93,30 @@ function recentStories(rows, asOf, vocab) {
     if (age < 0) continue;
     const post = (r.source_urls || []).map(statusOf).find(Boolean);
     const id = post ? `post:${post[2]}` : `title:${r.title.toLowerCase()}`;
-    if (seen.has(id)) continue;
-    seen.add(id);
+    if (seen.has(id)) {
+      // The same post briefed in another category: one story, in both categories.
+      seen.get(id)?.categories.add(r.category);
+      continue;
+    }
+    seen.set(id, null);
     if (age >= WEEKS * 7) {
       history.stories++;
       for (const k of new Set(nameRuns(r.title, vocab).flat().map(keyOf))) history.names.set(k, (history.names.get(k) || 0) + 1);
       continue;
     }
-    out.push({
+    const story = {
       week: WEEKS - 1 - Math.floor(age / 7),
       date: dayOf(r.date),
       title: r.title,
       category: r.category,
+      categories: new Set([r.category]),
       handle: post ? post[1].toLowerCase() : "",
-      url: post ? post[0].replace(/^/, "https://") : (r.source_urls || [])[0] || "",
+      url: post ? `https://${post[0]}` : (r.source_urls || [])[0] || "",
       briefing: `${r.github_url}${r.anchor ? `#${r.anchor}` : ""}`,
       runs: nameRuns(r.title, vocab),
-    });
+    };
+    seen.set(id, story);
+    out.push(story);
   }
   return { stories: out, history };
 }
@@ -145,18 +153,19 @@ function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.
     // common word that happened to be quiet for two months ("Paper") does not read as new.
     const past = history.names.get(key) || 0;
     const expected = Math.max(baseTotal ? (prior / baseTotal) * thisWeek : 0, history.stories ? (past / history.stories) * thisWeek : 0);
-    // Display name: the fullest run holding the word, as most often written this week, if most stories use it;
-    // else the word itself. Samples that show the name come first.
+    // Display name: the fullest run holding the word, as most often written this week, if more than half the
+    // stories use it; else the word itself. Each story counts a form once. Samples that show the name come first.
     const forms = new Map();
     const words = new Map();
-    for (const i of cur) for (const run of stories[i].runs) for (const w of run) if (keyOf(w) === key) {
-      const form = run.join(" ");
-      forms.set(form, (forms.get(form) || 0) + 1);
-      words.set(w, (words.get(w) || 0) + 1);
+    for (const i of cur) {
+      const own = { forms: new Set(), words: new Set() };
+      for (const run of stories[i].runs) for (const w of run) if (keyOf(w) === key) { own.forms.add(run.join(" ")); own.words.add(w); }
+      for (const f of own.forms) forms.set(f, (forms.get(f) || 0) + 1);
+      for (const w of own.words) words.set(w, (words.get(w) || 0) + 1);
     }
     const top = (m) => [...m].sort((a, b) => b[1] - a[1] || a[0].length - b[0].length)[0] || [key, 0];
     const [form, uses] = top(forms);
-    const name = uses * 2 >= cur.length ? form : top(words)[0];
+    const name = uses * 2 > cur.length ? form : top(words)[0];
     const shows = (s) => s.title.toLowerCase().includes(name.toLowerCase());
     const curStories = cur.map((i) => stories[i]);
     const sampled = [...curStories.filter(shows), ...curStories.filter((s) => !shows(s))];
@@ -172,7 +181,7 @@ function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.
       score: (cur.length - expected) / Math.sqrt(expected + 1),
       accounts: new Set(curStories.map((s) => s.handle).filter(Boolean)).size,
       days: new Set(curStories.map((s) => s.date)).size,
-      categories: [...new Set(curStories.map((s) => s.category))],
+      categories: [...new Set(curStories.flatMap((s) => [...s.categories]))],
       samples: sampled.slice(0, SAMPLES).map((s) => ({ headline: s.title, date: s.date, category: s.category, url: s.url, briefing: s.briefing })),
     };
   };

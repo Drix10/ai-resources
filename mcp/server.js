@@ -206,22 +206,24 @@ export function createServer({
     'trending',
     {
       title: 'What is accelerating in AI',
-      description: 'The names (models, companies, products) covered well above their usual level this week, each with its weekly story counts and sample headlines with source links, plus the most covered names. Use for "what is trending / heating up in AI" questions. Counted from the briefings, updated daily; not predictions.',
-      inputSchema: { limit },
+      description: 'The names (models, companies, products) covered well above their usual level this week, each with its weekly story counts and sample headlines with source links, plus the most covered names. Use for "what is trending / heating up in AI" questions; `category` keeps the rising names covered in one category (their counts stay archive-wide). Counted from the briefings, updated daily; not predictions.',
+      inputSchema: { category, limit },
     },
-    guard(async ({ limit = 10 }) => {
-      const data = await api('api/signals');
+    guard(async ({ category: cat, limit = 10 }) => {
+      const data = await api('api/signals', { category: cat, limit });
       if (!data || !Array.isArray(data.rising) || !Array.isArray(data.mostCovered)) return fail('unexpected /api/signals response shape');
       if (!data.asOf) return text(`No signals yet: the first daily build has not run.\nSource: ${base}/signals\n${DATA_LINE}`);
       const items = data.rising.slice(0, limit);
+      const week = data.stale ? 'that week' : 'this week';
       const rising = items.length
         ? items.map((s, i) => [
-          `${i + 1}. ${s.name}${s.stage === 'new' ? ' (new)' : ''}: ${s.stories} stories this week, usually ${s.expected}; weeks ${(s.weeks || []).join(' \u2192 ')}; ${s.accounts} accounts`,
+          `${i + 1}. ${s.name}${s.stage === 'new' ? ' (new)' : ''}: ${s.stories} stories ${week}, usually ${s.expected}; weeks ${(s.weeks || []).join(' \u2192 ')}; ${s.accounts} accounts`,
           ...(s.samples || []).map((sm) => `   ${sm.date} \u2014 ${sm.headline}${sm.url ? `\n   ${sm.url}` : ''}`),
         ].join('\n')).join('\n\n')
-        : 'Nothing is covered well above its usual level this week.';
+        : `Nothing${cat ? ` in "${cat}"` : ''} was covered well above its usual level ${week}.`;
       const covered = data.mostCovered.map((m) => `${m.name} (${m.stories})`).join(', ');
-      return text(`Rising in AI, week to ${data.asOf} (${data.stories} stories):\n\n${rising}\n\nMost covered this week: ${covered || 'none'}\n\nSource: ${base}/signals\n${DATA_LINE}`);
+      const stale = data.stale ? `Stale: no briefings since ${data.asOf}, so these are that week's signals, not this week's.\n\n` : '';
+      return text(`${stale}Rising in AI, week to ${data.asOf} (${data.stories} stories):\n\n${rising}\n\nMost covered ${week} (all categories): ${covered || 'none'}\n\nSource: ${base}/signals\n${DATA_LINE}`);
     }),
   );
 

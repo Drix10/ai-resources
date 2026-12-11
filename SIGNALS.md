@@ -24,13 +24,13 @@
 - 2026-12-09 · [HappyWan + Blender new default for short films](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-289.md#-happywan--blender-new-default-for-short-films) · [post](https://x.com/Scenario_gg/status/2130602948417720730) <sub>AI Artists and Creators</sub>
 - 2026-12-09 · [Dreamina adds HappyWan, cuts cost 33% vs Seedance 2.5, $0.015/s price](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-288.md#-dreamina-adds-happywan-cuts-cost-33-vs-seedance-25-0015s-price) · [post](https://x.com/AngryTomtweets/status/2130580132767440927) <sub>AI Consulting and Expertise</sub>
 
-### Notion Custom Blocks
+### Notion
 
 <sub>4 stories this week (usual: 0.5) · 4 accounts · 0 → 0 → 0 → 4 stories a week</sub>
 
+- 2026-12-08 · [Claude Grok custom agents in Notion workspace integration](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-claude-grok-custom-agents-in-notion-workspace-integration) · [post](https://x.com/akothari/status/2130450074354450764) <sub>AI for Content Creation and Marketing</sub>
 - 2026-12-08 · [Notion Custom Blocks contest launch with January prize](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-notion-custom-blocks-contest-launch-with-january-prize) · [post](https://x.com/8pq/status/2130425787824357777) <sub>AI for Content Creation and Marketing</sub>
 - 2026-12-08 · [Notion Custom Blocks now in beta launch for users](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-notion-custom-blocks-now-in-beta-launch-for-users) · [post](https://x.com/_jwngr/status/2130386623473041812) <sub>AI for Content Creation and Marketing</sub>
-- 2026-12-08 · [Claude Grok custom agents in Notion workspace integration](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-claude-grok-custom-agents-in-notion-workspace-integration) · [post](https://x.com/akothari/status/2130450074354450764) <sub>AI for Content Creation and Marketing</sub>
 - 2026-12-06 · [Notis AI – Manage Notion Projects From WhatsApp Guide Released](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-281.md#-notis-ai--manage-notion-projects-from-whatsapp-guide-released) · [post](https://x.com/notis_ai/status/2129524127950127114) <sub>AI in Enterprise Applications</sub>
 
 ### Google DeepMind

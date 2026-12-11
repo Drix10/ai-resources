@@ -59,7 +59,7 @@ Or just read it on **[blogs.drix10.com](https://blogs.drix10.com)**, with search
 | `latest_by_company(company, days?, limit?)` | What one company, lab or product shipped lately |
 | `get_briefing(id)` | One briefing in full, with every source link |
 | `list_categories()` | Every category with its count |
-| `trending(limit?)` | The names rising this week, with their sources |
+| `trending(category?, limit?)` | The names rising this week, with their sources |
 
 Every result ends with its source link and `Data: github.com/Drix10/ai-resources (CC BY 4.0)`, so answers stay citable. Cursor, VS Code, Windsurf and Claude Desktop setup, the [Agent Skill](skills/ai-news/SKILL.md), the JSON API, llms.txt and RSS are all in **[USE-WITH-AI.md](USE-WITH-AI.md)**.
 

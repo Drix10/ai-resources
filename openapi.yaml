@@ -198,6 +198,7 @@ paths:
                   summary: One rising name
                   value:
                     asOf: '2026-12-10'
+                    stale: false
                     stories: 563
                     rising:
                       - name: Nano Banana
@@ -332,12 +333,15 @@ components:
           description: llms.txt URL with the 50 newest briefings of the category.
     Signals:
       type: object
-      required: [asOf, stories, rising, mostCovered, license]
+      required: [asOf, stale, stories, rising, mostCovered, license]
       properties:
         asOf:
           type: [string, 'null']
           format: date
           description: The last day of the week counted (the newest briefing's day); null, with empty lists, before the first build.
+        stale:
+          type: boolean
+          description: True when no briefing appeared in the 8 days before the request, so the counts describe the week to `asOf`, not the current week.
         stories:
           type: integer
           description: Stories (source posts) briefed in the week.
@@ -370,7 +374,7 @@ components:
           description: Stories naming it this week.
         expected:
           type: number
-          description: Stories its share of the eight weeks before predicts for this week.
+          description: Stories its usual share predicts for this week, rounded to one decimal; the higher of two estimates, its share of the eight weeks before and its share of all earlier dated stories, each times this week's `stories`.
         weeks:
           type: array
           description: Stories naming it in each of the last four weeks, oldest first (the last is this week).
@@ -388,7 +392,7 @@ components:
             type: string
         samples:
           type: array
-          description: Up to five of this week's stories, newest first.
+          description: Up to five of this week's stories. Those whose headline contains `name` come first; within each group, newest day first.
           items:
             $ref: '#/components/schemas/SignalSample'
     SignalSample:

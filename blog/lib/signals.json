@@ -120,7 +120,7 @@
       ]
     },
     {
-      "name": "Notion Custom Blocks",
+      "name": "Notion",
       "stage": "rising",
       "stories": 4,
       "expected": 0.5,
@@ -137,6 +137,13 @@
       ],
       "samples": [
         {
+          "headline": "Claude Grok custom agents in Notion workspace integration",
+          "date": "2026-12-08",
+          "category": "AI for Content Creation and Marketing",
+          "url": "https://x.com/akothari/status/2130450074354450764",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-claude-grok-custom-agents-in-notion-workspace-integration"
+        },
+        {
           "headline": "Notion Custom Blocks contest launch with January prize",
           "date": "2026-12-08",
           "category": "AI for Content Creation and Marketing",
@@ -149,13 +156,6 @@
           "category": "AI for Content Creation and Marketing",
           "url": "https://x.com/_jwngr/status/2130386623473041812",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-notion-custom-blocks-now-in-beta-launch-for-users"
-        },
-        {
-          "headline": "Claude Grok custom agents in Notion workspace integration",
-          "date": "2026-12-08",
-          "category": "AI for Content Creation and Marketing",
-          "url": "https://x.com/akothari/status/2130450074354450764",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-claude-grok-custom-agents-in-notion-workspace-integration"
         },
         {
           "headline": "Notis AI – Manage Notion Projects From WhatsApp Guide Released",
