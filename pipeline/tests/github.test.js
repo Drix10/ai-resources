@@ -34,6 +34,7 @@ function fakeGitHub({ updateRefFails = 0, getRefFails = 0, files = {} } = {}) {
         return { data: { object: { sha: state.head } } };
       },
       getCommit: async () => ({ data: { tree: { sha: "base" } } }),
+      listMatchingRefs: async () => ({ data: [] }),
       createTree: async ({ tree }) => {
         const sha = `t${state.trees.size + 1}`;
         state.trees.set(sha, tree);
@@ -89,6 +90,20 @@ test("a retry whose path now holds other content commits nothing", async () => {
   const gh = fakeGitHub({ files: { "Cat/resources-001.md": "someone else's article" } });
   const prepared = [{ ...item("Cat", "x"), decodedFolder: "Cat", nextNumber: 1, fileName: "resources-001.md", filePath: "Cat/resources-001.md", fileUrl: "u", content: "### Mine\nbody" }];
   await assert.rejects(github.uploadMarkdownBatch([item("Cat", "x")], "o/r", { prepared }), /already exists with other content/);
+  assert.equal(gh.commits, 0);
+  assert.equal(gh.files.get("Cat/resources-001.md"), "someone else's article");
+});
+
+test("a first commit whose path is taken after numbering does not overwrite it", async () => {
+  const gh = fakeGitHub();
+  // Another writer lands resources-001 between prepareBatch (which numbers it 1) and the first commit.
+  const realGetRef = github.octokit.git.getRef;
+  github.octokit.git.getRef = async (args) => {
+    gh.files.set("Cat/resources-001.md", "someone else's article");
+    github.octokit.git.getRef = realGetRef;
+    return realGetRef(args);
+  };
+  await assert.rejects(github.uploadMarkdownBatch([item("Cat", "### One\nbody")], "o/r"), /already exists with other content/);
   assert.equal(gh.commits, 0);
   assert.equal(gh.files.get("Cat/resources-001.md"), "someone else's article");
 });
@@ -172,4 +187,23 @@ test("a run past midnight keeps its branch, and a head branch GitHub already del
     Object.assign(config.github, saved);
     github._runBranch = null;
   }
+});
+
+test("an earlier run branch left unmerged keeps its numbers: the next run numbers past them", async () => {
+  fakeGitHub();
+  // main and today's branch (cut from main) hold 049; yesterday's run branch, not merged yet, also holds 050.
+  const branches = {
+    main: new Map([["Cat/resources-049.md", "a"]]),
+    "run/2000-01-02": new Map([["Cat/resources-049.md", "a"]]),
+    "run/2000-01-01": new Map([["Cat/resources-049.md", "a"], ["Cat/resources-050.md", "b"]]),
+  };
+  github.octokit.repos.getContent = async ({ path, ref }) => {
+    const files = branches[ref || "main"] || new Map(); // a commit sha (the commit check) holds none of these
+    const inFolder = [...files.keys()].filter((k) => k.startsWith(`${path}/`)).map((k) => ({ name: k.slice(path.length + 1) }));
+    if (inFolder.length) return { data: inFolder };
+    throw Object.assign(new Error("Not Found"), { status: 404 });
+  };
+  github.octokit.git.listMatchingRefs = async () => ({ data: Object.keys(branches).filter((b) => b.startsWith("run/")).map((b) => ({ ref: `refs/heads/${b}` })) });
+  const [r] = await github.uploadMarkdownBatch([item("Cat", "### One\nbody")], "o/r", { branch: "run/2000-01-02" });
+  assert.equal(r.url, "https://github.com/o/r/blob/main/Cat/resources-051.md");
 });
