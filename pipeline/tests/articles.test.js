@@ -728,3 +728,14 @@ test("validateArticle matches number words, multipliers, v-prefixed versions, un
   const oErrs = (summary) => llm.validateArticle({ title: "Acme o1 reaches users", summary, points: [{ label: "Users", text: "o1 reached 3 million users" }] }, oPost).join(" | ");
   assert.match(oErrs("Acme's o3 model reached 3 million users."), /"o3" is not in the post/, "o3 for o1");
 });
+
+test("validateArticle reads a lone v as a release prefix: v0.32 for the post's v0.32.0 passes, v0.31 does not", () => {
+  const post = "vLLM (v0.32.0) adds faster prefill for long prompts, cutting first-token latency for large batches on H100 GPUs.";
+  const article = (v) => ({
+    title: "vLLM adds faster prefill for long prompts",
+    summary: `vLLM (${v}) adds faster prefill for long prompts, cutting first-token latency for large batches on H100 GPUs.`,
+    points: [{ label: "Prefill", text: "Faster prefill for long prompts on H100 GPUs." }],
+  });
+  assert.deepEqual(llm.validateArticle(article("v0.32"), post), []);
+  assert.match(llm.validateArticle(article("v0.31"), post).join(" "), /The number 0\.31 is not in the post/);
+});

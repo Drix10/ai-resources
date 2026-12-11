@@ -150,7 +150,8 @@ function articleQuantities(text, opts) {
 function articleVersionedNames(text) {
   const re = /\b([A-Za-z][A-Za-z0-9]*?)[- ]?(v?\d+(?:\.\d+)*[a-z]?)\b/gi;
   return [...String(text || "").matchAll(re)]
-    .filter((m) => m[1].length > 1 || !ENGLISH_WORDS.has(m[1].toLowerCase()))
+    // A lone "v" is a release prefix ("vLLM v0.32"), not a model name: the number check covers its release line.
+    .filter((m) => m[1].length > 1 || (!ENGLISH_WORDS.has(m[1].toLowerCase()) && m[1].toLowerCase() !== "v"))
     .map((m) => ({ name: m[1].toLowerCase(), key: `${m[1]}${m[2].replace(/^v/i, "")}`.toLowerCase(), shown: m[0] }));
 }
 
