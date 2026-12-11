@@ -390,15 +390,14 @@ class GithubService {
     return present === preparedItems.length;
   }
 
-  // Past every file on the branch and on each other open run branch: an earlier run's branch that has not
-  // merged into main yet may already hold numbers that main does not show.
+  // Past every file on the branch, on main and on each other open run branch: an earlier run's branch that has not
+  // merged into main yet may hold numbers main does not show, and a branch kept after a failed merge may be behind
+  // main (an older run merged after it was cut).
   async getNextFileNumberAcrossRuns(owner, repo, folder, branch) {
-    let next = await this.getNextFileNumber(owner, repo, folder, branch);
     const { data: refs } = await this.octokit.git.listMatchingRefs({ owner, repo, ref: `heads/${RUN_BRANCH_PREFIX}` });
-    for (const ref of refs) {
-      const name = ref.ref.replace(/^refs\/heads\//, "");
-      if (name !== branch) next = Math.max(next, await this.getNextFileNumber(owner, repo, folder, name));
-    }
+    const names = new Set([branch, "main", ...refs.map((ref) => ref.ref.replace(/^refs\/heads\//, ""))]);
+    let next = 1;
+    for (const name of names) next = Math.max(next, await this.getNextFileNumber(owner, repo, folder, name));
     return next;
   }
 

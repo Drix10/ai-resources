@@ -207,3 +207,21 @@ test("an earlier run branch left unmerged keeps its numbers: the next run number
   const [r] = await github.uploadMarkdownBatch([item("Cat", "### One\nbody")], "o/r", { branch: "run/2000-01-02" });
   assert.equal(r.url, "https://github.com/o/r/blob/main/Cat/resources-051.md");
 });
+
+test("a run branch kept behind main numbers past main too", async () => {
+  fakeGitHub();
+  // An older run merged 050 into main after today's branch was cut; today's branch still ends at 049.
+  const branches = {
+    main: new Map([["Cat/resources-049.md", "a"], ["Cat/resources-050.md", "b"]]),
+    "run/2000-01-02": new Map([["Cat/resources-049.md", "a"]]),
+  };
+  github.octokit.repos.getContent = async ({ path, ref }) => {
+    const files = branches[ref || "main"] || new Map();
+    const inFolder = [...files.keys()].filter((k) => k.startsWith(`${path}/`)).map((k) => ({ name: k.slice(path.length + 1) }));
+    if (inFolder.length) return { data: inFolder };
+    throw Object.assign(new Error("Not Found"), { status: 404 });
+  };
+  github.octokit.git.listMatchingRefs = async () => ({ data: [{ ref: "refs/heads/run/2000-01-02" }] });
+  const [r] = await github.uploadMarkdownBatch([item("Cat", "### One\nbody")], "o/r", { branch: "run/2000-01-02" });
+  assert.equal(r.url, "https://github.com/o/r/blob/main/Cat/resources-051.md");
+});
