@@ -120,57 +120,10 @@
       ]
     },
     {
-      "name": "SERV Builder Rewards",
-      "stage": "new",
-      "stories": 4,
-      "expected": 0.1,
-      "weeks": [
-        1,
-        0,
-        0,
-        4
-      ],
-      "accounts": 3,
-      "categories": [
-        "AI in Enterprise Applications",
-        "Decentralized AI"
-      ],
-      "samples": [
-        {
-          "headline": "Machinence AI Store Builder – Delivery pricing options",
-          "date": "2026-12-10",
-          "category": "AI in Enterprise Applications",
-          "url": "https://x.com/MachinenceLTD/status/2131004440375431609",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-283.md#-machinence-ai-store-builder--delivery-pricing-options"
-        },
-        {
-          "headline": "Kite x SERV Builder Rewards Dec 2026-Feb 2027",
-          "date": "2026-12-10",
-          "category": "Decentralized AI",
-          "url": "https://x.com/GoKiteAI/status/2130995961610764412",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-278.md#-kite-x-serv-builder-rewards-dec-2026-feb-2027"
-        },
-        {
-          "headline": "AI Website Builder – Build a full site in under 25 seconds",
-          "date": "2026-12-09",
-          "category": "AI in Enterprise Applications",
-          "url": "https://x.com/MachinenceLTD/status/2130581631488631282",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-282.md#-ai-website-builder--build-a-full-site-in-under-25-seconds"
-        },
-        {
-          "headline": "Flare MCP Builder Workshop announced with live AI demo",
-          "date": "2026-12-09",
-          "category": "Decentralized AI",
-          "url": "https://x.com/FlareNetworks/status/2130603361124622849",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-277.md#-flare-mcp-builder-workshop-announced-with-live-ai-demo"
-        }
-      ]
-    },
-    {
       "name": "Notion Custom Blocks",
       "stage": "rising",
       "stories": 4,
-      "expected": 0.4,
+      "expected": 0.5,
       "weeks": [
         0,
         0,
@@ -184,13 +137,6 @@
       ],
       "samples": [
         {
-          "headline": "Claude Grok custom agents in Notion workspace integration",
-          "date": "2026-12-08",
-          "category": "AI for Content Creation and Marketing",
-          "url": "https://x.com/akothari/status/2130450074354450764",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-claude-grok-custom-agents-in-notion-workspace-integration"
-        },
-        {
           "headline": "Notion Custom Blocks contest launch with January prize",
           "date": "2026-12-08",
           "category": "AI for Content Creation and Marketing",
@@ -203,6 +149,13 @@
           "category": "AI for Content Creation and Marketing",
           "url": "https://x.com/_jwngr/status/2130386623473041812",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-notion-custom-blocks-now-in-beta-launch-for-users"
+        },
+        {
+          "headline": "Claude Grok custom agents in Notion workspace integration",
+          "date": "2026-12-08",
+          "category": "AI for Content Creation and Marketing",
+          "url": "https://x.com/akothari/status/2130450074354450764",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-claude-grok-custom-agents-in-notion-workspace-integration"
         },
         {
           "headline": "Notis AI – Manage Notion Projects From WhatsApp Guide Released",
@@ -239,13 +192,6 @@
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-277.md#-google-deepmind-audits-math-papers-releases-42-lean-4-repos"
         },
         {
-          "headline": "DeepMind auditing math papers, 42 GitHub repos released",
-          "date": "2026-12-06",
-          "category": "Interesting Finds",
-          "url": "https://x.com/eladgil/status/2129447458589823133",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-266.md#-deepmind-auditing-math-papers-42-github-repos-released"
-        },
-        {
           "headline": "Google DeepMind audits maths papers, releases 42 Lean 4 repos",
           "date": "2026-12-06",
           "category": "The Exponential Future",
@@ -258,55 +204,13 @@
           "category": "AI Policy and Ethical Considerations",
           "url": "https://x.com/LuminaBench/status/2129244341763785093",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-277.md#-google-deepmind-audits-human-maths-papers-releases-42-repos"
-        }
-      ]
-    },
-    {
-      "name": "Paper",
-      "stage": "rising",
-      "stories": 4,
-      "expected": 0.6,
-      "weeks": [
-        1,
-        0,
-        0,
-        4
-      ],
-      "accounts": 4,
-      "categories": [
-        "AI and Robotics Applications",
-        "AI in Real Estate and Property Tech",
-        "Computer Vision and AI Applications",
-        "AI Companies and Ventures"
-      ],
-      "samples": [
-        {
-          "headline": "Spiderweb Inspired Sensors Paper – Press Release Announcement",
-          "date": "2026-12-10",
-          "category": "AI and Robotics Applications",
-          "url": "https://x.com/MorphComp/status/2131008891282719160",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-297.md#-spiderweb-inspired-sensors-paper--press-release-announcement"
         },
         {
-          "headline": "Paper Terrain – 3D historic map explorer with video export",
-          "date": "2026-12-10",
-          "category": "AI in Real Estate and Property Tech",
-          "url": "https://x.com/dextune/status/2130829863728951670",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-280.md#-paper-terrain--3d-historic-map-explorer-with-video-export"
-        },
-        {
-          "headline": "Crossbow Paper interactive 3D point clouds launch",
-          "date": "2026-12-10",
-          "category": "Computer Vision and AI Applications",
-          "url": "https://x.com/thiemoall/status/2131004854155739315",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-286.md#-crossbow-paper-interactive-3d-point-clouds-launch"
-        },
-        {
-          "headline": "30 Key Takeaways from the World's First White Paper on Visual Restoration",
+          "headline": "DeepMind auditing math papers, 42 GitHub repos released",
           "date": "2026-12-06",
-          "category": "AI Companies and Ventures",
-          "url": "https://x.com/seeingwithsound/status/2129562743288283499",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-314.md#-30-key-takeaways-from-the-worlds-first-white-paper-on-visual-restoration"
+          "category": "Interesting Finds",
+          "url": "https://x.com/eladgil/status/2129447458589823133",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-266.md#-deepmind-auditing-math-papers-42-github-repos-released"
         }
       ]
     }
@@ -353,31 +257,11 @@
       ]
     },
     {
-      "name": "Quantum",
-      "stories": 5,
-      "weeks": [
-        4,
-        2,
-        0,
-        5
-      ]
-    },
-    {
       "name": "Tesla",
       "stories": 5,
       "weeks": [
         12,
         8,
-        2,
-        5
-      ]
-    },
-    {
-      "name": "Meta",
-      "stories": 5,
-      "weeks": [
-        8,
-        4,
         2,
         5
       ]
@@ -390,26 +274,6 @@
         12,
         6,
         5
-      ]
-    },
-    {
-      "name": "SERV Builder Rewards",
-      "stories": 4,
-      "weeks": [
-        1,
-        0,
-        0,
-        4
-      ]
-    },
-    {
-      "name": "Notion Custom Blocks",
-      "stories": 4,
-      "weeks": [
-        0,
-        0,
-        0,
-        4
       ]
     }
   ]

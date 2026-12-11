@@ -128,8 +128,9 @@ export default function SignalsPage() {
           <li>A story is one source post: the same post briefed in several categories counts once.</li>
           <li>A name is a capitalised or versioned word in a headline (DeepMind, GPT-6.2), shown as the fullest name it appears in.</li>
           <li>
-            Rising: at least twice the stories its share of the eight weeks before predicts, more than in any of the last three
-            weeks, from two or more accounts on two or more days. New: barely seen in those eight weeks.
+            Rising: at least twice the stories its usual share predicts (the higher of the eight weeks before and all earlier
+            history), more than in any of the last three weeks, from two or more accounts on two or more days. New: barely seen
+            before. A lone ordinary word that headlines also write in lower case needs six stories.
           </li>
           <li>Shares, not raw counts, so a quiet week with fewer runs does not read as a fall.</li>
           <li>

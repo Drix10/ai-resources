@@ -161,12 +161,13 @@ paths:
       description: |
         Counted from the briefings and updated daily; nothing is written by a
         model. A story is one source post. A name is `rising` when this week's
-        stories are at least twice what its share of the eight weeks before
-        predicts and more than in any of the last three weeks, from 2+ accounts
-        on 2+ days; `new` when it was barely seen in those eight weeks. Each
-        rising name carries sample headlines with links, so an agent can cite
-        why it is moving. `mostCovered` lists the names with the most stories
-        this week. Method: https://github.com/Drix10/ai-resources/blob/main/SIGNALS.md
+        stories are at least twice what its usual share predicts (the higher of
+        the eight weeks before and all earlier history) and more than in any of
+        the last three weeks, from 2+ accounts on 2+ days; `new` when it was
+        barely seen before. Each rising name carries sample headlines with
+        links, so an agent can cite why it is moving. `mostCovered` lists the
+        names with the most stories this week (5+). Method:
+        https://github.com/Drix10/ai-resources/blob/main/SIGNALS.md
       parameters:
         - name: category
           in: query

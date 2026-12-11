@@ -18,10 +18,10 @@ const corpus = () => {
   for (let w = 1; w <= 8; w++) {
     const date = new Date(Date.parse("2026-12-11") - w * 7 * 864e5 - 864e5).toISOString().slice(0, 10);
     for (let i = 0; i < 10; i++) rows.push(row(`Background item ${w}-${i} about servers`, date));
-    for (let i = 0; i < 4; i++) rows.push(row("Update for Claude on servers", date)); // steady: four a week
+    for (let i = 0; i < 5; i++) rows.push(row("Update for Claude on servers", date)); // steady: five a week
   }
   for (let i = 0; i < 10; i++) rows.push(row(`Background item now-${i} about servers`, day(9)));
-  for (let i = 0; i < 4; i++) rows.push(row("Update for Claude on servers", day(9 + (i % 2))));
+  for (let i = 0; i < 5; i++) rows.push(row("Update for Claude on servers", day(9 + (i % 2))));
   // New this week: five accounts on two days, written as "Nano Banana" and once as "Banana".
   rows.push(
     row("Nano Banana 3 adds object swap", day(9), "pix"),
@@ -57,7 +57,7 @@ test("steady names are covered but not rising; one account alone is no trend; a 
   assert.ok(names.includes("Claude") && !sig.rising.some((r) => r.name === "Claude"));
   assert.ok(!names.some((m) => /Solo/.test(m)), "four stories from one account");
   assert.ok(!names.includes("Zorp"), "one post in two categories is one story");
-  assert.equal(sig.stories, 10 + 4 + 5 + 1 + 4);
+  assert.equal(sig.stories, 10 + 5 + 5 + 1 + 4);
 });
 
 test("names: sentence-case openers and ordinary words are not names; versions and inner capitals are", () => {
@@ -72,8 +72,21 @@ test("SIGNALS.md lists rising names with their sources, the most covered and the
   assert.match(md, /^# Signals: what is accelerating in AI\n/);
   assert.ok(md.includes("### Nano Banana · new"));
   assert.ok(md.includes("5 stories this week (usual: 0) · 5 accounts · 0 → 0 → 0 → 5 stories a week"));
-  assert.ok(md.includes("| Claude | 4 | 4 → 4 → 4 → 4 |"));
+  assert.ok(md.includes("| Claude | 5 | 5 → 5 → 5 → 5 |"));
   assert.ok(md.includes("## Method"));
   const quiet = signalsMarkdown({ asOf: "2026-12-11", stories: 0, rising: [], mostCovered: [] });
   assert.ok(quiet.includes("_Nothing is covered well above its usual level this week._"));
+});
+
+test("a common word is no signal at four stories, and a name seen often long ago is not new", () => {
+  const rows = corpus();
+  // "Widget" is an ordinary word (headlines also write "widget"); "Atlas" was big six months ago.
+  rows.push(row("Desk widget for agents", "2026-12-01"));
+  for (let i = 0; i < 4; i++) rows.push(row(`Teams adopt Widget ${"ABCD"[i]}`, day(9 + (i % 2))));
+  for (let i = 0; i < 30; i++) rows.push(row("Launch of Atlas robot", "2026-06-10"));
+  for (let i = 0; i < 5; i++) rows.push(row("Hands-on with Atlas robot", day(9 + (i % 2))));
+  const sig = computeSignals(rows);
+  assert.ok(!sig.rising.some((r) => /Widget/.test(r.name)), "a lone ordinary word needs six stories");
+  const atlas = sig.rising.find((r) => r.name.startsWith("Atlas"));
+  assert.ok(!atlas || atlas.stage === "rising", "seen often before the eight weeks: never new");
 });

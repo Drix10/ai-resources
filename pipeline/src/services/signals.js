@@ -7,8 +7,8 @@
  * For each name: stories this week against what its share of the eight weeks before predicts, so a quiet
  * week (fewer runs) does not look like a fall and a busy one does not look like a rise.
  *
- * - rising: a name covered well above its usual share and more than in any recent week (new: barely seen in
- *   eight weeks), from 2+ accounts (new: 3+) on 2+ days.
+ * - rising: a name covered well above its usual share (the higher of the last eight weeks and all earlier history)
+ *   and more than in any recent week, from 2+ accounts on 2+ days. New: barely seen before, from 3+ accounts.
  * - mostCovered: the names with the most stories this week.
  * Counts only; nothing is written by a model. Recomputed with every build, so it never goes stale.
  */
@@ -19,6 +19,8 @@ const SHOWN_WEEKS = 4; // the weekly counts published with a signal
 const MAX_RISING = 20;
 const MAX_TOP = 10;
 const MIN_STORIES = 4;
+const MIN_COVERED = 5; // most covered: below this the list is one-off noise
+const MIN_STORIES_PLAIN = 6; // for a lone ordinary word ("Builder", "Paper"): one the headlines also write in lower case
 const SAMPLES = 5;
 
 // Capitalised words that are not subjects.
@@ -59,7 +61,7 @@ function vocabulary(rows) {
     else if (i > 0 && looksNamed(w)) cap.set(k, (cap.get(k) || 0) + 1);
   });
   const common = (k) => (lower.get(k) || 0) >= 3 && (lower.get(k) || 0) * 2 >= (cap.get(k) || 0);
-  return { mid: new Set([...cap.keys()].filter((k) => !common(k))), common };
+  return { mid: new Set([...cap.keys()].filter((k) => !common(k))), common, lowerUses: (k) => lower.get(k) || 0 };
 }
 
 // The name runs of one headline: consecutive name words, e.g. ["Google DeepMind"], ["Nano Banana", "Gemini"].
@@ -76,20 +78,27 @@ function nameRuns(title, { mid, common }) {
 }
 
 /**
- * Stories in the last `WEEKS` weeks up to `asOf` (YYYY-MM-DD): one per source post, else per headline.
- * Each: { week (0 = oldest, WEEKS-1 = this week), date, title, category, handle, url, briefing, runs }.
+ * Stories up to `asOf` (YYYY-MM-DD), one per source post, else per headline. `stories`: the last `WEEKS` weeks,
+ * each { week (0 = oldest, WEEKS-1 = this week), date, title, category, handle, url, briefing, runs }.
+ * `history`: the dated stories before them, as a count and the number naming each word.
  */
 function recentStories(rows, asOf, vocab) {
   const seen = new Set();
   const out = [];
+  const history = { stories: 0, names: new Map() };
   const sorted = rows.filter((r) => r.date).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
   for (const r of sorted) {
     const age = daysBetween(asOf, r.date);
-    if (age < 0 || age >= WEEKS * 7) continue;
+    if (age < 0) continue;
     const post = (r.source_urls || []).map(statusOf).find(Boolean);
     const id = post ? `post:${post[2]}` : `title:${r.title.toLowerCase()}`;
     if (seen.has(id)) continue;
     seen.add(id);
+    if (age >= WEEKS * 7) {
+      history.stories++;
+      for (const k of new Set(nameRuns(r.title, vocab).flat().map(keyOf))) history.names.set(k, (history.names.get(k) || 0) + 1);
+      continue;
+    }
     out.push({
       week: WEEKS - 1 - Math.floor(age / 7),
       date: dayOf(r.date),
@@ -101,7 +110,7 @@ function recentStories(rows, asOf, vocab) {
       runs: nameRuns(r.title, vocab),
     });
   }
-  return out;
+  return { stories: out, history };
 }
 
 /**
@@ -111,7 +120,8 @@ function recentStories(rows, asOf, vocab) {
  *                accounts, categories, samples: [{ headline, date, category, url, briefing }] }.
  */
 function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.date) > d ? dayOf(r.date) : d), "") } = {}) {
-  const stories = recentStories(rows, asOf, vocabulary(rows));
+  const vocab = vocabulary(rows);
+  const { stories, history } = recentStories(rows, asOf, vocab);
   const perWeek = Array(WEEKS).fill(0);
   for (const s of stories) perWeek[s.week]++;
   const thisWeek = perWeek[WEEKS - 1];
@@ -131,15 +141,25 @@ function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.
     for (const i of ids) weeks[stories[i].week]++;
     const cur = ids.filter((i) => stories[i].week === WEEKS - 1);
     const prior = weeks.slice(0, -1).reduce((a, b) => a + b, 0);
-    const expected = baseTotal ? (prior / baseTotal) * thisWeek : 0;
-    // Display name: the fullest run holding the word, as most often written this week.
+    // What its usual share predicts for this week: the higher of the last eight weeks and all earlier history, so a
+    // common word that happened to be quiet for two months ("Paper") does not read as new.
+    const past = history.names.get(key) || 0;
+    const expected = Math.max(baseTotal ? (prior / baseTotal) * thisWeek : 0, history.stories ? (past / history.stories) * thisWeek : 0);
+    // Display name: the fullest run holding the word, as most often written this week, if most stories use it;
+    // else the word itself. Samples that show the name come first.
     const forms = new Map();
-    for (const i of cur) for (const run of stories[i].runs) if (run.some((w) => keyOf(w) === key)) {
+    const words = new Map();
+    for (const i of cur) for (const run of stories[i].runs) for (const w of run) if (keyOf(w) === key) {
       const form = run.join(" ");
       forms.set(form, (forms.get(form) || 0) + 1);
+      words.set(w, (words.get(w) || 0) + 1);
     }
-    const name = [...forms].sort((a, b) => b[1] - a[1] || a[0].length - b[0].length)[0]?.[0] || key;
+    const top = (m) => [...m].sort((a, b) => b[1] - a[1] || a[0].length - b[0].length)[0] || [key, 0];
+    const [form, uses] = top(forms);
+    const name = uses * 2 >= cur.length ? form : top(words)[0];
+    const shows = (s) => s.title.toLowerCase().includes(name.toLowerCase());
     const curStories = cur.map((i) => stories[i]);
+    const sampled = [...curStories.filter(shows), ...curStories.filter((s) => !shows(s))];
     return {
       key,
       name,
@@ -148,17 +168,19 @@ function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.
       expected: Math.round(expected * 10) / 10,
       weeks,
       prior,
+      past,
       score: (cur.length - expected) / Math.sqrt(expected + 1),
       accounts: new Set(curStories.map((s) => s.handle).filter(Boolean)).size,
       days: new Set(curStories.map((s) => s.date)).size,
       categories: [...new Set(curStories.map((s) => s.category))],
-      samples: curStories.slice(0, SAMPLES).map((s) => ({ headline: s.title, date: s.date, category: s.category, url: s.url, briefing: s.briefing })),
+      samples: sampled.slice(0, SAMPLES).map((s) => ({ headline: s.title, date: s.date, category: s.category, url: s.url, briefing: s.briefing })),
     };
   };
 
   const candidates = [...byName]
     .map(([key, ids]) => describe(key, ids))
-    .filter((c) => c.stories >= MIN_STORIES && c.accounts >= 2 && c.days >= 2);
+    .filter((c) => c.stories >= MIN_STORIES && c.accounts >= 2 && c.days >= 2)
+    .filter((c) => c.name.includes(" ") || strongName(c.name) || !vocab.lowerUses(c.key) || c.stories >= MIN_STORIES_PLAIN);
 
   // "Nano" and "Banana" are one subject, and so are "Quest" and "Meta Quest": a candidate mostly inside a
   // stronger one's stories, or sharing a word of its name and a third of its stories, is dropped.
@@ -176,11 +198,11 @@ function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.
 
   const rising = distinct(
     candidates
-      .map((c) => ({ ...c, stage: c.prior <= 1 ? "new" : "rising" }))
+      .map((c) => ({ ...c, stage: c.prior <= 1 && c.past <= 2 ? "new" : "rising" }))
       .filter((c) => (c.stage === "new" && c.accounts >= 3) || (c.stories >= 2 * c.expected + 1 && c.score >= 2.5 && c.stories > Math.max(...c.weeks.slice(-SHOWN_WEEKS, -1)))),
     (a, b) => b.score - a.score,
   ).slice(0, MAX_RISING);
-  const mostCovered = distinct(candidates, (a, b) => b.stories - a.stories || b.score - a.score)
+  const mostCovered = distinct(candidates.filter((c) => c.stories >= MIN_COVERED), (a, b) => b.stories - a.stories || b.score - a.score)
     .slice(0, MAX_TOP)
     .map(({ name, stories: n, weeks }) => ({ name, stories: n, weeks: weeks.slice(-SHOWN_WEEKS) }));
 
@@ -192,7 +214,7 @@ function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.
   };
 }
 
-const esc = (t) => String(t).replace(/[[\]|<>*_`]/g, "\$&");
+const esc = (t) => String(t).replace(/[[\]|<>*_`]/g, "\\$&");
 const weeksLine = (w) => `${w.join(" → ")} stories a week`;
 
 // SIGNALS.md: the same data as signals/signals.json, for people reading the repository.
@@ -227,7 +249,8 @@ function signalsMarkdown(sig) {
     "",
     "- A story is one source post: briefings of the same post in several categories count once.",
     "- A name is a capitalised or versioned word in a headline (Nano, DeepMind, GPT-6.2), shown as the fullest name it appears in.",
-    "- Rising: this week's stories at least twice what the name's share of the eight weeks before predicts, and more than in any of the last three weeks, from 2+ accounts on 2+ days. New: barely seen in those eight weeks, from 3+ accounts.",
+    "- Rising: this week's stories at least twice what the name's usual share predicts (the higher of the eight weeks before and all earlier history), and more than in any of the last three weeks, from 2+ accounts on 2+ days. New: barely seen before, from 3+ accounts. A lone ordinary word that headlines also write in lower case needs 6+ stories.",
+    "- Most covered: the names with the most stories this week, 5 or more.",
     "- Shares, not raw counts, so a quiet week of fewer runs does not read as a fall.",
     "- Counts only. Nothing here is written by a model and nothing is a forecast.",
     "",
