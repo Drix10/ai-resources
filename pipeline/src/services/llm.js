@@ -117,8 +117,16 @@ const quantityValue = (q) => (q.unit in MAGNITUDE_SCALE ? Number((Number(q.num) 
 const NUMBER_WORDS = { two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, dozen: 12, twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90 };
 const MULTIPLIER_WORDS = { doubled: 2, doubles: 2, tripled: 3, triples: 3 };
 const NUMBER_WORD_RE = Object.keys(NUMBER_WORDS).join("|");
+const NUMBER_TENS_RE = Object.keys(NUMBER_WORDS).filter((word) => NUMBER_WORDS[word] >= 20).join("|");
+const COMPOUND_NUMBER_UNITS = { one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9 };
+const COMPOUND_NUMBER_RE = new RegExp(`\\b(${NUMBER_TENS_RE})[-‐‑‒–—](${Object.keys(COMPOUND_NUMBER_UNITS).join("|")})(?:\\s+times)?\\b`, "gi");
 function articleNormalizeNumbers(text, { body = false } = {}) {
-  const out = String(text || "").replace(new RegExp(`\\b(${NUMBER_WORD_RE})\\s+times\\b`, "gi"), (m, w) => `${NUMBER_WORDS[w.toLowerCase()]}x`);
+  const out = String(text || "")
+    .replace(COMPOUND_NUMBER_RE, (m, tens, unit) => {
+      const value = NUMBER_WORDS[tens.toLowerCase()] + COMPOUND_NUMBER_UNITS[unit.toLowerCase()];
+      return /\s+times$/i.test(m) ? `${value}x` : String(value);
+    })
+    .replace(new RegExp(`\\b(${NUMBER_WORD_RE})\\s+times\\b`, "gi"), (m, w) => `${NUMBER_WORDS[w.toLowerCase()]}x`);
   if (body) return out;
   return out
     .replace(/\b(doubled|doubles|tripled|triples)\b/gi, (m, w) => `${MULTIPLIER_WORDS[w.toLowerCase()]}x`)
@@ -750,11 +758,12 @@ class LLMService {
     if (banned) errors.push(`Do not use the word "${banned}".`);
     if (/^(this|the (?:post|page|blog|article|author|study|report|thread)|in this)\b|\bengineers (?:should|will) (?:care|note)\b/i.test(summary)) errors.push("SUMMARY must start with the subject (no 'The post', 'This', 'The author') and must not say engineers should care.");
 
-    const sourceNorm = articleNormalizeNumbers(sourceText).replace(/(\d),(?=\d)/g, "$1").replace(/[\u2019]/g, "'").toLowerCase();
+    const sourceNorm = String(sourceText || "").replace(/(\d),(?=\d)/g, "$1").replace(/[\u2019]/g, "'").toLowerCase();
+    const sourceNumberNorm = articleNormalizeNumbers(sourceText).replace(/(\d),(?=\d)/g, "$1").replace(/[\u2019]/g, "'").toLowerCase();
     const numbers = articleNormalizeNumbers(body, { body: true }).replace(/(\d),(?=\d)/g, "$1").match(/\d+(?:\.\d+)?/g) || [];
     // (a release line is the post's own: "0.32" for its "v0.32.0"; a whole number never is: "2" is not its "2.5")
-    const inSource = (n) => new RegExp(`(?<![\\d.])${n.replace(/\./g, "\\.")}(?!\\d|\\.\\d)`).test(sourceNorm)
-      || (n.includes(".") && new RegExp(`(?<![\\d.])${n.replace(/\./g, "\\.")}\\.\\d+(?!\\.?\\d)`).test(sourceNorm));
+    const inSource = (n) => new RegExp(`(?<![\\d.])${n.replace(/\./g, "\\.")}(?!\\d|\\.\\d)`).test(sourceNumberNorm)
+      || (n.includes(".") && new RegExp(`(?<![\\d.])${n.replace(/\./g, "\\.")}\\.\\d+(?!\\.?\\d)`).test(sourceNumberNorm));
     // (a number written with another magnitude is the post's own: "22k" for its "22,000", "22,000" for its "22K")
     const sourceQty = articleQuantities(sourceText);
     const bodyQty = articleQuantities(body, { body: true });

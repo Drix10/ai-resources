@@ -76,6 +76,29 @@ test("validateArticle allows months, weekdays, acronyms and pronouns that the po
   assert.doesNotMatch(llm.validateArticle(said, post).join(" "), /names are not in the post/);
 });
 
+test("validateArticle treats hyphenated compound numbers as one count", () => {
+  const post = "Acme says its twenty-four research teams use the new product to review papers and share scientific results.";
+  const article = (count) => ({
+    title: "Acme research teams use the new product to review and share results",
+    summary: `Acme says its ${count} research teams use the new product to review papers and share scientific results.`,
+    points: [{ label: "Teams", text: `Its ${count} research teams review papers and share scientific results.` }],
+  });
+  assert.deepEqual(llm.validateArticle(article("24"), post), []);
+  for (const wrong of ["4", "20"]) {
+    assert.match(llm.validateArticle(article(wrong), post).join(" "), /The number/, wrong);
+  }
+});
+
+test("validateArticle preserves spelled number words for name grounding", () => {
+  const post = "Researchers say Six teams use shared review queues.";
+  const article = {
+    title: "Researchers say Six teams use shared review queues",
+    summary: "Researchers say Six teams use shared review queues.",
+    points: [{ label: "Teams", text: "Six teams use shared review queues." }],
+  };
+  assert.doesNotMatch(llm.validateArticle(article, post).join(" "), /names are not in the post: Six/);
+});
+
 test("validateArticle reads ordinary words in labels and units after numbers as words, never names", () => {
   const post = "Greptile now donates 1% of its revenue to open source maintainers every month. Its review runner needs 24GB of memory.";
   const a = {
