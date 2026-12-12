@@ -40,11 +40,16 @@ function formatItem(a, i) {
   return lines.join('\n');
 }
 
-function formatList(data, pageUrl, page = 1) {
+function formatList(data, pageUrl, requested = 1) {
   if (!data.items?.length) return text(`No briefings found.\nSource: ${pageUrl}\n${DATA_LINE}`);
+  // The API's own page and totalPages: a requested page past the end is not shown as if it were that page.
+  const page = data.page ?? requested;
+  const total = data.totalPages ?? page;
+  // Only for a caller who asked for a later page, so the first page's text is unchanged for everyone.
+  const label = requested > 1 && total > 1 ? ` (page ${page} of ${total})` : '';
   const body = data.items.map(formatItem).join('\n\n');
-  const more = page < data.totalPages ? `\n\nMore: call again with page=${page + 1} (${data.totalPages} pages in total).` : '';
-  return text(`${data.items.length} of ${data.total} briefings, newest first:\n\n${body}${more}\n\nSource: ${pageUrl}\n${DATA_LINE}`);
+  const more = page < total ? `\n\nMore: call again with page=${page + 1} (${total} pages in total).` : '';
+  return text(`${data.items.length} of ${data.total} briefings, newest first${label}:\n\n${body}${more}\n\nSource: ${pageUrl}\n${DATA_LINE}`);
 }
 
 // All tools read the public JSON API of the blog (see the repository README).
@@ -175,14 +180,15 @@ export function createServer({
         company: z.string().min(1).max(100).describe('Company, lab or product name, e.g. "Mistral"'),
         days: z.number().int().min(1).max(365).optional().describe('How many days back to look (1-365, default 30)'),
         limit,
+        page,
       },
     },
-    guard(async ({ company, days = 30, limit = 10 }) => {
+    guard(async ({ company, days = 30, limit = 10, page }) => {
       const bad = unsearchable(company);
       if (bad) return bad;
       const since = new Date(Date.now() - days * 86400000).toISOString().slice(0, 10);
-      const data = await api('api/articles', { q: company, since, limit });
-      return formatList(data, `${base}/search?q=${encodeURIComponent(company)}`);
+      const data = await api('api/articles', { q: company, since, limit, page });
+      return formatList(data, `${base}/search?q=${encodeURIComponent(company)}`, page);
     }),
   );
 

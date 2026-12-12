@@ -126,6 +126,21 @@ test('search_briefings and latest pass page to the API', async () => {
   assert.equal(none.calls[0].searchParams.get('page'), null);
 });
 
+test('latest_by_company passes page through and labels the page it got back', async () => {
+  const { call, calls } = await connect({ '/api/articles': [200, { items: [ITEM], total: 7, page: 2, totalPages: 3 }] });
+  const r = await call('latest_by_company', { company: 'OpenAI', page: 2 });
+  assert.equal(calls[0].searchParams.get('page'), '2');
+  assert.match(r.text, /\(page 2 of 3\)/);
+  assert.match(r.text, /More: call again with page=3 \(3 pages in total\)\./);
+});
+
+test('the first page of search_briefings keeps its text: no page label', async () => {
+  const { call } = await connect({ '/api/articles': [200, { items: [ITEM], total: 7, page: 1, totalPages: 3 }] });
+  const r = await call('search_briefings', { query: 'openai' });
+  assert.match(r.text, /^1 of 7 briefings, newest first:/m);
+  assert.doesNotMatch(r.text, /page 1 of/);
+});
+
 test('"More:" line appears only when there are later pages', async () => {
   const first = await connect({ '/api/articles': [200, { items: [ITEM], total: 7, totalPages: 3 }] });
   const r1 = await first.call('search_briefings', { query: 'openai' });
