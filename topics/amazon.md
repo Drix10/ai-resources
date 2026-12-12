@@ -1,11 +1,13 @@
 # Amazon & AWS
 
-Amazon, AWS, Bedrock and Alexa. The 100 newest of 422 briefings that mention it, from every category, newest first.
+Amazon, AWS, Bedrock and Alexa. The 100 newest of 424 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-10 | [Amazon Ergo leads US open weights models with 38 AI Index score](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-328.md#-amazon-ergo-leads-us-open-weights-models-with-38-ai-index-score) | AI Developer Tools |
+| 2026-12-10 | [Reeldrop delivers 600k autodms and 6.3k reels scheduled](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-294.md#-reeldrop-delivers-600k-autodms-and-63k-reels-scheduled) | Tech Infrastructure |
 | 2026-12-06 | [Colossus 2 – 1,246 MW IT power announced](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-319.md#-colossus-2--1246-mw-it-power-announced) | Tech VIPs |
 | 2026-12-06 | [AWS cuts data center build time to 12 months](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-291.md#-aws-cuts-data-center-build-time-to-12-months) | AI Driven Vehicles and Transportation |
 | 2026-12-06 | [Anthropic surpasses Meta and Tesla in market cap, 9th most valuable at $1.7t](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md#-anthropic-surpasses-meta-and-tesla-in-market-cap-9th-most-valuable-at-17t) | Decentralized AI |
@@ -104,5 +106,3 @@ Amazon, AWS, Bedrock and Alexa. The 100 newest of 422 briefings that mention it,
 | 2026-09-07 | [Amazing Prompts](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-222.md#-amazing-prompts) | Investors and Venture Capital |
 | 2026-09-06 | [AI & Tech Business News](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-235.md#-ai--tech-business-news) | Tech Infrastructure |
 | 2026-09-05 | [Tools - AWS Billing Micro-Transactions](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-260.md#-tools---aws-billing-micro-transactions) | Devs, Designers, DevRel |
-| 2026-09-05 | [Tools - Oracle AI Database](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-234.md#-tools---oracle-ai-database) | Tech Infrastructure |
-| 2026-09-03 | [CoreWeave](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-254.md#-coreweave) | AI Developer Tools |

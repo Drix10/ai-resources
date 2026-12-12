@@ -1,11 +1,21 @@
 # Google DeepMind
 
-Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 1,020 briefings that mention it, from every category, newest first.
+Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 1,030 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-12 | [SoundingBoxes – dense audio-visual grounding model announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-300.md#-soundingboxes--dense-audio-visual-grounding-model-announced) | AI Generated Music and Audio |
+| 2026-12-12 | [Gemini 4 now in Notebook with faster responses](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-300.md#-gemini-4-now-in-notebook-with-faster-responses) | AI Holodeck and Virtual Worlds |
+| 2026-12-12 | [hybrid-voxel-sprite demo with Gemini 4 Neon](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-281.md#-hybrid-voxel-sprite-demo-with-gemini-4-neon) | AI in Real Estate and Property Tech |
+| 2026-12-10 | [Wren AI Cloud lets you pick GPT, Gemini or Claude per thread](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-328.md#-wren-ai-cloud-lets-you-pick-gpt-gemini-or-claude-per-thread) | AI Developer Tools |
+| 2026-12-10 | [AI Safety Index Winter 2026 – Anthropic tops at C](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-320.md#-ai-safety-index-winter-2026--anthropic-tops-at-c) | Devs, Designers, DevRel |
+| 2026-12-10 | [Google AI Ultra connects to OpenCode no API key required](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-311.md#-google-ai-ultra-connects-to-opencode-no-api-key-required) | AI Organizations and Media |
+| 2026-12-10 | [gen-ai-pose-image adds pose studio with 288 groups and 1,439 sketches](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-280.md#-gen-ai-pose-image-adds-pose-studio-with-288-groups-and-1439-sketches) | AI in Real Estate and Property Tech |
+| 2026-12-10 | [capsule-club-ui adds 3D gacha widgets to plain HTML with one script tag](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-280.md#-capsule-club-ui-adds-3d-gacha-widgets-to-plain-html-with-one-script-tag) | AI in Real Estate and Property Tech |
+| 2026-12-10 | [LinkedIn and YouTube content are vital for AI visibility](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-260.md#-linkedin-and-youtube-content-are-vital-for-ai-visibility) | PR and Communications |
+| 2026-12-10 | [Dreambeans – Google Labs launches personalized AI story app](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-260.md#-dreambeans--google-labs-launches-personalized-ai-story-app) | PR and Communications |
 | 2026-12-09 | [Gemini 4 Neon builds Cyber Steel 2D browser game](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-gemini-4-neon-builds-cyber-steel-2d-browser-game) | AI for Content Creation and Marketing |
 | 2026-12-09 | [Nano Banana 3 enables Gemini demo in 30–40 minutes creation time](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-279.md#-nano-banana-3-enables-gemini-demo-in-3040-minutes-creation-time) | AI in Real Estate and Property Tech |
 | 2026-12-08 | [Nano Banana 3 launch with transparency and parallax skill](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-328.md#-nano-banana-3-launch-with-transparency-and-parallax-skill) | CS Academics |
@@ -96,13 +106,3 @@ Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 
 | 2026-10-29 | [Gemini 4 Carbon benchmark 65.2% vs Claude Opus 5.5 66.4%](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-272.md#-gemini-4-carbon-benchmark-652-vs-claude-opus-55-664) | AI Powered Film and Media |
 | 2026-10-29 | [The Economics of Intelligence paper released – DeepMind research on AGI economics](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-270.md#-the-economics-of-intelligence-paper-released--deepmind-research-on-agi-economics) | AI Driven Vehicles and Transportation |
 | 2026-10-29 | [The Economics of Intelligence released by Google DeepMind](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-257.md#-the-economics-of-intelligence-released-by-google-deepmind) | The Exponential Future |
-| 2026-10-29 | [Cursor Agent mode works with API key on Terza Inference](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-256.md#-cursor-agent-mode-works-with-api-key-on-terza-inference) | Decentralized AI |
-| 2026-10-29 | [Gemini 4 Carbon announced as next frontier model](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-256.md#-gemini-4-carbon-announced-as-next-frontier-model) | Decentralized AI |
-| 2026-10-29 | [Reddit CEO says Google AI Mode does not drive traffic](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-242.md#-reddit-ceo-says-google-ai-mode-does-not-drive-traffic) | PR and Communications |
-| 2026-10-28 | [Gemini 4 Carbon launch, #1 on Artificial Analysis index](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-270.md#-gemini-4-carbon-launch-1-on-artificial-analysis-index) | AI Professionals and Community |
-| 2026-10-26 | [AI Biosecurity Lab launch with £100m funding in UK](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-294.md#-ai-biosecurity-lab-launch-with-100m-funding-in-uk) | Tech VIPs |
-| 2026-10-26 | [Kimi K3.1 Pro outperforms GPT-6 Astra, weights drop Nov 4](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-273.md#-kimi-k31-pro-outperforms-gpt-6-astra-weights-drop-nov-4) | AI Education |
-| 2026-10-26 | [Gemini 4 Argon performance after harness change](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-262.md#-gemini-4-argon-performance-after-harness-change) | Computer Vision and AI Applications |
-| 2026-10-26 | [Gemini API CLI launched – CLI for calling Gemini API](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-233.md#-gemini-api-cli-launched--cli-for-calling-gemini-api) | Tech Companies and News |
-| 2026-10-25 | [Google AI Pro student plan – 8-point checklist](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-285.md#-google-ai-pro-student-plan--8-point-checklist) | AI Organizations and Media |
-| 2026-10-16 | [GPT-6.1 Sol uses 53% fewer credits than Gemini 4 Argon](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-296.md#-gpt-61-sol-uses-53-fewer-credits-than-gemini-4-argon) | AI Developer Tools |

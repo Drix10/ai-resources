@@ -1,15 +1,20 @@
 # NVIDIA
 
-NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 866 briefings that mention it, from every category, newest first.
+NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 871 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-10 | [Kash Patel triple-leveraged chip fund purchase and sale](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-320.md#-kash-patel-triple-leveraged-chip-fund-purchase-and-sale) | Tech VIPs |
+| 2026-12-10 | [Meta brain encoder – linear probe 18.3, attentive 69.2 on EEG task](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-283.md#-meta-brain-encoder--linear-probe-183-attentive-692-on-eeg-task) | AI in Enterprise Applications |
+| 2026-12-10 | [MEMO reconstructs dynamic scenes and extracts per-frame meshes](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-280.md#-memo-reconstructs-dynamic-scenes-and-extracts-per-frame-meshes) | AI in Real Estate and Property Tech |
+| 2026-12-10 | [Nvidia cuts Jensen Huang salary to $1 amid legal challenges](https://github.com/Drix10/ai-resources/blob/main/World%20News%20and%20Updates/resources-250.md#-nvidia-cuts-jensen-huang-salary-to-1-amid-legal-challenges) | World News and Updates |
 | 2026-12-09 | [Megaspeed indictment links firm to chip diversion](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-278.md#-megaspeed-indictment-links-firm-to-chip-diversion) | AI Policy and Ethical Considerations |
 | 2026-12-09 | [Elizabeth Warren AI, Nvidia, US-China talk moderation](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-278.md#-elizabeth-warren-ai-nvidia-us-china-talk-moderation) | AI Policy and Ethical Considerations |
 | 2026-12-09 | [Nvidia buying Hugging Face, keep models on Hippius Hub](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-275.md#-nvidia-buying-hugging-face-keep-models-on-hippius-hub) | Crypto and Web3 |
 | 2026-12-08 | [RadicalAI runs 2.7M-atom simulation on 64 GPUs](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-301.md#-radicalai-runs-27m-atom-simulation-on-64-gpus) | AI in Healthcare and Science |
+| 2026-12-07 | [NeurIPS 2026 submissions up 42% and trend highlights](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-320.md#-neurips-2026-submissions-up-42-and-trend-highlights) | Tech VIPs |
 | 2026-12-06 | [NVIDIA StudyFetch partnership extends K-career pathways](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-291.md#-nvidia-studyfetch-partnership-extends-k-career-pathways) | AI Education |
 | 2026-12-06 | [Tesla P40 overclock runs 35B model with zero errors](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md#-tesla-p40-overclock-runs-35b-model-with-zero-errors) | Decentralized AI |
 | 2026-12-05 | [Amazon Ergo 1.1T parameters runs on single Dell server](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-291.md#-amazon-ergo-11t-parameters-runs-on-single-dell-server) | AI Education |
@@ -101,8 +106,3 @@ NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 866 briefin
 | 2026-11-07 | [Coinbase CEO backs tokenizing COIN stock, 67 firms object to tokenized shares](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-261.md#-coinbase-ceo-backs-tokenizing-coin-stock-67-firms-object-to-tokenized-shares) | Crypto and Web3 |
 | 2026-11-06 | [E-Gaborformer – strictly causal speech recognizer with 19MB constant streaming state](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-283.md#-e-gaborformer--strictly-causal-speech-recognizer-with-19mb-constant-streaming-state) | AI Generated Music and Audio |
 | 2026-11-06 | [Vork 3D engine 2,500-token API renders 1M birds in 97 s](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-278.md#-vork-3d-engine-2500-token-api-renders-1m-birds-in-97-s) | Tech Infrastructure |
-| 2026-11-06 | [NVIDIA driver fix for Meta Quest Link freezing issue, v621.01 release](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-270.md#-nvidia-driver-fix-for-meta-quest-link-freezing-issue-v62101-release) | AR VR Companies and Development |
-| 2026-11-05 | [PyTorch MoE grouped execution reduces kernel launches](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-310.md#-pytorch-moe-grouped-execution-reduces-kernel-launches) | CS Academics |
-| 2026-11-05 | [Moonshot seeks Nvidia Blackwell access in Europe, 8,000+ GPUs](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-276.md#-moonshot-seeks-nvidia-blackwell-access-in-europe-8000-gpus) | AI Driven Vehicles and Transportation |
-| 2026-11-05 | [Meta Quest Link driver freeze fixed in NVIDIA v621.01](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-269.md#-meta-quest-link-driver-freeze-fixed-in-nvidia-v62101) | AR VR Companies and Development |
-| 2026-11-05 | [DGX Spark rack shows 8-node configuration with mixed vendors](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-266.md#-dgx-spark-rack-shows-8-node-configuration-with-mixed-vendors) | AR VR Professionals and Community |

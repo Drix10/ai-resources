@@ -1,11 +1,15 @@
 # Video generation
 
-Models and tools that make video. The 100 newest of 846 briefings that mention it, from every category, newest first.
+Models and tools that make video. The 100 newest of 850 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-12 | [Kling 4.5 – announced, heading to Sunra AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-300.md#-kling-45--announced-heading-to-sunra-ai) | AI Holodeck and Virtual Worlds |
+| 2026-12-12 | [Born of the Tide 105-minute AI animated feature](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-290.md#-born-of-the-tide-105-minute-ai-animated-feature) | AI Consulting and Expertise |
+| 2026-12-10 | [JoggAI – AI avatar video generator announced for real-estate agents](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-299.md#-joggai--ai-avatar-video-generator-announced-for-real-estate-agents) | AI Holodeck and Virtual Worlds |
+| 2026-12-10 | [HappyWan AI Video Generator launch with 45-second video support](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-289.md#-happywan-ai-video-generator-launch-with-45-second-video-support) | AI for Content Creation and Marketing |
 | 2026-12-09 | [HappyWan out but audio sync issues reported, Mirelo fixes music](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-298.md#-happywan-out-but-audio-sync-issues-reported-mirelo-fixes-music) | AI Generated Music and Audio |
 | 2026-12-08 | [HappyWanAI video model creates 40-second coffee ad from one prompt](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-298.md#-happywanai-video-model-creates-40-second-coffee-ad-from-one-prompt) | AI Holodeck and Virtual Worlds |
 | 2026-12-07 | [HappyWan on Dzine launches 45-second video generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-298.md#-happywan-on-dzine-launches-45-second-video-generation) | AI Holodeck and Virtual Worlds |
@@ -102,7 +106,3 @@ Models and tools that make video. The 100 newest of 846 briefings that mention i
 | 2026-09-10 | [Event - Runway AI Summit](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-245.md#-event---runway-ai-summit) | AI Holodeck and Virtual Worlds |
 | 2026-09-08 | [AI - Prompt Library for Video Directing Techniques](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-227.md#-ai---prompt-library-for-video-directing-techniques) | AR VR Professionals and Community |
 | 2026-09-07 | [PRISM-Bench: An Audio-Centric Diagnostic Benchmark for Text-to-Audio-Video Generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-241.md#-prism-bench-an-audio-centric-diagnostic-benchmark-for-text-to-audio-video-generation) | AI Generated Music and Audio |
-| 2026-09-05 | [AI and Video Generation - MiniMax H3 Max](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-229.md#-ai-and-video-generation---minimax-h3-max) | AI for Content Creation and Marketing |
-| 2026-09-04 | [Minimax H3 Runs Locally](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-239.md#-minimax-h3-runs-locally) | AI Generated Music and Audio |
-| 2026-09-03 | [DreamX-Creator: 7B Native Audio-Video Generator](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-248.md#-dreamx-creator-7b-native-audio-video-generator) | AI Companies and Ventures |
-| 2026-09-03 | [AI & Art - Chinese Mythology](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-239.md#-ai--art---chinese-mythology) | AI Holodeck and Virtual Worlds |

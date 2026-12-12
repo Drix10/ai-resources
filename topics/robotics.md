@@ -1,11 +1,23 @@
 # Robotics
 
-Robots, humanoids and robot learning. The 100 newest of 2,563 briefings that mention it, from every category, newest first.
+Robots, humanoids and robot learning. The 100 newest of 2,575 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-12 | [One Parametric CAD for a Whole Part Family](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-287.md#-one-parametric-cad-for-a-whole-part-family) | Computer Vision and AI Applications |
+| 2026-12-12 | [Bagel-Robotics-1 ranked No. 3 on RoboDojo benchmark](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-279.md#-bagel-robotics-1-ranked-no-3-on-robodojo-benchmark) | Decentralized AI |
+| 2026-12-12 | [Matic robot vacuum sells 13,000 units, $15-20M revenue](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-261.md#-matic-robot-vacuum-sells-13000-units-15-20m-revenue) | PR and Communications |
+| 2026-12-10 | [Austin Robotics Scene lists talent, supply chain, startups](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-320.md#-austin-robotics-scene-lists-talent-supply-chain-startups) | Devs, Designers, DevRel |
+| 2026-12-10 | [Top YC 2026 companies – list of 10 hard-tech startups](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-319.md#-top-yc-2026-companies--list-of-10-hard-tech-startups) | VC Firms |
+| 2026-12-10 | [Astra GPT-6 robot arm stab test across 300 trials](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-297.md#-astra-gpt-6-robot-arm-stab-test-across-300-trials) | AI and Robotics Applications |
+| 2026-12-10 | [peaq peaqOS enables robots to access decentralized AI models](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-297.md#-peaq-peaqos-enables-robots-to-access-decentralized-ai-models) | AI and Robotics Applications |
+| 2026-12-10 | [Bittensor models now accessible to robots via openroboto](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-297.md#-bittensor-models-now-accessible-to-robots-via-openroboto) | AI and Robotics Applications |
+| 2026-12-10 | [Insight 9 Spatial AI Camera with ESP32 chassis](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-297.md#-insight-9-spatial-ai-camera-with-esp32-chassis) | AI and Robotics Applications |
+| 2026-12-10 | [Robot Learning with World Models Workshop – Frontier model execution strategies](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-297.md#-robot-learning-with-world-models-workshop--frontier-model-execution-strategies) | AI and Robotics Applications |
+| 2026-12-10 | [peaqOS robots can now use Bittensor AI models](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-276.md#-peaqos-robots-can-now-use-bittensor-ai-models) | Crypto and Web3 |
+| 2026-12-09 | [Dex-DAgger improves hand success from 29% to 69%](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-329.md#-dex-dagger-improves-hand-success-from-29-to-69) | CS Academics |
 | 2026-12-09 | [Hoid.ai 3 new robotics investments and £3 million raised](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-318.md#-hoidai-3-new-robotics-investments-and-3-million-raised) | VC Firms |
 | 2026-12-09 | [DexWAM learns hands from 50k video, 80% success](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-296.md#-dexwam-learns-hands-from-50k-video-80-success) | AI and Robotics Applications |
 | 2026-12-09 | [UMA_Robots humanoid hand lifts 20kg with 23 DoF](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-296.md#-uma_robots-humanoid-hand-lifts-20kg-with-23-dof) | AI and Robotics Applications |
@@ -94,15 +106,3 @@ Robots, humanoids and robot learning. The 100 newest of 2,563 briefings that men
 | 2026-11-09 | [LocusRobotics collaborative AMR deployment 200 robots](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-283.md#-locusrobotics-collaborative-amr-deployment-200-robots) | AI and Robotics Applications |
 | 2026-11-09 | [RLWRLD investment to advance robotics models](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-283.md#-rlwrld-investment-to-advance-robotics-models) | AI and Robotics Applications |
 | 2026-11-09 | [Steertuning – few-shot robot task adaptation in under 5 min](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-280.md#-steertuning--few-shot-robot-task-adaptation-in-under-5-min) | AI Driven Vehicles and Transportation |
-| 2026-11-09 | [GR00T 2 released by NVIDIA, predicts video and actions](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-273.md#-gr00t-2-released-by-nvidia-predicts-video-and-actions) | Computer Vision and AI Applications |
-| 2026-11-09 | [Stingray AI laser robots kill lice on salmon, 2,000 units](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-271.md#-stingray-ai-laser-robots-kill-lice-on-salmon-2000-units) | Founders and Entrepreneurs |
-| 2026-11-09 | [Snake-like robot navigates pig intestine with soft actuators](https://github.com/Drix10/ai-resources/blob/main/Neuroscience%20and%20AI/resources-251.md#-snake-like-robot-navigates-pig-intestine-with-soft-actuators) | Neuroscience and AI |
-| 2026-11-08 | [Action Intent as a Bridge moves video knowledge to robots](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-295.md#-action-intent-as-a-bridge-moves-video-knowledge-to-robots) | AI Organizations and Media |
-| 2026-11-08 | [CLARA clarification framework for robotics announced](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-282.md#-clara-clarification-framework-for-robotics-announced) | AI and Robotics Applications |
-| 2026-11-08 | [RAX scaling online exploration at CoRL2026 poster 119](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-282.md#-rax-scaling-online-exploration-at-corl2026-poster-119) | AI and Robotics Applications |
-| 2026-11-08 | [ORA Open Robot-Use Agents presented at CoRL2026](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-282.md#-ora-open-robot-use-agents-presented-at-corl2026) | AI and Robotics Applications |
-| 2026-11-08 | [NVIDIA plans investments in four German AI firms](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-259.md#-nvidia-plans-investments-in-four-german-ai-firms) | Investors and Venture Capital |
-| 2026-11-08 | [PUDU Robotics robots deployed for food, hotel, cleaning, factory and coffee](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-241.md#-pudu-robotics-robots-deployed-for-food-hotel-cleaning-factory-and-coffee) | Tech Companies and News |
-| 2026-11-07 | [Social Humanoid framework deployed on Unitree G1](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-312.md#-social-humanoid-framework-deployed-on-unitree-g1) | CS Academics |
-| 2026-11-07 | [Social Humanoid framework deployed on Unitree G1 robot](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-294.md#-social-humanoid-framework-deployed-on-unitree-g1-robot) | AI Organizations and Media |
-| 2026-11-07 | [Energy-Based Policy Orchestration paper announced at CoRL 2026](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-294.md#-energy-based-policy-orchestration-paper-announced-at-corl-2026) | AI Organizations and Media |
