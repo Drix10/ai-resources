@@ -26,7 +26,9 @@ export default function SearchPage({ searchParams }: PageProps) {
   const rawPage = parseInt(searchParams.page || '1', 10);
 
   const topics = getAllCategories();
-  const result = searchArticles({ q, category: topic, sort, page: Number.isInteger(rawPage) ? rawPage : 1, limit: 20 });
+  let result = searchArticles({ q, category: topic, sort, page: Number.isInteger(rawPage) ? rawPage : 1, limit: 20 });
+  // The HTML page keeps clamping to the last page; the API returns an empty page past the end instead.
+  if (result.page > result.totalPages) result = searchArticles({ q, category: topic, sort, page: result.totalPages, limit: 20 });
   const activeTopic = topics.find((t) => t.slug === topic);
   const total = getAllArticles().length;
   const groupByDate = sort === 'newest' && !q;

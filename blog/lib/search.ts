@@ -1,5 +1,6 @@
 import { getAllArticles, type ArticleSummary } from './markdown';
 import { searchTerms } from './terms';
+import { paginate } from './paging';
 
 export type SortOption = 'newest' | 'quick' | 'alphabetical';
 
@@ -41,10 +42,6 @@ export function searchArticles({ q = '', category = '', sort = 'newest', page = 
   if (sort === 'quick' || sort === 'quickest') list = [...list].sort((a, b) => a.readingTimeMinutes - b.readingTimeMinutes);
   else if (sort === 'alphabetical') list = [...list].sort((a, b) => a.title.localeCompare(b.title));
 
-  const totalCount = list.length;
-  const totalPages = Math.max(1, Math.ceil(totalCount / safeLimit));
-  const safePage = Number.isInteger(page) && page > 0 ? Math.min(page, totalPages) : 1;
-  const start = (safePage - 1) * safeLimit;
-
-  return { articles: list.slice(start, start + safeLimit), totalCount, totalPages, page: safePage, limit: safeLimit };
+  const { items, totalPages, page: safePage } = paginate(list, page, safeLimit);
+  return { articles: items, totalCount: list.length, totalPages, page: safePage, limit: safeLimit };
 }
