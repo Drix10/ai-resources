@@ -1,11 +1,17 @@
 # MCP
 
-The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 467 briefings that mention it, from every category, newest first.
+The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 473 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-12 | [WebMCP agents 75% faster and 90% fewer tokens vs UI](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-webmcp-agents-75-faster-and-90-fewer-tokens-vs-ui) | AI Developer Tools |
+| 2026-12-12 | [Laminary layer free beta with model connectors](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-laminary-layer-free-beta-with-model-connectors) | AI Developer Tools |
+| 2026-12-12 | [OpenPixel – AI agents edit sprites and voxels on desktop](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-281.md#-openpixel--ai-agents-edit-sprites-and-voxels-on-desktop) | AI in Real Estate and Property Tech |
+| 2026-12-11 | [Litmaps MCP – beta launch connects AI assistants](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-294.md#-litmaps-mcp--beta-launch-connects-ai-assistants) | AI Education |
+| 2026-12-10 | [Nano Banana 3 adds layer editing in Scenario MCP](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-299.md#-nano-banana-3-adds-layer-editing-in-scenario-mcp) | AI Holodeck and Virtual Worlds |
+| 2026-12-10 | [Reeldrop delivers 600k autodms and 6.3k reels scheduled](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-294.md#-reeldrop-delivers-600k-autodms-and-63k-reels-scheduled) | Tech Infrastructure |
 | 2026-12-09 | [Loadpath desktop FEA app launched, no subscription](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-310.md#-loadpath-desktop-fea-app-launched-no-subscription) | AI Organizations and Media |
 | 2026-12-09 | [Flare MCP Builder Workshop announced with live AI demo](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-277.md#-flare-mcp-builder-workshop-announced-with-live-ai-demo) | Decentralized AI |
 | 2026-11-28 | [effect ui + effect cluster on rivet – new grok bot alternative announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-325.md#-effect-ui--effect-cluster-on-rivet--new-grok-bot-alternative-announced) | AI Developer Tools |
@@ -100,9 +106,3 @@ The Model Context Protocol: servers, clients and the tools built on it. The 100 
 | 2026-09-26 | [Agentic Engineering from Scratch](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-285.md#-agentic-engineering-from-scratch) | Devs, Designers, DevRel |
 | 2026-09-26 | [Pacing the Frontier with MCP Integrations](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-262.md#-pacing-the-frontier-with-mcp-integrations) | AI Holodeck and Virtual Worlds |
 | 2026-09-26 | [MCP Bridge for Poke and Grok Bot](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-250.md#-mcp-bridge-for-poke-and-grok-bot) | AI in Enterprise Applications |
-| 2026-09-26 | [Can an LLM drive a car on real-life streets?](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-249.md#can-an-llm-drive-a-car-on-real-life-streets) | Computer Vision and AI Applications |
-| 2026-09-25 | [Unreal Engine 5.8](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-283.md#-unreal-engine-58) | Devs, Designers, DevRel |
-| 2026-09-25 | [Space Exploration - NASA and Mira Integration](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-272.md#-space-exploration---nasa-and-mira-integration) | AI Companies and Ventures |
-| 2026-09-25 | [Desearch MCP Exposes Public JS SDK](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-243.md#-desearch-mcp-exposes-public-js-sdk) | Decentralized AI |
-| 2026-09-24 | [AI Model Training - Realtime Demo](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-258.md#-ai-model-training---realtime-demo) | AI Artists and Creators |
-| 2026-09-24 | [AI Tools - MCP Integration](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-247.md#-ai-tools---mcp-integration) | AI for Content Creation and Marketing |

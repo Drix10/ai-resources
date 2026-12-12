@@ -4,6 +4,7 @@ Model and product releases by the companies in [topics](topics/README.md), newes
 
 ## December 2026
 
+- **Dec 12** · [GPT-6.3 Astra launches underwater visuals, 3x usage boost](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-317.md#-gpt-63-astra-launches-underwater-visuals-3x-usage-boost) <sub>AI Companies and Ventures</sub>
 - **Dec 10** · [Qwen4-35B-A3B released on Concentrate with 3B active MoE](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-328.md#-qwen4-35b-a3b-released-on-concentrate-with-3b-active-moe) <sub>AI Developer Tools</sub>
 - **Dec 10** · [Claude Explore app store launch beta on web and desktop](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-289.md#-claude-explore-app-store-launch-beta-on-web-and-desktop) <sub>AI Consulting and Expertise</sub>
 - **Dec 9** · [CE.SDK v1.88 Release Notes – New Pen Tool and Variables Panel](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-298.md#-cesdk-v188-release-notes--new-pen-tool-and-variables-panel) <sub>AI Holodeck and Virtual Worlds</sub>
@@ -212,4 +213,3 @@ Model and product releases by the companies in [topics](topics/README.md), newes
 ## September 2026
 
 - **Sep 30** · [Open-Source Security - GLM-5.3 Vulnerability Defense](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-277.md#-open-source-security---glm-53-vulnerability-defense) <sub>AI Companies and Ventures</sub>
-- **Sep 29** · [AI Research - OpenAI Releases](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-252.md#-ai-research---openai-releases) <sub>Computer Vision and AI Applications</sub>

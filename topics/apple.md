@@ -1,11 +1,13 @@
 # Apple
 
-Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 702 briefings that mention it, from every category, newest first.
+Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 704 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-12 | [Orion Web Browser – Kagi drops Linux and Windows plans](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-255.md#-orion-web-browser--kagi-drops-linux-and-windows-plans) | Tech Companies and News |
+| 2026-12-09 | [Computer Graphics Fundamentals – free online textbook](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-293.md#-computer-graphics-fundamentals--free-online-textbook) | AI Education |
 | 2026-12-09 | [Apple Vision Pro immersive video study with Hakuhodo DY](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-259.md#-apple-vision-pro-immersive-video-study-with-hakuhodo-dy) | Spatial Computing |
 | 2026-12-05 | [Magnitude engine announced, runs on GPU, RAM, SSD](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-288.md#-magnitude-engine-announced-runs-on-gpu-ram-ssd) | AI Artists and Creators |
 | 2026-11-28 | [Siri AI request limits drop to 20/day free, 140/day 2TB](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-292.md#-siri-ai-request-limits-drop-to-20day-free-140day-2tb) | Tech Infrastructure |
@@ -104,5 +106,3 @@ Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 702 br
 | 2026-09-26 | [Tech Trends - Opus 5.5 Creation for Vision Pro](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-246.md#-tech-trends---opus-55-creation-for-vision-pro) | AR VR Professionals and Community |
 | 2026-09-26 | [Technology - AI and GUIs](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-245.md#-technology---ai-and-guis) | Interesting Finds |
 | 2026-09-25 | [Intel Macs - x86_64 Support](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-272.md#-intel-macs---x86_64-support) | AI Companies and Ventures |
-| 2026-09-25 | [Adweek Ads](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-225.md#-adweek-ads) | PR and Communications |
-| 2026-09-24 | [Apple Home Hub and Siri AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-259.md#-apple-home-hub-and-siri-ai) | AI Generated Music and Audio |

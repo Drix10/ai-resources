@@ -1,22 +1,22 @@
 {
-  "asOf": "2026-12-10",
-  "stories": 563,
+  "asOf": "2026-12-12",
+  "stories": 617,
   "rising": [
     {
       "name": "Nano Banana",
       "stage": "rising",
-      "stories": 16,
+      "stories": 17,
       "expected": 0.2,
       "weeks": [
         0,
         0,
         0,
-        16
+        17
       ],
-      "accounts": 16,
+      "accounts": 17,
       "categories": [
-        "AI Companies and Ventures",
         "AI Holodeck and Virtual Worlds",
+        "AI Companies and Ventures",
         "Computer Vision and AI Applications",
         "AI Developer Tools",
         "AI in Enterprise Applications",
@@ -24,6 +24,13 @@
         "CS Academics"
       ],
       "samples": [
+        {
+          "headline": "Manto x Nano Banana 3 launches with layer decomposition and 8K upscale",
+          "date": "2026-12-12",
+          "category": "AI Holodeck and Virtual Worlds",
+          "url": "https://x.com/Manto_ai/status/2131783523237511366",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-300.md#-manto-x-nano-banana-3-launches-with-layer-decomposition-and-8k-upscale"
+        },
         {
           "headline": "Nano Banana 3 adds object swap, 8K output",
           "date": "2026-12-10",
@@ -51,13 +58,6 @@
           "category": "AI Holodeck and Virtual Worlds",
           "url": "https://x.com/camera_int/status/2130996759572722081",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-299.md#-nano-banana-camera--worlds-first-announced"
-        },
-        {
-          "headline": "Nano Banana 3 visual perception capability added",
-          "date": "2026-12-10",
-          "category": "Computer Vision and AI Applications",
-          "url": "https://x.com/Mi_Niemeyer/status/2130958475274641462",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-286.md#-nano-banana-3-visual-perception-capability-added"
         }
       ]
     },
@@ -120,10 +120,167 @@
       ]
     },
     {
+      "name": "NemesIIS",
+      "stage": "new",
+      "stories": 5,
+      "expected": 0,
+      "weeks": [
+        0,
+        0,
+        0,
+        5
+      ],
+      "accounts": 5,
+      "categories": [
+        "Cybersecurity and Tech"
+      ],
+      "samples": [
+        {
+          "headline": "NemesIIS Exploitation Leads to Ransomware on Windows Server 2012 R2",
+          "date": "2026-12-12",
+          "category": "Cybersecurity and Tech",
+          "url": "https://x.com/HuntressLabs/status/2131793895281307841",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-256.md#-nemesiis-exploitation-leads-to-ransomware-on-windows-server-2012-r2"
+        },
+        {
+          "headline": "NemesIIS exploitation triggers ransomware on Server 2012",
+          "date": "2026-12-12",
+          "category": "Cybersecurity and Tech",
+          "url": "https://x.com/_JohnHammond/status/2131794243962179646",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-256.md#-nemesiis-exploitation-triggers-ransomware-on-server-2012"
+        },
+        {
+          "headline": "NemesIIS Exploitation to Sorry ransomware, three compromises in 22 hours",
+          "date": "2026-12-12",
+          "category": "Cybersecurity and Tech",
+          "url": "https://x.com/r3nzsec/status/2131655180169195906",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-256.md#-nemesiis-exploitation-to-sorry-ransomware-three-compromises-in-22-hours"
+        },
+        {
+          "headline": "NemesIIS PoCs seen, full technical write-up published",
+          "date": "2026-12-09",
+          "category": "Cybersecurity and Tech",
+          "url": "https://x.com/hash_kitten/status/2130558363931205719",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-254.md#-nemesiis-pocs-seen-full-technical-write-up-published"
+        },
+        {
+          "headline": "NemesIIS technical write-up published with full details",
+          "date": "2026-12-09",
+          "category": "Cybersecurity and Tech",
+          "url": "https://x.com/testanull/status/2130562417625375067",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-254.md#-nemesiis-technical-write-up-published-with-full-details"
+        }
+      ]
+    },
+    {
+      "name": "Qwen4-35B-A3B",
+      "stage": "new",
+      "stories": 4,
+      "expected": 0,
+      "weeks": [
+        0,
+        0,
+        0,
+        4
+      ],
+      "accounts": 4,
+      "categories": [
+        "AI Developer Tools",
+        "Decentralized AI",
+        "Devs, Designers, DevRel"
+      ],
+      "samples": [
+        {
+          "headline": "Qwen4-35B-A3B new Ollama quantization versions added",
+          "date": "2026-12-12",
+          "category": "AI Developer Tools",
+          "url": "https://x.com/support_huihui/status/2131797785951514659",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-qwen4-35b-a3b-new-ollama-quantization-versions-added"
+        },
+        {
+          "headline": "Qwen4-35B-A3B released on Concentrate with 3B active MoE",
+          "date": "2026-12-10",
+          "category": "AI Developer Tools",
+          "url": "https://x.com/concentrateai/status/2131007869910716769",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-328.md#-qwen4-35b-a3b-released-on-concentrate-with-3b-active-moe"
+        },
+        {
+          "headline": "Qwen4-35B-A3B on QVAC SDK with projector and MTP head",
+          "date": "2026-12-06",
+          "category": "Decentralized AI",
+          "url": "https://x.com/qvac/status/2129546661903143164",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md#-qwen4-35b-a3b-on-qvac-sdk-with-projector-and-mtp-head"
+        },
+        {
+          "headline": "Qwen4-35B-A3B runs on Mac Studio M5 with 128K context",
+          "date": "2026-12-06",
+          "category": "Devs, Designers, DevRel",
+          "url": "https://x.com/0xca0a/status/2129541123756437653",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-318.md#-qwen4-35b-a3b-runs-on-mac-studio-m5-with-128k-context"
+        }
+      ]
+    },
+    {
+      "name": "Atlas",
+      "stage": "rising",
+      "stories": 6,
+      "expected": 0.8,
+      "weeks": [
+        0,
+        0,
+        0,
+        6
+      ],
+      "accounts": 6,
+      "categories": [
+        "AI Generated Music and Audio",
+        "AR VR Companies and Development",
+        "CS Academics",
+        "Computer Vision and AI Applications"
+      ],
+      "samples": [
+        {
+          "headline": "ATLAS: Agentic ASR Tuning for Research Labor Scaling announced",
+          "date": "2026-12-12",
+          "category": "AI Generated Music and Audio",
+          "url": "https://x.com/ArxivSound/status/2131738663503675403",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-300.md#-atlas-agentic-asr-tuning-for-research-labor-scaling-announced"
+        },
+        {
+          "headline": "Atlas model – open-source weights planned for early 2027",
+          "date": "2026-12-08",
+          "category": "AR VR Companies and Development",
+          "url": "https://x.com/drfeifei/status/2130364010222797031",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-284.md#-atlas-model--open-source-weights-planned-for-early-2027"
+        },
+        {
+          "headline": "Atlas model to open-source weights in early 2027",
+          "date": "2026-12-08",
+          "category": "AR VR Companies and Development",
+          "url": "https://x.com/XRarchitect/status/2130401907806228780",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-284.md#-atlas-model-to-open-source-weights-in-early-2027"
+        },
+        {
+          "headline": "Atlas paper released and open-source planned for early 2027",
+          "date": "2026-12-08",
+          "category": "CS Academics",
+          "url": "https://x.com/JosvdWest/status/2130395162329424073",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-328.md#-atlas-paper-released-and-open-source-planned-for-early-2027"
+        },
+        {
+          "headline": "Atlas model – research report released, weights open-source early 2027",
+          "date": "2026-12-08",
+          "category": "CS Academics",
+          "url": "https://x.com/AMD/status/2130368213397512236",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-328.md#-atlas-model--research-report-released-weights-open-source-early-2027"
+        }
+      ]
+    },
+    {
       "name": "Notion",
       "stage": "rising",
       "stories": 4,
-      "expected": 0.5,
+      "expected": 0.6,
       "weeks": [
         0,
         0,
@@ -165,75 +322,37 @@
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-281.md#-notis-ai--manage-notion-projects-from-whatsapp-guide-released"
         }
       ]
-    },
-    {
-      "name": "Google DeepMind",
-      "stage": "rising",
-      "stories": 4,
-      "expected": 0.5,
-      "weeks": [
-        1,
-        1,
-        0,
-        4
-      ],
-      "accounts": 4,
-      "categories": [
-        "AI Policy and Ethical Considerations",
-        "Interesting Finds",
-        "The Exponential Future"
-      ],
-      "samples": [
-        {
-          "headline": "Google DeepMind audits math papers, releases 42 Lean 4 repos",
-          "date": "2026-12-06",
-          "category": "AI Policy and Ethical Considerations",
-          "url": "https://x.com/jdlichtman/status/2129447774823604460",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-277.md#-google-deepmind-audits-math-papers-releases-42-lean-4-repos"
-        },
-        {
-          "headline": "Google DeepMind audits maths papers, releases 42 Lean 4 repos",
-          "date": "2026-12-06",
-          "category": "The Exponential Future",
-          "url": "https://x.com/beffjezos/status/2129493732840120794",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-276.md#-google-deepmind-audits-maths-papers-releases-42-lean-4-repos"
-        },
-        {
-          "headline": "Google DeepMind audits human maths papers, releases 42 repos",
-          "date": "2026-12-05",
-          "category": "AI Policy and Ethical Considerations",
-          "url": "https://x.com/LuminaBench/status/2129244341763785093",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-277.md#-google-deepmind-audits-human-maths-papers-releases-42-repos"
-        },
-        {
-          "headline": "DeepMind auditing math papers, 42 GitHub repos released",
-          "date": "2026-12-06",
-          "category": "Interesting Finds",
-          "url": "https://x.com/eladgil/status/2129447458589823133",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-266.md#-deepmind-auditing-math-papers-42-github-repos-released"
-        }
-      ]
     }
   ],
   "mostCovered": [
     {
       "name": "Claude",
-      "stories": 17,
+      "stories": 20,
       "weeks": [
-        15,
-        26,
-        6,
-        17
+        18,
+        20,
+        1,
+        20
       ]
     },
     {
       "name": "Nano Banana",
-      "stories": 16,
+      "stories": 17,
       "weeks": [
         0,
         0,
         0,
-        16
+        17
+      ]
+    },
+    {
+      "name": "Google",
+      "stories": 12,
+      "weeks": [
+        10,
+        9,
+        1,
+        12
       ]
     },
     {
@@ -247,32 +366,52 @@
       ]
     },
     {
-      "name": "Google",
-      "stories": 11,
+      "name": "Astra",
+      "stories": 10,
       "weeks": [
-        11,
-        9,
-        4,
-        11
+        8,
+        8,
+        0,
+        10
+      ]
+    },
+    {
+      "name": "Atlas",
+      "stories": 6,
+      "weeks": [
+        0,
+        0,
+        0,
+        6
+      ]
+    },
+    {
+      "name": "NemesIIS",
+      "stories": 5,
+      "weeks": [
+        0,
+        0,
+        0,
+        5
       ]
     },
     {
       "name": "Tesla",
       "stories": 5,
       "weeks": [
-        12,
+        9,
         8,
-        2,
+        0,
         5
       ]
     },
     {
-      "name": "Anthropic",
+      "name": "Gemini",
       "stories": 5,
       "weeks": [
-        28,
-        12,
-        6,
+        16,
+        9,
+        1,
         5
       ]
     }

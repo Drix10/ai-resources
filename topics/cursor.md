@@ -1,11 +1,15 @@
 # Cursor
 
-Cursor, the AI code editor. The 100 newest of 221 briefings that mention it, from every category, newest first.
+Cursor, the AI code editor. The 100 newest of 225 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-12 | [Laminary layer free beta with model connectors](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-laminary-layer-free-beta-with-model-connectors) | AI Developer Tools |
+| 2026-12-12 | [ElevenCreative integration steps for Claude and Cursor](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-300.md#-elevencreative-integration-steps-for-claude-and-cursor) | AI Holodeck and Virtual Worlds |
+| 2026-12-12 | [Claymation skill launch adds stop-motion clay scenes in three.js](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-281.md#-claymation-skill-launch-adds-stop-motion-clay-scenes-in-threejs) | AI in Real Estate and Property Tech |
+| 2026-12-10 | [Aokigahara stealer targets AI coding agent files](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-294.md#-aokigahara-stealer-targets-ai-coding-agent-files) | Tech Infrastructure |
 | 2026-11-28 | [box by Simular launches cloud Linux desktop for AI agents](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-325.md#-box-by-simular-launches-cloud-linux-desktop-for-ai-agents) | AI Developer Tools |
 | 2026-11-28 | [Vercel AI deployments rise to over 60% from 3%](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-275.md#-vercel-ai-deployments-rise-to-over-60-from-3) | The Exponential Future |
 | 2026-11-26 | [ffmpeg-skill adds local FFmpeg tools for Claude, Cursor, Codex 42](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-272.md#-ffmpeg-skill-adds-local-ffmpeg-tools-for-claude-cursor-codex-42) | Crypto and Web3 |
@@ -102,7 +106,3 @@ Cursor, the AI code editor. The 100 newest of 221 briefings that mention it, fro
 | 2025-03-02 | [Game Development - Cursor and Claude Sonnet 3.7](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-019.md#-game-development----cursor-and-claude-sonnet-37) | Spatial Computing |
 |  | [AI Model Updates - Claude Integration](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-249.md#-ai-model-updates---claude-integration) | AI Companies and Ventures |
 |  | [AI Tool Updates - Plur.ai CLI](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-228.md#-ai-tool-updates---plurai-cli) | AI Developer Tools |
-|  | [Remy Enterprise - Low-Code Application Development](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-227.md#-remy-enterprise---low-code-application-development) | AI Companies and Ventures |
-|  | [Technical Partnerships - Anthropic and Cursor](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-226.md#-technical-partnerships---anthropic-and-cursor) | AI Driven Vehicles and Transportation |
-|  | [Software Access - Cursor App Limitation](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-220.md#-software-access---cursor-app-limitation) | Devs, Designers, DevRel |
-|  | [Developer Events - Cursor AI Ship Night](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-218.md#-developer-events---cursor-ai-ship-night) | Founders and Entrepreneurs |

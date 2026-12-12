@@ -1,11 +1,12 @@
 # DeepSeek
 
-DeepSeek and its open models. The 100 newest of 266 briefings that mention it, from every category, newest first.
+DeepSeek and its open models. The 100 newest of 267 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-07 | [NeurIPS 2026 submissions up 42% and trend highlights](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-320.md#-neurips-2026-submissions-up-42-and-trend-highlights) | Tech VIPs |
 | 2026-11-25 | [Inkling 2 Small passes DeepSeek Flash in Auto Router](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-325.md#-inkling-2-small-passes-deepseek-flash-in-auto-router) | CS Academics |
 | 2026-11-25 | [Scaling Swarms to Thousands of Agents – blog release](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-317.md#-scaling-swarms-to-thousands-of-agents--blog-release) | Tech VIPs |
 | 2026-11-25 | [DeepSeek AI gap could widen to 9 months, internal estimate](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-254.md#-deepseek-ai-gap-could-widen-to-9-months-internal-estimate) | Tech Journalists and VIPs |
@@ -105,4 +106,3 @@ DeepSeek and its open models. The 100 newest of 266 briefings that mention it, f
 | 2025-12-09 | [AI Models - DeepSeek-OCR and Long Context](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-135.md#-ai-models---deepseek-ocr-and-long-context) | CS Academics |
 | 2025-10-01 | [AI Development - Deepseek and GPU Forecast](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-124.md#-ai-development---deepseek-and-gpu-forecast) | Devs, Designers, DevRel |
 | 2025-10-01 | [AI Leadership - U.S. vs. DeepSeek Performance](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-117.md#-ai-leadership---us-vs-deepseek-performance) | AI Policy and Ethical Considerations |
-| 2025-08-03 | [AI-Powered Income - DeepSeek Guide](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-093.md#-ai-powered-income---deepseek-guide) | AI Consulting and Expertise |

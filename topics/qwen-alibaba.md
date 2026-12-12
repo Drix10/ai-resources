@@ -1,11 +1,15 @@
 # Qwen & Alibaba
 
-Alibaba, the Qwen models and Wan. The 100 newest of 283 briefings that mention it, from every category, newest first.
+Alibaba, the Qwen models and Wan. The 100 newest of 287 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-12 | [Qwen4-35B-A3B new Ollama quantization versions added](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-qwen4-35b-a3b-new-ollama-quantization-versions-added) | AI Developer Tools |
+| 2026-12-12 | [xAI cofounder $100M ARR claim, Qwen 35B beats Claude](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-321.md#-xai-cofounder-100m-arr-claim-qwen-35b-beats-claude) | Tech VIPs |
+| 2026-12-12 | [Qwen3-1.7B WSP Clinical model sizes and edit detail](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-303.md#-qwen3-17b-wsp-clinical-model-sizes-and-edit-detail) | AI in Healthcare and Science |
+| 2026-12-10 | [Qwen4-35B-A3B released on Concentrate with 3B active MoE](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-328.md#-qwen4-35b-a3b-released-on-concentrate-with-3b-active-moe) | AI Developer Tools |
 | 2026-12-09 | [SolarMini4.5 matches Qwen4-35B AAII score](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-292.md#-solarmini45-matches-qwen4-35b-aaii-score) | AI Driven Vehicles and Transportation |
 | 2026-12-09 | [Qwen-image 2.1 style transfer LoRA yields artistic outputs](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-275.md#-qwen-image-21-style-transfer-lora-yields-artistic-outputs) | Crypto and Web3 |
 | 2026-12-08 | [Qwen3.8-27B hits 86.52% on Terminal-Bench 2.1](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-254.md#-qwen38-27b-hits-8652-on-terminal-bench-21) | Cybersecurity and Tech |
@@ -102,7 +106,3 @@ Alibaba, the Qwen models and Wan. The 100 newest of 283 briefings that mention i
 | 2026-10-08 | [Qwen, GPT robustness drops; Claude gains from docs-as-tool](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-278.md#-qwen-gpt-robustness-drops-claude-gains-from-docs-as-tool) | AI Organizations and Media |
 | 2026-10-05 | [AI Model Updates - Fuser Studio FLUX.3](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-268.md#-ai-model-updates---fuser-studio-flux3) | AI Holodeck and Virtual Worlds |
 | 2026-10-05 | [AI Model - Local Deployment](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-266.md#-ai-model---local-deployment) | AI Artists and Creators |
-| 2026-10-01 | [Prime Intellect](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-231.md#-prime-intellect) | Quantum Computing |
-| 2026-10-01 | [AI Agents - WikiSkill for Knowledge Retention](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-230.md#-ai-agents---wikiskill-for-knowledge-retention) | PR and Communications |
-| 2026-09-30 | [Multimodal Decision Model](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-286.md#-multimodal-decision-model) | AI Developer Tools |
-| 2026-09-26 | [RTX 3090 - qwen 3.8 27b Dense Optimization](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-257.md#-rtx-3090---qwen-38-27b-dense-optimization) | AI Professionals and Community |

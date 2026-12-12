@@ -1,11 +1,20 @@
 # Chips & compute
 
-GPUs, TPUs, accelerators and data centers. The 100 newest of 1,186 briefings that mention it, from every category, newest first.
+GPUs, TPUs, accelerators and data centers. The 100 newest of 1,195 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-12 | [Vision-Language Identity Reranking for TIPR announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-312.md#-vision-language-identity-reranking-for-tipr-announced) | AI Organizations and Media |
+| 2026-12-10 | [Ai2 Model 72.6B Parameters Trained on 3,072 Cloud TPUs](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-328.md#-ai2-model-726b-parameters-trained-on-3072-cloud-tpus) | AI Developer Tools |
+| 2026-12-10 | [CPU output more than double, still short, capacity 2H 2027](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-294.md#-cpu-output-more-than-double-still-short-capacity-2h-2027) | Tech Infrastructure |
+| 2026-12-10 | [Sysinternals release ProcMon with agent skills, Rust Sysmon, GPU ProcExp](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-294.md#-sysinternals-release-procmon-with-agent-skills-rust-sysmon-gpu-procexp) | Tech Infrastructure |
+| 2026-12-10 | [MEMO reconstructs dynamic scenes and extracts per-frame meshes](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-280.md#-memo-reconstructs-dynamic-scenes-and-extracts-per-frame-meshes) | AI in Real Estate and Property Tech |
+| 2026-12-10 | [Blue Owl drops $20B-$25B sale of Stack Asia Pacific](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-277.md#-blue-owl-drops-20b-25b-sale-of-stack-asia-pacific) | The Exponential Future |
+| 2026-12-10 | [SPX futures -50 as AI concerns weigh on sentiment](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-277.md#-spx-futures--50-as-ai-concerns-weigh-on-sentiment) | The Exponential Future |
+| 2026-12-10 | [Nscale pauses Anthropic data center construction](https://github.com/Drix10/ai-resources/blob/main/World%20News%20and%20Updates/resources-250.md#-nscale-pauses-anthropic-data-center-construction) | World News and Updates |
+| 2026-12-09 | [Computer Graphics Fundamentals – free online textbook](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-293.md#-computer-graphics-fundamentals--free-online-textbook) | AI Education |
 | 2026-12-09 | [SolarMini4.5 matches Qwen4-35B AAII score](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-292.md#-solarmini45-matches-qwen4-35b-aaii-score) | AI Driven Vehicles and Transportation |
 | 2026-12-09 | [Lightcell Energy raises $13 million Series A](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-288.md#-lightcell-energy-raises-13-million-series-a) | AI Consulting and Expertise |
 | 2026-12-09 | [Two-pass GPU occlusion culling used in Unreal Nanite and meshlet renderers](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-284.md#-two-pass-gpu-occlusion-culling-used-in-unreal-nanite-and-meshlet-renderers) | AR VR Companies and Development |
@@ -97,12 +106,3 @@ GPUs, TPUs, accelerators and data centers. The 100 newest of 1,186 briefings tha
 | 2026-11-13 | [DeepSeek V4 Flash GPU thread count inference shows B200 usage](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-281.md#-deepseek-v4-flash-gpu-thread-count-inference-shows-b200-usage) | AI Professionals and Community |
 | 2026-11-13 | [PearlQuant cuts KV cache storage 65% and boosts throughput](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-278.md#-pearlquant-cuts-kv-cache-storage-65-and-boosts-throughput) | AI Consulting and Expertise |
 | 2026-11-13 | [Shadertoy Real-Time Audio added – GPU audio generation now live](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-273.md#-shadertoy-real-time-audio-added--gpu-audio-generation-now-live) | AR VR Professionals and Community |
-| 2026-11-13 | [Nvidia keeps 260,000-GPU pledge after Huang resignation](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-268.md#-nvidia-keeps-260000-gpu-pledge-after-huang-resignation) | The Exponential Future |
-| 2026-11-13 | [Aethir decentralized GPU cloud eliminates egress fees for checkpoint transfers](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-266.md#-aethir-decentralized-gpu-cloud-eliminates-egress-fees-for-checkpoint-transfers) | Crypto and Web3 |
-| 2026-11-13 | [Nvidia – interim CEO Colette Kress leads delivery of Blackwell, Rubin GPUs and Vera CPUs](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-244.md#-nvidia--interim-ceo-colette-kress-leads-delivery-of-blackwell-rubin-gpus-and-vera-cpus) | Tech Companies and News |
-| 2026-11-12 | [Top Chinese Frontier AI Models Carry Blackwell GPU Fingerprint](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-316.md#-top-chinese-frontier-ai-models-carry-blackwell-gpu-fingerprint) | CS Academics |
-| 2026-11-12 | [Chips for Humanity launches compute cluster for AI safety research](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-315.md#-chips-for-humanity-launches-compute-cluster-for-ai-safety-research) | CS Academics |
-| 2026-11-12 | [AMD Venice SP7 2nm EPYC 9006 server processors ship November 10 2026](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-305.md#-amd-venice-sp7-2nm-epyc-9006-server-processors-ship-november-10-2026) | VC Firms |
-| 2026-11-12 | [Direct GPU Energy Measurements of Batch-Level Sharing saves 12-18% energy per token](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-298.md#-direct-gpu-energy-measurements-of-batch-level-sharing-saves-12-18-energy-per-token) | AI Organizations and Media |
-| 2026-11-12 | [NVIDIA chip capacity rental by Chinese AI firms amid Huang spy scandal concerns](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-281.md#-nvidia-chip-capacity-rental-by-chinese-ai-firms-amid-huang-spy-scandal-concerns) | AI Driven Vehicles and Transportation |
-| 2026-11-12 | [TPU Sync cuts inference latency up to 90%](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-281.md#-tpu-sync-cuts-inference-latency-up-to-90) | Tech Infrastructure |

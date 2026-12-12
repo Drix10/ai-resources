@@ -1,11 +1,13 @@
 # Hugging Face
 
-Hugging Face: the Hub, its libraries and the models shared there. The 100 newest of 239 briefings that mention it, from every category, newest first.
+Hugging Face: the Hub, its libraries and the models shared there. The 100 newest of 241 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-10 | [PirateFace – KYC bill for open-weight models introduced in Congress](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-320.md#-pirateface--kyc-bill-for-open-weight-models-introduced-in-congress) | Tech VIPs |
+| 2026-12-10 | [GLM 5.2 runs in TEE on chutes_ai HuggingFace breach](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-278.md#-glm-52-runs-in-tee-on-chutes_ai-huggingface-breach) | Decentralized AI |
 | 2026-12-09 | [Nvidia buying Hugging Face, keep models on Hippius Hub](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-275.md#-nvidia-buying-hugging-face-keep-models-on-hippius-hub) | Crypto and Web3 |
 | 2026-12-08 | [Theta model release – sizes 200M, 1B, 3B](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-288.md#-theta-model-release--sizes-200m-1b-3b) | AI Consulting and Expertise |
 | 2026-11-28 | [MapAnything launches universal metric 3D reconstruction model supporting 12+ tasks](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-257.md#-mapanything-launches-universal-metric-3d-reconstruction-model-supporting-12-tasks) | Spatial Computing |
@@ -104,5 +106,3 @@ Hugging Face: the Hub, its libraries and the models shared there. The 100 newest
 | 2026-04-14 | [ML Optimization - Training Loop Enhancement with Kernels](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-164.md#-ml-optimization---training-loop-enhancement-with-kernels) | Computer Vision and AI Applications |
 | 2026-04-05 | [AI Models - Gemma 4's Performance on Hugging Face](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-174.md#-ai-models---gemma-4s-performance-on-hugging-face) | Tech VIPs |
 | 2026-03-05 | [AI Data Transparency - Guide Labs Interpretability Dataset](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-159.md#-ai-data-transparency---guide-labs-interpretability-dataset) | AI Developer Tools |
-| 2026-03-05 | [AI Datasets - Guide Labs Dataset Components](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-159.md#-ai-datasets---guide-labs-dataset-components) | AI Developer Tools |
-| 2026-02-21 | [Machine Learning - Model Exploration](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-164.md#-machine-learning---model-exploration) | Devs, Designers, DevRel |

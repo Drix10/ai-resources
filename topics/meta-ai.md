@@ -1,11 +1,18 @@
 # Meta AI
 
-Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 663 briefings that mention it, from every category, newest first.
+Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 670 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-12 | [Ollie: 60-70% off the first box in Ollie ads (The Farmer's Dog: 50%)](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-321.md#-ollie-60-70-off-the-first-box-in-ollie-ads-the-farmers-dog-50) | Tech VIPs |
+| 2026-12-10 | [Universal Brain Model release ranks first on NeuralBench devices](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-329.md#-universal-brain-model-release-ranks-first-on-neuralbench-devices) | CS Academics |
+| 2026-12-10 | [Grüns runs 271 active Meta ads, 76 sell Grinch drop](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-289.md#-grüns-runs-271-active-meta-ads-76-sell-grinch-drop) | AI for Content Creation and Marketing |
+| 2026-12-10 | [Crunchyroll Gets Official App For Quest & VR Glasses](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-285.md#-crunchyroll-gets-official-app-for-quest--vr-glasses) | AR VR Companies and Development |
+| 2026-12-10 | [Meta brain encoder – linear probe 18.3, attentive 69.2 on EEG task](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-283.md#-meta-brain-encoder--linear-probe-183-attentive-692-on-eeg-task) | AI in Enterprise Applications |
+| 2026-12-10 | [Google and Meta ads profitability within 90 days](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-260.md#-google-and-meta-ads-profitability-within-90-days) | PR and Communications |
+| 2026-12-10 | [Nscale pauses Anthropic data center construction](https://github.com/Drix10/ai-resources/blob/main/World%20News%20and%20Updates/resources-250.md#-nscale-pauses-anthropic-data-center-construction) | World News and Updates |
 | 2026-12-09 | [Universal Brain Model Base released with 0.1B params and 113k hours pretraining](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-310.md#-universal-brain-model-base-released-with-01b-params-and-113k-hours-pretraining) | AI Organizations and Media |
 | 2026-12-09 | [Perfect Intelligent Media raises $70M seed round](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-291.md#-perfect-intelligent-media-raises-70m-seed-round) | AI Professionals and Community |
 | 2026-12-06 | [DexPort hand-held rig for recording demonstrations with 20-joint robot hand](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-295.md#-dexport-hand-held-rig-for-recording-demonstrations-with-20-joint-robot-hand) | AI and Robotics Applications |
@@ -99,10 +106,3 @@ Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 663 brie
 | 2026-10-07 | [Angel investment exit rates by former big‑tech employees](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-228.md#-angel-investment-exit-rates-by-former-bigtech-employees) | Tech Companies and News |
 | 2026-10-06 | [Minerva MCP launches in ChatGPT, Claude, Muse and adds Personas](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-285.md#-minerva-mcp-launches-in-chatgpt-claude-muse-and-adds-personas) | VC Firms |
 | 2026-10-05 | [AI Research - Open Mathematical Problems](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-276.md#-ai-research---open-mathematical-problems) | AI Organizations and Media |
-| 2026-10-05 | [AI & Robotics - AI Solving Open Mathematical Problems](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-267.md#-ai--robotics---ai-solving-open-mathematical-problems) | AI Powered Film and Media |
-| 2026-10-05 | [Category - AI Model Training](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-263.md#-category---ai-model-training) | AI Professionals and Community |
-| 2026-10-01 | [The Real Debate is Energy, Not Chips](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-285.md#-the-real-debate-is-energy-not-chips) | Tech VIPs |
-| 2026-10-01 | [Tomorrow X Summit](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-275.md#-tomorrow-x-summit) | AI Organizations and Media |
-| 2026-09-30 | [Community - Meta Developer Ecosystem](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-228.md#-community---meta-developer-ecosystem) | Spatial Computing |
-| 2026-09-30 | [AI Tools - Immersal's VPS and Ray-Ban Meta Display](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-227.md#-ai-tools---immersals-vps-and-ray-ban-meta-display) | Spatial Computing |
-| 2026-09-29 | [AI & ML - World Models](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-287.md#-ai--ml---world-models) | Devs, Designers, DevRel |

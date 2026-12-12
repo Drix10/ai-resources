@@ -1,11 +1,12 @@
 # Funding & acquisitions
 
-Rounds, raises and deals. The 100 newest of 1,260 briefings that mention it, from every category, newest first.
+Rounds, raises and deals. The 100 newest of 1,261 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-10 | [Oolka Series B $45 million funding announcement](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-273.md#-oolka-series-b-45-million-funding-announcement) | Investors and Venture Capital |
 | 2026-12-09 | [WeRide GENESIS 2.0 adds 500% scenario coverage boost](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-292.md#-weride-genesis-20-adds-500-scenario-coverage-boost) | AI Driven Vehicles and Transportation |
 | 2026-12-09 | [Perfect Intelligent Media raises $70M seed round](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-291.md#-perfect-intelligent-media-raises-70m-seed-round) | AI Professionals and Community |
 | 2026-12-09 | [Lightcell Energy raises $13 million Series A](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-288.md#-lightcell-energy-raises-13-million-series-a) | AI Consulting and Expertise |
@@ -105,4 +106,3 @@ Rounds, raises and deals. The 100 newest of 1,260 briefings that mention it, fro
 | 2026-11-02 | [Company $15.75B raises Series D with Accel without a pitch deck](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-237.md#-company-1575b-raises-series-d-with-accel-without-a-pitch-deck) | Tech Companies and News |
 | 2026-10-31 | [GrokBot.Rocks directory launch with 8,230 public bots](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-259.md#-grokbotrocks-directory-launch-with-8230-public-bots) | The Exponential Future |
 | 2026-10-31 | [Binance replenishes 90% of assets withdrawals Nov 1](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-257.md#-binance-replenishes-90-of-assets-withdrawals-nov-1) | Crypto and Web3 |
-| 2026-10-29 | [Serval raises $150M Series C at $3B valuation, expands team 10x](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-301.md#-serval-raises-150m-series-c-at-3b-valuation-expands-team-10x) | AI Developer Tools |

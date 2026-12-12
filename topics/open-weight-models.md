@@ -1,11 +1,15 @@
 # Open-weight models
 
-Models whose weights anyone can download. The 100 newest of 352 briefings that mention it, from every category, newest first.
+Models whose weights anyone can download. The 100 newest of 356 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-12 | [Agents price per token drops to $0.12, humans to $0.41](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-320.md#-agents-price-per-token-drops-to-012-humans-to-041) | VC Firms |
+| 2026-12-12 | [Bagel-Robotics-1 ranked No. 3 on RoboDojo benchmark](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-279.md#-bagel-robotics-1-ranked-no-3-on-robodojo-benchmark) | Decentralized AI |
+| 2026-12-10 | [Amazon Ergo leads US open weights models with 38 AI Index score](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-328.md#-amazon-ergo-leads-us-open-weights-models-with-38-ai-index-score) | AI Developer Tools |
+| 2026-12-10 | [PirateFace – KYC bill for open-weight models introduced in Congress](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-320.md#-pirateface--kyc-bill-for-open-weight-models-introduced-in-congress) | Tech VIPs |
 | 2026-12-09 | [Nanbeige 4.3-3B scores 15 on AAII, new Pareto point](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-327.md#-nanbeige-43-3b-scores-15-on-aaii-new-pareto-point) | AI Developer Tools |
 | 2026-12-09 | [MedGemma 2 26B params, 4B active, open-weight release](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-292.md#-medgemma-2-26b-params-4b-active-open-weight-release) | AI Education |
 | 2026-12-08 | [Atlas model – 72-page technical report released](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-285.md#-atlas-model--72-page-technical-report-released) | Computer Vision and AI Applications |
@@ -102,7 +106,3 @@ Models whose weights anyone can download. The 100 newest of 352 briefings that m
 | 2026-09-22 | [Category - Xiaomi MiMo-V2.6-Pro](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-221.md#-category---xiaomi-mimo-v26-pro) | PR and Communications |
 | 2026-09-21 | [Tinfield 1 - Open-Weight Model](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-273.md#-tinfield-1---open-weight-model) | AI Companies and Ventures |
 | 2026-09-21 | [DeepSeek V5 Leaked](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-253.md#-deepseek-v5-leaked) | AI Education |
-| 2026-09-21 | [Aikido's Altar-1 Model](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-253.md#-aikidos-altar-1-model) | AI Professionals and Community |
-| 2026-09-21 | [Security - Altar-1 Open-Weight Security Model](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-220.md#-security---altar-1-open-weight-security-model) | Cybersecurity and Tech |
-| 2026-09-20 | [AI Model Decision Making - Laya and Elixir Integration](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-239.md#-ai-model-decision-making---laya-and-elixir-integration) | AR VR Professionals and Community |
-| 2026-09-20 | [HYRE: A New AI Agent for Calling Tools](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-237.md#-hyre-a-new-ai-agent-for-calling-tools) | Crypto and Web3 |
