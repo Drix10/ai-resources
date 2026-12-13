@@ -290,3 +290,11 @@ test('trending forwards a category and says when the signals are stale', async (
   assert.match(r.text, /^Stale: no briefings since 2026-12-10/);
   assert.match(r.text, /16 stories that week/);
 });
+
+test('an empty result for a category filter points at list_categories; without one it does not', async () => {
+  const { call } = await connect({ '/api/articles': [200, { items: [], total: 0 }] });
+  assert.match((await call('latest', { category: 'Nope' })).text, /list_categories/);
+  assert.match((await call('search_briefings', { query: 'claude', category: 'Nope' })).text, /list_categories/);
+  assert.doesNotMatch((await call('latest', {})).text, /list_categories/);
+  assert.doesNotMatch((await call('latest', { category: '   ' })).text, /list_categories/, 'a blank category filters nothing');
+});

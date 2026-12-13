@@ -1,6 +1,7 @@
-import { getAllArticles, type ArticleSummary } from './markdown';
+import { getAllArticles, getAllCategories, type ArticleSummary } from './markdown';
 import { searchTerms } from './terms';
 import { paginate } from './paging';
+import { findCategory, isRealDate } from './filters';
 
 export type SortOption = 'newest' | 'quick' | 'alphabetical';
 
@@ -30,8 +31,11 @@ export function searchArticles({ q = '', category = '', sort = 'newest', page = 
   const terms = searchTerms(q);
 
   let list = terms ? all : [];
-  if (/^\d{4}-\d{2}-\d{2}$/.test(since)) list = list.filter((a) => a.date >= since);
-  if (category) list = list.filter((a) => a.category === category || a.categorySlug === category);
+  if (since && isRealDate(since)) list = list.filter((a) => a.date >= since);
+  if (category) {
+    const cat = findCategory(category, getAllCategories());
+    list = cat ? list.filter((a) => a.category === cat.name) : [];
+  }
   if (terms?.length) {
     list = list.filter((a) => {
       const hay = (a.searchKeywords || `${a.title} ${a.category} ${a.description}`).toLowerCase();
