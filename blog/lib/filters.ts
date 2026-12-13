@@ -33,5 +33,5 @@ export function parseLimit(value: string): number | null {
   const v = String(value ?? '').trim();
   if (!/^\d+$/.test(v)) return null;
   const n = Number(v);
-  return n >= 1 ? n : null;
+  return n >= 1 ? Math.min(n, 100) : null; // the API documents a cap of 100; a huge number saturates instead of becoming Infinity
 }

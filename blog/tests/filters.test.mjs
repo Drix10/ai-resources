@@ -25,3 +25,12 @@ test('API filters: category, since and limit values that cannot work are rejecte
   assert.equal(parseLimit('1'), 1);
   assert.equal(parseLimit('100'), 100);
 });
+
+test('a limit above 100 saturates at 100, even one too large for a number', () => {
+  assert.equal(parseLimit('500'), 100);
+  assert.equal(parseLimit('9'.repeat(400)), 100);
+});
+
+test('a date with trailing text is not a date', () => {
+  assert.equal(isRealDate('2026-01-05xyz'), false);
+});

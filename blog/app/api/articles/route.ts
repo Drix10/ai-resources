@@ -34,7 +34,7 @@ export async function GET(request: NextRequest) {
     const categories = getAllCategories().map((c) => c.slug);
     return NextResponse.json({ error: `Unknown category "${category}". Valid slugs: ${categories.join(', ')}`, categories }, { status: 400, headers: API_HEADERS });
   }
-  const since = (p.get('since') || '').trim().slice(0, 10);
+  const since = (p.get('since') || '').trim().slice(0, 40); // long enough that trailing junk is not cut off and accepted
   if (since && !isRealDate(since)) {
     return NextResponse.json({ error: `since must be a real date in YYYY-MM-DD form, got "${since}"`, items: [] }, { status: 400, headers: API_HEADERS });
   }

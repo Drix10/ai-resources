@@ -155,7 +155,7 @@ export function createServer({
       const bad = unsearchable(query);
       if (bad) return bad;
       const data = await api('api/articles', { q: query, category, limit, since, page });
-      return formatList(data, `${base}/search?q=${encodeURIComponent(query)}`, page, !!category);
+      return formatList(data, `${base}/search?q=${encodeURIComponent(query)}`, page, !!category?.trim());
     }),
   );
 
@@ -170,7 +170,7 @@ export function createServer({
       const data = await api('api/articles', { category, limit, page });
       // (the category's own slug from the API: a name passed in would give a link that 404s)
       const slug = data.items?.[0]?.categorySlug;
-      return formatList(data, category && slug ? `${base}/categories/${slug}` : base, page, !!category);
+      return formatList(data, category && slug ? `${base}/categories/${slug}` : base, page, !!category?.trim());
     }),
   );
 
