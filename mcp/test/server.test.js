@@ -84,6 +84,20 @@ test('package.json, server.json and VERSION carry the same version', async () =>
   assert.deepEqual([pkg.version, reg.version, ...reg.packages.map((p) => p.version)], [VERSION, VERSION, VERSION]);
 });
 
+test('a 200 that is not JSON is an error, and is not cached', async () => {
+  let n = 0;
+  const { call, calls } = await connect({
+    '/api/articles': () => (++n === 1 ? [200, '<html><body>Sign in to continue</body></html>'] : [200, { items: [ITEM], total: 7 }]),
+  });
+  const first = await call('latest', {});
+  assert.equal(first.isError, true);
+  assert.match(first.text, /Non-JSON response from /);
+  const second = await call('latest', {});
+  assert.equal(second.isError, undefined);
+  assert.match(second.text, /1 of 7 briefings/);
+  assert.equal(calls.length, 2, 'the failed body was not served from the cache');
+});
+
 test('latest_by_company reports an empty result', async () => {
   const { call } = await connect({ '/api/articles': [200, { items: [], total: 0 }] });
   const r = await call('latest_by_company', { company: 'Nobody Labs' });

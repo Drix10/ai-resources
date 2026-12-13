@@ -62,6 +62,8 @@ export function cacheTtlMs(value) {
 const CACHE_MAX = 200;
 const RETRIES = 2;
 const RETRY_AFTER_MAX_MS = 3000;
+// Per request try: a server that accepts the connection and never answers must not hold the tool call.
+const FETCH_TIMEOUT_MS = 10_000;
 
 // Retry-After in seconds (the form the API sends), capped; null when absent or not a number of seconds.
 function retryAfterMs(res) {
@@ -93,7 +95,7 @@ export function createServer({
     for (let attempt = 0; ; attempt++) {
       let res;
       try {
-        res = await fetchImpl(url, init);
+        res = await fetchImpl(url, { ...init, signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) });
       } catch (e) {
         if (attempt >= RETRIES) throw e;
         await sleep(500 * (attempt + 1));
@@ -112,8 +114,18 @@ export function createServer({
     if (hit && hit.expires > now()) return hit.body;
     cache.delete(key);
     const res = await fetchWithRetry(url, { headers: { Accept: 'application/json', 'User-Agent': `ai-resources-mcp/${VERSION}` } });
-    const body = await res.json().catch(() => ({}));
-    if (!res.ok) throw new Error(body.error || `HTTP ${res.status} from ${url}`);
+    const raw = await res.text();
+    let body = null;
+    try {
+      body = JSON.parse(raw);
+    } catch {
+      body = null;
+    }
+    if (!res.ok) throw new Error(body?.error || `HTTP ${res.status} from ${url}`);
+    // A proxy page or captive portal with status 200 is not an empty result: report it, and do not cache it.
+    if (!body || typeof body !== 'object' || (body.items !== undefined && !Array.isArray(body.items)) || (body.movements !== undefined && !Array.isArray(body.movements))) {
+      throw new Error(`Non-JSON response from ${url}`);
+    }
     cacheSet(key, body);
     return body;
   }
@@ -130,7 +142,7 @@ export function createServer({
   async function digest(path) {
     const encoded = path.split('/').map(encodeURIComponent).join('/');
     const link = BLOB_BASE + encoded;
-    const res = await fetchImpl(RAW_BASE + encoded, { headers: { 'User-Agent': `ai-resources-mcp/${VERSION}` } });
+    const res = await fetchImpl(RAW_BASE + encoded, { headers: { 'User-Agent': `ai-resources-mcp/${VERSION}` }, signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) });
     if (res.status === 404) return fail(`No digest found at ${link}.`);
     if (!res.ok) throw new Error(`HTTP ${res.status} from ${link}`);
     return text(`${await res.text()}\n\nSource: ${link}\n${DATA_LINE}`);
