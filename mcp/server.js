@@ -40,8 +40,11 @@ function formatItem(a, i) {
   return lines.join('\n');
 }
 
-function formatList(data, pageUrl, requested = 1) {
-  if (!data.items?.length) return text(`No briefings found.\nSource: ${pageUrl}\n${DATA_LINE}`);
+function formatList(data, pageUrl, requested = 1, filtered = false) {
+  if (!data.items?.length) {
+    const hint = filtered ? ' Check the category name or slug with list_categories.' : '';
+    return text(`No briefings found.${hint}\nSource: ${pageUrl}\n${DATA_LINE}`);
+  }
   // The API's own page and totalPages: a requested page past the end is not shown as if it were that page.
   const page = data.page ?? requested;
   const total = data.totalPages ?? page;
@@ -152,7 +155,7 @@ export function createServer({
       const bad = unsearchable(query);
       if (bad) return bad;
       const data = await api('api/articles', { q: query, category, limit, since, page });
-      return formatList(data, `${base}/search?q=${encodeURIComponent(query)}`, page);
+      return formatList(data, `${base}/search?q=${encodeURIComponent(query)}`, page, !!category);
     }),
   );
 
@@ -167,7 +170,7 @@ export function createServer({
       const data = await api('api/articles', { category, limit, page });
       // (the category's own slug from the API: a name passed in would give a link that 404s)
       const slug = data.items?.[0]?.categorySlug;
-      return formatList(data, category && slug ? `${base}/categories/${slug}` : base, page);
+      return formatList(data, category && slug ? `${base}/categories/${slug}` : base, page, !!category);
     }),
   );
 
