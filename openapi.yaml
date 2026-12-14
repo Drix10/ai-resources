@@ -6,7 +6,7 @@ info:
     on the AI Resources blog (over 3,000, growing with every run): what shipped,
     who raised, what the numbers were, with links to the original posts.
 
-    No key and no account are needed; CORS is open. Every response carries a
+    No key and no account are needed; CORS is open. Data responses carry a
     `license` string asking for attribution:
     `Data: github.com/Drix10/ai-resources (CC BY 4.0)`.
 
@@ -27,6 +27,31 @@ tags:
   - name: signals
     description: The names rising in AI this week.
 paths:
+  /api/health:
+    get:
+      operationId: getArchiveHealth
+      summary: Report the archive and signals snapshot freshness.
+      responses:
+        '200':
+          description: Current archive metadata. A null date indicates that no date is available yet.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [ok, newestBriefing, briefings, signalsAsOf]
+                properties:
+                  ok:
+                    type: boolean
+                    const: true
+                  newestBriefing:
+                    type: [string, 'null']
+                    format: date
+                  briefings:
+                    type: integer
+                    minimum: 0
+                  signalsAsOf:
+                    type: [string, 'null']
+                    format: date
   /api/articles:
     get:
       operationId: listArticles
