@@ -1,11 +1,12 @@
 # MCP
 
-The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 473 briefings that mention it, from every category, newest first.
+The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 474 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-14 | [Swarms Marketplace launch with 7,200+ agents, 90% seller share](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-291.md#-swarms-marketplace-launch-with-7200-agents-90-seller-share) | AI for Content Creation and Marketing |
 | 2026-12-12 | [WebMCP agents 75% faster and 90% fewer tokens vs UI](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-webmcp-agents-75-faster-and-90-fewer-tokens-vs-ui) | AI Developer Tools |
 | 2026-12-12 | [Laminary layer free beta with model connectors](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-laminary-layer-free-beta-with-model-connectors) | AI Developer Tools |
 | 2026-12-12 | [OpenPixel – AI agents edit sprites and voxels on desktop](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-281.md#-openpixel--ai-agents-edit-sprites-and-voxels-on-desktop) | AI in Real Estate and Property Tech |
@@ -105,4 +106,3 @@ The Model Context Protocol: servers, clients and the tools built on it. The 100 
 | 2026-09-27 | [AI Browser with MCP](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-281.md#-ai-browser-with-mcp) | Tech VIPs |
 | 2026-09-26 | [Agentic Engineering from Scratch](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-285.md#-agentic-engineering-from-scratch) | Devs, Designers, DevRel |
 | 2026-09-26 | [Pacing the Frontier with MCP Integrations](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-262.md#-pacing-the-frontier-with-mcp-integrations) | AI Holodeck and Virtual Worlds |
-| 2026-09-26 | [MCP Bridge for Poke and Grok Bot](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-250.md#-mcp-bridge-for-poke-and-grok-bot) | AI in Enterprise Applications |

@@ -1,11 +1,14 @@
 # Chips & compute
 
-GPUs, TPUs, accelerators and data centers. The 100 newest of 1,195 briefings that mention it, from every category, newest first.
+GPUs, TPUs, accelerators and data centers. The 100 newest of 1,198 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-14 | [Black Box wins $500M US data centre order, adds $300M new work](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-262.md#-black-box-wins-500m-us-data-centre-order-adds-300m-new-work) | PR and Communications |
+| 2026-12-13 | [Intel CPU + $50 FPGA runs 35B LLM at 20 tps with 128K context](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-295.md#-intel-cpu--50-fpga-runs-35b-llm-at-20-tps-with-128k-context) | AI Education |
+| 2026-12-13 | [Huawei $140B revenue, 1M+ Ascend chips, 2.8T model](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-295.md#-huawei-140b-revenue-1m-ascend-chips-28t-model) | AI Education |
 | 2026-12-12 | [Vision-Language Identity Reranking for TIPR announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-312.md#-vision-language-identity-reranking-for-tipr-announced) | AI Organizations and Media |
 | 2026-12-10 | [Ai2 Model 72.6B Parameters Trained on 3,072 Cloud TPUs](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-328.md#-ai2-model-726b-parameters-trained-on-3072-cloud-tpus) | AI Developer Tools |
 | 2026-12-10 | [CPU output more than double, still short, capacity 2H 2027](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-294.md#-cpu-output-more-than-double-still-short-capacity-2h-2027) | Tech Infrastructure |
@@ -103,6 +106,3 @@ GPUs, TPUs, accelerators and data centers. The 100 newest of 1,195 briefings tha
 | 2026-11-14 | [Claude creates 4K Blender film, 12.5k lines, $20 GPU](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-284.md#-claude-creates-4k-blender-film-125k-lines-20-gpu) | AI Education |
 | 2026-11-14 | [Pixio Montage launch – videos up to 6 min, films 30 s-7 min](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-284.md#-pixio-montage-launch--videos-up-to-6-min-films-30-s-7-min) | AI Education |
 | 2026-11-13 | [Tier IV at Edge Chiplet Forum open-source AI chip](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-282.md#-tier-iv-at-edge-chiplet-forum-open-source-ai-chip) | AI Driven Vehicles and Transportation |
-| 2026-11-13 | [DeepSeek V4 Flash GPU thread count inference shows B200 usage](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-281.md#-deepseek-v4-flash-gpu-thread-count-inference-shows-b200-usage) | AI Professionals and Community |
-| 2026-11-13 | [PearlQuant cuts KV cache storage 65% and boosts throughput](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-278.md#-pearlquant-cuts-kv-cache-storage-65-and-boosts-throughput) | AI Consulting and Expertise |
-| 2026-11-13 | [Shadertoy Real-Time Audio added – GPU audio generation now live](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-273.md#-shadertoy-real-time-audio-added--gpu-audio-generation-now-live) | AR VR Professionals and Community |

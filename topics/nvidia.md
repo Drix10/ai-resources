@@ -1,11 +1,15 @@
 # NVIDIA
 
-NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 871 briefings that mention it, from every category, newest first.
+NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 875 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-14 | [Devansh – 3k MRR, NVIDIA & Google grants, Vercel X acceptance](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-320.md#-devansh--3k-mrr-nvidia--google-grants-vercel-x-acceptance) | AI Leaders and Thinkers |
+| 2026-12-14 | [Qwen3.5-9B booted from BIOS at 105.4 tok/s on RTX 3090](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-284.md#-qwen35-9b-booted-from-bios-at-1054-toks-on-rtx-3090) | Founders and Entrepreneurs |
+| 2026-12-14 | [Jensen Huang Scandal – Trump admin allowed H200 chip sales with 25% US cut](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-262.md#-jensen-huang-scandal--trump-admin-allowed-h200-chip-sales-with-25-us-cut) | PR and Communications |
+| 2026-12-13 | [Huawei $140B revenue, 1M+ Ascend chips, 2.8T model](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-295.md#-huawei-140b-revenue-1m-ascend-chips-28t-model) | AI Education |
 | 2026-12-10 | [Kash Patel triple-leveraged chip fund purchase and sale](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-320.md#-kash-patel-triple-leveraged-chip-fund-purchase-and-sale) | Tech VIPs |
 | 2026-12-10 | [Meta brain encoder – linear probe 18.3, attentive 69.2 on EEG task](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-283.md#-meta-brain-encoder--linear-probe-183-attentive-692-on-eeg-task) | AI in Enterprise Applications |
 | 2026-12-10 | [MEMO reconstructs dynamic scenes and extracts per-frame meshes](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-280.md#-memo-reconstructs-dynamic-scenes-and-extracts-per-frame-meshes) | AI in Real Estate and Property Tech |
@@ -102,7 +106,3 @@ NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 871 briefin
 | 2026-11-08 | [TSMC considers 3D DRAM production at Nvidia's request](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-241.md#-tsmc-considers-3d-dram-production-at-nvidias-request) | Tech Companies and News |
 | 2026-11-07 | [AutoAlign open-sourced by NVIDIA, no benchmarks shipped](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-279.md#-autoalign-open-sourced-by-nvidia-no-benchmarks-shipped) | AI Education |
 | 2026-11-07 | [MiniMax H3 Reference-to-Video style LoRA trained on Dell tower](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-277.md#-minimax-h3-reference-to-video-style-lora-trained-on-dell-tower) | AI Powered Film and Media |
-| 2026-11-07 | [NVIDIA TEE inference on H200, Tier 3+ partner](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-262.md#-nvidia-tee-inference-on-h200-tier-3-partner) | Decentralized AI |
-| 2026-11-07 | [Coinbase CEO backs tokenizing COIN stock, 67 firms object to tokenized shares](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-261.md#-coinbase-ceo-backs-tokenizing-coin-stock-67-firms-object-to-tokenized-shares) | Crypto and Web3 |
-| 2026-11-06 | [E-Gaborformer – strictly causal speech recognizer with 19MB constant streaming state](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-283.md#-e-gaborformer--strictly-causal-speech-recognizer-with-19mb-constant-streaming-state) | AI Generated Music and Audio |
-| 2026-11-06 | [Vork 3D engine 2,500-token API renders 1M birds in 97 s](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-278.md#-vork-3d-engine-2500-token-api-renders-1m-birds-in-97-s) | Tech Infrastructure |

@@ -4,6 +4,11 @@ Model and product releases by the companies in [topics](topics/README.md), newes
 
 ## December 2026
 
+- **Dec 14** · [OpenFace v0.4.1 release adds local UI dashboard](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-330.md#-openface-v041-release-adds-local-ui-dashboard) <sub>AI Developer Tools</sub>
+- **Dec 14** · [CosyVoice AI voice keyboard launch by Alibaba Qwen Audio](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-318.md#-cosyvoice-ai-voice-keyboard-launch-by-alibaba-qwen-audio) <sub>AI Companies and Ventures</sub>
+- **Dec 14** · [GPT-6.3 Astra now available on Pollo AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-301.md#-gpt-63-astra-now-available-on-pollo-ai) <sub>AI Holodeck and Virtual Worlds</sub>
+- **Dec 14** · [GPT-6.3 Astra launch with 4x speed over GPT-6.2 Sol](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-285.md#-gpt-63-astra-launch-with-4x-speed-over-gpt-62-sol) <sub>AI in Enterprise Applications</sub>
+- **Dec 13** · [GPT-6.3 Astra now available on OpenRead today](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-295.md#-gpt-63-astra-now-available-on-openread-today) <sub>AI Education</sub>
 - **Dec 12** · [GPT-6.3 Astra launches underwater visuals, 3x usage boost](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-317.md#-gpt-63-astra-launches-underwater-visuals-3x-usage-boost) <sub>AI Companies and Ventures</sub>
 - **Dec 10** · [Qwen4-35B-A3B released on Concentrate with 3B active MoE](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-328.md#-qwen4-35b-a3b-released-on-concentrate-with-3b-active-moe) <sub>AI Developer Tools</sub>
 - **Dec 10** · [Claude Explore app store launch beta on web and desktop](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-289.md#-claude-explore-app-store-launch-beta-on-web-and-desktop) <sub>AI Consulting and Expertise</sub>
@@ -205,11 +210,3 @@ Model and product releases by the companies in [topics](topics/README.md), newes
 - **Oct 7** · [Claude Haiku 5.5 rolls out on Zapier with early AutomationBench boost](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-256.md#-claude-haiku55-rolls-out-on-zapier-with-early-automationbench-boost) <sub>AR VR Companies and Development</sub>
 - **Oct 7** · [Perplexity releases pplx-embed-v2-late embedding models](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-255.md#-perplexity-releases-pplx-embed-v2-late-embedding-models) <sub>Computer Vision and AI Applications</sub>
 - **Oct 7** · [OpenAI launches GPT-6 in ChatGPT with Intelligent UI](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-231.md#-openai-launches-gpt-6-in-chatgpt-with-intelligent-ui) <sub>PR and Communications</sub>
-- **Oct 7** · [Haiku 5.5 released on Claude Platform, 75% cheaper than 4.5](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-229.md#-haiku-55-released-on-claude-platform-75-cheaper-than-45) <sub>Spatial Computing</sub>
-- **Oct 6** · [Minerva MCP launches in ChatGPT, Claude, Muse and adds Personas](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-285.md#-minerva-mcp-launches-in-chatgpt-claude-muse-and-adds-personas) <sub>VC Firms</sub>
-- **Oct 6** · [RealityHD v5.0 released for native RealityKit Vision Pro apps](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-229.md#-realityhd-v50-released-for-native-realitykit-vision-pro-apps) <sub>Spatial Computing</sub>
-- **Oct 5** · [GLM 5.3 Flash NVFP4-QAD Release](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-252.md#-glm-53-flash-nvfp4-qad-release) <sub>AR VR Professionals and Community</sub>
-
-## September 2026
-
-- **Sep 30** · [Open-Source Security - GLM-5.3 Vulnerability Defense](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-277.md#-open-source-security---glm-53-vulnerability-defense) <sub>AI Companies and Ventures</sub>

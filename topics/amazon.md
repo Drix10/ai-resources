@@ -1,11 +1,13 @@
 # Amazon & AWS
 
-Amazon, AWS, Bedrock and Alexa. The 100 newest of 424 briefings that mention it, from every category, newest first.
+Amazon, AWS, Bedrock and Alexa. The 100 newest of 426 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-14 | [Langfuse AI Gateway adds AWS Bedrock IAM, Azure Entra ID](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-330.md#-langfuse-ai-gateway-adds-aws-bedrock-iam-azure-entra-id) | AI Developer Tools |
+| 2026-12-14 | [Axon testing face recognition, Ring LPR, and Taser drones](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-262.md#-axon-testing-face-recognition-ring-lpr-and-taser-drones) | PR and Communications |
 | 2026-12-10 | [Amazon Ergo leads US open weights models with 38 AI Index score](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-328.md#-amazon-ergo-leads-us-open-weights-models-with-38-ai-index-score) | AI Developer Tools |
 | 2026-12-10 | [Reeldrop delivers 600k autodms and 6.3k reels scheduled](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-294.md#-reeldrop-delivers-600k-autodms-and-63k-reels-scheduled) | Tech Infrastructure |
 | 2026-12-06 | [Colossus 2 – 1,246 MW IT power announced](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-319.md#-colossus-2--1246-mw-it-power-announced) | Tech VIPs |
@@ -104,5 +106,3 @@ Amazon, AWS, Bedrock and Alexa. The 100 newest of 424 briefings that mention it,
 | 2026-09-08 | [AWS - Centralizing AWS PrivateLink Interface Endpoints](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-237.md#-aws---centralizing-aws-privatelink-interface-endpoints) | Tech Infrastructure |
 | 2026-09-07 | [AI Toys Come Alive - Real-Time Voice AI × Interactive Entertainment](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-241.md#-ai-toys-come-alive---real-time-voice-ai--interactive-entertainment) | AI Generated Music and Audio |
 | 2026-09-07 | [Amazing Prompts](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-222.md#-amazing-prompts) | Investors and Venture Capital |
-| 2026-09-06 | [AI & Tech Business News](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-235.md#-ai--tech-business-news) | Tech Infrastructure |
-| 2026-09-05 | [Tools - AWS Billing Micro-Transactions](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-260.md#-tools---aws-billing-micro-transactions) | Devs, Designers, DevRel |
