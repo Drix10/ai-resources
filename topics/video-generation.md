@@ -1,11 +1,13 @@
 # Video generation
 
-Models and tools that make video. The 100 newest of 850 briefings that mention it, from every category, newest first.
+Models and tools that make video. The 100 newest of 852 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-14 | [HappyWan live; Alibaba video model generates 45 seconds with 70 references](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-301.md#-happywan-live-alibaba-video-model-generates-45-seconds-with-70-references) | AI Holodeck and Virtual Worlds |
+| 2026-12-14 | [Kling 4.5 Preview – coming soon to Renoise](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-301.md#-kling-45-preview--coming-soon-to-renoise) | AI Holodeck and Virtual Worlds |
 | 2026-12-12 | [Kling 4.5 – announced, heading to Sunra AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-300.md#-kling-45--announced-heading-to-sunra-ai) | AI Holodeck and Virtual Worlds |
 | 2026-12-12 | [Born of the Tide 105-minute AI animated feature](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-290.md#-born-of-the-tide-105-minute-ai-animated-feature) | AI Consulting and Expertise |
 | 2026-12-10 | [JoggAI – AI avatar video generator announced for real-estate agents](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-299.md#-joggai--ai-avatar-video-generator-announced-for-real-estate-agents) | AI Holodeck and Virtual Worlds |
@@ -104,5 +106,3 @@ Models and tools that make video. The 100 newest of 850 briefings that mention i
 | 2026-09-12 | [AI Tools - AI Video Generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-246.md#-ai-tools---ai-video-generation) | AI Holodeck and Virtual Worlds |
 | 2026-09-10 | [CFO.ai](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-260.md#-cfoai) | Tech VIPs |
 | 2026-09-10 | [Event - Runway AI Summit](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-245.md#-event---runway-ai-summit) | AI Holodeck and Virtual Worlds |
-| 2026-09-08 | [AI - Prompt Library for Video Directing Techniques](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-227.md#-ai---prompt-library-for-video-directing-techniques) | AR VR Professionals and Community |
-| 2026-09-07 | [PRISM-Bench: An Audio-Centric Diagnostic Benchmark for Text-to-Audio-Video Generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-241.md#-prism-bench-an-audio-centric-diagnostic-benchmark-for-text-to-audio-video-generation) | AI Generated Music and Audio |

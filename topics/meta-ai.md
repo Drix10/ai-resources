@@ -1,11 +1,13 @@
 # Meta AI
 
-Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 670 briefings that mention it, from every category, newest first.
+Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 672 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-14 | [Meta outage disrupts Instagram, Facebook and WhatsApp](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-295.md#-meta-outage-disrupts-instagram-facebook-and-whatsapp) | Tech Infrastructure |
+| 2026-12-14 | [Meta Muse Charm – $299 AI device announced](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-275.md#-meta-muse-charm--299-ai-device-announced) | Investors and Venture Capital |
 | 2026-12-12 | [Ollie: 60-70% off the first box in Ollie ads (The Farmer's Dog: 50%)](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-321.md#-ollie-60-70-off-the-first-box-in-ollie-ads-the-farmers-dog-50) | Tech VIPs |
 | 2026-12-10 | [Universal Brain Model release ranks first on NeuralBench devices](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-329.md#-universal-brain-model-release-ranks-first-on-neuralbench-devices) | CS Academics |
 | 2026-12-10 | [Grüns runs 271 active Meta ads, 76 sell Grinch drop](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-289.md#-grüns-runs-271-active-meta-ads-76-sell-grinch-drop) | AI for Content Creation and Marketing |
@@ -104,5 +106,3 @@ Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 670 brie
 | 2026-10-07 | [Biohub $1.8B virtual cell effort backed by DeepMind, Meta, Isomorphic Labs](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-270.md#-biohub-18b-virtual-cell-effort-backed-by-deepmind-meta-isomorphic-labs) | AI in Healthcare and Science |
 | 2026-10-07 | [Duuro WebXR Simulator Shows Meta Glasses 70°×66° FOV vs Quest 3 110°×96°](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-229.md#-duuro-webxr-simulator-shows-meta-glasses-7066-fov-vs-quest3-11096) | Spatial Computing |
 | 2026-10-07 | [Angel investment exit rates by former big‑tech employees](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-228.md#-angel-investment-exit-rates-by-former-bigtech-employees) | Tech Companies and News |
-| 2026-10-06 | [Minerva MCP launches in ChatGPT, Claude, Muse and adds Personas](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-285.md#-minerva-mcp-launches-in-chatgpt-claude-muse-and-adds-personas) | VC Firms |
-| 2026-10-05 | [AI Research - Open Mathematical Problems](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-276.md#-ai-research---open-mathematical-problems) | AI Organizations and Media |

@@ -1,11 +1,17 @@
 # Robotics
 
-Robots, humanoids and robot learning. The 100 newest of 2,575 briefings that mention it, from every category, newest first.
+Robots, humanoids and robot learning. The 100 newest of 2,581 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-14 | [Claude model gave 3-year-old chef's knife in 30 of 100 runs](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-313.md#-claude-model-gave-3-year-old-chefs-knife-in-30-of-100-runs) | AI Organizations and Media |
+| 2026-12-14 | [Helpful, Honest, and Harmless Robots stress-test results](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-313.md#-helpful-honest-and-harmless-robots-stress-test-results) | AI Organizations and Media |
+| 2026-12-14 | [FaradayFuture exits EV manufacturing, shifts to AI](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-298.md#-faradayfuture-exits-ev-manufacturing-shifts-to-ai) | AI and Robotics Applications |
+| 2026-12-14 | [Gemma-4-26B-A4B post-training for agentic robotics 17% task success](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-298.md#-gemma-4-26b-a4b-post-training-for-agentic-robotics-17-task-success) | AI and Robotics Applications |
+| 2026-12-14 | [Robots hike Hong Kong mountain trail, ATEC2026 final, $150K prize](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-298.md#-robots-hike-hong-kong-mountain-trail-atec2026-final-150k-prize) | AI and Robotics Applications |
+| 2026-12-14 | [Google Robotics Engineering Blueprint released with free repos](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-298.md#-google-robotics-engineering-blueprint-released-with-free-repos) | AI and Robotics Applications |
 | 2026-12-12 | [One Parametric CAD for a Whole Part Family](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-287.md#-one-parametric-cad-for-a-whole-part-family) | Computer Vision and AI Applications |
 | 2026-12-12 | [Bagel-Robotics-1 ranked No. 3 on RoboDojo benchmark](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-279.md#-bagel-robotics-1-ranked-no-3-on-robodojo-benchmark) | Decentralized AI |
 | 2026-12-12 | [Matic robot vacuum sells 13,000 units, $15-20M revenue](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-261.md#-matic-robot-vacuum-sells-13000-units-15-20m-revenue) | PR and Communications |
@@ -100,9 +106,3 @@ Robots, humanoids and robot learning. The 100 newest of 2,575 briefings that men
 | 2026-11-10 | [SuperMimic trains humanoid tracker in 3 hours on one GPU](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-280.md#-supermimic-trains-humanoid-tracker-in-3-hours-on-one-gpu) | AI Driven Vehicles and Transportation |
 | 2026-11-10 | [Anchor 1 controller launches, lowest tracking errors](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-280.md#-anchor-1-controller-launches-lowest-tracking-errors) | AI Professionals and Community |
 | 2026-11-10 | [Fable 5.2 improves robot control on RoboDojo benchmark](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-280.md#-fable-52-improves-robot-control-on-robodojo-benchmark) | AI Professionals and Community |
-| 2026-11-10 | [HiRE training-free reward recipe calibrates similarity-based rewards](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-280.md#-hire-training-free-reward-recipe-calibrates-similarity-based-rewards) | AI Professionals and Community |
-| 2026-11-09 | [GR00T 2 new generation world-action model announced](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-284.md#-gr00t-2-new-generation-world-action-model-announced) | AI and Robotics Applications |
-| 2026-11-09 | [GPT-6 Astra stands dominoes in robot arm test](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-284.md#-gpt-6-astra-stands-dominoes-in-robot-arm-test) | AI and Robotics Applications |
-| 2026-11-09 | [LocusRobotics collaborative AMR deployment 200 robots](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-283.md#-locusrobotics-collaborative-amr-deployment-200-robots) | AI and Robotics Applications |
-| 2026-11-09 | [RLWRLD investment to advance robotics models](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-283.md#-rlwrld-investment-to-advance-robotics-models) | AI and Robotics Applications |
-| 2026-11-09 | [Steertuning – few-shot robot task adaptation in under 5 min](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-280.md#-steertuning--few-shot-robot-task-adaptation-in-under-5-min) | AI Driven Vehicles and Transportation |

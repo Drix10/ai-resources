@@ -1,11 +1,15 @@
 # Google DeepMind
 
-Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 1,030 briefings that mention it, from every category, newest first.
+Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 1,034 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-14 | [Oxylabs Web API supports Bing AI Mode](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-318.md#-oxylabs-web-api-supports-bing-ai-mode) | AI Companies and Ventures |
+| 2026-12-14 | [Gemma-4-26B-A4B post-training for agentic robotics 17% task success](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-298.md#-gemma-4-26b-a4b-post-training-for-agentic-robotics-17-task-success) | AI and Robotics Applications |
+| 2026-12-14 | [Claude and Gemini process 3,245 clips for BOSS bloopers](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-284.md#-claude-and-gemini-process-3245-clips-for-boss-bloopers) | AI Powered Film and Media |
+| 2026-12-14 | [Gemini 2.5 Flash-Lite used as fallback in RatHat](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-257.md#-gemini-25-flash-lite-used-as-fallback-in-rathat) | Cybersecurity and Tech |
 | 2026-12-12 | [SoundingBoxes – dense audio-visual grounding model announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-300.md#-soundingboxes--dense-audio-visual-grounding-model-announced) | AI Generated Music and Audio |
 | 2026-12-12 | [Gemini 4 now in Notebook with faster responses](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-300.md#-gemini-4-now-in-notebook-with-faster-responses) | AI Holodeck and Virtual Worlds |
 | 2026-12-12 | [hybrid-voxel-sprite demo with Gemini 4 Neon](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-281.md#-hybrid-voxel-sprite-demo-with-gemini-4-neon) | AI in Real Estate and Property Tech |
@@ -102,7 +106,3 @@ Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 
 | 2026-10-30 | [Gemini 4 Argon vs Claude Opus 5.5 phone use – Argon won](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-305.md#-gemini-4-argon-vs-claude-opus-55-phone-use--argon-won) | AI Developer Tools |
 | 2026-10-29 | [Gemini adds document generation, preview and edit](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-305.md#-gemini-adds-document-generation-preview-and-edit) | CS Academics |
 | 2026-10-29 | [Phonic-1 2nd on MIVAS Bench, first non-big-lab top-3](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-301.md#-phonic-1-2nd-on-mivas-bench-first-non-big-lab-top-3) | AI Developer Tools |
-| 2026-10-29 | [Coding Agent token usage: 235-token default prompt](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-297.md#-coding-agent-token-usage-235-token-default-prompt) | Tech VIPs |
-| 2026-10-29 | [Gemini 4 Carbon benchmark 65.2% vs Claude Opus 5.5 66.4%](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-272.md#-gemini-4-carbon-benchmark-652-vs-claude-opus-55-664) | AI Powered Film and Media |
-| 2026-10-29 | [The Economics of Intelligence paper released – DeepMind research on AGI economics](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-270.md#-the-economics-of-intelligence-paper-released--deepmind-research-on-agi-economics) | AI Driven Vehicles and Transportation |
-| 2026-10-29 | [The Economics of Intelligence released by Google DeepMind](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-257.md#-the-economics-of-intelligence-released-by-google-deepmind) | The Exponential Future |

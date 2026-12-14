@@ -1,11 +1,18 @@
 # Anthropic
 
-Anthropic and the Claude models, apps and Claude Code. The 100 newest of 1,800 briefings that mention it, from every category, newest first.
+Anthropic and the Claude models, apps and Claude Code. The 100 newest of 1,807 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-14 | [Claude model gave 3-year-old chef's knife in 30 of 100 runs](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-313.md#-claude-model-gave-3-year-old-chefs-knife-in-30-of-100-runs) | AI Organizations and Media |
+| 2026-12-14 | [Helpful, Honest, and Harmless Robots stress-test results](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-313.md#-helpful-honest-and-harmless-robots-stress-test-results) | AI Organizations and Media |
+| 2026-12-14 | [Claude and Gemini process 3,245 clips for BOSS bloopers](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-284.md#-claude-and-gemini-process-3245-clips-for-boss-bloopers) | AI Powered Film and Media |
+| 2026-12-14 | [Australian PM urges AI firms to keep humans in control, cites A$180M loss](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-262.md#-australian-pm-urges-ai-firms-to-keep-humans-in-control-cites-a180m-loss) | PR and Communications |
+| 2026-12-14 | [South Korea AI for All launches, claimed 90% performance](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-262.md#-south-korea-ai-for-all-launches-claimed-90-performance) | PR and Communications |
+| 2026-12-14 | [Dario Amodei on 60 Minutes – AI building AI 30% faster](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-262.md#-dario-amodei-on-60-minutes--ai-building-ai-30-faster) | PR and Communications |
+| 2026-12-13 | [Anthropic Model 7 pause pretraining for 6+ weeks](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-295.md#-anthropic-model-7-pause-pretraining-for-6-weeks) | AI Education |
 | 2026-12-12 | [WebMCP agents 75% faster and 90% fewer tokens vs UI](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-webmcp-agents-75-faster-and-90-fewer-tokens-vs-ui) | AI Developer Tools |
 | 2026-12-12 | [Telnyx agent-cli launched with npm install command](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-telnyx-agent-cli-launched-with-npm-install-command) | AI Developer Tools |
 | 2026-12-12 | [Laminary layer free beta with model connectors](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-laminary-layer-free-beta-with-model-connectors) | AI Developer Tools |
@@ -99,10 +106,3 @@ Anthropic and the Claude models, apps and Claude Code. The 100 newest of 1,800 b
 | 2026-11-21 | [Claude generate images – 3 ways tested, template got every word right](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-282.md#-claude-generate-images--3-ways-tested-template-got-every-word-right) | AI for Content Creation and Marketing |
 | 2026-11-21 | [Pictory MCP adds AI chat video creation feature](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-282.md#-pictory-mcp-adds-ai-chat-video-creation-feature) | AI for Content Creation and Marketing |
 | 2026-11-21 | [ai_timon demo videos released showing auto-switch to GPT](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-276.md#-ai_timon-demo-videos-released-showing-auto-switch-to-gpt) | AI in Enterprise Applications |
-| 2026-11-21 | [Godot-MCP connects AI agents to Godot editor](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-273.md#-godot-mcp-connects-ai-agents-to-godot-editor) | AI in Real Estate and Property Tech |
-| 2026-11-21 | [Claude AI and Levent Alpöge claim Riemann hypothesis proof in Lean 20 November 2026](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-256.md#-claude-ai-and-levent-alpöge-claim-riemann-hypothesis-proof-in-lean-20-november-2026) | Quantum Computing |
-| 2026-11-21 | [Generalized Riemann Hypothesis proof 940 pages released](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-253.md#-generalized-riemann-hypothesis-proof-940-pages-released) | Spatial Computing |
-| 2026-11-21 | [Anthropic IPO, Nvidia Q3 results, TSMC $500M AI fund](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-248.md#-anthropic-ipo-nvidia-q3-results-tsmc-500m-ai-fund) | Tech Companies and News |
-| 2026-11-21 | [Inkling 2 Mini runs Opus 4.5 on RTX 3080](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-248.md#-inkling-2-mini-runs-opus-45-on-rtx-3080) | Tech Companies and News |
-| 2026-11-20 | [emulators/ai new local OpenAI & Anthropic API emulator](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-310.md#-emulatorsai-new-local-openai--anthropic-api-emulator) | AI Leaders and Thinkers |
-| 2026-11-20 | [Claude Canva integration steps and brand kit prompts](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-285.md#-claude-canva-integration-steps-and-brand-kit-prompts) | AI Artists and Creators |

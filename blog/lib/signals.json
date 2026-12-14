@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-12",
-  "stories": 617,
+  "asOf": "2026-12-14",
+  "stories": 605,
   "rising": [
     {
       "name": "Nano Banana",
@@ -63,25 +63,32 @@
     },
     {
       "name": "HappyWan",
-      "stage": "new",
-      "stories": 11,
-      "expected": 0,
+      "stage": "rising",
+      "stories": 10,
+      "expected": 0.2,
       "weeks": [
         0,
         0,
-        0,
-        11
+        2,
+        10
       ],
-      "accounts": 11,
+      "accounts": 10,
       "categories": [
+        "AI Holodeck and Virtual Worlds",
         "AI Companies and Ventures",
         "AI Generated Music and Audio",
         "AI for Content Creation and Marketing",
         "AI Artists and Creators",
-        "AI Consulting and Expertise",
-        "AI Holodeck and Virtual Worlds"
+        "AI Consulting and Expertise"
       ],
       "samples": [
+        {
+          "headline": "HappyWan live; Alibaba video model generates 45 seconds with 70 references",
+          "date": "2026-12-14",
+          "category": "AI Holodeck and Virtual Worlds",
+          "url": "https://x.com/recraftai/status/2132426237763022876",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-301.md#-happywan-live-alibaba-video-model-generates-45-seconds-with-70-references"
+        },
         {
           "headline": "imgnAI Katana API adds HappyWan with 45-second video output",
           "date": "2026-12-10",
@@ -109,13 +116,64 @@
           "category": "AI Artists and Creators",
           "url": "https://x.com/Scenario_gg/status/2130602948417720730",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-289.md#-happywan--blender-new-default-for-short-films"
+        }
+      ]
+    },
+    {
+      "name": "GPT-6.3 Astra",
+      "stage": "new",
+      "stories": 8,
+      "expected": 0,
+      "weeks": [
+        0,
+        0,
+        0,
+        8
+      ],
+      "accounts": 8,
+      "categories": [
+        "AI Companies and Ventures",
+        "AI Holodeck and Virtual Worlds",
+        "AI in Enterprise Applications",
+        "AI Education",
+        "AI Powered Film and Media",
+        "AI Leaders and Thinkers"
+      ],
+      "samples": [
+        {
+          "headline": "GPT-6.3 Astra live on HIX AI with 1.05M-token context",
+          "date": "2026-12-14",
+          "category": "AI Companies and Ventures",
+          "url": "https://x.com/HIX_AI_/status/2132411293160366268",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-318.md#-gpt-63-astra-live-on-hix-ai-with-105m-token-context"
         },
         {
-          "headline": "Dreamina adds HappyWan, cuts cost 33% vs Seedance 2.5, $0.015/s price",
-          "date": "2026-12-09",
-          "category": "AI Consulting and Expertise",
-          "url": "https://x.com/AngryTomtweets/status/2130580132767440927",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-288.md#-dreamina-adds-happywan-cuts-cost-33-vs-seedance-25-0015s-price"
+          "headline": "GPT-6.3 Astra now available on Pollo AI",
+          "date": "2026-12-14",
+          "category": "AI Holodeck and Virtual Worlds",
+          "url": "https://x.com/itsPolloAI/status/2132415305708150992",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-301.md#-gpt-63-astra-now-available-on-pollo-ai"
+        },
+        {
+          "headline": "GPT-6.3 Astra launch with 4x speed over GPT-6.2 Sol",
+          "date": "2026-12-14",
+          "category": "AI in Enterprise Applications",
+          "url": "https://x.com/get_akai/status/2132401870648074377",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-285.md#-gpt-63-astra-launch-with-4x-speed-over-gpt-62-sol"
+        },
+        {
+          "headline": "GPT-6.3 Astra now available on OpenRead today",
+          "date": "2026-12-13",
+          "category": "AI Education",
+          "url": "https://x.com/OpenRead_HQ/status/2132141767990427954",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-295.md#-gpt-63-astra-now-available-on-openread-today"
+        },
+        {
+          "headline": "GPT-6.3 Astra launches underwater visuals, 3x usage boost",
+          "date": "2026-12-12",
+          "category": "AI Companies and Ventures",
+          "url": "https://x.com/Manto_ai/status/2131788669011075445",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-317.md#-gpt-63-astra-launches-underwater-visuals-3x-usage-boost"
         }
       ]
     },
@@ -169,54 +227,6 @@
           "category": "Cybersecurity and Tech",
           "url": "https://x.com/testanull/status/2130562417625375067",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-254.md#-nemesiis-technical-write-up-published-with-full-details"
-        }
-      ]
-    },
-    {
-      "name": "Qwen4-35B-A3B",
-      "stage": "new",
-      "stories": 4,
-      "expected": 0,
-      "weeks": [
-        0,
-        0,
-        0,
-        4
-      ],
-      "accounts": 4,
-      "categories": [
-        "AI Developer Tools",
-        "Decentralized AI",
-        "Devs, Designers, DevRel"
-      ],
-      "samples": [
-        {
-          "headline": "Qwen4-35B-A3B new Ollama quantization versions added",
-          "date": "2026-12-12",
-          "category": "AI Developer Tools",
-          "url": "https://x.com/support_huihui/status/2131797785951514659",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-qwen4-35b-a3b-new-ollama-quantization-versions-added"
-        },
-        {
-          "headline": "Qwen4-35B-A3B released on Concentrate with 3B active MoE",
-          "date": "2026-12-10",
-          "category": "AI Developer Tools",
-          "url": "https://x.com/concentrateai/status/2131007869910716769",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-328.md#-qwen4-35b-a3b-released-on-concentrate-with-3b-active-moe"
-        },
-        {
-          "headline": "Qwen4-35B-A3B on QVAC SDK with projector and MTP head",
-          "date": "2026-12-06",
-          "category": "Decentralized AI",
-          "url": "https://x.com/qvac/status/2129546661903143164",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md#-qwen4-35b-a3b-on-qvac-sdk-with-projector-and-mtp-head"
-        },
-        {
-          "headline": "Qwen4-35B-A3B runs on Mac Studio M5 with 128K context",
-          "date": "2026-12-06",
-          "category": "Devs, Designers, DevRel",
-          "url": "https://x.com/0xca0a/status/2129541123756437653",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-318.md#-qwen4-35b-a3b-runs-on-mac-studio-m5-with-128k-context"
         }
       ]
     },
@@ -275,66 +285,9 @@
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-328.md#-atlas-model--research-report-released-weights-open-source-early-2027"
         }
       ]
-    },
-    {
-      "name": "Notion",
-      "stage": "rising",
-      "stories": 4,
-      "expected": 0.6,
-      "weeks": [
-        0,
-        0,
-        0,
-        4
-      ],
-      "accounts": 4,
-      "categories": [
-        "AI for Content Creation and Marketing",
-        "AI in Enterprise Applications"
-      ],
-      "samples": [
-        {
-          "headline": "Claude Grok custom agents in Notion workspace integration",
-          "date": "2026-12-08",
-          "category": "AI for Content Creation and Marketing",
-          "url": "https://x.com/akothari/status/2130450074354450764",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-claude-grok-custom-agents-in-notion-workspace-integration"
-        },
-        {
-          "headline": "Notion Custom Blocks contest launch with January prize",
-          "date": "2026-12-08",
-          "category": "AI for Content Creation and Marketing",
-          "url": "https://x.com/8pq/status/2130425787824357777",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-notion-custom-blocks-contest-launch-with-january-prize"
-        },
-        {
-          "headline": "Notion Custom Blocks now in beta launch for users",
-          "date": "2026-12-08",
-          "category": "AI for Content Creation and Marketing",
-          "url": "https://x.com/_jwngr/status/2130386623473041812",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-notion-custom-blocks-now-in-beta-launch-for-users"
-        },
-        {
-          "headline": "Notis AI – Manage Notion Projects From WhatsApp Guide Released",
-          "date": "2026-12-06",
-          "category": "AI in Enterprise Applications",
-          "url": "https://x.com/notis_ai/status/2129524127950127114",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-281.md#-notis-ai--manage-notion-projects-from-whatsapp-guide-released"
-        }
-      ]
     }
   ],
   "mostCovered": [
-    {
-      "name": "Claude",
-      "stories": 20,
-      "weeks": [
-        18,
-        20,
-        1,
-        20
-      ]
-    },
     {
       "name": "Nano Banana",
       "stories": 17,
@@ -346,33 +299,53 @@
       ]
     },
     {
-      "name": "Google",
-      "stories": 12,
+      "name": "Claude",
+      "stories": 15,
       "weeks": [
-        10,
-        9,
-        1,
-        12
-      ]
-    },
-    {
-      "name": "HappyWan",
-      "stories": 11,
-      "weeks": [
-        0,
-        0,
-        0,
-        11
+        21,
+        16,
+        8,
+        15
       ]
     },
     {
       "name": "Astra",
-      "stories": 10,
+      "stories": 14,
       "weeks": [
         8,
+        7,
+        3,
+        14
+      ]
+    },
+    {
+      "name": "Google",
+      "stories": 13,
+      "weeks": [
+        11,
         8,
+        5,
+        13
+      ]
+    },
+    {
+      "name": "HappyWan",
+      "stories": 10,
+      "weeks": [
         0,
+        0,
+        2,
         10
+      ]
+    },
+    {
+      "name": "Gemini",
+      "stories": 7,
+      "weeks": [
+        20,
+        3,
+        1,
+        7
       ]
     },
     {
@@ -392,26 +365,6 @@
         0,
         0,
         0,
-        5
-      ]
-    },
-    {
-      "name": "Tesla",
-      "stories": 5,
-      "weeks": [
-        9,
-        8,
-        0,
-        5
-      ]
-    },
-    {
-      "name": "Gemini",
-      "stories": 5,
-      "weeks": [
-        16,
-        9,
-        1,
         5
       ]
     }

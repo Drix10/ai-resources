@@ -1,6 +1,6 @@
 # Signals: what is accelerating in AI
 
-<sub>Week to 2026-12-12 · 617 stories · counted from the briefings, not written by a model. JSON: [signals/signals.json](signals/signals.json) · page: [blogs.drix10.com/signals](https://blogs.drix10.com/signals). See [Method](#method).</sub>
+<sub>Week to 2026-12-14 · 605 stories · counted from the briefings, not written by a model. JSON: [signals/signals.json](signals/signals.json) · page: [blogs.drix10.com/signals](https://blogs.drix10.com/signals). See [Method](#method).</sub>
 
 ## Rising
 
@@ -14,15 +14,25 @@
 - 2026-12-10 · [Vox Style fully unlocked, Nano Banana 3 live](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-299.md#-vox-style-fully-unlocked-nano-banana-3-live) · [post](https://x.com/vidguyai/status/2130984721949897062) <sub>AI Holodeck and Virtual Worlds</sub>
 - 2026-12-10 · [Nano Banana camera – world's first announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-299.md#-nano-banana-camera--worlds-first-announced) · [post](https://x.com/camera_int/status/2130996759572722081) <sub>AI Holodeck and Virtual Worlds</sub>
 
-### HappyWan · new
+### HappyWan
 
-<sub>11 stories this week (usual: 0) · 11 accounts · 0 → 0 → 0 → 11 stories a week</sub>
+<sub>10 stories this week (usual: 0.2) · 10 accounts · 0 → 0 → 2 → 10 stories a week</sub>
 
+- 2026-12-14 · [HappyWan live; Alibaba video model generates 45 seconds with 70 references](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-301.md#-happywan-live-alibaba-video-model-generates-45-seconds-with-70-references) · [post](https://x.com/recraftai/status/2132426237763022876) <sub>AI Holodeck and Virtual Worlds</sub>
 - 2026-12-10 · [imgnAI Katana API adds HappyWan with 45-second video output](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-316.md#-imgnai-katana-api-adds-happywan-with-45-second-video-output) · [post](https://x.com/imgn_ai/status/2131011056470221043) <sub>AI Companies and Ventures</sub>
 - 2026-12-10 · [HappyWan on Freebeat adds up to 70 references](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-299.md#-happywan-on-freebeat-adds-up-to-70-references) · [post](https://x.com/freebeat_ai/status/2130829865695735818) <sub>AI Generated Music and Audio</sub>
 - 2026-12-10 · [HappyWan AI Video Generator launch with 45-second video support](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-289.md#-happywan-ai-video-generator-launch-with-45-second-video-support) · [post](https://x.com/HIX_AI_/status/2130962359141478499) <sub>AI for Content Creation and Marketing</sub>
 - 2026-12-09 · [HappyWan + Blender new default for short films](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-289.md#-happywan--blender-new-default-for-short-films) · [post](https://x.com/Scenario_gg/status/2130602948417720730) <sub>AI Artists and Creators</sub>
-- 2026-12-09 · [Dreamina adds HappyWan, cuts cost 33% vs Seedance 2.5, $0.015/s price](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-288.md#-dreamina-adds-happywan-cuts-cost-33-vs-seedance-25-0015s-price) · [post](https://x.com/AngryTomtweets/status/2130580132767440927) <sub>AI Consulting and Expertise</sub>
+
+### GPT-6.3 Astra · new
+
+<sub>8 stories this week (usual: 0) · 8 accounts · 0 → 0 → 0 → 8 stories a week</sub>
+
+- 2026-12-14 · [GPT-6.3 Astra live on HIX AI with 1.05M-token context](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-318.md#-gpt-63-astra-live-on-hix-ai-with-105m-token-context) · [post](https://x.com/HIX_AI_/status/2132411293160366268) <sub>AI Companies and Ventures</sub>
+- 2026-12-14 · [GPT-6.3 Astra now available on Pollo AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-301.md#-gpt-63-astra-now-available-on-pollo-ai) · [post](https://x.com/itsPolloAI/status/2132415305708150992) <sub>AI Holodeck and Virtual Worlds</sub>
+- 2026-12-14 · [GPT-6.3 Astra launch with 4x speed over GPT-6.2 Sol](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-285.md#-gpt-63-astra-launch-with-4x-speed-over-gpt-62-sol) · [post](https://x.com/get_akai/status/2132401870648074377) <sub>AI in Enterprise Applications</sub>
+- 2026-12-13 · [GPT-6.3 Astra now available on OpenRead today](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-295.md#-gpt-63-astra-now-available-on-openread-today) · [post](https://x.com/OpenRead_HQ/status/2132141767990427954) <sub>AI Education</sub>
+- 2026-12-12 · [GPT-6.3 Astra launches underwater visuals, 3x usage boost](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-317.md#-gpt-63-astra-launches-underwater-visuals-3x-usage-boost) · [post](https://x.com/Manto_ai/status/2131788669011075445) <sub>AI Companies and Ventures</sub>
 
 ### NemesIIS · new
 
@@ -34,15 +44,6 @@
 - 2026-12-09 · [NemesIIS PoCs seen, full technical write-up published](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-254.md#-nemesiis-pocs-seen-full-technical-write-up-published) · [post](https://x.com/hash_kitten/status/2130558363931205719) <sub>Cybersecurity and Tech</sub>
 - 2026-12-09 · [NemesIIS technical write-up published with full details](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-254.md#-nemesiis-technical-write-up-published-with-full-details) · [post](https://x.com/testanull/status/2130562417625375067) <sub>Cybersecurity and Tech</sub>
 
-### Qwen4-35B-A3B · new
-
-<sub>4 stories this week (usual: 0) · 4 accounts · 0 → 0 → 0 → 4 stories a week</sub>
-
-- 2026-12-12 · [Qwen4-35B-A3B new Ollama quantization versions added](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-qwen4-35b-a3b-new-ollama-quantization-versions-added) · [post](https://x.com/support_huihui/status/2131797785951514659) <sub>AI Developer Tools</sub>
-- 2026-12-10 · [Qwen4-35B-A3B released on Concentrate with 3B active MoE](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-328.md#-qwen4-35b-a3b-released-on-concentrate-with-3b-active-moe) · [post](https://x.com/concentrateai/status/2131007869910716769) <sub>AI Developer Tools</sub>
-- 2026-12-06 · [Qwen4-35B-A3B on QVAC SDK with projector and MTP head](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-276.md#-qwen4-35b-a3b-on-qvac-sdk-with-projector-and-mtp-head) · [post](https://x.com/qvac/status/2129546661903143164) <sub>Decentralized AI</sub>
-- 2026-12-06 · [Qwen4-35B-A3B runs on Mac Studio M5 with 128K context](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-318.md#-qwen4-35b-a3b-runs-on-mac-studio-m5-with-128k-context) · [post](https://x.com/0xca0a/status/2129541123756437653) <sub>Devs, Designers, DevRel</sub>
-
 ### Atlas
 
 <sub>6 stories this week (usual: 0.8) · 6 accounts · 0 → 0 → 0 → 6 stories a week</sub>
@@ -53,28 +54,18 @@
 - 2026-12-08 · [Atlas paper released and open-source planned for early 2027](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-328.md#-atlas-paper-released-and-open-source-planned-for-early-2027) · [post](https://x.com/JosvdWest/status/2130395162329424073) <sub>CS Academics</sub>
 - 2026-12-08 · [Atlas model – research report released, weights open-source early 2027](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-328.md#-atlas-model--research-report-released-weights-open-source-early-2027) · [post](https://x.com/AMD/status/2130368213397512236) <sub>CS Academics</sub>
 
-### Notion
-
-<sub>4 stories this week (usual: 0.6) · 4 accounts · 0 → 0 → 0 → 4 stories a week</sub>
-
-- 2026-12-08 · [Claude Grok custom agents in Notion workspace integration](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-claude-grok-custom-agents-in-notion-workspace-integration) · [post](https://x.com/akothari/status/2130450074354450764) <sub>AI for Content Creation and Marketing</sub>
-- 2026-12-08 · [Notion Custom Blocks contest launch with January prize](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-notion-custom-blocks-contest-launch-with-january-prize) · [post](https://x.com/8pq/status/2130425787824357777) <sub>AI for Content Creation and Marketing</sub>
-- 2026-12-08 · [Notion Custom Blocks now in beta launch for users](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-notion-custom-blocks-now-in-beta-launch-for-users) · [post](https://x.com/_jwngr/status/2130386623473041812) <sub>AI for Content Creation and Marketing</sub>
-- 2026-12-06 · [Notis AI – Manage Notion Projects From WhatsApp Guide Released](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-281.md#-notis-ai--manage-notion-projects-from-whatsapp-guide-released) · [post](https://x.com/notis_ai/status/2129524127950127114) <sub>AI in Enterprise Applications</sub>
-
 ## Most covered this week
 
 | Name | Stories | Last four weeks |
 | --- | ---: | --- |
-| Claude | 20 | 18 → 20 → 1 → 20 |
 | Nano Banana | 17 | 0 → 0 → 0 → 17 |
-| Google | 12 | 10 → 9 → 1 → 12 |
-| HappyWan | 11 | 0 → 0 → 0 → 11 |
-| Astra | 10 | 8 → 8 → 0 → 10 |
+| Claude | 15 | 21 → 16 → 8 → 15 |
+| Astra | 14 | 8 → 7 → 3 → 14 |
+| Google | 13 | 11 → 8 → 5 → 13 |
+| HappyWan | 10 | 0 → 0 → 2 → 10 |
+| Gemini | 7 | 20 → 3 → 1 → 7 |
 | Atlas | 6 | 0 → 0 → 0 → 6 |
 | NemesIIS | 5 | 0 → 0 → 0 → 5 |
-| Tesla | 5 | 9 → 8 → 0 → 5 |
-| Gemini | 5 | 16 → 9 → 1 → 5 |
 
 ## Method
 

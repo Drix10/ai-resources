@@ -1,11 +1,12 @@
 # AI policy
 
-Laws, regulators and governments on AI. The 100 newest of 951 briefings that mention it, from every category, newest first.
+Laws, regulators and governments on AI. The 100 newest of 952 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-14 | [Kenya AI law 2027 introduction, new regulation rules](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-280.md#-kenya-ai-law-2027-introduction-new-regulation-rules) | AI Policy and Ethical Considerations |
 | 2026-12-12 | [White House AI safety institute proposal, funding by tech companies](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-330.md#-white-house-ai-safety-institute-proposal-funding-by-tech-companies) | CS Academics |
 | 2026-12-10 | [Basel III bank capital rules adoption December 10](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-277.md#-basel-iii-bank-capital-rules-adoption-december-10) | The Exponential Future |
 | 2026-12-09 | [EPR2 reactors cost $8,400/kW; Macron adds eight for 23.4 GW](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-272.md#-epr2-reactors-cost-8400kw-macron-adds-eight-for-234-gw) | Investors and Venture Capital |
@@ -105,4 +106,3 @@ Laws, regulators and governments on AI. The 100 newest of 951 briefings that men
 | 2026-09-18 | [AI & Tech News - Bioweapons and AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-246.md#-ai--tech-news---bioweapons-and-ai) | AI Professionals and Community |
 | 2026-09-18 | [China Coast Guard and AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-244.md#-china-coast-guard-and-ai) | AI Driven Vehicles and Transportation |
 | 2026-09-18 | [Crypto Regulation](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-241.md#-crypto-regulation) | Founders and Entrepreneurs |
-| 2026-09-18 | [AI Regulation - A Hammer Analogy](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-236.md#-ai-regulation---a-hammer-analogy) | The Exponential Future |
