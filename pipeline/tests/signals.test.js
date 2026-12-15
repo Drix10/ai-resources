@@ -125,3 +125,10 @@ test("Astra and GPT-6.3 Astra over the same stories give one entry", () => {
   const entries = [...sig.rising.map((r) => r.name), ...sig.mostCovered.map((m) => m.name)].filter((n) => /Astra/.test(n));
   assert.deepEqual(entries, ["GPT-6.3 Astra"], "one entry: the rising form, not a second Astra in most covered");
 });
+
+test("most covered names list the categories they are in, so a category filter can apply to them", () => {
+  const sig = computeSignals(corpus());
+  const claude = sig.mostCovered.find((m) => m.name === "Claude");
+  assert.ok(claude, "Claude is most covered");
+  assert.deepEqual(claude.categories, ["AI Developer Tools"]);
+});

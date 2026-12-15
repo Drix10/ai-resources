@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { findCategory, isRealDate, parseLimit } from '../lib/filters.ts';
+import { findCategory, inSignalCategory, isRealDate, parseLimit } from '../lib/filters.ts';
 
 const categories = [
   { name: 'AI Developer Tools', slug: 'ai-developer-tools' },
@@ -29,6 +29,16 @@ test('API filters: category, since and limit values that cannot work are rejecte
 test('a limit above 100 saturates at 100, even one too large for a number', () => {
   assert.equal(parseLimit('500'), 100);
   assert.equal(parseLimit('9'.repeat(400)), 100);
+});
+
+test('/api/signals?category=: an unknown category is no match (the route answers 400), and filtered names keep only their categories', () => {
+  assert.equal(findCategory('nope', categories), null, 'the route turns this into a 400 with the valid slugs');
+
+  const devTools = findCategory('ai-developer-tools', categories);
+  assert.equal(inSignalCategory(['AI Developer Tools', 'VC Firms'], devTools), true, 'listed by name');
+  assert.equal(inSignalCategory(['VC Firms'], devTools), false, 'a name in another category only');
+  assert.equal(inSignalCategory(undefined, devTools), false, 'an older signals entry with no categories is left out');
+  assert.equal(inSignalCategory(undefined, null), true, 'no filter keeps every name, including older entries');
 });
 
 test('a date with trailing text is not a date', () => {
