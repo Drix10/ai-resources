@@ -103,3 +103,25 @@ test("a post briefed in two categories is one story in both; lower-case names li
   assert.equal(zorbit.stories, 5, "the shared post counts once, even with X.com in capitals");
   assert.ok(zorbit.categories.includes("Tech VIPs") && zorbit.categories.includes("AI Developer Tools"));
 });
+
+test("a name in rising is not repeated in most covered", () => {
+  const sig = computeSignals(corpus());
+  const rising = new Set(sig.rising.map((r) => r.name));
+  const repeated = sig.mostCovered.map((m) => m.name).filter((n) => rising.has(n));
+  assert.deepEqual(repeated, [], "Nano Banana is rising, so it is not listed again as most covered");
+});
+
+test("Astra and GPT-6.3 Astra over the same stories give one entry", () => {
+  const rows = corpus();
+  // Astra is steady: about a dozen stories a week for eight weeks, so it is not rising itself.
+  for (let w = 1; w <= 8; w++) {
+    const date = new Date(Date.parse("2026-12-11") - w * 7 * 864e5 - 864e5).toISOString().slice(0, 10);
+    for (let i = 0; i < 12; i++) rows.push(row(`Lab tests Astra robot ${w}-${i}`, date));
+  }
+  // This week: 14 Astra stories, six of them headlined "GPT-6.3 Astra" (a new name).
+  for (let i = 0; i < 6; i++) rows.push(row(`GPT-6.3 Astra ships to labs ${i}`, day(9 + (i % 3)), `gpt${i}`));
+  for (let i = 0; i < 8; i++) rows.push(row(`Teams try Astra robot ${i}`, day(9 + (i % 3)), `astra${i}`));
+  const sig = computeSignals(rows);
+  const entries = [...sig.rising.map((r) => r.name), ...sig.mostCovered.map((m) => m.name)].filter((n) => /Astra/.test(n));
+  assert.deepEqual(entries, ["GPT-6.3 Astra"], "one entry: the rising form, not a second Astra in most covered");
+});
