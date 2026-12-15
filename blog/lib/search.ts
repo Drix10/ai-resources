@@ -43,8 +43,9 @@ export function searchArticles({ q = '', category = '', sort = 'newest', page = 
   if (terms?.length) {
     list = list.filter((a) => {
       const hay = (a.searchKeywords || `${a.title} ${a.category} ${a.description}`).toLowerCase();
-      const tokens = new Set(hay.split(/[^a-z0-9]+/).filter(Boolean));
-      return terms.every((t) => tokens.has(t));
+      // A term matches the start of a word ("robot" finds robots and robotics, "arm" does not find pharmacology).
+      const tokens = hay.split(/[^a-z0-9]+/).filter(Boolean);
+      return terms.every((t) => tokens.some((k) => k.startsWith(t)));
     });
   }
 
