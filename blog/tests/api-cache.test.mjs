@@ -2,15 +2,16 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { register } from 'node:module';
 
 const blogRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const typescriptUrl = pathToFileURL(path.join(blogRoot, 'node_modules', 'typescript', 'lib', 'typescript.js')).href;
 
 // Node cannot run the blog's own import forms: the "@/" alias, extensionless "./x" imports of .ts
 // files, and JSON imports without an attribute. This hook resolves them so the real route loads.
 const hooks = `
-import { existsSync, statSync } from 'node:fs';
+import { existsSync, readFileSync, statSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
 const blogRoot = ${JSON.stringify(blogRoot)};
@@ -18,14 +19,30 @@ export async function resolve(specifier, context, next) {
   if (specifier === 'next/server') {
     return { url: pathToFileURL(path.join(blogRoot, 'node_modules', 'next', 'server.js')).href, shortCircuit: true };
   }
+  if (specifier === 'react/jsx-runtime') {
+    return { url: pathToFileURL(path.join(blogRoot, 'node_modules', 'react', 'jsx-runtime.js')).href, shortCircuit: true };
+  }
+  if (specifier === 'next/og') {
+    const mock = 'export class ImageResponse { constructor() {} async arrayBuffer() { return new Uint8Array([137, 80, 78, 71]).buffer; } }';
+    return { url: 'data:text/javascript,' + encodeURIComponent(mock), shortCircuit: true };
+  }
   let base = null;
   if (specifier.startsWith('@/')) base = path.join(blogRoot, specifier.slice(2));
   else if (specifier.startsWith('.') && context.parentURL && context.parentURL.startsWith('file:')) {
     base = path.resolve(path.dirname(fileURLToPath(context.parentURL)), specifier);
   }
   if (base) {
-    for (const candidate of [base, base + '.ts']) {
+    for (const candidate of [base, base + '.ts', base + '.tsx']) {
       if (existsSync(candidate) && statSync(candidate).isFile()) {
+        if (candidate.endsWith('.tsx')) {
+          const mod = await import(${JSON.stringify(typescriptUrl)});
+          const ts = mod.default || mod;
+          const out = ts.transpileModule(readFileSync(candidate, 'utf8'), {
+            fileName: candidate,
+            compilerOptions: { jsx: ts.JsxEmit.ReactJSX, module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 },
+          }).outputText;
+          return { url: 'data:text/javascript;base64,' + Buffer.from(out).toString('base64'), shortCircuit: true };
+        }
         const isJson = candidate.endsWith('.json');
         return {
           url: pathToFileURL(candidate).href,
@@ -41,6 +58,7 @@ export async function resolve(specifier, context, next) {
 register(`data:text/javascript,${encodeURIComponent(hooks)}`);
 
 const { GET } = await import('../app/api/articles/route.ts');
+const { GET: GET_OG } = await import('../app/og/[...slug]/route.tsx');
 const { NextRequest } = await import('next/server.js');
 
 const req = (query) => new NextRequest(`https://api.test/api/articles${query}`);
@@ -94,6 +112,15 @@ test('an invalid sort or page is a 400, and accepted values still answer 200', a
   const pastEnd = await GET(req('?page=999999'));
   assert.equal(pastEnd.status, 200);
   assert.deepEqual((await pastEnd.json()).items, []);
+});
+
+test('an OG card for an unknown briefing is a 404, and a real briefing still has an image', async () => {
+  const missing = await GET_OG(new Request('https://blog.test/og/no-such-briefing-zzz'), { params: { slug: ['no-such-briefing-zzz'] } });
+  assert.equal(missing.status, 404);
+  const slug = index.articles[0].slug.split('/');
+  const real = await GET_OG(new Request(`https://blog.test/og/${index.articles[0].slug}`), { params: { slug } });
+  assert.equal(real.status, 200);
+  assert.equal(real.headers.get('content-type'), 'image/png');
 });
 
 test('a query with no searchable terms returns nothing, not the whole archive', async () => {

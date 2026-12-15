@@ -11,6 +11,12 @@ const SIZE = { width: 1200, height: 630 };
 
 export async function GET(_request: Request, { params }: { params: { slug: string[] } }) {
   const summary = findSummary(params.slug);
+  if (!summary) {
+    return new Response('Briefing not found', {
+      status: 404,
+      headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' },
+    });
+  }
   const title = cleanTitle(summary?.items?.[0] || summary?.title || 'Drix10 Blog');
   const category = summary?.category || 'Notes';
   const meta = summary ? `${formatDate(summary.date)}${summary.itemCount && summary.itemCount > 1 ? `  |  ${summary.itemCount} items` : ''}` : '';
