@@ -30,7 +30,11 @@ export function searchArticles({ q = '', category = '', sort = 'newest', page = 
   const safeLimit = Number.isInteger(limit) && limit > 0 ? Math.min(100, limit) : 20;
   const terms = searchTerms(q);
 
-  let list = terms ? all : [];
+  const queryText = String(q ?? '');
+  // A query that was supplied but has no searchable terms (blank, punctuation,
+  // non-Latin) must match nothing, while an omitted query means no filter.
+  const noSearchableTerms = terms === null || (queryText.length > 0 && terms.length === 0);
+  let list = noSearchableTerms ? [] : all;
   if (since && isRealDate(since)) list = list.filter((a) => a.date >= since);
   if (category) {
     const cat = findCategory(category, getAllCategories());
@@ -39,7 +43,8 @@ export function searchArticles({ q = '', category = '', sort = 'newest', page = 
   if (terms?.length) {
     list = list.filter((a) => {
       const hay = (a.searchKeywords || `${a.title} ${a.category} ${a.description}`).toLowerCase();
-      return terms.every((t) => hay.includes(t));
+      const tokens = new Set(hay.split(/[^a-z0-9]+/).filter(Boolean));
+      return terms.every((t) => tokens.has(t));
     });
   }
 

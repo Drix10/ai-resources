@@ -95,3 +95,32 @@ test('an invalid sort or page is a 400, and accepted values still answer 200', a
   assert.equal(pastEnd.status, 200);
   assert.deepEqual((await pastEnd.json()).items, []);
 });
+
+test('a query with no searchable terms returns nothing, not the whole archive', async () => {
+  for (const q of ['日本', '!!!', '%20%20%20']) {
+    const res = await GET(req(`?q=${q}`));
+    assert.equal(res.status, 200, q);
+    const body = await res.json();
+    assert.equal(body.total, 0, `${q} must not match the archive`);
+    assert.deepEqual(body.items, []);
+  }
+});
+
+test('search matches whole words, not substrings', async () => {
+  const tokenized = index.articles.filter((a) =>
+    new Set((a.searchKeywords || `${a.title} ${a.category} ${a.description}`).toLowerCase().split(/[^a-z0-9]+/).filter(Boolean)).has('arm'),
+  );
+  const res = await GET(req('?q=arm&limit=100'));
+  assert.equal(res.status, 200);
+  const body = await res.json();
+  assert.equal(body.total, tokenized.length, 'only briefings with the word arm');
+  assert.ok(tokenized.length > 0, 'the archive does contain the word arm');
+  assert.ok(tokenized.length < index.articles.length, 'it is not the whole archive');
+  for (const item of body.items) {
+    const hay = `${item.title} ${item.description || ''} ${item.category || ''}`.toLowerCase();
+    // The response item is a projection, so check the full index entry by slug.
+    const full = index.articles.find((a) => a.slug === item.slug);
+    const fullHay = (full?.searchKeywords || hay).toLowerCase();
+    assert.ok(new Set(fullHay.split(/[^a-z0-9]+/).filter(Boolean)).has('arm'), item.slug);
+  }
+});
