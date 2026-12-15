@@ -28,7 +28,7 @@ export function generateMetadata({ params }: { params: { category: string } }): 
   return {
     title: `${topic.name}: sourced digests`,
     description,
-    alternates: { canonical: absolute(topicHref(topic.slug)) },
+    alternates: { canonical: absolute(topicHref(topic.slug)), types: { 'application/rss+xml': absolute(`${topicHref(topic.slug)}/feed.xml`) } },
     openGraph: { title: `${topic.name}: sourced digests | Drix10 Blog`, description, url: absolute(topicHref(topic.slug)), type: 'website' },
     twitter: { card: 'summary_large_image', title: `${topic.name}: sourced digests`, description },
   };

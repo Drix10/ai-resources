@@ -15,7 +15,7 @@ const AUTHOR = 'ggdrishtant@gmail.com (Drishtant Ghosh)';
 const TITLE = 'Drishtant Ghosh (Drix10) — Technical Research & Engineering Hub';
 const DESCRIPTION = 'Curated technical research, system architectures, cybersecurity breakdowns, and AI engineering notes by Drishtant Ghosh (Drix10).';
 
-export function rssDocument(siteUrl: string, items: FeedItem[]): string {
+export function rssDocument(siteUrl: string, items: FeedItem[], channel?: { title: string; pageUrl: string; feedUrl: string }): string {
   const rssItems = items
     .map(
       (i) => `
@@ -34,13 +34,13 @@ export function rssDocument(siteUrl: string, items: FeedItem[]): string {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>${xml(TITLE)}</title>
-    <link>${xml(siteUrl)}</link>
+    <title>${xml(channel?.title ?? TITLE)}</title>
+    <link>${xml(channel?.pageUrl ?? siteUrl)}</link>
     <description>${xml(DESCRIPTION)}</description>
     <language>en</language>
     <managingEditor>${xml(AUTHOR)}</managingEditor>
     <webMaster>${xml(AUTHOR)}</webMaster>
-    <atom:link href="${xml(`${siteUrl}/rss.xml`)}" rel="self" type="application/rss+xml"/>
+    <atom:link href="${xml(channel?.feedUrl ?? `${siteUrl}/rss.xml`)}" rel="self" type="application/rss+xml"/>
     ${rssItems}
   </channel>
 </rss>`;

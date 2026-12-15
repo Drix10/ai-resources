@@ -29,3 +29,17 @@ test('search terms: letters and digits only; a query with none matches nothing',
   assert.equal(searchTerms('!!!'), null);
   assert.deepEqual(searchTerms('C++'), ['c']);
 });
+
+test('a category feed advertises its own channel and preserves the item format', () => {
+  const base = 'https://blog.example';
+  const pageUrl = base + '/categories/ai-education';
+  const items = [{
+    title: 'Lesson', link: base + '/articles/lesson', pubDate: 'Mon, 14 Dec 2026 00:00:00 GMT',
+    description: 'Example', category: 'AI Education',
+  }];
+  const doc = rssDocument(base, items, { title: 'AI Education & research', pageUrl, feedUrl: pageUrl + '/feed.xml' });
+  assert.ok(doc.includes('<title>AI Education &amp; research</title>'));
+  assert.ok(doc.includes('<link>' + pageUrl + '</link>'));
+  assert.ok(doc.includes('href="' + pageUrl + '/feed.xml" rel="self"'));
+  assert.equal(doc.match(/<item>[\s\S]*?<\/item>/)[0], rssDocument(base, items).match(/<item>[\s\S]*?<\/item>/)[0]);
+});
