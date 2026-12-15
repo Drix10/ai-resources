@@ -13,7 +13,7 @@ const syndication = require("../src/services/syndication");
 const BLOG = config.syndication.canonicalBaseUrl;
 const json = (status, body) => new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
 
-async function withQueue({ live = () => true, devto }, fn) {
+async function withQueue({ live = () => true, devto, keyOk = () => true }, fn) {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "synd-queue-"));
   const saved = { fetch: global.fetch, key: config.syndication.devto.apiKey, delay: syndication.RATE_LIMIT_DELAY_MS, env: process.env.SYNDICATION_QUEUE_PATH };
   const posts = [];
@@ -23,6 +23,7 @@ async function withQueue({ live = () => true, devto }, fn) {
   syndication._blockedUntil = 0;
   global.fetch = async (url, opts = {}) => {
     if (String(url).startsWith(BLOG)) return new Response(null, { status: live(String(url), opts.method) ? 200 : 404 });
+    if (String(url) === "https://dev.to/api/users/me") return keyOk() ? json(200, { id: 1 }) : json(401, { error: "unauthorized" });
     if (String(url) === "https://dev.to/api/articles") {
       const body = JSON.parse(opts.body);
       posts.push(body.article);
@@ -108,6 +109,29 @@ test("a tripped breaker stops the pass without touching the rest", async () => {
     assert.equal(posts.length, 1, "one request, then the breaker holds the rest");
     assert.ok(Object.values(items(file)).every((it) => it.status === "pending"));
   });
+});
+
+test("a rejected DEV.to key logs one startup warning, posts nothing, and keeps the queue intact", async () => {
+  const { logger } = require("../src/utils/helpers");
+  const warn = logger.warn;
+  const warnings = [];
+  logger.warn = (m, ...rest) => { warnings.push(String(m)); return warn.call(logger, m, ...rest); };
+  try {
+    await withQueue({ keyOk: () => false, devto: () => assert.fail("must not post with a rejected key") }, async ({ posts, file }) => {
+      const { canonicalUrl } = await queueOne(1);
+      await queueOne(2);
+      const summary = await syndication.processQueue();
+      assert.equal(summary.paused, true);
+      assert.equal(posts.length, 0, "no article is sent");
+      assert.equal(warnings.filter((w) => /DEVTO_API_KEY/.test(w)).length, 1, "one warning naming the setting");
+      assert.equal(syndication._blockedUntil, 0, "the key check does not pause the channel for hours");
+      assert.equal(Object.keys(items(file)).length, 2, "nothing queued is dropped");
+      assert.ok(Object.values(items(file)).every((it) => it.status === "pending"));
+      assert.equal(items(file)[canonicalUrl].attempts, 0, "no post attempt is counted against the article");
+    });
+  } finally {
+    logger.warn = warn;
+  }
 });
 
 test("only 'has already been taken' counts as a duplicate; any other 422 is a failure, retried up to 3 times", async () => {

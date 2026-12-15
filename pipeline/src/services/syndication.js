@@ -404,7 +404,12 @@ class SyndicationService {
     this._processing = true;
     try {
       await this.mutateQueue((queue) => this.pruneQueue(queue));
-      await this.drainQueue(summary, maxItems);
+      const hasPending = Object.values(this.readQueue().items).some((it) => it && it.status === "pending");
+      if (hasPending && !(await this.keyAccepted(config.syndication.devto.apiKey))) {
+        summary.paused = true; // rejected key: the queue waits, untouched, for the next run
+      } else {
+        await this.drainQueue(summary, maxItems);
+      }
     } finally {
       this._processing = false;
     }
@@ -419,6 +424,28 @@ class SyndicationService {
       const at = Date.parse(item.updatedAt || item.createdAt || "");
       if (!Number.isFinite(at) || now - at > this.KEEP_FINISHED_MS) delete queue.items[url];
       else if (item.status === "failed") delete item.markdown;
+    }
+  }
+
+  // One cheap authenticated GET before a pass. A rejected key is logged once as a warning for this
+  // run, so the queue is left untouched and no article is posted with it. Network errors are not
+  // judged here: the post itself reports them.
+  async keyAccepted(apiKey) {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), this.DEFAULT_TIMEOUT_MS);
+    try {
+      const res = await fetch("https://dev.to/api/users/me", {
+        headers: { "api-key": apiKey, "User-Agent": userAgent() },
+        signal: controller.signal,
+      });
+      try { await res.body?.cancel(); } catch { /* nothing to release */ }
+      if (res.status !== 401) return true;
+      logger.warn("SyndicationService: DEV.to rejected DEVTO_API_KEY (HTTP 401). Skipping DEV.to this run; queued articles stay queued. Set DEVTO_API_KEY to a valid key.");
+      return false;
+    } catch {
+      return true;
+    } finally {
+      clearTimeout(timeout);
     }
   }
 
