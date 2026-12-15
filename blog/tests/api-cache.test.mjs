@@ -1,0 +1,80 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { register } from 'node:module';
+
+const blogRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+// Node cannot run the blog's own import forms: the "@/" alias, extensionless "./x" imports of .ts
+// files, and JSON imports without an attribute. This hook resolves them so the real route loads.
+const hooks = `
+import { existsSync, statSync } from 'node:fs';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import path from 'node:path';
+const blogRoot = ${JSON.stringify(blogRoot)};
+export async function resolve(specifier, context, next) {
+  if (specifier === 'next/server') {
+    return { url: pathToFileURL(path.join(blogRoot, 'node_modules', 'next', 'server.js')).href, shortCircuit: true };
+  }
+  let base = null;
+  if (specifier.startsWith('@/')) base = path.join(blogRoot, specifier.slice(2));
+  else if (specifier.startsWith('.') && context.parentURL && context.parentURL.startsWith('file:')) {
+    base = path.resolve(path.dirname(fileURLToPath(context.parentURL)), specifier);
+  }
+  if (base) {
+    for (const candidate of [base, base + '.ts']) {
+      if (existsSync(candidate) && statSync(candidate).isFile()) {
+        const isJson = candidate.endsWith('.json');
+        return {
+          url: pathToFileURL(candidate).href,
+          shortCircuit: true,
+          ...(isJson ? { format: 'json', importAttributes: { type: 'json' } } : {}),
+        };
+      }
+    }
+  }
+  return next(specifier, context);
+}
+`;
+register(`data:text/javascript,${encodeURIComponent(hooks)}`);
+
+const { GET } = await import('../app/api/articles/route.ts');
+const { NextRequest } = await import('next/server.js');
+
+const req = (query) => new NextRequest(`https://api.test/api/articles${query}`);
+const index = JSON.parse(fs.readFileSync(path.join(blogRoot, 'lib', 'articles-index.json'), 'utf8'));
+
+test('a 404 for a briefing is not cached', async () => {
+  const res = await GET(req('?slug=no-such-briefing-zzz'));
+  assert.equal(res.status, 404);
+  assert.equal(res.headers.get('cache-control'), 'no-store', 'a 404 must not be cached');
+});
+
+test('an existing briefing keeps the public cache header', async () => {
+  const slug = index.articles[0].slug;
+  const res = await GET(req(`?slug=${encodeURIComponent(slug)}`));
+  assert.equal(res.status, 200);
+  assert.match(res.headers.get('cache-control'), /max-age=600/);
+});
+
+test('a list request reads each digest file at most once, and a repeat request reads none', async () => {
+  const reads = new Map();
+  const realRead = fs.readFileSync;
+  fs.readFileSync = function (file, ...rest) {
+    const key = String(file);
+    reads.set(key, (reads.get(key) || 0) + 1);
+    return realRead.call(fs, file, ...rest);
+  };
+  try {
+    const first = await GET(req('?limit=100'));
+    assert.equal(first.status, 200);
+    await GET(req('?limit=100'));
+  } finally {
+    fs.readFileSync = realRead;
+  }
+  assert.ok(reads.size > 0, 'the list read some digest files');
+  const worst = Math.max(...reads.values());
+  assert.equal(worst, 1, `a digest file was read more than once (max ${worst})`);
+});

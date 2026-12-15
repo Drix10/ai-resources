@@ -1,5 +1,6 @@
 import { cleanTitle, getArticleSource, stripFooter, type ArticleSummary } from './markdown';
 import { absolute } from './site';
+import { CACHE_HIT, CACHE_NOT_FOUND } from './cache';
 
 // The public, documented shape of one briefing in /api/articles, /api/categories and /llms/*.txt.
 export interface ApiItem {
@@ -17,13 +18,28 @@ export interface ApiItem {
 
 export const LICENSE_NOTE = 'Data: github.com/Drix10/ai-resources (CC BY 4.0)';
 
-// Any site or agent may read the API; content only changes with a deploy, which clears the CDN.
+// Any site or agent may read the API. Content changes only when the site is redeployed: browsers
+// may reuse a hit for 10 minutes, shared caches for a day, and stale-while-revalidate bounds how
+// long an old copy is served after that. Errors such as 404 use NOT_FOUND_HEADERS instead.
 export const API_HEADERS = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'GET, OPTIONS',
   'Access-Control-Allow-Headers': 'Content-Type',
-  'Cache-Control': 'public, max-age=600, s-maxage=86400, stale-while-revalidate=604800',
+  'Cache-Control': CACHE_HIT,
 };
+
+export const NOT_FOUND_HEADERS = { ...API_HEADERS, 'Cache-Control': CACHE_NOT_FOUND };
+
+// Sources are read from each digest's file once per process, not on every request.
+const sourcesCache = new WeakMap<ArticleSummary, { title: string; url: string }[]>();
+function sourcesOf(a: ArticleSummary): { title: string; url: string }[] {
+  let sources = sourcesCache.get(a);
+  if (!sources) {
+    sources = extractSources(getArticleSource(a));
+    sourcesCache.set(a, sources);
+  }
+  return sources;
+}
 
 // Outbound links of a digest (images and links back to this site are left out).
 export function extractSources(markdown: string): { title: string; url: string }[] {
@@ -39,7 +55,6 @@ export function extractSources(markdown: string): { title: string; url: string }
 }
 
 export function toApiItem(a: ArticleSummary, withContent = false): ApiItem {
-  const source = getArticleSource(a);
   return {
     title: cleanTitle(a.title),
     url: a.canonicalUrl || absolute(`/articles/${a.slug}`),
@@ -49,7 +64,7 @@ export function toApiItem(a: ArticleSummary, withContent = false): ApiItem {
     date: a.date,
     description: a.description,
     headlines: a.items || [],
-    sources: extractSources(source),
-    ...(withContent ? { content: stripFooter(source) } : {}),
+    sources: sourcesOf(a),
+    ...(withContent ? { content: stripFooter(getArticleSource(a)) } : {}),
   };
 }

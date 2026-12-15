@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { checkRateLimit, getClientIp } from '@/lib/rate-limiter';
 import { searchArticles } from '@/lib/search';
 import { findSummary, getAllCategories } from '@/lib/markdown';
-import { API_HEADERS, LICENSE_NOTE, toApiItem } from '@/lib/api';
+import { API_HEADERS, LICENSE_NOTE, NOT_FOUND_HEADERS, toApiItem } from '@/lib/api';
 import { findCategory, isRealDate, parseLimit } from '@/lib/filters';
 
 // Public JSON API (documented in the repository README, "Use it from your agent"):
@@ -24,7 +24,7 @@ export async function GET(request: NextRequest) {
   if (one) {
     const path = one.replace(/^https?:\/\/[^/]+/i, '').replace(/^\/?(articles\/)?/, '').replace(/[?#].*$/, '').replace(/\/+$/, '');
     const summary = findSummary(path.split('/').filter(Boolean));
-    if (!summary) return NextResponse.json({ error: 'Briefing not found', items: [] }, { status: 404, headers: API_HEADERS });
+    if (!summary) return NextResponse.json({ error: 'Briefing not found', items: [] }, { status: 404, headers: NOT_FOUND_HEADERS });
     return NextResponse.json({ items: [toApiItem(summary, true)], total: 1, page: 1, limit: 1, totalPages: 1, license: LICENSE_NOTE }, { headers: API_HEADERS });
   }
 
