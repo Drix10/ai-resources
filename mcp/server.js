@@ -235,7 +235,8 @@ export function createServer({
       description: 'The names (models, companies, products) covered well above their usual level this week, each with its weekly story counts and sample headlines with source links, plus the most covered names. Use for "what is trending / heating up in AI" questions; `category` keeps the rising and most covered names covered in one category (their counts stay archive-wide). Counted from the briefings, updated daily; not predictions.',
       inputSchema: { category, limit },
     },
-    guard(async ({ category: cat, limit = 10 }) => {
+    guard(async ({ category, limit = 10 }) => {
+      const cat = category?.trim(); // a blank category filters nothing, so it is not labelled either
       const data = await api('api/signals', { category: cat, limit });
       if (!data || !Array.isArray(data.rising) || !Array.isArray(data.mostCovered)) return fail('unexpected /api/signals response shape');
       if (!data.asOf) return text(`No signals yet: the first daily build has not run.\nSource: ${base}/signals\n${DATA_LINE}`);

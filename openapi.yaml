@@ -245,6 +245,7 @@ paths:
                       - name: Claude
                         stories: 17
                         weeks: [15, 26, 6, 17]
+                        categories: [AI Developer Tools, Tech VIPs]
                     license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
 components:
   schemas:
