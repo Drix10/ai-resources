@@ -349,3 +349,10 @@ test('an empty result for a category filter points at list_categories; without o
   assert.doesNotMatch((await call('latest', {})).text, /list_categories/);
   assert.doesNotMatch((await call('latest', { category: '   ' })).text, /list_categories/, 'a blank category filters nothing');
 });
+
+test('trending labels most covered by its category, and a blank category is no category', async () => {
+  const { call, calls } = await connect({ '/api/signals': [200, SIGNALS] });
+  assert.match((await call('trending', { category: 'tech-vips' })).text, /Most covered this week \(in "tech-vips"\): Claude \(16\)/);
+  assert.match((await call('trending', { category: '   ' })).text, /Most covered this week \(all categories\)/);
+  assert.equal(calls[calls.length - 1].searchParams.get('category'), null, 'a blank category is not sent');
+});

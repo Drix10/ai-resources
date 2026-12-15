@@ -19,6 +19,13 @@ export function findCategory<T extends CategoryLike>(value: string, categories: 
   return categories.find((c) => c.name.toLowerCase() === lower || c.slug === slug || slugOf(c.name) === slug) ?? null;
 }
 
+// Whether a name's category list (as the signals file gives it) includes the filtered category; no filter keeps all.
+// A name with no category list (an older signals file) is in no category, so it is left out of a filtered list.
+export function inSignalCategory(categoryNames: string[] | undefined, category: CategoryLike | null): boolean {
+  if (!category) return true;
+  return (categoryNames ?? []).some((c) => c.toLowerCase() === category.name.toLowerCase() || slugOf(c) === category.slug);
+}
+
 // A real calendar day written YYYY-MM-DD ("2026-02-30" and "2026-1-5" are not).
 export function isRealDate(value: string): boolean {
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(value ?? ''));

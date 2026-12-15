@@ -196,7 +196,7 @@ paths:
       parameters:
         - name: category
           in: query
-          description: Keep the rising names covered in this category (slug or name). `mostCovered` is not filtered.
+          description: Keep the rising and most covered names covered in this category (slug or name, as returned by `GET /api/categories`). An unknown category is a 400 listing the valid slugs.
           schema:
             type: string
           example: ai-developer-tools
@@ -210,6 +210,8 @@ paths:
             default: 20
           example: 5
       responses:
+        '400':
+          description: Unknown `category`; the body lists the valid category slugs.
         '429':
           description: Rate limit exceeded (180 requests a minute per client); retry after 60 seconds.
         '200':
@@ -243,6 +245,7 @@ paths:
                       - name: Claude
                         stories: 17
                         weeks: [15, 26, 6, 17]
+                        categories: [AI Developer Tools, Tech VIPs]
                     license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
 components:
   schemas:
@@ -443,7 +446,7 @@ components:
           description: The briefing in the repository (GitHub digest link with the item's anchor).
     CoveredName:
       type: object
-      required: [name, stories, weeks]
+      required: [name, stories, weeks, categories]
       properties:
         name:
           type: string
@@ -458,3 +461,8 @@ components:
             type: integer
           minItems: 4
           maxItems: 4
+        categories:
+          type: array
+          description: The categories this week's stories naming it appear in.
+          items:
+            type: string

@@ -217,7 +217,7 @@ function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.
     (a, b) => b.stories - a.stories || b.score - a.score,
   )
     .slice(0, MAX_TOP)
-    .map(({ name, stories: n, weeks }) => ({ name, stories: n, weeks: weeks.slice(-SHOWN_WEEKS) }));
+    .map(({ name, stories: n, weeks, categories }) => ({ name, stories: n, weeks: weeks.slice(-SHOWN_WEEKS), categories }));
 
   return {
     asOf,

@@ -25,6 +25,7 @@ export interface CoveredName {
   name: string;
   stories: number;
   weeks: number[];
+  categories: string[];
 }
 
 export interface SignalsFile {
@@ -54,7 +55,9 @@ export function getSignals(): SignalsFile | null {
       asOf: parsed.asOf,
       stories: Number(parsed.stories) || 0,
       rising: rising.map((s) => ({ ...s, samples: s.samples.filter(isSample) })),
-      mostCovered: (parsed.mostCovered as CoveredName[]).filter((m) => m && isText(m.name) && isCounts(m.weeks)),
+      mostCovered: (parsed.mostCovered as CoveredName[])
+        .filter((m) => m && isText(m.name) && isCounts(m.weeks))
+        .map((m) => ({ ...m, categories: Array.isArray(m.categories) ? m.categories.filter(isText) : [] })),
     };
   } catch {
     return null;
