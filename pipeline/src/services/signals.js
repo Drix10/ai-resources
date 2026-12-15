@@ -9,7 +9,7 @@
  *
  * - rising: a name covered well above its usual share (the higher of the last eight weeks and all earlier history)
  *   and more than in any recent week, from 2+ accounts on 2+ days. New: barely seen before, from 3+ accounts.
- * - mostCovered: the names with the most stories this week.
+ * - mostCovered: the names with the most stories this week, leaving out any name already rising (it is listed there).
  * Counts only; nothing is written by a model. Recomputed with every build, so it never goes stale.
  */
 
@@ -211,7 +211,11 @@ function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.
       .filter((c) => (c.stage === "new" && c.accounts >= 3) || (c.stories >= 2 * c.expected + 1 && c.score >= 2.5 && c.stories > Math.max(...c.weeks.slice(-SHOWN_WEEKS, -1)))),
     (a, b) => b.score - a.score,
   ).slice(0, MAX_RISING);
-  const mostCovered = distinct(candidates.filter((c) => c.stories >= MIN_COVERED), (a, b) => b.stories - a.stories || b.score - a.score)
+  // A name already rising is the same subject as its rising entry, so it is not repeated here.
+  const mostCovered = distinct(
+    candidates.filter((c) => c.stories >= MIN_COVERED && !rising.some((r) => sameSubject(c, r))),
+    (a, b) => b.stories - a.stories || b.score - a.score,
+  )
     .slice(0, MAX_TOP)
     .map(({ name, stories: n, weeks }) => ({ name, stories: n, weeks: weeks.slice(-SHOWN_WEEKS) }));
 
@@ -259,7 +263,7 @@ function signalsMarkdown(sig) {
     "- A story is one source post: briefings of the same post in several categories count once.",
     "- A name is a capitalised or versioned word in a headline (Nano, DeepMind, GPT-6.2), shown as the fullest name it appears in.",
     "- Rising: this week's stories at least twice what the name's usual share predicts (the higher of the eight weeks before and all earlier history), and more than in any of the last three weeks, from 2+ accounts on 2+ days. New: barely seen before, from 3+ accounts. A lone ordinary word that headlines also write in lower case needs 6+ stories.",
-    "- Most covered: the names with the most stories this week, 5 or more.",
+    "- Most covered: the names with the most stories this week, 5 or more, leaving out names already rising.",
     "- Shares, not raw counts, so a quiet week of fewer runs does not read as a fall.",
     "- Counts only. Nothing here is written by a model and nothing is a forecast.",
     "",
