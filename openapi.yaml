@@ -80,14 +80,22 @@ paths:
           example: ai-developer-tools
         - name: since
           in: query
-          description: Only briefings published on or after this day (YYYY-MM-DD; any other value is ignored).
+          description: Only briefings published on or after this day (YYYY-MM-DD; any other value is a 400).
           schema:
             type: string
             format: date
           example: '2026-10-01'
+        - name: sort
+          in: query
+          description: Sort order. `newest` is the default; `quick` and `alphabetical` are also accepted, and `quickest` is an alias for `quick`. Any other value is a 400.
+          schema:
+            type: string
+            enum: [newest, quick, quickest, alphabetical]
+            default: newest
+          example: quick
         - name: limit
           in: query
-          description: Briefings per page, 1-100 (default 20; values above 100 are capped, invalid ones use 20).
+          description: Briefings per page, 1-100 (default 20; values above 100 are capped, any other invalid value is a 400).
           schema:
             type: integer
             minimum: 1
@@ -96,7 +104,7 @@ paths:
           example: 5
         - name: page
           in: query
-          description: Page number (1-based) when more pages exist.
+          description: Page number (1-based) when more pages exist; anything other than a whole number of at least 1 is a 400.
           schema:
             type: integer
             minimum: 1
@@ -108,6 +116,8 @@ paths:
             type: string
           example: cs-academics/dex-dagger-improves-hand-success-from-29-to-69-329
       responses:
+        '400':
+          description: An invalid `category`, `since`, `limit`, `sort` or `page` value; the body names the accepted values.
         '404':
           description: No briefing matches `slug`.
         '429':

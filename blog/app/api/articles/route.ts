@@ -3,14 +3,14 @@ import { checkRateLimit, getClientIp } from '@/lib/rate-limiter';
 import { searchArticles } from '@/lib/search';
 import { findSummary, getAllCategories } from '@/lib/markdown';
 import { API_HEADERS, LICENSE_NOTE, NOT_FOUND_HEADERS, toApiItem } from '@/lib/api';
-import { findCategory, isRealDate, parseLimit } from '@/lib/filters';
+import { SORT_VALUES, findCategory, isRealDate, parseLimit, parsePage, parseSort } from '@/lib/filters';
 
 // Public JSON API (documented in the repository README, "Use it from your agent"):
 //   ?q=        words that must all appear (title, headlines, opening text)
 //   ?category= category name or slug (see /api/categories)
 //   ?since=    YYYY-MM-DD, only briefings published on or after that day
 //   ?limit=    1-100 (default 20); ?latest=N is the same as ?limit=N
-//   ?page=     page number; ?sort= newest (default) | quick | alphabetical
+//   ?page=     page number (1-based); ?sort= newest (default) | quick | quickest | alphabetical
 //   ?slug= or ?url=  one briefing, with its full Markdown in `content`
 // Response: { items: ApiItem[], total, page, limit, totalPages, license }
 export async function GET(request: NextRequest) {
@@ -44,13 +44,24 @@ export async function GET(request: NextRequest) {
     return NextResponse.json({ error: `limit must be a whole number from 1 to 100, got "${rawLimit}"`, items: [] }, { status: 400, headers: API_HEADERS });
   }
 
-  const rawPage = parseInt(p.get('page') || '1', 10);
+  const rawSort = (p.get('sort') || '').trim();
+  const sort = rawSort ? parseSort(rawSort) : 'newest';
+  if (sort === null) {
+    return NextResponse.json({ error: `sort must be one of ${SORT_VALUES.join(', ')}, got "${rawSort}"`, items: [] }, { status: 400, headers: API_HEADERS });
+  }
+
+  const rawPage = (p.get('page') || '').trim();
+  const page = rawPage ? parsePage(rawPage) : 1;
+  if (page === null) {
+    return NextResponse.json({ error: `page must be a whole number of at least 1, got "${rawPage}"`, items: [] }, { status: 400, headers: API_HEADERS });
+  }
+
   const result = searchArticles({
     q: p.get('q') || p.get('search') || '',
     category,
-    sort: p.get('sort') || 'newest',
+    sort,
     since,
-    page: Number.isInteger(rawPage) && rawPage > 0 ? Math.min(rawPage, 10000) : 1,
+    page,
     limit,
   });
 

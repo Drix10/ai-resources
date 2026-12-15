@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { findCategory, inSignalCategory, isRealDate, parseLimit } from '../lib/filters.ts';
+import { findCategory, inSignalCategory, isRealDate, parseLimit, parsePage, parseSort } from '../lib/filters.ts';
 
 const categories = [
   { name: 'AI Developer Tools', slug: 'ai-developer-tools' },
@@ -43,4 +43,21 @@ test('/api/signals?category=: an unknown category is no match (the route answers
 
 test('a date with trailing text is not a date', () => {
   assert.equal(isRealDate('2026-01-05xyz'), false);
+});
+
+test('API filters: sort and page values that cannot work are rejected, not silently ignored', () => {
+  for (const value of ['newest', 'quick', 'quickest', 'alphabetical']) {
+    assert.equal(parseSort(value), value);
+  }
+  for (const value of ['bogus', 'oldest', 'Newest', '']) {
+    assert.equal(parseSort(value), null, `sort=${value} is an error`);
+  }
+
+  assert.equal(parsePage('1'), 1);
+  assert.equal(parsePage('2'), 2);
+  assert.equal(parsePage(' 3 '), 3);
+  assert.equal(parsePage('10000'), 10000);
+  for (const value of ['0', 'abc', '2.5', '-1', '1abc', '']) {
+    assert.equal(parsePage(value), null, `page=${value} is an error`);
+  }
 });

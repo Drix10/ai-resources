@@ -78,3 +78,20 @@ test('a list request reads each digest file at most once, and a repeat request r
   const worst = Math.max(...reads.values());
   assert.equal(worst, 1, `a digest file was read more than once (max ${worst})`);
 });
+
+test('an invalid sort or page is a 400, and accepted values still answer 200', async () => {
+  for (const query of ['?sort=bogus', '?sort=oldest', '?sort=Newest', '?page=0', '?page=abc', '?page=2.5', '?page=-1']) {
+    const res = await GET(req(query));
+    assert.equal(res.status, 400, query);
+    assert.ok((await res.json()).error, `${query} must explain the error`);
+  }
+
+  for (const query of ['?sort=newest', '?sort=quick', '?sort=quickest', '?sort=alphabetical', '?page=1', '?page=2']) {
+    const res = await GET(req(query));
+    assert.equal(res.status, 200, query);
+  }
+
+  const pastEnd = await GET(req('?page=999999'));
+  assert.equal(pastEnd.status, 200);
+  assert.deepEqual((await pastEnd.json()).items, []);
+});
