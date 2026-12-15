@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { buildSections, cleanTitle, renderMarkdown, type DigestSection } from './render';
 import indexData from './articles-index.json';
+import { buildSlugIndex, resolveSlug } from './slug';
 
 export interface ArticleSummary {
   slug: string;
@@ -33,28 +34,7 @@ export interface Article extends ArticleSummary {
 
 const articlesList: ArticleSummary[] = indexData.articles as ArticleSummary[];
 const categoriesList = indexData.categories as { name: string; slug: string; count: number }[];
-const slugMap = new Map<string, ArticleSummary>();
-
-for (const a of articlesList) {
-  // Primary SEO slug: e.g. "cs-academics/github-rest-api-updates-272"
-  slugMap.set(a.slug.toLowerCase(), a);
-
-  // Bare SEO slug without category: e.g. "github-rest-api-updates-272"
-  const slugParts = a.slug.split('/');
-  if (slugParts.length > 1) {
-    slugMap.set(slugParts[slugParts.length - 1].toLowerCase(), a);
-  }
-
-  // Counter slug (category + file name): e.g. "cs-academics/resources-272"
-  if (a.legacySlug) {
-    slugMap.set(a.legacySlug.toLowerCase(), a);
-  }
-
-  // Bare file name: e.g. "resources-272"
-  const fileBase = a.filename.replace('.md', '').toLowerCase();
-  slugMap.set(fileBase, a);
-  slugMap.set(a.categorySlug + '/' + fileBase, a);
-}
+const slugMap = buildSlugIndex(articlesList);
 
 function resolveContentRootDir(): string {
   const cwd = process.cwd();
@@ -87,37 +67,7 @@ export function formatDate(iso: string): string {
 
 // Resolves any known address of a digest (current slug, bare slug, counter slug) to its index entry.
 export function findSummary(slugPath: string[]): ArticleSummary | null {
-  if (!Array.isArray(slugPath) || slugPath.length === 0) return null;
-  let targetSlug = slugPath.join('/').toLowerCase();
-  try {
-    targetSlug = decodeURIComponent(targetSlug).toLowerCase();
-  } catch (e) {}
-
-  let summary = slugMap.get(targetSlug);
-  if (!summary) {
-    const lastPart = slugPath[slugPath.length - 1].toLowerCase();
-    summary = slugMap.get(lastPart);
-  }
-
-  // Fallback: If slug ends with a number e.g. "-272", search by resource number
-  if (!summary) {
-    const lastPart = slugPath[slugPath.length - 1].toLowerCase();
-    const numMatch = lastPart.match(/(?:resources-)?(\d+)$/);
-    if (numMatch) {
-      const paddedNum = numMatch[1].padStart(3, '0');
-      const numInt = parseInt(numMatch[1], 10);
-      if (slugPath.length > 1) {
-        const cat = slugPath[0].toLowerCase();
-        summary = slugMap.get(`${cat}/resources-${paddedNum}`) || slugMap.get(`${cat}/resources-${numInt}`);
-      }
-      // Without a matching category only an explicit "resources-N" is accepted, so arbitrary
-      // "anything-123" URLs are a 404 instead of an unbounded space of duplicate pages.
-      if (!summary && /^resources-\d+$/.test(lastPart)) {
-        summary = slugMap.get(`resources-${paddedNum}`) || slugMap.get(`resources-${numInt}`);
-      }
-    }
-  }
-  return summary ?? null;
+  return resolveSlug(slugMap, slugPath);
 }
 
 // The raw Markdown file behind a digest (falls back to its title and description).
