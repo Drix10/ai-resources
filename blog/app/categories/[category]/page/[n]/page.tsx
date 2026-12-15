@@ -27,7 +27,7 @@ export function generateMetadata({ params }: { params: { category: string; n: st
   return {
     title: `${page.name}: sourced digests, page ${page.n}`,
     description: `Page ${page.n} of the ${page.name} digests: short, sourced summaries by Drishtant Ghosh (Drix10), newest first.`,
-    alternates: { canonical: absolute(topicHref(params.category, page.n)) },
+    alternates: { canonical: absolute(topicHref(params.category, page.n)), types: { 'application/rss+xml': absolute(`${topicHref(params.category)}/feed.xml`) } },
   };
 }
 

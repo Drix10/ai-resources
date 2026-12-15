@@ -29,6 +29,8 @@ git clone --depth 1 https://github.com/Drix10/ai-resources
 ```
 
 Or just read it on **[blogs.drix10.com](https://blogs.drix10.com)**, with search, topic pages and an [RSS feed](https://blogs.drix10.com/rss.xml).
+To subscribe to a single topic, append `/feed.xml` to its category page, for example
+[AI Education RSS](https://blogs.drix10.com/categories/ai-education/feed.xml).
 
 ## What a briefing looks like
 
