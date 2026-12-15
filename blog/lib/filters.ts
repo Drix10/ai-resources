@@ -42,3 +42,19 @@ export function parseLimit(value: string): number | null {
   const n = Number(v);
   return n >= 1 ? Math.min(n, 100) : null; // the API documents a cap of 100; a huge number saturates instead of becoming Infinity
 }
+
+// A sort order the API can apply; "quickest" is an accepted alias for "quick".
+export const SORT_VALUES = ['newest', 'quick', 'quickest', 'alphabetical'] as const;
+
+export function parseSort(value: string): string | null {
+  const v = String(value ?? '').trim();
+  return (SORT_VALUES as readonly string[]).includes(v) ? v : null;
+}
+
+// A page as a whole number of at least 1, or null when it is not one ("0", "abc", "2.5" are errors).
+export function parsePage(value: string): number | null {
+  const v = String(value ?? '').trim();
+  if (!/^\d+$/.test(v)) return null;
+  const n = Number(v);
+  return n >= 1 ? Math.min(n, 10000) : null; // keep the API's existing upper bound
+}
