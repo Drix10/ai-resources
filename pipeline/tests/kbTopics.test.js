@@ -98,6 +98,21 @@ test("the timeline lists a release once when several accounts post it, but keeps
   assert.equal(JSON.parse(pages["signals/signals.json"]).asOf, "2026-10-27");
 });
 
+test("the blog's topics data matches the Markdown pages: same topics, counts and newest briefings", () => {
+  const pages = pagesOf();
+  const data = JSON.parse(pages["blog/lib/topics.json"]);
+  const anthropic = data.topics.find((t) => t.slug === "anthropic");
+  assert.equal(anthropic.name, "Anthropic");
+  assert.equal(anthropic.count, 4, "the index page says 4 too");
+  assert.ok(pages["topics/README.md"].includes("| [Anthropic](anthropic.md) | 4 | 2026-10-26 |"));
+  assert.equal(anthropic.newest, "2026-10-26");
+  assert.deepEqual(Object.keys(anthropic.items[0]), ["date", "title", "category", "briefing"]);
+  assert.match(anthropic.items[0].briefing, /^https:\/\/github\.com\//);
+  assert.deepEqual(data.topics.map((t) => t.slug), [...pages["topics/README.md"].matchAll(/\]\(([a-z0-9-]+)\.md\)/g)].map((m) => m[1]), "same topics in the same order as the index");
+  assert.ok(data.timeline.some((e) => e.title === "Anthropic launches Claude Opus 5.5"));
+  assert.equal(data.timeline.length, pages["TIMELINE.md"].split("\n").filter((l) => l.startsWith("- **")).length, "one entry per timeline line");
+});
+
 test("the signals history is the last weeks as published on each day, newest first, and the blog's copy matches", () => {
   const pages = pagesOf();
   assert.equal(pages["signals/history.json"], pages["blog/lib/signals-history.json"], "the blog's copy is the repository's");
