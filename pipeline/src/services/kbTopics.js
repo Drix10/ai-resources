@@ -8,7 +8,8 @@
  * - topics/README.md: the index of those pages.
  * - TIMELINE.md: model and product releases by the labs in config/topics.js, newest first, by month; one line per
  *   story (several accounts posting the same release are one entry).
- * - SIGNALS.md, signals/signals.json and the blog's copy (blog/lib/signals.json): what is accelerating
+ * - SIGNALS.md, signals/signals.json and the blog's copy (blog/lib/signals.json): what is accelerating; signals/history.json
+ *   (and blog/lib/signals-history.json): the last 12 weeks of it, each as published that week
  *   (src/services/signals.js).
  *
  * Source: the run branch's tarball, parsed by hfDataset.js (one download, no per-file API calls). Only pages
@@ -21,7 +22,7 @@ const path = require("path");
 const config = require("../../config");
 const TOPICS = require("../../config/topics");
 const hf = require("./hfDataset");
-const { computeSignals, signalsMarkdown } = require("./signals");
+const { computeSignals, signalsHistory, signalsMarkdown } = require("./signals");
 const { logger } = require("../utils/helpers");
 
 const PER_TOPIC = 100;
@@ -151,10 +152,14 @@ const buildPages = (rows, topics = TOPICS) => {
   const signals = computeSignals(rows);
   const signalsJson = `${JSON.stringify(signals, null, 2)}
 `;
+  const historyJson = `${JSON.stringify(signalsHistory(rows), null, 2)}
+`;
   return [
     { path: "SIGNALS.md", content: signalsMarkdown(signals) },
     { path: "signals/signals.json", content: signalsJson },
     { path: "blog/lib/signals.json", content: signalsJson },
+    { path: "signals/history.json", content: historyJson },
+    { path: "blog/lib/signals-history.json", content: historyJson },
     ...pages.map(({ topic, rows: hits }) => ({ path: `topics/${topic.slug}.md`, content: topicPage(topic, hits) })),
     { path: "topics/README.md", content: indexPage(pages) },
     { path: "TIMELINE.md", content: timelinePage(timeline) },
