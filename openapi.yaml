@@ -85,6 +85,19 @@ paths:
             type: string
             format: date
           example: '2026-10-01'
+        - name: until
+          in: query
+          description: Only briefings published on or before this day (YYYY-MM-DD; any other value is a 400). Together with `since`, gives an inclusive range; `until` before `since` returns no results.
+          schema:
+            type: string
+            format: date
+          example: '2026-10-31'
+        - name: source
+          in: query
+          description: Only briefings whose sources cite an X/Twitter post by this handle. Matching is case-insensitive and a leading `@` is accepted; an unknown handle returns an empty list.
+          schema:
+            type: string
+          example: sama
         - name: sort
           in: query
           description: Sort order. `newest` is the default; `quick` and `alphabetical` are also accepted, and `quickest` is an alias for `quick`. Any other value is a 400.
@@ -117,7 +130,7 @@ paths:
           example: cs-academics/dex-dagger-improves-hand-success-from-29-to-69-329
       responses:
         '400':
-          description: An invalid `category`, `since`, `limit`, `sort` or `page` value; the body names the accepted values.
+          description: An invalid `category`, `since`, `until`, `limit`, `sort` or `page` value; the body names the accepted values.
         '404':
           description: No briefing matches `slug`.
         '429':

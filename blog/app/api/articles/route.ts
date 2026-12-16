@@ -9,6 +9,8 @@ import { SORT_VALUES, findCategory, isRealDate, parseLimit, parsePage, parseSort
 //   ?q=        words that must all appear (title, headlines, opening text)
 //   ?category= category name or slug (see /api/categories)
 //   ?since=    YYYY-MM-DD, only briefings published on or after that day
+//   ?until=    YYYY-MM-DD, only briefings published on or before that day
+//   ?source=   X handle whose post is cited as a source
 //   ?limit=    1-100 (default 20); ?latest=N is the same as ?limit=N
 //   ?page=     page number (1-based); ?sort= newest (default) | quick | quickest | alphabetical
 //   ?slug= or ?url=  one briefing, with its full Markdown in `content`
@@ -38,6 +40,11 @@ export async function GET(request: NextRequest) {
   if (since && !isRealDate(since)) {
     return NextResponse.json({ error: `since must be a real date in YYYY-MM-DD form, got "${since}"`, items: [] }, { status: 400, headers: API_HEADERS });
   }
+  const until = (p.get('until') || '').trim().slice(0, 40);
+  if (until && !isRealDate(until)) {
+    return NextResponse.json({ error: `until must be a real date in YYYY-MM-DD form, got "${until}"`, items: [] }, { status: 400, headers: API_HEADERS });
+  }
+  const source = (p.get('source') || '').trim().slice(0, 80);
   const rawLimit = p.get('limit') || p.get('latest') || '';
   const limit = rawLimit ? parseLimit(rawLimit) : 20;
   if (limit === null) {
@@ -61,6 +68,8 @@ export async function GET(request: NextRequest) {
     category,
     sort,
     since,
+    until,
+    source,
     page,
     limit,
   });

@@ -26,6 +26,11 @@ export function inSignalCategory(categoryNames: string[] | undefined, category: 
   return (categoryNames ?? []).some((c) => c.toLowerCase() === category.name.toLowerCase() || slugOf(c) === category.slug);
 }
 
+// A source handle as an X account name, without a leading @ and case-insensitive.
+export function normalizeSourceHandle(value: string): string {
+  return String(value ?? '').trim().replace(/^@/, '').toLowerCase();
+}
+
 // A real calendar day written YYYY-MM-DD ("2026-02-30" and "2026-1-5" are not).
 export function isRealDate(value: string): boolean {
   const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(value ?? ''));

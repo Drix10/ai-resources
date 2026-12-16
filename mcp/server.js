@@ -170,12 +170,12 @@ export function createServer({
     {
       title: 'Search AI briefings',
       description: 'Search daily AI news briefings (models, companies, funding rounds, tools, research) by keywords. All words must match. Newest first.',
-      inputSchema: { query: z.string().min(1).max(100).describe('Keywords, e.g. "anthropic claude" or "series a"'), category, limit, since: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().describe('Only briefings on or after this date (YYYY-MM-DD)'), page },
+      inputSchema: { query: z.string().min(1).max(100).describe('Keywords, e.g. "anthropic claude" or "series a"'), category, limit, since: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().describe('Only briefings on or after this date (YYYY-MM-DD)'), until: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().describe('Only briefings on or before this date (YYYY-MM-DD)'), source: z.string().max(80).optional().describe('Only briefings citing an X post from this handle, e.g. "sama"'), page },
     },
-    guard(async ({ query, category, limit = 10, since, page }) => {
+    guard(async ({ query, category, limit = 10, since, until, source, page }) => {
       const bad = unsearchable(query);
       if (bad) return bad;
-      const data = await api('api/articles', { q: query, category, limit, since, page });
+      const data = await api('api/articles', { q: query, category, limit, since, until, source, page });
       return formatList(data, `${base}/search?q=${encodeURIComponent(query)}`, page, !!category?.trim());
     }),
   );
@@ -184,11 +184,11 @@ export function createServer({
     'latest',
     {
       title: 'Latest AI briefings',
-      description: 'The newest AI news briefings, optionally for one category. Use for "what is new in AI" questions.',
-      inputSchema: { category, limit, page },
+      description: 'The newest AI news briefings, optionally for one category or a date range/source. Use for "what is new in AI" questions.',
+      inputSchema: { category, limit, page, until: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().describe('Only briefings on or before this date (YYYY-MM-DD)'), source: z.string().max(80).optional().describe('Only briefings citing an X post from this handle, e.g. "sama"') },
     },
-    guard(async ({ category, limit = 10, page }) => {
-      const data = await api('api/articles', { category, limit, page });
+    guard(async ({ category, limit = 10, page, until, source }) => {
+      const data = await api('api/articles', { category, limit, page, until, source });
       // (the category's own slug from the API: a name passed in would give a link that 404s)
       const slug = data.items?.[0]?.categorySlug;
       return formatList(data, category && slug ? `${base}/categories/${slug}` : base, page, !!category?.trim());
