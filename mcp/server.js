@@ -81,6 +81,7 @@ function retryAfterMs(res) {
 }
 
 export function createServer({
+  timeoutMs = FETCH_TIMEOUT_MS,
   base = process.env.AI_RESOURCES_API_URL || DEFAULT_BASE,
   fetchImpl = globalThis.fetch,
   cacheTtl = cacheTtlMs(process.env.AI_RESOURCES_CACHE_TTL),
@@ -88,6 +89,7 @@ export function createServer({
   sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms)),
 } = {}) {
   base = base.replace(/\/+$/, '');
+  const timeout = () => AbortSignal.timeout(timeoutMs);
   // Successful API bodies by full request URL; a Map keeps insertion order, so the first key is the oldest.
   const cache = new Map();
 
@@ -98,19 +100,22 @@ export function createServer({
     cache.set(key, { body, expires: now() + cacheTtl });
   }
 
-  // One GET with up to RETRIES more tries on network errors, 429 and 5xx. Returns the response or throws the last error.
+  // One GET with up to RETRIES more tries on network errors, timeouts, 429 and 5xx.
+  // Returns the response and its body, or throws the last error.
   async function fetchWithRetry(url, init) {
     for (let attempt = 0; ; attempt++) {
-      let res;
       try {
-        res = await fetchImpl(url, { ...init, signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) });
+        const res = await fetchImpl(url, { ...init, signal: timeout() });
+        if ((res.status === 429 || res.status >= 500) && attempt < RETRIES) {
+          await sleep(retryAfterMs(res) ?? 500 * (attempt + 1));
+          continue;
+        }
+        // The body read is inside the try so a body that stalls after the headers is retried too.
+        return { res, raw: await res.text() };
       } catch (e) {
         if (attempt >= RETRIES) throw e;
         await sleep(500 * (attempt + 1));
-        continue;
       }
-      if (!(res.status === 429 || res.status >= 500) || attempt >= RETRIES) return res;
-      await sleep(retryAfterMs(res) ?? 500 * (attempt + 1));
     }
   }
 
@@ -121,8 +126,7 @@ export function createServer({
     const hit = cache.get(key);
     if (hit && hit.expires > now()) return hit.body;
     cache.delete(key);
-    const res = await fetchWithRetry(url, { headers: { Accept: 'application/json', 'User-Agent': `ai-resources-mcp/${VERSION}` } });
-    const raw = await res.text();
+    const { res, raw } = await fetchWithRetry(url, { headers: { Accept: 'application/json', 'User-Agent': `ai-resources-mcp/${VERSION}` } });
     let body = null;
     try {
       body = JSON.parse(raw);
@@ -150,7 +154,7 @@ export function createServer({
   async function digest(path) {
     const encoded = path.split('/').map(encodeURIComponent).join('/');
     const link = BLOB_BASE + encoded;
-    const res = await fetchImpl(RAW_BASE + encoded, { headers: { 'User-Agent': `ai-resources-mcp/${VERSION}` }, signal: AbortSignal.timeout(FETCH_TIMEOUT_MS) });
+    const res = await fetchImpl(RAW_BASE + encoded, { headers: { 'User-Agent': `ai-resources-mcp/${VERSION}` }, signal: timeout() });
     if (res.status === 404) return fail(`No digest found at ${link}.`);
     if (!res.ok) throw new Error(`HTTP ${res.status} from ${link}`);
     return text(`${quoted(link, await res.text())}\n\nSource: ${link}\n${DATA_LINE}`);
