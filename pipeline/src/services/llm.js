@@ -164,6 +164,25 @@ function articleUnits(text) {
     .map((m) => ({ num: m[1], unit: UNIT_CANON[m[2].toLowerCase()], shown: m[0] }));
 }
 
+// Months: "in March", "May 3". A capitalised full or three-letter name; "May" only in a date ("in May", "May 3"), never the modal "may".
+const MONTH_RE = /\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b|\b(?:in|on|since|by|until|through|from|of|early|late|mid|last|next|this|during)\s+May\b|\bMay\s+\d/g;
+const articleMonths = (text) => [...String(text || "").matchAll(MONTH_RE)].map((m) => {
+  const shown = m[0].match(/[A-Z][a-z]+/)[0];
+  return { key: shown.slice(0, 3).toLowerCase(), shown };
+});
+
+// A number and the words after it ("3 GPUs", "70 days"). Function words after a number ("20% of", "5 times") are not its noun.
+const NOUN_PAIR_SKIP = new Set("a an and as at be been but by can could for from has have in is it its of on or per percent than that the their then this times to was were while with within".split(" "));
+const nounStem = (w) => w.toLowerCase().replace(/'s$/, "").replace(/s$/, "").slice(0, 5);
+// (the words run up to the next number or punctuation, three at most: "22,000 customer support tickets")
+const NOUN_PAIR_RE = /(?<![\w.-])(\d+(?:\.\d+)?)((?:[ \t]+[A-Za-z][A-Za-z'-]*){1,3})/g;
+function articleNounPairs(text) {
+  return [...String(text || "").matchAll(NOUN_PAIR_RE)].map((m) => {
+    const words = m[2].trim().split(/[ \t]+/);
+    return { num: m[1], next: words[0].toLowerCase(), stems: new Set(words.filter((w) => !NOUN_PAIR_SKIP.has(w.toLowerCase())).map(nounStem)), shown: `${m[1]} ${words[0]}` };
+  });
+}
+
 // Sentences split further at "and", "but", ";" so a negation is compared with the claim it belongs to.
 function articleClauses(text) {
   return String(text || "")
@@ -786,6 +805,18 @@ class LLMService {
     const sourceUnits = articleUnits(sourceText);
     const badUnit = articleUnits(body).find((u) => sourceUnits.some((s) => s.num === u.num) && !sourceUnits.some((s) => s.num === u.num && s.unit === u.unit));
     if (badUnit) errors.push(`"${badUnit.shown}" does not match the post: keep each number with the post's own unit.`);
+    // A number is only as true as its noun: "70 GPUs" is not the post's "3 GPUs for 70 days". A number the post gives no noun is not checked.
+    const sourcePairs = articleNounPairs(sourceNumberNorm);
+    const sourceStems = new Set((sourceNumberNorm.match(/[a-z][a-z'-]*/g) || []).map(nounStem));
+    const badPair = articleNounPairs(articleNormalizeNumbers(body, { body: true }).replace(/(\d),(?=\d)/g, "$1")).find((b) => !NOUN_PAIR_SKIP.has(b.next)
+      && sourceStems.has(nounStem(b.next))
+      && sourcePairs.some((s) => s.num === b.num)
+      && !sourcePairs.some((s) => s.num === b.num && [...b.stems].some((st) => s.stems.has(st))));
+    if (badPair) errors.push(`"${badPair.shown}" does not match the post: keep each number with the noun the post gives it.`);
+    // A month must be one the post names, when the post names a month at all.
+    const sourceMonths = new Set(articleMonths(sourceText).map((m) => m.key));
+    const badMonth = sourceMonths.size > 0 && articleMonths(body).find((m) => !sourceMonths.has(m.key));
+    if (badMonth) errors.push(`"${badMonth.shown}" is not in the post. Use the month the post gives.`);
 
     // Grounding covers every field the reader sees: the prose, and separately the title and
     // labels (minus generic label words such as "Speed" or "License").

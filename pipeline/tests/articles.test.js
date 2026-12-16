@@ -729,6 +729,29 @@ test("validateArticle matches number words, multipliers, v-prefixed versions, un
   assert.match(oErrs("Acme's o3 model reached 3 million users."), /"o3" is not in the post/, "o3 for o1");
 });
 
+test("validateArticle matches each number to its noun", () => {
+  const nounPost = "Acme trained Fooql on 3 GPUs for 70 days and shipped it in May. Usage reached 5 teams.";
+  const errs = (summary, post = nounPost) => llm.validateArticle({ title: "Acme trains Fooql on 3 GPUs", summary, points: [{ label: "Training", text: "3 GPUs for 70 days" }] }, post).join(" | ");
+  // Wrong: the numbers swapped between their nouns.
+  assert.match(errs("Acme trained Fooql on 70 GPUs for 3 days and shipped it in May. Usage reached 5 teams."), /"70 GPUs" does not match the post/, "70 GPUs for 3 days");
+  // Correct paraphrase: the same pairs in other words.
+  assert.doesNotMatch(errs("Acme trained Fooql on 3 GPUs across 70 days and shipped it in May. Usage reached 5 teams."), /does not match the post/, "across 70 days");
+  // Prose is not checked: a noun the post does not give the number.
+  assert.doesNotMatch(errs("Acme trained Fooql on 3 key GPUs for 70 days and shipped it in May. Usage reached 5 teams."), /does not match the post/, "key is not the post's noun");
+});
+
+test("validateArticle checks months against the post", () => {
+  const monthPost = "Acme trained Fooql on 3 GPUs for 70 days and shipped it in May. Usage reached 5 teams.";
+  const errs = (summary, post = monthPost) => llm.validateArticle({ title: "Acme trains Fooql on 3 GPUs", summary, points: [{ label: "Training", text: "3 GPUs for 70 days" }] }, post).join(" | ");
+  // Wrong: a month the post does not name.
+  assert.match(errs("Acme trained Fooql on 3 GPUs for 70 days and shipped it in March. Usage reached 5 teams."), /"March" is not in the post/, "in March for May");
+  // Correct: a full month name for the post's three-letter one, a year after it, and the modal "may".
+  assert.doesNotMatch(errs("Acme trained Fooql on 3 GPUs for 70 days and shipped it in May 2026. Usage reached 5 teams.", "Acme trained Fooql on 3 GPUs for 70 days and shipped it in May 2026. Usage reached 5 teams."), /is not in the post/, "May 2026");
+  assert.doesNotMatch(errs("Acme trained Fooql on 3 GPUs for 70 days and shipped it in May. Usage may reach 5 teams."), /is not in the post/, "may is a modal, not a month");
+  // The post names no month at all: a month in the briefing is not checked.
+  assert.doesNotMatch(errs("Acme trained Fooql on 3 GPUs for 70 days and shipped it in March.", "Acme trained Fooql on 3 GPUs for 70 days."), /"March" is not in the post/, "no month in the post");
+});
+
 test("validateArticle reads a lone v as a release prefix: v0.32 for the post's v0.32.0 passes, v0.31 does not", () => {
   const post = "vLLM (v0.32.0) adds faster prefill for long prompts, cutting first-token latency for large batches on H100 GPUs.";
   const article = (v) => ({
