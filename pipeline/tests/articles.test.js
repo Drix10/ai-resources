@@ -762,3 +762,11 @@ test("validateArticle reads a lone v as a release prefix: v0.32 for the post's v
   assert.deepEqual(llm.validateArticle(article("v0.32"), post), []);
   assert.match(llm.validateArticle(article("v0.31"), post).join(" "), /The number 0\.31 is not in the post/);
 });
+
+test("validateArticle: a unit keeps its noun in either spelling, and a sentence that starts with 'In May' is a month", () => {
+  const errs = (summary, post) => llm.validateArticle({ title: "Acme speeds up Fooql", summary, points: [{ label: "Speed", text: "Faster responses for Fooql users." }] }, post).join(" | ");
+  const post = "Acme cut Fooql latency from 400 to 120 milliseconds, and p99 to 360 ms, for 5 teams.";
+  assert.doesNotMatch(errs("Acme cut Fooql latency from 400 to 120 ms, and p99 to 360 milliseconds, for 5 teams.", post), /does not match the post/, "ms for milliseconds");
+  const may = "Acme shipped Fooql in March and kept 5 teams on it.";
+  assert.match(errs("In May, Acme shipped Fooql and kept 5 teams on it.", may), /"May" is not in the post/, "a capitalised In before May");
+});

@@ -165,15 +165,16 @@ function articleUnits(text) {
 }
 
 // Months: "in March", "May 3". A capitalised full or three-letter name; "May" only in a date ("in May", "May 3"), never the modal "may".
-const MONTH_RE = /\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b|\b(?:in|on|since|by|until|through|from|of|early|late|mid|last|next|this|during)\s+May\b|\bMay\s+\d/g;
+const MONTH_RE = /\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b|\b(?:[Ii]n|[Oo]n|[Ss]ince|[Bb]y|[Uu]ntil|[Tt]hrough|[Ff]rom|[Oo]f|[Ee]arly|[Ll]ate|[Mm]id|[Ll]ast|[Nn]ext|[Tt]his|[Dd]uring)\s+May\b|\bMay\s+\d/g;
 const articleMonths = (text) => [...String(text || "").matchAll(MONTH_RE)].map((m) => {
-  const shown = m[0].match(/[A-Z][a-z]+/)[0];
+  const shown = m[0].match(/[A-Z][a-z]+/g).pop(); // the month, not a capitalised "In" before it
   return { key: shown.slice(0, 3).toLowerCase(), shown };
 });
 
 // A number and the words after it ("3 GPUs", "70 days"). Function words after a number ("20% of", "5 times") are not its noun.
 const NOUN_PAIR_SKIP = new Set("a an and as at be been but by can could for from has have in is it its of on or per percent than that the their then this times to was were while with within".split(" "));
-const nounStem = (w) => w.toLowerCase().replace(/'s$/, "").replace(/s$/, "").slice(0, 5);
+// (a unit word keeps its canonical form, so "120 ms" and "120 milliseconds" are the same noun)
+const nounStem = (w) => { const l = w.toLowerCase(); return UNIT_CANON[l] ?? l.replace(/'s$/, "").replace(/s$/, "").slice(0, 5); };
 // (the words run up to the next number or punctuation, three at most: "22,000 customer support tickets")
 const NOUN_PAIR_RE = /(?<![\w.-])(\d+(?:\.\d+)?)((?:[ \t]+[A-Za-z][A-Za-z'-]*){1,3})/g;
 function articleNounPairs(text) {
