@@ -69,13 +69,9 @@ export async function GET(
   }
 
   const resolvedParams = await Promise.resolve(context.params);
-  let rawName = resolvedParams?.name ?? '';
-  try {
-    rawName = decodeURIComponent(rawName);
-  } catch {
-    return NextResponse.json({ error: 'Invalid name encoding' }, { status: 400, headers: API_HEADERS });
-  }
-  const name = rawName.trim();
+  // Next.js has already percent-decoded the segment: decoding again fails on a literal "%" ("100%25" -> "100%")
+  // and turns "%2541" into "A". A malformed escape never reaches this handler (Next answers it itself).
+  const name = (resolvedParams?.name ?? '').trim();
 
   if (!name || name.length > MAX_NAME_LENGTH) {
     return NextResponse.json(
