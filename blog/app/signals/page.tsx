@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { briefingHref, getSignals, isStale, type RisingSignal } from '@/lib/signals';
 import { absolute } from '@/lib/site';
 import { formatDate } from '@/lib/markdown';
+import { searchUrl } from '@/lib/url';
 
 export const metadata: Metadata = {
   title: 'Signals: what is accelerating in AI',
@@ -35,7 +36,7 @@ function SignalCard({ s }: { s: RisingSignal }) {
   return (
     <article className="mt-8 border-t border-rule pt-6">
       <h3 className="display text-[1.5rem] font-semibold leading-tight text-ink">
-        {s.name}
+        <Link href={searchUrl({ q: s.name })} className="link">{s.name}</Link>
         {s.stage === 'new' && (
           <span className="ml-3 align-middle text-[0.75rem] font-semibold uppercase tracking-wide text-faint">new</span>
         )}
@@ -110,7 +111,7 @@ export default function SignalsPage() {
               <ul className="mt-4 max-w-[40rem] divide-y divide-rule">
                 {file.mostCovered.map((m) => (
                   <li key={m.name} className="flex items-center justify-between gap-4 py-2 text-[1rem] text-body">
-                    <span className="font-medium text-ink">{m.name}</span>
+                    <Link href={searchUrl({ q: m.name })} className="link font-medium text-ink">{m.name}</Link>
                     <span className="flex items-center gap-3 text-[0.9375rem] text-faint">
                       <WeekBars weeks={m.weeks} />
                       {m.stories} stories
