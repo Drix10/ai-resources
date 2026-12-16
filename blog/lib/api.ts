@@ -41,6 +41,26 @@ function sourcesOf(a: ArticleSummary): { title: string; url: string }[] {
   return sources;
 }
 
+const sourceHandlesCache = new WeakMap<ArticleSummary, Set<string>>();
+
+// X/Twitter handles a digest cites as sources (lowercase, without @).
+export function sourceHandlesOf(a: ArticleSummary): Set<string> {
+  let handles = sourceHandlesCache.get(a);
+  if (!handles) {
+    handles = new Set<string>();
+    for (const { url } of sourcesOf(a)) {
+      try {
+        const u = new URL(url);
+        if (!/^(?:www\.|mobile\.)?(?:x|twitter)\.com$/i.test(u.hostname)) continue;
+        const handle = u.pathname.split('/').filter(Boolean)[0]?.replace(/^@/, '').toLowerCase();
+        if (handle) handles.add(handle);
+      } catch { /* malformed source URL */ }
+    }
+    sourceHandlesCache.set(a, handles);
+  }
+  return handles;
+}
+
 // Outbound links of a digest (images and links back to this site are left out).
 export function extractSources(markdown: string): { title: string; url: string }[] {
   const seen = new Set<string>();

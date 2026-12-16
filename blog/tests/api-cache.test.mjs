@@ -155,3 +155,67 @@ test('search matches the start of words, not the inside of them', async () => {
   const substring = index.articles.filter((a) => (a.searchKeywords || `${a.title} ${a.category} ${a.description}`).toLowerCase().includes('robot')).length;
   assert.ok(robots.total > substring * 0.9, `robot finds ${robots.total} of ${substring} briefings that contain it`);
 });
+
+test('until is inclusive, a reversed range is empty, and an invalid until is a 400', async () => {
+  const sample = index.articles[0];
+  const sameDay = await GET(req(`?since=${sample.date}&until=${sample.date}&limit=100`));
+  assert.equal(sameDay.status, 200);
+  const sameBody = await sameDay.json();
+  assert.ok(sameBody.items.length > 0);
+  assert.ok(sameBody.items.every((item) => item.date === sample.date));
+
+  const maxDate = index.articles.reduce((max, a) => (a.date > max ? a.date : max), '');
+  const minDate = index.articles.reduce((min, a) => (a.date < min ? a.date : min), '9999-99-99');
+  const reversed = await GET(req(`?since=${maxDate}&until=${minDate}&limit=100`));
+  assert.equal(reversed.status, 200);
+  const reversedBody = await reversed.json();
+  assert.equal(reversedBody.total, 0);
+  assert.deepEqual(reversedBody.items, []);
+
+  for (const until of ['2026-02-30', '2026-1-5', 'not-a-date']) {
+    const res = await GET(req(`?until=${until}`));
+    assert.equal(res.status, 400, until);
+    assert.match((await res.json()).error, /until/);
+  }
+});
+
+test('source keeps only briefings whose X/Twitter sources include the handle', async () => {
+  let sample = null;
+  let handle = null;
+  for (const article of index.articles.slice(0, 30)) {
+    const detail = await (await GET(req(`?slug=${encodeURIComponent(article.slug)}`))).json();
+    const source = detail.items[0].sources.find((s) => /^https:\/\/(?:www\.|mobile\.)?(?:x|twitter)\.com\/[^/]+\/status\//i.test(s.url));
+    if (source) {
+      sample = article;
+      handle = new URL(source.url).pathname.split('/').filter(Boolean)[0].replace(/^@/, '').toLowerCase();
+      break;
+    }
+  }
+  assert.ok(sample && handle, 'the archive has a briefing with an X source link');
+
+  const res = await GET(req(`?category=${encodeURIComponent(sample.categorySlug)}&source=${encodeURIComponent(handle)}&limit=100`));
+  assert.equal(res.status, 200);
+  const body = await res.json();
+  assert.ok(body.items.some((item) => item.slug === sample.slug), 'the sampled briefing is in the results');
+  for (const item of body.items) {
+    assert.ok(item.sources.some((s) => {
+      try {
+        const u = new URL(s.url);
+        return /^(?:www\.|mobile\.)?(?:x|twitter)\.com$/i.test(u.hostname)
+          && u.pathname.split('/').filter(Boolean)[0]?.replace(/^@/, '').toLowerCase() === handle;
+      } catch {
+        return false;
+      }
+    }), `${item.slug} cites @${handle}`);
+  }
+
+  const upper = await GET(req(`?category=${encodeURIComponent(sample.categorySlug)}&source=${encodeURIComponent('@' + handle.toUpperCase())}&limit=100`));
+  assert.equal(upper.status, 200);
+  assert.equal((await upper.json()).total, body.total, 'handles are case-insensitive and may start with @');
+
+  const unknown = await GET(req('?source=no_such_handle_anywhere_zzz'));
+  assert.equal(unknown.status, 200);
+  const unknownBody = await unknown.json();
+  assert.equal(unknownBody.total, 0);
+  assert.deepEqual(unknownBody.items, []);
+});

@@ -1,7 +1,8 @@
 import { getAllArticles, getAllCategories, type ArticleSummary } from './markdown';
 import { searchTerms } from './terms';
 import { paginate } from './paging';
-import { findCategory, isRealDate } from './filters';
+import { findCategory, isRealDate, normalizeSourceHandle } from './filters';
+import { sourceHandlesOf } from './api';
 
 export type SortOption = 'newest' | 'quick' | 'alphabetical';
 
@@ -12,6 +13,8 @@ export interface SearchParams {
   page?: number;
   limit?: number;
   since?: string; // YYYY-MM-DD: only digests published on or after this day
+  until?: string; // YYYY-MM-DD: only digests published on or before this day
+  source?: string; // X handle whose post is cited by the digest
 }
 
 export interface SearchResult {
@@ -26,7 +29,7 @@ const all = getAllArticles();
 
 // One implementation behind both the home page (server-rendered) and /api/articles,
 // so a shared URL and the API always agree.
-export function searchArticles({ q = '', category = '', sort = 'newest', page = 1, limit = 20, since = '' }: SearchParams): SearchResult {
+export function searchArticles({ q = '', category = '', sort = 'newest', page = 1, limit = 20, since = '', until = '', source = '' }: SearchParams): SearchResult {
   const safeLimit = Number.isInteger(limit) && limit > 0 ? Math.min(100, limit) : 20;
   const terms = searchTerms(q);
 
@@ -36,6 +39,11 @@ export function searchArticles({ q = '', category = '', sort = 'newest', page = 
   const noSearchableTerms = terms === null || (queryText.length > 0 && terms.length === 0);
   let list = noSearchableTerms ? [] : all;
   if (since && isRealDate(since)) list = list.filter((a) => a.date >= since);
+  if (until && isRealDate(until)) list = list.filter((a) => a.date <= until);
+  if (source) {
+    const handle = normalizeSourceHandle(source);
+    list = handle ? list.filter((a) => sourceHandlesOf(a).has(handle)) : [];
+  }
   if (category) {
     const cat = findCategory(category, getAllCategories());
     list = cat ? list.filter((a) => a.category === cat.name) : [];

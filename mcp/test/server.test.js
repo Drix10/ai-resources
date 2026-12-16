@@ -166,6 +166,16 @@ test('latest defaults to 10 and links the category', async () => {
   assert.ok(r.text.trimEnd().endsWith(DATA_LINE));
 });
 
+test('search_briefings and latest pass until and source to the API', async () => {
+  const { call, calls } = await connect(list);
+  await call('search_briefings', { query: 'claude', until: '2026-10-31', source: 'sama' });
+  await call('latest', { until: '2026-10-30', source: '@OpenAI' });
+  const search = calls[0].searchParams;
+  assert.deepEqual([search.get('until'), search.get('source')], ['2026-10-31', 'sama']);
+  const latest = calls[1].searchParams;
+  assert.deepEqual([latest.get('until'), latest.get('source')], ['2026-10-30', '@OpenAI']);
+});
+
 test('search_briefings and latest pass page to the API', async () => {
   const { call, calls } = await connect({ '/api/articles': [200, { items: [ITEM], total: 7, totalPages: 3 }] });
   await call('search_briefings', { query: 'openai', page: 2 });
