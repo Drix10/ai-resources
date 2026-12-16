@@ -16,7 +16,7 @@ const ITEM = {
   sources: [{ title: 'Original post', url: 'https://x.com/a/status/1' }],
 };
 
-async function connect(routes) {
+async function connect(routes, options = {}) {
   const calls = [];
   const fetchImpl = async (url) => {
     calls.push(new URL(url));
@@ -26,7 +26,7 @@ async function connect(routes) {
     if (typeof body === 'string') return new Response(body, { status, headers: { 'Content-Type': 'text/plain' } });
     return new Response(JSON.stringify(body), { status, headers: { 'Content-Type': 'application/json' } });
   };
-  const server = createServer({ base: 'https://example.test/', fetchImpl });
+  const server = createServer({ base: 'https://example.test/', fetchImpl, ...options });
   const [a, b] = InMemoryTransport.createLinkedPair();
   const client = new Client({ name: 'test', version: '0' });
   await Promise.all([server.connect(a), client.connect(b)]);
@@ -295,6 +295,46 @@ test('empty results and network failures do not throw', async () => {
   const r = await client.callTool({ name: 'latest', arguments: {} });
   assert.equal(r.isError, true);
   assert.match(r.content[0].text, /offline/);
+});
+
+test('a hung request is aborted at the configured timeout and reported as a tool error', async () => {
+  let seenSignal;
+  const fetchImpl = (url, { signal }) => {
+    seenSignal = signal;
+    return new Promise((_, reject) => {
+      signal.addEventListener('abort', () => reject(signal.reason), { once: true });
+    });
+  };
+  const started = Date.now();
+  const { call } = await connect({}, { fetchImpl, timeoutMs: 20, sleep: async () => {} });
+  const r = await call('latest');
+  assert.equal(r.isError, true);
+  assert.match(r.text, /timeout|abort/i);
+  assert.equal(seenSignal.aborted, true, 'the request signal was aborted at the timeout');
+  assert.ok(Date.now() - started < 2000, 'the tool answered within the injected timeout, not the 10s default');
+});
+
+test('a response body that stalls after the headers is retried and succeeds', async () => {
+  let attempts = 0;
+  const fetchImpl = (url, { signal }) => {
+    attempts += 1;
+    if (attempts === 1) {
+      return Promise.resolve({
+        status: 200,
+        ok: true,
+        headers: { get: () => null },
+        text: () => new Promise((_, reject) => {
+          signal.addEventListener('abort', () => reject(signal.reason), { once: true });
+        }),
+      });
+    }
+    return Promise.resolve(new Response(JSON.stringify({ items: [ITEM], total: 1 }), { status: 200, headers: { 'Content-Type': 'application/json' } }));
+  };
+  const { call } = await connect({}, { fetchImpl, timeoutMs: 20, sleep: async () => {} });
+  const r = await call('latest');
+  assert.equal(r.isError, undefined);
+  assert.match(r.text, /1 of 1 briefings/);
+  assert.equal(attempts, 2, 'the stalled body was retried');
 });
 
 const SIGNALS = {
