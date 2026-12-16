@@ -2,66 +2,12 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath, pathToFileURL } from 'node:url';
-import { register } from 'node:module';
+import { blogRoot, loadRoute, req } from './route-helper.mjs';
 
-const blogRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const typescriptUrl = pathToFileURL(path.join(blogRoot, 'node_modules', 'typescript', 'lib', 'typescript.js')).href;
-
-// Node cannot run the blog's own import forms: the "@/" alias, extensionless "./x" imports of .ts
-// files, and JSON imports without an attribute. This hook resolves them so the real route loads.
-const hooks = `
-import { existsSync, readFileSync, statSync } from 'node:fs';
-import { fileURLToPath, pathToFileURL } from 'node:url';
-import path from 'node:path';
-const blogRoot = ${JSON.stringify(blogRoot)};
-export async function resolve(specifier, context, next) {
-  if (specifier === 'next/server') {
-    return { url: pathToFileURL(path.join(blogRoot, 'node_modules', 'next', 'server.js')).href, shortCircuit: true };
-  }
-  if (specifier === 'react/jsx-runtime') {
-    return { url: pathToFileURL(path.join(blogRoot, 'node_modules', 'react', 'jsx-runtime.js')).href, shortCircuit: true };
-  }
-  if (specifier === 'next/og') {
-    const mock = 'export class ImageResponse { constructor() {} async arrayBuffer() { return new Uint8Array([137, 80, 78, 71]).buffer; } }';
-    return { url: 'data:text/javascript,' + encodeURIComponent(mock), shortCircuit: true };
-  }
-  let base = null;
-  if (specifier.startsWith('@/')) base = path.join(blogRoot, specifier.slice(2));
-  else if (specifier.startsWith('.') && context.parentURL && context.parentURL.startsWith('file:')) {
-    base = path.resolve(path.dirname(fileURLToPath(context.parentURL)), specifier);
-  }
-  if (base) {
-    for (const candidate of [base, base + '.ts', base + '.tsx']) {
-      if (existsSync(candidate) && statSync(candidate).isFile()) {
-        if (candidate.endsWith('.tsx')) {
-          const mod = await import(${JSON.stringify(typescriptUrl)});
-          const ts = mod.default || mod;
-          const out = ts.transpileModule(readFileSync(candidate, 'utf8'), {
-            fileName: candidate,
-            compilerOptions: { jsx: ts.JsxEmit.ReactJSX, module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2022 },
-          }).outputText;
-          return { url: 'data:text/javascript;base64,' + Buffer.from(out).toString('base64'), shortCircuit: true };
-        }
-        const isJson = candidate.endsWith('.json');
-        return {
-          url: pathToFileURL(candidate).href,
-          shortCircuit: true,
-          ...(isJson ? { format: 'json', importAttributes: { type: 'json' } } : {}),
-        };
-      }
-    }
-  }
-  return next(specifier, context);
-}
-`;
-register(`data:text/javascript,${encodeURIComponent(hooks)}`);
-
-const { GET } = await import('../app/api/articles/route.ts');
-const { GET: GET_OG } = await import('../app/og/[...slug]/route.tsx');
-const { NextRequest } = await import('next/server.js');
-
-const req = (query) => new NextRequest(`https://api.test/api/articles${query}`);
+const { GET } = await loadRoute('app/api/articles/route.ts');
+const { GET: GET_OG } = await loadRoute('app/og/[...slug]/route.tsx');
+const { GET: GET_SITEMAP } = await loadRoute('app/sitemap.xml/route.ts');
+const { sitemapEntries, sitemapXml } = await loadRoute('lib/sitemap.ts');
 const index = JSON.parse(fs.readFileSync(path.join(blogRoot, 'lib', 'articles-index.json'), 'utf8'));
 
 test('a 404 for a briefing is not cached', async () => {
@@ -218,4 +164,18 @@ test('source keeps only briefings whose X/Twitter sources include the handle', a
   const unknownBody = await unknown.json();
   assert.equal(unknownBody.total, 0);
   assert.deepEqual(unknownBody.items, []);
+});
+
+test('the sitemap is cached with one Cache-Control header, and lists every URL as valid XML', async () => {
+  const res = GET_SITEMAP();
+  assert.equal(res.headers.get('cache-control'), 'public, max-age=3600, s-maxage=86400', 'the whole policy, not a substring');
+  assert.match(res.headers.get('content-type'), /application\/xml/);
+  const xml = await res.text();
+  assert.match(xml, /^<\?xml version="1.0" encoding="UTF-8"\?>\n<urlset xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9">/);
+  assert.equal(xml.match(/<loc>/g).length, sitemapEntries().length, 'every entry is listed');
+  assert.ok(sitemapEntries().length > 3000, 'the archive pages are in it');
+
+  const escaped = sitemapXml([{ url: 'https://x.test/a?b=1&c=<2>' }]);
+  assert.ok(escaped.includes('<loc>https://x.test/a?b=1&amp;c=&lt;2&gt;</loc>'), 'URLs are XML-escaped');
+  assert.ok(!escaped.includes('<lastmod>'), 'no lastmod when there is no date');
 });

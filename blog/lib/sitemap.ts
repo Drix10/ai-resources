@@ -1,9 +1,10 @@
-import { MetadataRoute } from 'next';
 import { getAllArticles, getAllCategories } from '@/lib/markdown';
 import { PAGE_SIZE, SITE_URL, absolute, archiveHref, topicHref } from '@/lib/site';
 
-export const dynamic = 'force-static';
-export const revalidate = false;
+export interface SitemapEntry {
+  url: string;
+  lastModified?: Date;
+}
 
 const asDate = (iso: string | undefined) => {
   const d = new Date(`${String(iso || '').slice(0, 10)}T00:00:00Z`);
@@ -13,12 +14,12 @@ const asDate = (iso: string | undefined) => {
 // Every indexable URL, with the date of the newest thing on that page. Search results, the API and
 // query-string views are deliberately absent. Google ignores priority and changefreq, so they are
 // not set rather than set to the same value everywhere.
-export default function sitemap(): MetadataRoute.Sitemap {
+export function sitemapEntries(): SitemapEntry[] {
   const articles = getAllArticles();
   const topics = getAllCategories();
   const newest = asDate(articles[0]?.date);
 
-  const entries: MetadataRoute.Sitemap = [{ url: SITE_URL, lastModified: newest }, { url: absolute('/categories'), lastModified: newest }, { url: absolute('/signals'), lastModified: newest }];
+  const entries: SitemapEntry[] = [{ url: SITE_URL, lastModified: newest }, { url: absolute('/categories'), lastModified: newest }, { url: absolute('/signals'), lastModified: newest }];
 
   const archivePages = Math.max(1, Math.ceil(articles.length / PAGE_SIZE));
   for (let p = 2; p <= archivePages; p++) {
@@ -37,4 +38,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entries.push({ url: article.canonicalUrl || absolute(`/articles/${article.slug}`), lastModified: asDate(article.date) });
   }
   return entries;
+}
+
+const escapeXml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+// The sitemaps.org document for a list of entries.
+export function sitemapXml(entries: SitemapEntry[]): string {
+  const urls = entries
+    .map((e) => ['<url>', `<loc>${escapeXml(e.url)}</loc>`, ...(e.lastModified ? [`<lastmod>${e.lastModified.toISOString()}</lastmod>`] : []), '</url>'].join('\n'))
+    .join('\n');
+  return ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', urls, '</urlset>', ''].join('\n');
 }
