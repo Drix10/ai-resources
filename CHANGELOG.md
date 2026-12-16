@@ -1,0 +1,27 @@
+# Changelog
+
+What changed for people who use the data: the API, the MCP server, the digests and the pipeline. Newest first. The briefings themselves are added every day and are not listed here.
+
+## Unreleased
+
+### API (blog)
+- `/api/articles` accepts `until` and `source` filters, and answers a bad `category`, `since`, `until`, `limit`, `sort` or `page` with a 400 that says what was wrong.
+- `/api/signals` accepts `category` and filters both rising and most-covered names by it (an unknown category is a 400). Most-covered names now carry their `categories`, and no longer repeat names that are already rising.
+- `/api/health` reports archive counts and the newest briefing date.
+- Per-category RSS feeds at `/categories/<slug>/feed.xml`; `/sitemap.xml` is a single cached route; unknown `/og/<slug>` pages are a 404.
+- Search matches the start of words (`agent` finds `agents`).
+
+### MCP server (not yet released; npm has 1.3.0)
+- New tools `topic(name)` and `timeline(month?)`. A topic can be named as on the site ("Mistral AI") or by slug.
+- `latest`, `search_briefings` and `latest_by_company` pass through `page`, `until` and `source`; `trending` takes a category.
+- A stalled response body is retried, and the request timeout is configurable.
+
+### Pipeline
+- The fact gate accepts number words, multipliers, `v`-prefixed versions and unit spellings, and checks months named in a briefing against its source.
+- Briefing numbers continue past every run branch, and the branch list is fetched once per batch.
+- A page declared windows-1252 is decoded correctly on Node 20.
+- The DEV.to key is checked once per pass.
+
+### Repository
+- CI runs the blog (Node 24) and pipeline (Node 20) tests on pull requests; the MCP tests already ran.
+- Dependency advisories cleared in `mcp/` and for `undici` and `ws` in `pipeline/`.
