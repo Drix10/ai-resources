@@ -1,11 +1,15 @@
 # Video generation
 
-Models and tools that make video. The 100 newest of 852 briefings that mention it, from every category, newest first.
+Models and tools that make video. The 100 newest of 856 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-16 | [Seedance 2.6 coming soon, video model test with 30-second script](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-302.md#-seedance-26-coming-soon-video-model-test-with-30-second-script) | AI Holodeck and Virtual Worlds |
+| 2026-12-16 | [Kling 4.5 Preview – 45-second scene generation, 4-minute 480p draft, 1080p upscale](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-292.md#-kling-45-preview--45-second-scene-generation-4-minute-480p-draft-1080p-upscale) | AI for Content Creation and Marketing |
+| 2026-12-16 | [Kling 4.5 Preview – up to 45-second video generation on HIX AI](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-292.md#-kling-45-preview--up-to-45-second-video-generation-on-hix-ai) | AI for Content Creation and Marketing |
+| 2026-12-15 | [Mirelo SFX 2.1 launch – stereo sound effects in Runway](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-302.md#-mirelo-sfx-21-launch--stereo-sound-effects-in-runway) | AI Generated Music and Audio |
 | 2026-12-14 | [HappyWan live; Alibaba video model generates 45 seconds with 70 references](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-301.md#-happywan-live-alibaba-video-model-generates-45-seconds-with-70-references) | AI Holodeck and Virtual Worlds |
 | 2026-12-14 | [Kling 4.5 Preview – coming soon to Renoise](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-301.md#-kling-45-preview--coming-soon-to-renoise) | AI Holodeck and Virtual Worlds |
 | 2026-12-12 | [Kling 4.5 – announced, heading to Sunra AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-300.md#-kling-45--announced-heading-to-sunra-ai) | AI Holodeck and Virtual Worlds |
@@ -102,7 +106,3 @@ Models and tools that make video. The 100 newest of 852 briefings that mention i
 | 2026-09-16 | [Cinematic Music Video Generator with SoundBoost](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-248.md#-cinematic-music-video-generator-with-soundboost) | AI Generated Music and Audio |
 | 2026-09-16 | [Aerospace - X-BAT Multirole Capability](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-241.md#-aerospace---x-bat-multirole-capability) | AI Driven Vehicles and Transportation |
 | 2026-09-14 | [MiniMax H3](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-248.md#-minimax-h3) | AI Holodeck and Virtual Worlds |
-| 2026-09-14 | [AI Safety & Ethics - AGI Alignment Research](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-246.md#-ai-safety--ethics---agi-alignment-research) | AI Artists and Creators |
-| 2026-09-12 | [AI Tools - AI Video Generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-246.md#-ai-tools---ai-video-generation) | AI Holodeck and Virtual Worlds |
-| 2026-09-10 | [CFO.ai](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-260.md#-cfoai) | Tech VIPs |
-| 2026-09-10 | [Event - Runway AI Summit](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-245.md#-event---runway-ai-summit) | AI Holodeck and Virtual Worlds |

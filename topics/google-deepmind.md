@@ -1,11 +1,16 @@
 # Google DeepMind
 
-Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 1,034 briefings that mention it, from every category, newest first.
+Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 1,039 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-16 | [Gemini Decision 2 launch – reads media, $0.10 per 1M tokens, free output](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-331.md#-gemini-decision-2-launch--reads-media-010-per-1m-tokens-free-output) | AI Developer Tools |
+| 2026-12-16 | [Google AI Overviews phase one, ads pilot](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-292.md#-google-ai-overviews-phase-one-ads-pilot) | AI for Content Creation and Marketing |
+| 2026-12-16 | [Gemini Decision 2 launch with $0.10 per 1M tokens, 120-170 ms latency](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-285.md#-gemini-decision-2-launch-with-010-per-1m-tokens-120-170-ms-latency) | Founders and Entrepreneurs |
+| 2026-12-16 | [Entity-based GEO strategy: Get AI to recognize your brand](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-263.md#-entity-based-geo-strategy-get-ai-to-recognize-your-brand) | PR and Communications |
+| 2026-12-15 | [Gemini Neon chooses usability over 2% capability](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-256.md#-gemini-neon-chooses-usability-over-2-capability) | Tech Companies and News |
 | 2026-12-14 | [Oxylabs Web API supports Bing AI Mode](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-318.md#-oxylabs-web-api-supports-bing-ai-mode) | AI Companies and Ventures |
 | 2026-12-14 | [Gemma-4-26B-A4B post-training for agentic robotics 17% task success](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-298.md#-gemma-4-26b-a4b-post-training-for-agentic-robotics-17-task-success) | AI and Robotics Applications |
 | 2026-12-14 | [Claude and Gemini process 3,245 clips for BOSS bloopers](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-284.md#-claude-and-gemini-process-3245-clips-for-boss-bloopers) | AI Powered Film and Media |
@@ -101,8 +106,3 @@ Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 
 | 2026-11-03 | [Gemini 4 Carbon – #1 on Artificial Analysis Index, 59 score](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-291.md#-gemini-4-carbon--1-on-artificial-analysis-index-59-score) | AI Organizations and Media |
 | 2026-11-03 | [Gemini Argon used to build and edit video on vintage CRT TV](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-272.md#-gemini-argon-used-to-build-and-edit-video-on-vintage-crt-tv) | AI Consulting and Expertise |
 | 2026-11-02 | [suicide-memory-bench v01.1: 2,048 eval, 89.8% failure](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-236.md#-suicide-memory-bench-v011-2048-eval-898-failure) | Tech Companies and News |
-| 2026-10-31 | [Qwenputer Qwen3.5-4B with RISC-V CPU inside weights](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-272.md#-qwenputer-qwen35-4b-with-risc-v-cpu-inside-weights) | AI Professionals and Community |
-| 2026-10-30 | [Gemini 4 Carbon debuts at #1 on APEX-Agents with 90%+ mean](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-306.md#-gemini-4-carbon-debuts-at-1-on-apex-agents-with-90-mean) | CS Academics |
-| 2026-10-30 | [Gemini 4 Argon vs Claude Opus 5.5 phone use – Argon won](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-305.md#-gemini-4-argon-vs-claude-opus-55-phone-use--argon-won) | AI Developer Tools |
-| 2026-10-29 | [Gemini adds document generation, preview and edit](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-305.md#-gemini-adds-document-generation-preview-and-edit) | CS Academics |
-| 2026-10-29 | [Phonic-1 2nd on MIVAS Bench, first non-big-lab top-3](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-301.md#-phonic-1-2nd-on-mivas-bench-first-non-big-lab-top-3) | AI Developer Tools |

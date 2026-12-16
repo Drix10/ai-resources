@@ -1,11 +1,12 @@
 # Amazon & AWS
 
-Amazon, AWS, Bedrock and Alexa. The 100 newest of 426 briefings that mention it, from every category, newest first.
+Amazon, AWS, Bedrock and Alexa. The 100 newest of 427 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-16 | [MrBeast builds multi-billion-dollar media and CPG empire](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-322.md#-mrbeast-builds-multi-billion-dollar-media-and-cpg-empire) | VC Firms |
 | 2026-12-14 | [Langfuse AI Gateway adds AWS Bedrock IAM, Azure Entra ID](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-330.md#-langfuse-ai-gateway-adds-aws-bedrock-iam-azure-entra-id) | AI Developer Tools |
 | 2026-12-14 | [Axon testing face recognition, Ring LPR, and Taser drones](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-262.md#-axon-testing-face-recognition-ring-lpr-and-taser-drones) | PR and Communications |
 | 2026-12-10 | [Amazon Ergo leads US open weights models with 38 AI Index score](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-328.md#-amazon-ergo-leads-us-open-weights-models-with-38-ai-index-score) | AI Developer Tools |
@@ -105,4 +106,3 @@ Amazon, AWS, Bedrock and Alexa. The 100 newest of 426 briefings that mention it,
 | 2026-09-08 | [Venture Capital - AWS Credits and Acceleration](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-257.md#-venture-capital---aws-credits-and-acceleration) | VC Firms |
 | 2026-09-08 | [AWS - Centralizing AWS PrivateLink Interface Endpoints](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-237.md#-aws---centralizing-aws-privatelink-interface-endpoints) | Tech Infrastructure |
 | 2026-09-07 | [AI Toys Come Alive - Real-Time Voice AI × Interactive Entertainment](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-241.md#-ai-toys-come-alive---real-time-voice-ai--interactive-entertainment) | AI Generated Music and Audio |
-| 2026-09-07 | [Amazing Prompts](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-222.md#-amazing-prompts) | Investors and Venture Capital |

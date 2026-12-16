@@ -1,11 +1,12 @@
 # Cursor
 
-Cursor, the AI code editor. The 100 newest of 225 briefings that mention it, from every category, newest first.
+Cursor, the AI code editor. The 100 newest of 226 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-16 | [viczx-sculpt – text-to-3D modelling engine announced, no GPU required](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-283.md#-viczx-sculpt--text-to-3d-modelling-engine-announced-no-gpu-required) | AI in Real Estate and Property Tech |
 | 2026-12-12 | [Laminary layer free beta with model connectors](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-laminary-layer-free-beta-with-model-connectors) | AI Developer Tools |
 | 2026-12-12 | [ElevenCreative integration steps for Claude and Cursor](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-300.md#-elevencreative-integration-steps-for-claude-and-cursor) | AI Holodeck and Virtual Worlds |
 | 2026-12-12 | [Claymation skill launch adds stop-motion clay scenes in three.js](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-281.md#-claymation-skill-launch-adds-stop-motion-clay-scenes-in-threejs) | AI in Real Estate and Property Tech |
@@ -105,4 +106,3 @@ Cursor, the AI code editor. The 100 newest of 225 briefings that mention it, fro
 | 2025-03-04 | [Tools - Cursor AI Agent Mode](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-020.md#-tools---cursor-ai-agent-mode) | AI Powered Film and Media |
 | 2025-03-02 | [Game Development - Cursor and Claude Sonnet 3.7](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-019.md#-game-development----cursor-and-claude-sonnet-37) | Spatial Computing |
 |  | [AI Model Updates - Claude Integration](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-249.md#-ai-model-updates---claude-integration) | AI Companies and Ventures |
-|  | [AI Tool Updates - Plur.ai CLI](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-228.md#-ai-tool-updates---plurai-cli) | AI Developer Tools |

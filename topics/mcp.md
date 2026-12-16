@@ -1,11 +1,15 @@
 # MCP
 
-The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 474 briefings that mention it, from every category, newest first.
+The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 478 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-16 | [Seedance 2.6 coming soon, video model test with 30-second script](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-302.md#-seedance-26-coming-soon-video-model-test-with-30-second-script) | AI Holodeck and Virtual Worlds |
+| 2026-12-16 | [Kling 4.5 Preview – 45-second scene generation, 4-minute 480p draft, 1080p upscale](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-292.md#-kling-45-preview--45-second-scene-generation-4-minute-480p-draft-1080p-upscale) | AI for Content Creation and Marketing |
+| 2026-12-16 | [viczx-sculpt – text-to-3D modelling engine announced, no GPU required](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-283.md#-viczx-sculpt--text-to-3d-modelling-engine-announced-no-gpu-required) | AI in Real Estate and Property Tech |
+| 2026-12-15 | [Aseprite MCP – Rust server adds 144 tools and fast batch editing](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-283.md#-aseprite-mcp--rust-server-adds-144-tools-and-fast-batch-editing) | AI in Real Estate and Property Tech |
 | 2026-12-14 | [Swarms Marketplace launch with 7,200+ agents, 90% seller share](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-291.md#-swarms-marketplace-launch-with-7200-agents-90-seller-share) | AI for Content Creation and Marketing |
 | 2026-12-12 | [WebMCP agents 75% faster and 90% fewer tokens vs UI](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-webmcp-agents-75-faster-and-90-fewer-tokens-vs-ui) | AI Developer Tools |
 | 2026-12-12 | [Laminary layer free beta with model connectors](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-laminary-layer-free-beta-with-model-connectors) | AI Developer Tools |
@@ -102,7 +106,3 @@ The Model Context Protocol: servers, clients and the tools built on it. The 100 
 | 2026-10-01 | [Building a Reliable Risk Agent](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-254.md#-building-a-reliable-risk-agent) | AI in Enterprise Applications |
 | 2026-09-30 | [AI Systems - Linear MCP Disconnection](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-261.md#-ai-systems---linear-mcp-disconnection) | AI Professionals and Community |
 | 2026-09-30 | [MCP Events Spec](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-261.md#-mcp-events-spec) | Tech Infrastructure |
-| 2026-09-28 | [AI & Robotics - Mo, the AI QA Engineer](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-226.md#-ai--robotics---mo-the-ai-qa-engineer) | Tech Journalists and VIPs |
-| 2026-09-27 | [AI Browser with MCP](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-281.md#-ai-browser-with-mcp) | Tech VIPs |
-| 2026-09-26 | [Agentic Engineering from Scratch](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-285.md#-agentic-engineering-from-scratch) | Devs, Designers, DevRel |
-| 2026-09-26 | [Pacing the Frontier with MCP Integrations](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-262.md#-pacing-the-frontier-with-mcp-integrations) | AI Holodeck and Virtual Worlds |

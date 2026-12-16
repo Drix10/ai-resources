@@ -1,11 +1,14 @@
 # Open-weight models
 
-Models whose weights anyone can download. The 100 newest of 356 briefings that mention it, from every category, newest first.
+Models whose weights anyone can download. The 100 newest of 359 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-16 | [Thinking Machines Labs launch open-weight AI venture](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-314.md#-thinking-machines-labs-launch-open-weight-ai-venture) | AI Organizations and Media |
+| 2026-12-15 | [Fish Audio Realtime1-Mini ranks #5 on Speech to Speech Index at $1.20/hr](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-302.md#-fish-audio-realtime1-mini-ranks-5-on-speech-to-speech-index-at-120hr) | AI Generated Music and Audio |
+| 2026-12-14 | [Fish Audio Realtime-1 Mini launch, 35B model at $1.20/hr](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-302.md#-fish-audio-realtime-1-mini-launch-35b-model-at-120hr) | AI Generated Music and Audio |
 | 2026-12-12 | [Agents price per token drops to $0.12, humans to $0.41](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-320.md#-agents-price-per-token-drops-to-012-humans-to-041) | VC Firms |
 | 2026-12-12 | [Bagel-Robotics-1 ranked No. 3 on RoboDojo benchmark](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-279.md#-bagel-robotics-1-ranked-no-3-on-robodojo-benchmark) | Decentralized AI |
 | 2026-12-10 | [Amazon Ergo leads US open weights models with 38 AI Index score](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-328.md#-amazon-ergo-leads-us-open-weights-models-with-38-ai-index-score) | AI Developer Tools |
@@ -103,6 +106,3 @@ Models whose weights anyone can download. The 100 newest of 356 briefings that m
 | 2026-09-23 | [FLUX 3 Action - RoboLab Benchmark](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-246.md#-flux-3-action---robolab-benchmark) | Computer Vision and AI Applications |
 | 2026-09-22 | [Olas-Predict-R1-14B: An Open-Weight Reasoning Model](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-278.md#olas-predict-r1-14b-an-open-weight-reasoning-model) | AI Developer Tools |
 | 2026-09-22 | [Competing with Larger Commercial Closed Models](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-278.md#competing-with-larger-commercial-closed-models) | AI Developer Tools |
-| 2026-09-22 | [Category - Xiaomi MiMo-V2.6-Pro](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-221.md#-category---xiaomi-mimo-v26-pro) | PR and Communications |
-| 2026-09-21 | [Tinfield 1 - Open-Weight Model](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-273.md#-tinfield-1---open-weight-model) | AI Companies and Ventures |
-| 2026-09-21 | [DeepSeek V5 Leaked](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-253.md#-deepseek-v5-leaked) | AI Education |

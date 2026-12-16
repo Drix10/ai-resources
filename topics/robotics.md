@@ -1,11 +1,17 @@
 # Robotics
 
-Robots, humanoids and robot learning. The 100 newest of 2,581 briefings that mention it, from every category, newest first.
+Robots, humanoids and robot learning. The 100 newest of 2,587 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-16 | [Daimon Robotics raises hundreds of millions yuan, launches touch-feedback controller](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-322.md#-daimon-robotics-raises-hundreds-of-millions-yuan-launches-touch-feedback-controller) | VC Firms |
+| 2026-12-16 | [Creators 2026 year in review funding doubled to over £800m](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-322.md#-creators-2026-year-in-review-funding-doubled-to-over-800m) | VC Firms |
+| 2026-12-16 | [Physical AI World co-located with AWE USA 2027 June 14-17](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-314.md#-physical-ai-world-co-located-with-awe-usa-2027-june-14-17) | AI Organizations and Media |
+| 2026-12-16 | [GEODNET RTK – free 14-day trial for centimeter precision](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-299.md#-geodnet-rtk--free-14-day-trial-for-centimeter-precision) | AI and Robotics Applications |
+| 2026-12-16 | [KinoGen generates reference motions for Unitree G1 humanoid](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-299.md#-kinogen-generates-reference-motions-for-unitree-g1-humanoid) | AI and Robotics Applications |
+| 2026-12-16 | [UBTECH Walker S2 loads camshaft on auto parts line](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-286.md#-ubtech-walker-s2-loads-camshaft-on-auto-parts-line) | AI in Enterprise Applications |
 | 2026-12-14 | [Claude model gave 3-year-old chef's knife in 30 of 100 runs](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-313.md#-claude-model-gave-3-year-old-chefs-knife-in-30-of-100-runs) | AI Organizations and Media |
 | 2026-12-14 | [Helpful, Honest, and Harmless Robots stress-test results](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-313.md#-helpful-honest-and-harmless-robots-stress-test-results) | AI Organizations and Media |
 | 2026-12-14 | [FaradayFuture exits EV manufacturing, shifts to AI](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-298.md#-faradayfuture-exits-ev-manufacturing-shifts-to-ai) | AI and Robotics Applications |
@@ -100,9 +106,3 @@ Robots, humanoids and robot learning. The 100 newest of 2,581 briefings that men
 | 2026-11-11 | [OpenWAM on AlohaMini achieves ~60% success on tangram](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-290.md#-openwam-on-alohamini-achieves-60-success-on-tangram) | AI and Robotics Applications |
 | 2026-11-11 | [origin_trail demo enables same-day safety decision](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-282.md#-origin_trail-demo-enables-same-day-safety-decision) | AI Education |
 | 2026-11-10 | [Humanoid Loco-Manipulation RL policy learns pick-place](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-301.md#-humanoid-loco-manipulation-rl-policy-learns-pick-place) | AI Companies and Ventures |
-| 2026-11-10 | [CSI PRO Enterprise launch with 12.5M tokens/min capacity](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-284.md#-csi-pro-enterprise-launch-with-125m-tokensmin-capacity) | AI and Robotics Applications |
-| 2026-11-10 | [Ati Robotics SHERPA 10K towing 4,600 kg at global factories](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-284.md#-ati-robotics-sherpa-10k-towing-4600-kg-at-global-factories) | AI and Robotics Applications |
-| 2026-11-10 | [GR00T 2 launch – new generation world-action models announced](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-284.md#-gr00t-2-launch--new-generation-world-action-models-announced) | AI and Robotics Applications |
-| 2026-11-10 | [SuperMimic trains humanoid tracker in 3 hours on one GPU](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-280.md#-supermimic-trains-humanoid-tracker-in-3-hours-on-one-gpu) | AI Driven Vehicles and Transportation |
-| 2026-11-10 | [Anchor 1 controller launches, lowest tracking errors](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-280.md#-anchor-1-controller-launches-lowest-tracking-errors) | AI Professionals and Community |
-| 2026-11-10 | [Fable 5.2 improves robot control on RoboDojo benchmark](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-280.md#-fable-52-improves-robot-control-on-robodojo-benchmark) | AI Professionals and Community |
