@@ -1,0 +1,28 @@
+name: Blog tests
+
+# Pull requests only, and not the daily run's own branch (it merges itself and must never wait on a check).
+on:
+  pull_request:
+    paths: ["blog/**", ".github/workflows/blog.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    if: ${{ !startsWith(github.head_ref, 'run/') }}
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: blog
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: blog/package-lock.json
+      - run: npm ci
+      - run: npm test
+      - run: npx tsc --noEmit -p tsconfig.json
+      - run: npm run build

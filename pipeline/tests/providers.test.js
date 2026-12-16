@@ -97,7 +97,8 @@ test("claude CLI arguments: text calls get no tool at all; image calls may Read 
   if (process.platform === "win32") assert.equal(claude.rulePath("C:\\a\\b"), "//c/a/b");
   else assert.equal(claude.rulePath("/home/a/"), "//home/a");
 });
-test("claude CLI: an npm .cmd shim resolves to the claude.exe it launches; programName ignores folders and extensions", () => {
+// The shims are Windows files with backslash paths: the check only means something on Windows.
+test("claude CLI: an npm .cmd shim resolves to the claude.exe it launches; programName ignores folders and extensions", { skip: process.platform !== "win32" && "Windows .cmd shims" }, () => {
   const dir = path.join(TMP, "bin");
   fs.mkdirSync(path.join(dir, "node_modules", "pkg", "bin"), { recursive: true });
   const exe = path.join(dir, "node_modules", "pkg", "bin", "claude.exe");
