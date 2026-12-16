@@ -15,10 +15,6 @@ const nextConfig = {
           { key: 'X-XSS-Protection', value: '1; mode=block' },
         ],
       },
-      {
-        source: '/sitemap.xml',
-        headers: [{ key: 'Cache-Control', value: 'public, max-age=3600, s-maxage=86400' }],
-      },
     ];
   },
   async redirects() {
