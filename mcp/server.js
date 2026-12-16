@@ -150,14 +150,46 @@ export function createServer({
     }
   };
 
+  // A repository Markdown file fetched raw; only validated paths reach here.
+  async function rawFile(path, link, noun) {
+    const encoded = path.split('/').map(encodeURIComponent).join('/');
+    const res = await fetchImpl(RAW_BASE + encoded, { headers: { 'User-Agent': `ai-resources-mcp/${VERSION}` }, signal: timeout() });
+    if (res.status === 404) return { error: fail(`No ${noun} found at ${link}.`) };
+    if (!res.ok) throw new Error(`HTTP ${res.status} from ${link}`);
+    return { body: await res.text(), link };
+  }
+
+  function rawText(file) {
+    return text(`${quoted(file.link, file.body)}\n\nSource: ${file.link}\n${DATA_LINE}`);
+  }
+
   // A digest file straight from the repository (raw Markdown); only digestPath() paths reach here.
   async function digest(path) {
     const encoded = path.split('/').map(encodeURIComponent).join('/');
-    const link = BLOB_BASE + encoded;
-    const res = await fetchImpl(RAW_BASE + encoded, { headers: { 'User-Agent': `ai-resources-mcp/${VERSION}` }, signal: timeout() });
-    if (res.status === 404) return fail(`No digest found at ${link}.`);
-    if (!res.ok) throw new Error(`HTTP ${res.status} from ${link}`);
-    return text(`${quoted(link, await res.text())}\n\nSource: ${link}\n${DATA_LINE}`);
+    const file = await rawFile(path, BLOB_BASE + encoded, 'digest');
+    return file.error || rawText(file);
+  }
+
+  const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const MONTH_ALIASES = new Map(MONTHS.flatMap((name) => [[name.toLowerCase(), name], [name.slice(0, 3).toLowerCase(), name]]));
+
+  function timelineMonth(value) {
+    const text = value.trim();
+    let m = text.match(/^(\d{4})-(\d{2})(?:-\d{2})?$/);
+    if (m) {
+      const month = Number(m[2]);
+      return month >= 1 && month <= 12 ? `${MONTHS[month - 1]} ${m[1]}` : null;
+    }
+    m = text.match(/^([A-Za-z]+)\s+(\d{4})$/);
+    if (!m) return null;
+    const month = MONTH_ALIASES.get(m[1].toLowerCase());
+    return month ? `${month} ${m[2]}` : null;
+  }
+
+  function topicSlug(value) {
+    let slug = value.trim().toLowerCase().replace(/\s+/g, '-');
+    if (slug.endsWith('.md')) slug = slug.slice(0, -3);
+    return /^[a-z0-9][a-z0-9-]*$/.test(slug) && slug.length <= 80 && slug !== 'readme' ? slug : null;
   }
 
   const server = new McpServer({ name: 'ai-resources', version: VERSION });
@@ -255,6 +287,61 @@ export function createServer({
       const covered = data.mostCovered.map((m) => `${m.name} (${m.stories})`).join(', ');
       const stale = data.stale ? `Stale: no briefings since ${data.asOf}, so these are that week's signals, not this week's.\n\n` : '';
       return text(`${stale}Rising in AI, week to ${data.asOf} (${data.stories} stories):\n\n${rising}\n\nMost covered ${week} (${cat ? `in "${cat}"` : 'all categories'}): ${covered || 'none'}\n\nSource: ${base}/signals\n${DATA_LINE}`);
+    }),
+  );
+
+  server.registerTool(
+    'topic',
+    {
+      title: 'Read a topic page',
+      description: 'Full Markdown topic page gathering briefings by company or theme (for example OpenAI, MCP or open-weight models), with source links. Pass a topic name or slug; names are case-insensitive and spaces map to hyphens.',
+      inputSchema: { name: z.string().min(1).max(100).describe('Topic name or slug, e.g. "openai", "MCP" or "open-weight-models"') },
+    },
+    guard(async ({ name }) => {
+      const direct = topicSlug(name);
+      const fetchTopic = (slug) => rawFile(`topics/${slug}.md`, `${BLOB_BASE}topics/${encodeURIComponent(slug)}.md`, 'topic');
+      const first = direct ? await fetchTopic(direct) : null;
+      if (first && !first.error) return rawText(first);
+      // A public name ("Mistral AI", "Amazon & AWS") is not its file name: look it up in the topics index.
+      const index = await rawFile('topics/README.md', `${BLOB_BASE}topics/README.md`, 'topic index');
+      const entries = index.error ? [] : [...index.body.matchAll(/\[([^\]]+)\]\(([a-z0-9-]+)\.md\)/g)].map((m) => ({ name: m[1], slug: m[2] }));
+      const want = name.trim().toLowerCase();
+      const hit = entries.find((e) => e.name.toLowerCase() === want && e.slug !== direct);
+      if (hit) {
+        const file = await fetchTopic(hit.slug);
+        if (!file.error) return rawText(file);
+      }
+      if (first && !entries.length) return first.error; // a well-formed slug, and no index to suggest topics from
+      return fail(`Unknown topic "${name}". ${entries.length ? `Topics: ${entries.map((e) => e.name).join(', ')}.` : 'Pass a topic slug such as "openai" or "open-weight-models".'}`);
+    }),
+  );
+
+  server.registerTool(
+    'timeline',
+    {
+      title: 'Read the release timeline',
+      description: 'Full release timeline of model and product launches, newest first, with links to their briefings. Pass an optional month (YYYY-MM or "December 2026") to read one month only.',
+      inputSchema: { month: z.string().min(1).max(32).optional().describe('Optional month to read, as YYYY-MM or "December 2026"') },
+    },
+    guard(async ({ month }) => {
+      const link = BLOB_BASE + 'TIMELINE.md';
+      const file = await rawFile('TIMELINE.md', link, 'timeline');
+      if (file.error) return file.error;
+      let body = file.body;
+      if (month !== undefined) {
+        const label = timelineMonth(month);
+        if (!label) return fail(`Unknown month "${month}". Use YYYY-MM or a month name like "December 2026".`);
+        const lines = body.split(/\r?\n/);
+        const start = lines.findIndex((line) => line.trim() === `## ${label}`);
+        if (start === -1) {
+          const available = lines.filter((line) => line.startsWith('## ')).map((line) => line.slice(3).trim());
+          return fail(`No timeline section for ${label}. Available months: ${available.join(', ') || 'none'}.`);
+        }
+        let end = lines.length;
+        for (let i = start + 1; i < lines.length; i++) if (lines[i].startsWith('## ')) { end = i; break; }
+        body = lines.slice(start, end).join('\n').trimEnd();
+      }
+      return rawText({ ...file, body });
     }),
   );
 

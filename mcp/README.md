@@ -9,6 +9,8 @@ An MCP server that gives any AI agent the [AI Resources](https://github.com/Drix
 | `latest_by_company(company, days?, limit?)` | The newest briefings that mention one company, lab or product, within the last `days` (1-365, default 30). Use for "what did X ship lately?". |
 | `get_briefing(id)` | Full Markdown of one briefing (URL or slug), with every source link. Also takes a GitHub digest link (`https://github.com/Drix10/ai-resources/blob/main/<Category>/resources-<N>.md`, the `https://raw.githubusercontent.com/...` form, or the bare `<Category>/resources-<N>.md` path); other GitHub or web URLs are not fetched. |
 | `list_categories()` | Every category slug with its briefing count. |
+| `topic(name)` | Full Markdown topic page gathering briefings by company or theme (slug or name, e.g. `openai`, `MCP`, `open-weight-models`), with source links. |
+| `timeline(month?)` | Full release timeline of model and product launches with briefing links, or one month (`YYYY-MM` or `December 2026`). |
 | `trending(category?, limit?)` | The names covered well above their usual level this week (models, companies, products), with weekly counts and sample headlines with source links, plus the most covered names. `category` keeps the rising and most covered names covered in one category (an unknown category is an error); counts stay archive-wide. Updated daily; says so when no newer briefings exist. |
 
 Every result ends with its source link and `Data: github.com/Drix10/ai-resources (CC BY 4.0)`, so answers stay citable.
