@@ -78,6 +78,8 @@ For one project only, copy it to `.claude/skills/ai-news/` in that project inste
 
 Other agents that read `SKILL.md` folders work the same way; for chat apps without Skills, paste the body of `SKILL.md` into the custom instructions.
 
+Using ChatGPT, Gemini or another chat app? See [skills/ai-news/README.md](skills/ai-news/README.md) for tested setup steps.
+
 ## JSON API
 
 Base URL `https://blogs.drix10.com`. JSON, CORS open, no key. It covers the briefings published on the blog (over 3,000, growing with every run); the full archive is in this repository.
