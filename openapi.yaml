@@ -270,6 +270,35 @@ paths:
                         weeks: [15, 26, 6, 17]
                         categories: [AI Developer Tools, Tech VIPs]
                     license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
+  /api/badge/{name}:
+    get:
+      operationId: getSignalBadge
+      tags: [signals]
+      summary: Shields-style SVG badge of weekly briefing coverage for a name.
+      description: |
+        Returns an inline SVG badge showing how many stories mentioned `name`
+        this week (checked in `rising` then `mostCovered`), or `no data` when
+        absent. Names over 40 characters return 400.
+      parameters:
+        - name: name
+          in: path
+          required: true
+          description: Model, company, or product name (1-40 characters).
+          schema:
+            type: string
+            maxLength: 40
+          example: Claude
+      responses:
+        '200':
+          description: Inline SVG badge (`image/svg+xml`).
+          content:
+            image/svg+xml:
+              schema:
+                type: string
+        '400':
+          description: Name is empty, invalidly encoded, or exceeds 40 characters.
+        '429':
+          description: Rate limit exceeded (180 requests a minute per client); retry after 60 seconds.
 components:
   schemas:
     ArticlePage:
