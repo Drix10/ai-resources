@@ -208,6 +208,22 @@ test("an earlier run branch left unmerged keeps its numbers: the next run number
   assert.equal(r.url, "https://github.com/o/r/blob/main/Cat/resources-051.md");
 });
 
+test("a multi-folder batch lists run branches only once", async () => {
+  fakeGitHub();
+  let refListCalls = 0;
+  github.octokit.git.listMatchingRefs = async () => {
+    refListCalls++;
+    return { data: [] };
+  };
+  const results = await github.uploadMarkdownBatch([
+    item("Cat", "### One\nbody"),
+    item("Dog", "### Two\nbody"),
+    item("Bird", "### Three\nbody")
+  ], "o/r", { branch: "run/2000-01-02" });
+  assert.equal(refListCalls, 1);
+  assert.deepEqual(results.map((r) => r.number), [1, 1, 1]);
+});
+
 test("a run branch kept behind main numbers past main too", async () => {
   fakeGitHub();
   // An older run merged 050 into main after today's branch was cut; today's branch still ends at 049.
