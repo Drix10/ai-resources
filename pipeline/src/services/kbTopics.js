@@ -10,7 +10,7 @@
  *   story (several accounts posting the same release are one entry).
  * - SIGNALS.md, signals/signals.json and the blog's copy (blog/lib/signals.json): what is accelerating; signals/history.json
  *   (and blog/lib/signals-history.json): the last 12 weeks of it, each as published that week
- *   (src/services/signals.js).
+ *   (src/services/signals.js). blog/lib/topics.json: the topics and the timeline as data, for the blog.
  *
  * Source: the run branch's tarball, parsed by hfDataset.js (one download, no per-file API calls). Only pages
  * whose text differs from the tarball's copy are committed, all in one commit on the run's branch, so they
@@ -143,6 +143,23 @@ const timelinePage = (entries) => {
   return `${out.join("\n")}\n`;
 };
 
+// The same topics and timeline as data for the blog: { topics: [{ slug, name, about, count, newest, items }], timeline: items },
+// an item being { date, title, category, briefing } (briefing: its digest link on GitHub).
+const topicsData = (pages, timeline) => {
+  const item = (r) => ({ date: r.date || "", title: r.title, category: r.category, briefing: link(r) });
+  return {
+    topics: pages.map(({ topic, rows }) => ({
+      slug: topic.slug,
+      name: topic.name,
+      about: topic.about,
+      count: rows.length,
+      newest: rows.find((r) => r.date)?.date || "",
+      items: rows.slice(0, PER_TOPIC).map(item),
+    })),
+    timeline: timeline.map(item),
+  };
+};
+
 // Every page as [{ path, content }] for the corpus.
 const buildPages = (rows, topics = TOPICS) => {
   const sorted = newestFirst(rows);
@@ -163,6 +180,7 @@ const buildPages = (rows, topics = TOPICS) => {
     ...pages.map(({ topic, rows: hits }) => ({ path: `topics/${topic.slug}.md`, content: topicPage(topic, hits) })),
     { path: "topics/README.md", content: indexPage(pages) },
     { path: "TIMELINE.md", content: timelinePage(timeline) },
+    { path: "blog/lib/topics.json", content: `${JSON.stringify(topicsData(pages, timeline), null, 2)}\n` },
   ];
 };
 
