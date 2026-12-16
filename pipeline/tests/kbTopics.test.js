@@ -6,6 +6,7 @@ const config = require("../config");
 const helpers = require("../src/utils/helpers");
 const hf = require("../src/services/hfDataset");
 const kb = require("../src/services/kbTopics");
+const signals = require("../src/services/signals");
 
 for (const t of helpers.logger.transports) t.silent = true;
 
@@ -95,6 +96,22 @@ test("the timeline lists a release once when several accounts post it, but keeps
   assert.ok(pages["SIGNALS.md"].startsWith("# Signals"), "the signals ride the same build");
   assert.equal(pages["signals/signals.json"], pages["blog/lib/signals.json"], "the blog's copy is the repository's");
   assert.equal(JSON.parse(pages["signals/signals.json"]).asOf, "2026-10-27");
+});
+
+test("the signals history is the last weeks as published on each day, newest first, and the blog's copy matches", () => {
+  const pages = pagesOf();
+  assert.equal(pages["signals/history.json"], pages["blog/lib/signals-history.json"], "the blog's copy is the repository's");
+  const history = JSON.parse(pages["signals/history.json"]);
+  assert.equal(history.length, 12);
+  assert.equal(history[0].asOf, JSON.parse(pages["signals/signals.json"]).asOf, "this week matches the current signals");
+  assert.equal(history[0].stories, JSON.parse(pages["signals/signals.json"]).stories);
+  const days = history.map((h) => Date.parse(`${h.asOf}T00:00:00Z`));
+  assert.ok(days.every((d, i) => i === 0 || days[i - 1] - d === 7 * 24 * 3600 * 1000), "one entry a week, newest first");
+  for (const h of history) {
+    assert.ok(Array.isArray(h.rising) && Array.isArray(h.mostCovered));
+    assert.ok(h.rising.every((r) => r.name && typeof r.stories === "number" && !("samples" in r)), "compact: no samples");
+  }
+  assert.deepEqual(signals.signalsHistory([]), [], "an empty corpus has no history");
 });
 
 test("the daily build commits only changed pages, at most once a day, and respects switches and stops", async () => {

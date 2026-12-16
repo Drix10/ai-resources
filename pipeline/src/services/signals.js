@@ -227,6 +227,26 @@ function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.
   };
 }
 
+/**
+ * The last `weeks` weeks of signals, newest first, each as it would have been published that day: the rows dated
+ * after a week's end are ignored, so an unchanged corpus gives the same history and nothing is stored.
+ * Compact: { asOf, stories, rising: [{ name, stage, stories, expected }], mostCovered: [{ name, stories }] }.
+ */
+function signalsHistory(rows, weeks = 12) {
+  const newest = rows.reduce((d, r) => (r.date && dayOf(r.date) > d ? dayOf(r.date) : d), "");
+  if (!newest) return [];
+  return Array.from({ length: weeks }, (_, i) => {
+    const asOf = new Date(Date.parse(`${newest}T00:00:00Z`) - i * 7 * DAY).toISOString().slice(0, 10);
+    const s = computeSignals(rows, { asOf });
+    return {
+      asOf,
+      stories: s.stories,
+      rising: s.rising.map(({ name, stage, stories, expected }) => ({ name, stage, stories, expected })),
+      mostCovered: s.mostCovered.map(({ name, stories }) => ({ name, stories })),
+    };
+  });
+}
+
 const esc = (t) => String(t).replace(/[[\]|<>*_`]/g, "\\$&");
 const weeksLine = (w) => `${w.join(" → ")} stories a week`;
 
@@ -271,4 +291,4 @@ function signalsMarkdown(sig) {
   return out.join("\n");
 }
 
-module.exports = { computeSignals, signalsMarkdown, nameRuns, words, vocabulary, WEEKS };
+module.exports = { computeSignals, signalsHistory, signalsMarkdown, nameRuns, words, vocabulary, WEEKS };
