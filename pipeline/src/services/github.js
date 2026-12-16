@@ -309,6 +309,8 @@ class GithubService {
   async prepareBatch(items, owner, repo, branch) {
     const folderNumberMap = new Map();
     const preparedItems = [];
+    // Fetch the run branch list once for the whole batch; every folder reuses it.
+    const runBranches = await this.listRunBranches(owner, repo);
 
     for (const item of items) {
       const folderObj = item.folder || { name: item.queryName };
@@ -322,7 +324,7 @@ class GithubService {
       if (folderNumberMap.has(decodedFolder)) {
         nextNumber = folderNumberMap.get(decodedFolder) + 1;
       } else {
-        nextNumber = await this.getNextFileNumberAcrossRuns(owner, repo, decodedFolder, branch);
+        nextNumber = await this.getNextFileNumberAcrossRuns(owner, repo, decodedFolder, branch, runBranches);
       }
       folderNumberMap.set(decodedFolder, nextNumber);
 
@@ -393,9 +395,14 @@ class GithubService {
   // Past every file on the branch, on main and on each other open run branch: an earlier run's branch that has not
   // merged into main yet may hold numbers main does not show, and a branch kept after a failed merge may be behind
   // main (an older run merged after it was cut).
-  async getNextFileNumberAcrossRuns(owner, repo, folder, branch) {
+  async listRunBranches(owner, repo) {
     const { data: refs } = await this.octokit.git.listMatchingRefs({ owner, repo, ref: `heads/${RUN_BRANCH_PREFIX}` });
-    const names = new Set([branch, "main", ...refs.map((ref) => ref.ref.replace(/^refs\/heads\//, ""))]);
+    return refs.map((ref) => ref.ref.replace(/^refs\/heads\//, ""));
+  }
+
+  async getNextFileNumberAcrossRuns(owner, repo, folder, branch, runBranches) {
+    const branches = runBranches ?? await this.listRunBranches(owner, repo);
+    const names = new Set([branch, "main", ...branches]);
     let next = 1;
     for (const name of names) next = Math.max(next, await this.getNextFileNumber(owner, repo, folder, name));
     return next;
