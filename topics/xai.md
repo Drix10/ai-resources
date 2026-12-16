@@ -1,11 +1,13 @@
 # xAI
 
-xAI and Grok. The 100 newest of 659 briefings that mention it, from every category, newest first.
+xAI and Grok. The 100 newest of 661 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-16 | [YuBot live launch as decentralized Grok Bot competitor](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-319.md#-yubot-live-launch-as-decentralized-grok-bot-competitor) | AI Companies and Ventures |
+| 2026-12-15 | [Fish Audio Realtime1-Mini ranks #5 on Speech to Speech Index at $1.20/hr](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-302.md#-fish-audio-realtime1-mini-ranks-5-on-speech-to-speech-index-at-120hr) | AI Generated Music and Audio |
 | 2026-12-12 | [xAI cofounder $100M ARR claim, Qwen 35B beats Claude](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-321.md#-xai-cofounder-100m-arr-claim-qwen-35b-beats-claude) | Tech VIPs |
 | 2026-12-08 | [Claude Grok custom agents in Notion workspace integration](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-288.md#-claude-grok-custom-agents-in-notion-workspace-integration) | AI for Content Creation and Marketing |
 | 2026-12-06 | [MiniMax launches Bunny agent, runs on M4 model in MCode](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-326.md#-minimax-launches-bunny-agent-runs-on-m4-model-in-mcode) | AI Developer Tools |
@@ -104,5 +106,3 @@ xAI and Grok. The 100 newest of 659 briefings that mention it, from every catego
 | 2026-09-18 | [Google's AI Acquisition Strategy: A Critical Analysis](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-215.md#-googles-ai-acquisition-strategy-a-critical-analysis) | Tech Companies and News |
 | 2026-09-17 | [AI/ML - Tell Grok an Idea, and it Builds a Working Version Live in Your Chat](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-276.md#-aiml---tell-grok-an-idea-and-it-builds-a-working-version-live-in-your-chat) | Tech VIPs |
 | 2026-09-17 | [Commuter Bikes - Sign-in Issues with Grok](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-213.md#-commuter-bikes---sign-in-issues-with-grok) | Tech Companies and News |
-| 2026-09-16 | [Technology - Speech Recognition](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-232.md#-technology---speech-recognition) | The Exponential Future |
-| 2026-09-14 | [Omneky - AI Growth Agent](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-237.md#-omneky---ai-growth-agent) | AI for Content Creation and Marketing |

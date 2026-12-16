@@ -1,11 +1,14 @@
 # Chips & compute
 
-GPUs, TPUs, accelerators and data centers. The 100 newest of 1,198 briefings that mention it, from every category, newest first.
+GPUs, TPUs, accelerators and data centers. The 100 newest of 1,201 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-16 | [Union multi-node job allocation now all-or-nothing](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-331.md#-union-multi-node-job-allocation-now-all-or-nothing) | AI Developer Tools |
+| 2026-12-16 | [omarchy kernel Linux 7.3 boots natively on Pixel 10 Pro](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-322.md#-omarchy-kernel-linux-73-boots-natively-on-pixel-10-pro) | Devs, Designers, DevRel |
+| 2026-12-16 | [viczx-sculpt – text-to-3D modelling engine announced, no GPU required](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-283.md#-viczx-sculpt--text-to-3d-modelling-engine-announced-no-gpu-required) | AI in Real Estate and Property Tech |
 | 2026-12-14 | [Black Box wins $500M US data centre order, adds $300M new work](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-262.md#-black-box-wins-500m-us-data-centre-order-adds-300m-new-work) | PR and Communications |
 | 2026-12-13 | [Intel CPU + $50 FPGA runs 35B LLM at 20 tps with 128K context](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-295.md#-intel-cpu--50-fpga-runs-35b-llm-at-20-tps-with-128k-context) | AI Education |
 | 2026-12-13 | [Huawei $140B revenue, 1M+ Ascend chips, 2.8T model](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-295.md#-huawei-140b-revenue-1m-ascend-chips-28t-model) | AI Education |
@@ -103,6 +106,3 @@ GPUs, TPUs, accelerators and data centers. The 100 newest of 1,198 briefings tha
 | 2026-11-14 | [LG Electronics signs chiller supply for >5 GW North American data centers](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-307.md#-lg-electronics-signs-chiller-supply-for-5-gw-north-american-data-centers) | VC Firms |
 | 2026-11-14 | [Jade 26x faster MSA than BLASTN GPU engine](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-292.md#-jade-26x-faster-msa-than-blastn-gpu-engine) | AI in Healthcare and Science |
 | 2026-11-14 | [Jade lightweight GPU-accelerated homology search engine open source soon](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-292.md#-jade-lightweight-gpu-accelerated-homology-search-engine-open-source-soon) | AI in Healthcare and Science |
-| 2026-11-14 | [Claude creates 4K Blender film, 12.5k lines, $20 GPU](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-284.md#-claude-creates-4k-blender-film-125k-lines-20-gpu) | AI Education |
-| 2026-11-14 | [Pixio Montage launch – videos up to 6 min, films 30 s-7 min](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-284.md#-pixio-montage-launch--videos-up-to-6-min-films-30-s-7-min) | AI Education |
-| 2026-11-13 | [Tier IV at Edge Chiplet Forum open-source AI chip](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-282.md#-tier-iv-at-edge-chiplet-forum-open-source-ai-chip) | AI Driven Vehicles and Transportation |

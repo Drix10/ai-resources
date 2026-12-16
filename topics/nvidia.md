@@ -1,11 +1,12 @@
 # NVIDIA
 
-NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 875 briefings that mention it, from every category, newest first.
+NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 876 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-16 | [Nvidia stock loses half its value in just over two months](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-279.md#-nvidia-stock-loses-half-its-value-in-just-over-two-months) | The Exponential Future |
 | 2026-12-14 | [Devansh – 3k MRR, NVIDIA & Google grants, Vercel X acceptance](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-320.md#-devansh--3k-mrr-nvidia--google-grants-vercel-x-acceptance) | AI Leaders and Thinkers |
 | 2026-12-14 | [Qwen3.5-9B booted from BIOS at 105.4 tok/s on RTX 3090](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-284.md#-qwen35-9b-booted-from-bios-at-1054-toks-on-rtx-3090) | Founders and Entrepreneurs |
 | 2026-12-14 | [Jensen Huang Scandal – Trump admin allowed H200 chip sales with 25% US cut](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-262.md#-jensen-huang-scandal--trump-admin-allowed-h200-chip-sales-with-25-us-cut) | PR and Communications |
@@ -105,4 +106,3 @@ NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 875 briefin
 | 2026-11-08 | [NVIDIA plans investments in four German AI firms](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-259.md#-nvidia-plans-investments-in-four-german-ai-firms) | Investors and Venture Capital |
 | 2026-11-08 | [TSMC considers 3D DRAM production at Nvidia's request](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-241.md#-tsmc-considers-3d-dram-production-at-nvidias-request) | Tech Companies and News |
 | 2026-11-07 | [AutoAlign open-sourced by NVIDIA, no benchmarks shipped](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-279.md#-autoalign-open-sourced-by-nvidia-no-benchmarks-shipped) | AI Education |
-| 2026-11-07 | [MiniMax H3 Reference-to-Video style LoRA trained on Dell tower](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-277.md#-minimax-h3-reference-to-video-style-lora-trained-on-dell-tower) | AI Powered Film and Media |

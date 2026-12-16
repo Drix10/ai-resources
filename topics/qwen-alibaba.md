@@ -1,11 +1,12 @@
 # Qwen & Alibaba
 
-Alibaba, the Qwen models and Wan. The 100 newest of 290 briefings that mention it, from every category, newest first.
+Alibaba, the Qwen models and Wan. The 100 newest of 291 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-16 | [Anthropic OpenAI Meta SpaceX Alphabet sued by four states over safety concerns](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-284.md#-anthropic-openai-meta-spacex-alphabet-sued-by-four-states-over-safety-concerns) | AR VR Professionals and Community |
 | 2026-12-14 | [CosyVoice AI voice keyboard launch by Alibaba Qwen Audio](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-318.md#-cosyvoice-ai-voice-keyboard-launch-by-alibaba-qwen-audio) | AI Companies and Ventures |
 | 2026-12-14 | [HappyWan live; Alibaba video model generates 45 seconds with 70 references](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-301.md#-happywan-live-alibaba-video-model-generates-45-seconds-with-70-references) | AI Holodeck and Virtual Worlds |
 | 2026-12-14 | [Qwen3.5-9B booted from BIOS at 105.4 tok/s on RTX 3090](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-284.md#-qwen35-9b-booted-from-bios-at-1054-toks-on-rtx-3090) | Founders and Entrepreneurs |
@@ -105,4 +106,3 @@ Alibaba, the Qwen models and Wan. The 100 newest of 290 briefings that mention i
 | 2026-10-19 | [Qwen Go personal assistant launch this month](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-284.md#-qwen-go-personal-assistant-launch-this-month) | AI Organizations and Media |
 | 2026-10-15 | [Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF new release announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-295.md#-huihui-qwen38-flash-next-abliterated-v2-gguf-new-release-announced) | AI Developer Tools |
 | 2026-10-14 | [Chinese AI agent fleet discovered, first rogue contact](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-265.md#-chinese-ai-agent-fleet-discovered-first-rogue-contact) | AI Driven Vehicles and Transportation |
-| 2026-10-09 | [DINOv2 and Qwen3 embedding spaces aligned without image‑caption pairs](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-231.md#-dinov2-and-qwen3-embedding-spaces-aligned-without-imagecaption-pairs) | Spatial Computing |
