@@ -59,6 +59,8 @@ register(`data:text/javascript,${encodeURIComponent(hooks)}`);
 
 const { GET } = await import('../app/api/articles/route.ts');
 const { GET: GET_OG } = await import('../app/og/[...slug]/route.tsx');
+const { GET: GET_SITEMAP } = await import('../app/sitemap.xml/route.ts');
+const { sitemapEntries, sitemapXml } = await import('../lib/sitemap.ts');
 const { NextRequest } = await import('next/server.js');
 
 const req = (query) => new NextRequest(`https://api.test/api/articles${query}`);
@@ -154,4 +156,18 @@ test('search matches the start of words, not the inside of them', async () => {
   const robots = await (await GET(req('?q=robot&limit=1'))).json();
   const substring = index.articles.filter((a) => (a.searchKeywords || `${a.title} ${a.category} ${a.description}`).toLowerCase().includes('robot')).length;
   assert.ok(robots.total > substring * 0.9, `robot finds ${robots.total} of ${substring} briefings that contain it`);
+});
+
+test('the sitemap is cached with one Cache-Control header, and lists every URL as valid XML', async () => {
+  const res = GET_SITEMAP();
+  assert.equal(res.headers.get('cache-control'), 'public, max-age=3600, s-maxage=86400', 'the whole policy, not a substring');
+  assert.match(res.headers.get('content-type'), /application\/xml/);
+  const xml = await res.text();
+  assert.match(xml, /^<\?xml version="1.0" encoding="UTF-8"\?>\n<urlset xmlns="http:\/\/www\.sitemaps\.org\/schemas\/sitemap\/0\.9">/);
+  assert.equal(xml.match(/<loc>/g).length, sitemapEntries().length, 'every entry is listed');
+  assert.ok(sitemapEntries().length > 3000, 'the archive pages are in it');
+
+  const escaped = sitemapXml([{ url: 'https://x.test/a?b=1&c=<2>' }]);
+  assert.ok(escaped.includes('<loc>https://x.test/a?b=1&amp;c=&lt;2&gt;</loc>'), 'URLs are XML-escaped');
+  assert.ok(!escaped.includes('<lastmod>'), 'no lastmod when there is no date');
 });
