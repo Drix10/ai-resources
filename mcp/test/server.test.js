@@ -63,12 +63,36 @@ test('topic reports an unknown topic as a tool error', async () => {
   assert.match(r.text, /No topic found at https:\/\/github\.com\/Drix10\/ai-resources\/blob\/main\/topics\/unknown-topic\.md/);
 });
 
-test('topic rejects invalid names without fetching', async () => {
+test('topic never fetches a path built from an invalid name', async () => {
   const { call, calls } = await connect({});
   const r = await call('topic', { name: '../TIMELINE' });
   assert.equal(r.isError, true);
-  assert.match(r.text, /Invalid topic name/);
-  assert.equal(calls.length, 0);
+  assert.match(r.text, /Unknown topic/);
+  assert.deepEqual(calls.map((c) => c.pathname), ['/Drix10/ai-resources/main/topics/README.md'], 'only the fixed index file is fetched');
+});
+
+test('topic resolves a public name to its file: "Mistral AI" is mistral.md, "Amazon & AWS" is amazon.md', async () => {
+  const INDEX = '# Topics\n\n| Topic | Briefings |\n| --- | ---: |\n| [Mistral AI](mistral.md) | 57 |\n| [Amazon & AWS](amazon.md) | 426 |\n';
+  const routes = {
+    '/Drix10/ai-resources/main/topics/README.md': [200, INDEX],
+    '/Drix10/ai-resources/main/topics/mistral.md': [200, '# Mistral AI\n\nItems.'],
+    '/Drix10/ai-resources/main/topics/amazon.md': [200, '# Amazon & AWS\n\nItems.'],
+  };
+  const { call, calls } = await connect(routes);
+  const mistral = await call('topic', { name: 'Mistral AI' });
+  assert.equal(mistral.isError, undefined);
+  assert.match(mistral.text, /# Mistral AI/);
+  assert.match(mistral.text, /topics\/mistral\.md/);
+  const amazon = await call('topic', { name: 'amazon & aws' });
+  assert.equal(amazon.isError, undefined);
+  assert.match(amazon.text, /# Amazon & AWS/);
+  const slug = await call('topic', { name: 'mistral' });
+  assert.equal(slug.isError, undefined, 'a slug still works');
+  assert.equal(calls.filter((c) => c.pathname.endsWith('README.md')).length, 2, 'a slug that exists needs no index lookup');
+
+  const unknown = await call('topic', { name: 'No Such Topic' });
+  assert.equal(unknown.isError, true);
+  assert.match(unknown.text, /Unknown topic "No Such Topic"\. Topics: Mistral AI, Amazon & AWS\./);
 });
 
 test('timeline fetches the full timeline or one month section', async () => {

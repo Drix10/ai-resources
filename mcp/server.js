@@ -298,12 +298,21 @@ export function createServer({
       inputSchema: { name: z.string().min(1).max(100).describe('Topic name or slug, e.g. "openai", "MCP" or "open-weight-models"') },
     },
     guard(async ({ name }) => {
-      const slug = topicSlug(name);
-      if (!slug) return fail(`Invalid topic name "${name}". Pass a topic slug such as "openai" or "open-weight-models".`);
-      const path = `topics/${slug}.md`;
-      const link = `${BLOB_BASE}topics/${encodeURIComponent(slug)}.md`;
-      const file = await rawFile(path, link, 'topic');
-      return file.error || rawText(file);
+      const direct = topicSlug(name);
+      const fetchTopic = (slug) => rawFile(`topics/${slug}.md`, `${BLOB_BASE}topics/${encodeURIComponent(slug)}.md`, 'topic');
+      const first = direct ? await fetchTopic(direct) : null;
+      if (first && !first.error) return rawText(first);
+      // A public name ("Mistral AI", "Amazon & AWS") is not its file name: look it up in the topics index.
+      const index = await rawFile('topics/README.md', `${BLOB_BASE}topics/README.md`, 'topic index');
+      const entries = index.error ? [] : [...index.body.matchAll(/\[([^\]]+)\]\(([a-z0-9-]+)\.md\)/g)].map((m) => ({ name: m[1], slug: m[2] }));
+      const want = name.trim().toLowerCase();
+      const hit = entries.find((e) => e.name.toLowerCase() === want && e.slug !== direct);
+      if (hit) {
+        const file = await fetchTopic(hit.slug);
+        if (!file.error) return rawText(file);
+      }
+      if (first && !entries.length) return first.error; // a well-formed slug, and no index to suggest topics from
+      return fail(`Unknown topic "${name}". ${entries.length ? `Topics: ${entries.map((e) => e.name).join(', ')}.` : 'Pass a topic slug such as "openai" or "open-weight-models".'}`);
     }),
   );
 
