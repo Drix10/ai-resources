@@ -33,6 +33,10 @@ npm test          # node:test with a stubbed fetch, no network needed
 - The API it reads is documented in [USE-WITH-AI.md](USE-WITH-AI.md#json-api). If you need something the API does not offer, open an issue rather than scraping the site.
 - Pull requests that touch `mcp/` run the tests in GitHub Actions.
 
+## Working on the blog API tests
+
+Request-level API tests live in `blog/tests/` and use `blog/tests/route-helper.mjs`: call `loadRoute('app/api/<route>/route.ts')` to load the real route through the blog's `@/` alias and extensionless imports, then `req('/api/<route>?...')` to build a `NextRequest`. Add a test for each status code and header a route promises.
+
 ## Working on the Skill
 
 `skills/ai-news/SKILL.md` is plain Markdown with a YAML header. Test a change by copying the folder to `~/.claude/skills/` and asking Claude Code a few AI-news questions; say in the pull request which prompts you tried and what came back.
