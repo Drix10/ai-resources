@@ -159,9 +159,15 @@ function detectCharset(type, bytes) {
 
 }
 
+// Windows-1252 bytes 0x80-0x9F as characters (the five undefined ones stay control characters, as in the WHATWG table).
+const CP1252_C1 = "€\x81‚ƒ„…†‡ˆ‰Š‹Œ\x8DŽ\x8F\x90‘’“”•–—˜™š›œ\x9DžŸ";
+
 function decodeBody(bytes, type) {
   try {
-    return new TextDecoder(detectCharset(type, bytes), { fatal: false }).decode(bytes);
+    const decoder = new TextDecoder(detectCharset(type, bytes), { fatal: false });
+    const text = decoder.decode(bytes);
+    // shortcut: Node 20 decodes windows-1252 as ISO-8859-1 (euro and curly quotes arrive as C1 controls); drop when Node 20 support ends.
+    return decoder.encoding === "windows-1252" ? text.replace(/[\x80-\x9f]/g, (c) => CP1252_C1[c.charCodeAt(0) - 0x80]) : text;
   } catch (e) {
     return new TextDecoder("utf-8", { fatal: false }).decode(bytes); // unknown label
   }
