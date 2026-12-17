@@ -17,6 +17,9 @@ export async function resolve(specifier, context, next) {
   if (specifier === 'next/server') {
     return { url: pathToFileURL(path.join(blogRoot, 'node_modules', 'next', 'server.js')).href, shortCircuit: true };
   }
+  if (specifier === 'next/link' || specifier === 'next/navigation') {
+    return { url: pathToFileURL(path.join(blogRoot, 'node_modules', specifier + '.js')).href, shortCircuit: true };
+  }
   if (specifier === 'react/jsx-runtime') {
     return { url: pathToFileURL(path.join(blogRoot, 'node_modules', 'react', 'jsx-runtime.js')).href, shortCircuit: true };
   }
