@@ -51,3 +51,9 @@ export function getTopics(): TopicsFile | null {
     return null;
   }
 }
+
+// The count sentence the Markdown topic pages use: "All 23 briefings", "The 100 newest of 2,421 briefings", "The one briefing".
+export function topicSummary(shown: number, count: number): string {
+  const which = shown >= count ? (count === 1 ? 'The one briefing' : `All ${count.toLocaleString('en-US')} briefings`) : `The ${shown.toLocaleString('en-US')} newest of ${count.toLocaleString('en-US')} briefings`;
+  return `${which} that ${count === 1 ? 'mentions' : 'mention'} it, from every category, newest first.`;
+}
