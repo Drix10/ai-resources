@@ -25,6 +25,13 @@ test('topic items keep their order and absolute links, skip undated entries and 
   assert.ok(xml.includes('<title><![CDATA[A ]]]]><![CDATA[> B]]></title>'));
 });
 
+test('an item with a malformed date is skipped, never published as "Invalid Date"', () => {
+  const base = { title: 'T', category: 'C', briefing: 'https://example.org/a' };
+  const items = topicFeedItems([{ ...base, date: 'not a date' }, { ...base, date: '2026-13-45' }, { ...base, date: '2026-01-02' }]);
+  assert.equal(items.length, 1);
+  assert.ok(items.every((i) => !/Invalid/.test(i.pubDate)));
+});
+
 test('a known topic serves RSS with the archive cache policy and its own channel links', async () => {
   const topic = getTopics().topics.find((t) => t.items.some((item) => item.date));
   const page = '/topics/' + topic.slug;

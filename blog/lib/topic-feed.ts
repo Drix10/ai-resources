@@ -5,7 +5,7 @@ import type { TopicItem } from '@/lib/topics';
 
 export function topicFeedItems(items: TopicItem[]): FeedItem[] {
   return items
-    .filter((item) => item.date)
+    .filter((item) => item.date && !Number.isNaN(Date.parse(item.date))) // undated or malformed: no "Invalid Date" in a feed
     .map(({ title, category, briefing, date }) => {
       const href = briefingHref({ briefing, category, headline: title, date, url: briefing });
       return {
