@@ -103,6 +103,8 @@ curl "https://blogs.drix10.com/api/categories"
 curl "https://blogs.drix10.com/api/signals?limit=5"
 ```
 
+For a ready-to-use GitHub Action that posts newly rising names from `/api/signals` to Slack or Discord, see [`examples/alerts/`](examples/alerts/README.md).
+
 ## llms.txt
 
 - [`https://blogs.drix10.com/llms.txt`](https://blogs.drix10.com/llms.txt): the index, linking every category.
