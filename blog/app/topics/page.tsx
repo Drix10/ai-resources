@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { absolute } from '@/lib/site';
 import { getTopics } from '@/lib/topics';
 
@@ -19,7 +20,7 @@ export default function TopicsIndexPage() {
         <h1 className="display text-[clamp(2.4rem,7vw,4.5rem)] font-bold leading-[1.02] text-ink">Topics</h1>
         <p className="mt-5 max-w-[54ch] font-serif text-[1.25rem] leading-[1.6] text-body">
           Explore briefings by company, model or tool, or browse the{' '}
-          <a className="text-accent underline" href="/timeline">release timeline</a>.
+          <Link className="text-accent underline" href="/timeline">release timeline</Link>.
         </p>
       </header>
 
@@ -29,7 +30,7 @@ export default function TopicsIndexPage() {
         <ul className="mt-10 grid gap-x-12 border-t border-rule sm:grid-cols-2 lg:grid-cols-3">
           {topics.map((topic) => (
             <li key={topic.slug} className="border-b border-rule">
-              <a href={`/topics/${topic.slug}`} className="group block py-6">
+              <Link href={`/topics/${topic.slug}`} className="group block py-6">
                 <h2 className="display text-2xl font-semibold text-ink transition-colors group-hover:text-accent">
                   {topic.name}
                 </h2>
@@ -38,7 +39,7 @@ export default function TopicsIndexPage() {
                   {topic.count.toLocaleString('en-US')} {topic.count === 1 ? 'briefing' : 'briefings'}
                   {topic.newest && <> · Latest <time dateTime={topic.newest}>{topic.newest}</time></>}
                 </p>
-              </a>
+              </Link>
             </li>
           ))}
         </ul>
