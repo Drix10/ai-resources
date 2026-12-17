@@ -64,3 +64,26 @@ test('getSourceIndex returns a non-empty cached index for the repository archive
   assert.equal(first, second);
   assert.ok(Array.isArray(first) && first.length > 0);
 });
+
+test('links that are not accounts are not sources: X routes, hashtags and impossible handles', () => {
+  const index = buildSourceIndex([
+    makeArticle({
+      slug: 'routes',
+      description: [
+        '[tag](https://x.com/hashtag/SoftBank?src=hashtag_click)',
+        '[web](https://x.com/i/web/status/1)',
+        '[find](https://x.com/search?q=ai)',
+        '[long](https://x.com/this_handle_is_too_long/status/2)',
+        '[dash](https://x.com/ai-content-creation)',
+        '[real](https://x.com/RealAccount_1/status/3)',
+      ].join(' '),
+    }),
+  ]);
+  assert.deepEqual(index.map((e) => e.handle), ['realaccount_1']);
+});
+
+test('the archive index has no X route among its handles', () => {
+  const handles = new Set(getSourceIndex().map((e) => e.handle));
+  for (const route of ['hashtag', 'i', 'search', 'home', 'intent']) assert.equal(handles.has(route), false, route);
+  assert.ok(getSourceIndex().every((e) => /^[a-z0-9_]{1,15}$/.test(e.handle)));
+});
