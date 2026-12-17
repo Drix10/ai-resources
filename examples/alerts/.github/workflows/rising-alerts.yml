@@ -1,0 +1,29 @@
+name: Rising AI Signals Alert
+
+on:
+  schedule:
+    - cron: '0 9 * * *'
+  workflow_dispatch:
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - uses: actions/cache@v4
+        with:
+          path: .rising-alerts-state.json
+          key: rising-alerts-${{ github.run_id }}
+          restore-keys: |
+            rising-alerts-
+
+      - name: Check rising signals and post alerts
+        env:
+          ALERT_WEBHOOK_URL: ${{ secrets.ALERT_WEBHOOK_URL }}
+          STATE_PATH: .rising-alerts-state.json
+        run: node examples/alerts/post.mjs
