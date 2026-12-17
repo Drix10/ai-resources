@@ -5,6 +5,14 @@ on:
     - cron: '0 9 * * *'
   workflow_dispatch:
 
+permissions:
+  contents: read
+
+# One run at a time: a manual run that overlaps the scheduled one would restore the same state and alert twice.
+concurrency:
+  group: rising-alerts
+  cancel-in-progress: false
+
 jobs:
   notify:
     runs-on: ubuntu-latest
@@ -18,7 +26,8 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: .rising-alerts-state.json
-          key: rising-alerts-${{ github.run_id }}
+          # run_attempt: a re-run keeps its run_id, and an exact key hit would skip saving the new state
+          key: rising-alerts-${{ github.run_id }}-${{ github.run_attempt }}
           restore-keys: |
             rising-alerts-
 

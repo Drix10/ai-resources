@@ -15,12 +15,20 @@ export function formatRisingMessage(item) {
   return sampleUrl ? `${headline}\n${sampleUrl}` : headline;
 }
 
-export function buildWebhookPayload(items, webhookUrl = '') {
-  const text = items.map(formatRisingMessage).join('\n\n');
-  if (webhookUrl.includes('discord.com/api/webhooks') || webhookUrl.includes('discordapp.com/api/webhooks')) {
-    return { content: text };
+const DISCORD_LIMIT = 1900; // Discord rejects a message over 2000 characters; leave room
+
+// The webhook bodies for these items: one for Slack, one or more for Discord (split between names so no message
+// passes its limit; a single message that is too long is cut). Discord gets no mentions, whatever a name says.
+export function buildWebhookPayloads(items, webhookUrl = '') {
+  const messages = items.map(formatRisingMessage);
+  if (!/(discord|discordapp)\.com\/api\/webhooks/.test(webhookUrl)) return [{ text: messages.join('\n\n') }];
+  const chunks = [];
+  for (const message of messages) {
+    const last = chunks.length - 1;
+    if (last >= 0 && chunks[last].length + 2 + message.length <= DISCORD_LIMIT) chunks[last] += `\n\n${message}`;
+    else chunks.push(message.slice(0, DISCORD_LIMIT));
   }
-  return { text };
+  return chunks.map((content) => ({ content, allowed_mentions: { parse: [] } }));
 }
 
 export async function loadPreviousNames(statePath) {
@@ -40,6 +48,8 @@ export async function runAlerts({
   webhookUrl = process.env.ALERT_WEBHOOK_URL || '',
   fetchImpl = fetch,
 } = {}) {
+  // Without a webhook the names would be marked as seen and never alerted once the secret is added.
+  if (!webhookUrl) throw new Error('ALERT_WEBHOOK_URL is not set: add it as a repository secret (see the README).');
   const res = await fetchImpl(signalsUrl);
   if (!res.ok) {
     throw new Error(`Failed to fetch signals: ${res.status} ${res.statusText}`);
@@ -49,15 +59,16 @@ export async function runAlerts({
   const previousNames = await loadPreviousNames(statePath);
   const fresh = findNewRising(rising, previousNames);
 
-  if (fresh.length > 0 && webhookUrl) {
-    const payload = buildWebhookPayload(fresh, webhookUrl);
-    const postRes = await fetchImpl(webhookUrl, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body: JSON.stringify(payload),
-    });
-    if (!postRes.ok) {
-      throw new Error(`Webhook post failed: ${postRes.status} ${postRes.statusText}`);
+  if (fresh.length > 0) {
+    for (const payload of buildWebhookPayloads(fresh, webhookUrl)) {
+      const postRes = await fetchImpl(webhookUrl, {
+        method: 'POST',
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
+      if (!postRes.ok) {
+        throw new Error(`Webhook post failed: ${postRes.status} ${postRes.statusText}`);
+      }
     }
   }
 

@@ -2,6 +2,12 @@
 
 Daily GitHub Action that fetches `https://blogs.drix10.com/api/signals`, compares the `rising` list with the previous run, and posts newly rising names to a Slack or Discord webhook.
 
+Good to know:
+- The first run has no previous state, so it posts every name that is rising right then (up to 20).
+- The run fails with a clear message if `ALERT_WEBHOOK_URL` is not set, so no name is marked as seen without being posted.
+- Discord limits a message to 2,000 characters: longer alerts are split into several messages, and no mentions are sent.
+- The signals update once a day, after the daily run; running the Action more than once a day finds nothing new.
+
 ## Slack Setup (5 steps)
 
 1. In your Slack workspace, create an Incoming Webhook app and copy the generated webhook URL for your target channel.
