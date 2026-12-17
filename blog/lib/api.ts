@@ -43,6 +43,11 @@ function sourcesOf(a: ArticleSummary): { title: string; url: string }[] {
 
 const sourceHandlesCache = new WeakMap<ArticleSummary, Set<string>>();
 
+// The first path segment of an x.com link is an account only if it is a possible handle (letters, digits and
+// underscores, at most 15) and not one of X's own routes: x.com/hashtag/AI, x.com/i/web/status/1, x.com/search?q=...
+const X_ROUTES = new Set(['i', 'hashtag', 'search', 'home', 'explore', 'intent', 'share', 'settings', 'messages', 'notifications', 'compose', 'login', 'logout', 'tos', 'privacy', 'about', 'download', 'jobs']);
+const isAccountHandle = (h: string) => /^[a-z0-9_]{1,15}$/.test(h) && !X_ROUTES.has(h);
+
 // X/Twitter handles a digest cites as sources (lowercase, without @).
 export function sourceHandlesOf(a: ArticleSummary): Set<string> {
   let handles = sourceHandlesCache.get(a);
@@ -53,7 +58,7 @@ export function sourceHandlesOf(a: ArticleSummary): Set<string> {
         const u = new URL(url);
         if (!/^(?:www\.|mobile\.)?(?:x|twitter)\.com$/i.test(u.hostname)) continue;
         const handle = u.pathname.split('/').filter(Boolean)[0]?.replace(/^@/, '').toLowerCase();
-        if (handle) handles.add(handle);
+        if (handle && isAccountHandle(handle)) handles.add(handle);
       } catch { /* malformed source URL */ }
     }
     sourceHandlesCache.set(a, handles);
