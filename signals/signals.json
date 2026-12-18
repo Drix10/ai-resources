@@ -1,19 +1,19 @@
 {
-  "asOf": "2026-12-16",
-  "stories": 552,
+  "asOf": "2026-12-18",
+  "stories": 560,
   "rising": [
     {
       "name": "GPT-6.3 Astra",
       "stage": "new",
-      "stories": 13,
-      "expected": 0,
+      "stories": 12,
+      "expected": 0.1,
       "weeks": [
         0,
         0,
-        0,
-        13
+        1,
+        12
       ],
-      "accounts": 12,
+      "accounts": 11,
       "categories": [
         "AI Companies and Ventures",
         "AI Developer Tools",
@@ -21,8 +21,7 @@
         "AI Holodeck and Virtual Worlds",
         "AI in Enterprise Applications",
         "AI Education",
-        "AI Powered Film and Media",
-        "AI Leaders and Thinkers"
+        "AI Powered Film and Media"
       ],
       "samples": [
         {
@@ -63,109 +62,189 @@
       ]
     },
     {
-      "name": "Google",
+      "name": "Gemini Helium",
       "stage": "rising",
-      "stories": 15,
-      "expected": 5.6,
+      "stories": 23,
+      "expected": 5.4,
       "weeks": [
         12,
-        5,
-        6,
-        15
+        0,
+        4,
+        23
       ],
-      "accounts": 10,
+      "accounts": 19,
       "categories": [
-        "AI for Content Creation and Marketing",
-        "PR and Communications",
+        "AI Developer Tools",
         "AI Leaders and Thinkers",
-        "AI and Robotics Applications",
-        "Crypto and Web3",
-        "Founders and Entrepreneurs",
         "AI Organizations and Media",
-        "Tech Companies and News"
+        "AI Professionals and Community",
+        "AI in Enterprise Applications",
+        "CS Academics",
+        "Devs, Designers, DevRel",
+        "Interesting Finds",
+        "PR and Communications",
+        "Tech VIPs",
+        "The Exponential Future",
+        "Founders and Entrepreneurs",
+        "Tech Companies and News",
+        "AI Powered Film and Media",
+        "Cybersecurity and Tech",
+        "AI Holodeck and Virtual Worlds",
+        "AI in Real Estate and Property Tech"
       ],
       "samples": [
+        {
+          "headline": "Gemini Helium matches Hydrogen with 40% fewer tokens",
+          "date": "2026-12-18",
+          "category": "AI Developer Tools",
+          "url": "https://x.com/AIinPublic/status/2133995615319474227",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-332.md#-gemini-helium-matches-hydrogen-with-40-fewer-tokens"
+        },
+        {
+          "headline": "Gemini Helium model launch with $1.5 in, $7 out pricing",
+          "date": "2026-12-18",
+          "category": "AI Leaders and Thinkers",
+          "url": "https://x.com/suroorwijdan/status/2133995208203518305",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-321.md#-gemini-helium-model-launch-with-15-in-7-out-pricing"
+        },
+        {
+          "headline": "Gemini Helium released, scores 55 on AI Index",
+          "date": "2026-12-18",
+          "category": "AI Professionals and Community",
+          "url": "https://x.com/Ar_Douillard/status/2133997654237478969",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-293.md#-gemini-helium-released-scores-55-on-ai-index"
+        },
+        {
+          "headline": "Gemini Helium launch announced by Google",
+          "date": "2026-12-18",
+          "category": "AI Professionals and Community",
+          "url": "https://x.com/kushxg/status/2133996964924764544",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-293.md#-gemini-helium-launch-announced-by-google"
+        },
+        {
+          "headline": "Gemini Helium dropping – Google announces removal",
+          "date": "2026-12-18",
+          "category": "AI Professionals and Community",
+          "url": "https://x.com/sidjustice_/status/2133995719187173565",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-293.md#-gemini-helium-dropping--google-announces-removal"
+        }
+      ]
+    },
+    {
+      "name": "Muse",
+      "stage": "rising",
+      "stories": 8,
+      "expected": 1.4,
+      "weeks": [
+        3,
+        0,
+        0,
+        8
+      ],
+      "accounts": 8,
+      "categories": [
+        "AI Artists and Creators",
+        "AI for Content Creation and Marketing",
+        "VC Firms",
+        "AR VR Professionals and Community",
+        "Founders and Entrepreneurs",
+        "Spatial Computing",
+        "Investors and Venture Capital"
+      ],
+      "samples": [
+        {
+          "headline": "Muse Video 2 market lowest price 720p $0.04 per second",
+          "date": "2026-12-18",
+          "category": "AI Artists and Creators",
+          "url": "https://x.com/Artoid_XYZ/status/2133997447714427264",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-291.md#-muse-video-2-market-lowest-price-720p-004-per-second"
+        },
+        {
+          "headline": "Muse Video 2 cost $0.04 per second at 720p",
+          "date": "2026-12-18",
+          "category": "AI Artists and Creators",
+          "url": "https://x.com/ZephyraLeigh/status/2133996970607820847",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-291.md#-muse-video-2-cost-004-per-second-at-720p"
+        },
+        {
+          "headline": "Muse 2 Video $0.04 per second pricing on Arcads",
+          "date": "2026-12-18",
+          "category": "AI for Content Creation and Marketing",
+          "url": "https://x.com/arcads_ai/status/2133984996205768856",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-293.md#-muse-2-video-004-per-second-pricing-on-arcads"
+        },
+        {
+          "headline": "Instagram Muse AI agent to organize saved posts, 3 billion MAU",
+          "date": "2026-12-18",
+          "category": "VC Firms",
+          "url": "https://x.com/PhotonCap/status/2133990537829179794",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-323.md#-instagram-muse-ai-agent-to-organize-saved-posts-3-billion-mau"
+        },
+        {
+          "headline": "Muse Charm DIY case, belt clip, and desktop stand released",
+          "date": "2026-12-16",
+          "category": "AR VR Professionals and Community",
+          "url": "https://x.com/theledman/status/2133189144528486656",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-284.md#-muse-charm-diy-case-belt-clip-and-desktop-stand-released"
+        }
+      ]
+    },
+    {
+      "name": "Google",
+      "stage": "rising",
+      "stories": 14,
+      "expected": 6.3,
+      "weeks": [
+        9,
+        4,
+        11,
+        14
+      ],
+      "accounts": 11,
+      "categories": [
+        "AI Professionals and Community",
+        "Founders and Entrepreneurs",
+        "PR and Communications",
+        "AI for Content Creation and Marketing",
+        "AI Leaders and Thinkers",
+        "AI and Robotics Applications",
+        "Crypto and Web3"
+      ],
+      "samples": [
+        {
+          "headline": "Gemini Helium launch announced by Google",
+          "date": "2026-12-18",
+          "category": "AI Professionals and Community",
+          "url": "https://x.com/kushxg/status/2133996964924764544",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-293.md#-gemini-helium-launch-announced-by-google"
+        },
+        {
+          "headline": "Gemini Helium dropping – Google announces removal",
+          "date": "2026-12-18",
+          "category": "AI Professionals and Community",
+          "url": "https://x.com/sidjustice_/status/2133995719187173565",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-293.md#-gemini-helium-dropping--google-announces-removal"
+        },
+        {
+          "headline": "Google Cloud revenue 3.7x growth, headcount flat",
+          "date": "2026-12-18",
+          "category": "Founders and Entrepreneurs",
+          "url": "https://x.com/jasonlk/status/2133976339510345786",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-286.md#-google-cloud-revenue-37x-growth-headcount-flat"
+        },
+        {
+          "headline": "Google December core update completed, ran 16 days",
+          "date": "2026-12-18",
+          "category": "PR and Communications",
+          "url": "https://x.com/sengineland/status/2133994617456803867",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-264.md#-google-december-core-update-completed-ran-16-days"
+        },
         {
           "headline": "Google AI Overviews phase one, ads pilot",
           "date": "2026-12-16",
           "category": "AI for Content Creation and Marketing",
           "url": "https://x.com/try_parsnipp/status/2133147120853045655",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-292.md#-google-ai-overviews-phase-one-ads-pilot"
-        },
-        {
-          "headline": "Google Analytics Generative AI Report Live in GA4",
-          "date": "2026-12-16",
-          "category": "PR and Communications",
-          "url": "https://x.com/glenngabe/status/2133182913026175226",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-263.md#-google-analytics-generative-ai-report-live-in-ga4"
-        },
-        {
-          "headline": "OpenAI, Anthropic, Google, Meta sued ultrahazardous AI",
-          "date": "2026-12-16",
-          "category": "PR and Communications",
-          "url": "https://x.com/glenngabe/status/2133184206205325712",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-263.md#-openai-anthropic-google-meta-sued-ultrahazardous-ai"
-        },
-        {
-          "headline": "Devansh – 3k MRR, NVIDIA & Google grants, Vercel X acceptance",
-          "date": "2026-12-14",
-          "category": "AI Leaders and Thinkers",
-          "url": "https://x.com/AbhijeetWH/status/2132427558998425945",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-320.md#-devansh--3k-mrr-nvidia--google-grants-vercel-x-acceptance"
-        },
-        {
-          "headline": "Google Robotics Engineering Blueprint released with free repos",
-          "date": "2026-12-14",
-          "category": "AI and Robotics Applications",
-          "url": "https://x.com/VedaAI00/status/2132431503351251106",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-298.md#-google-robotics-engineering-blueprint-released-with-free-repos"
-        }
-      ]
-    },
-    {
-      "name": "45-second",
-      "stage": "rising",
-      "stories": 4,
-      "expected": 0.2,
-      "weeks": [
-        0,
-        0,
-        2,
-        4
-      ],
-      "accounts": 3,
-      "categories": [
-        "AI for Content Creation and Marketing",
-        "AI Companies and Ventures"
-      ],
-      "samples": [
-        {
-          "headline": "Kling 4.5 Preview – 45-second scene generation, 4-minute 480p draft, 1080p upscale",
-          "date": "2026-12-16",
-          "category": "AI for Content Creation and Marketing",
-          "url": "https://x.com/arcads_ai/status/2133184752018395524",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-292.md#-kling-45-preview--45-second-scene-generation-4-minute-480p-draft-1080p-upscale"
-        },
-        {
-          "headline": "Kling 4.5 Preview – up to 45-second video generation on HIX AI",
-          "date": "2026-12-16",
-          "category": "AI for Content Creation and Marketing",
-          "url": "https://x.com/HIX_AI_/status/2133154304890728951",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-292.md#-kling-45-preview--up-to-45-second-video-generation-on-hix-ai"
-        },
-        {
-          "headline": "imgnAI Katana API adds HappyWan with 45-second video output",
-          "date": "2026-12-10",
-          "category": "AI Companies and Ventures",
-          "url": "https://x.com/imgn_ai/status/2131011056470221043",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-316.md#-imgnai-katana-api-adds-happywan-with-45-second-video-output"
-        },
-        {
-          "headline": "HappyWan AI Video Generator launch with 45-second video support",
-          "date": "2026-12-10",
-          "category": "AI for Content Creation and Marketing",
-          "url": "https://x.com/HIX_AI_/status/2130962359141478499",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-289.md#-happywan-ai-video-generator-launch-with-45-second-video-support"
         }
       ]
     }
@@ -173,111 +252,73 @@
   "mostCovered": [
     {
       "name": "Claude",
-      "stories": 12,
+      "stories": 15,
       "weeks": [
-        26,
-        11,
-        14,
-        12
+        21,
+        7,
+        16,
+        15
       ],
       "categories": [
-        "AI Holodeck and Virtual Worlds",
+        "AI Consulting and Expertise",
         "AI Education",
+        "AI Holodeck and Virtual Worlds",
         "AI Organizations and Media",
+        "VC Firms",
         "AI Powered Film and Media",
         "AI in Healthcare and Science",
         "Computer Vision and AI Applications",
-        "Tech VIPs",
-        "AI Consulting and Expertise",
-        "AI Developer Tools",
-        "AI for Content Creation and Marketing"
-      ]
-    },
-    {
-      "name": "Gemini",
-      "stories": 8,
-      "weeks": [
-        21,
-        1,
-        3,
-        8
-      ],
-      "categories": [
-        "AI Developer Tools",
-        "Founders and Entrepreneurs",
-        "Tech Companies and News",
-        "AI Powered Film and Media",
-        "Cybersecurity and Tech",
-        "AI Holodeck and Virtual Worlds",
-        "AI in Real Estate and Property Tech"
-      ]
-    },
-    {
-      "name": "Meta",
-      "stories": 7,
-      "weeks": [
-        8,
-        2,
-        2,
-        7
-      ],
-      "categories": [
-        "AR VR Professionals and Community",
-        "PR and Communications",
-        "Investors and Venture Capital",
-        "Tech Infrastructure",
-        "AI for Content Creation and Marketing",
-        "AI in Enterprise Applications"
+        "Tech VIPs"
       ]
     },
     {
       "name": "Anthropic",
-      "stories": 7,
+      "stories": 9,
       "weeks": [
-        35,
-        6,
-        3,
-        7
+        8,
+        5,
+        5,
+        9
       ],
       "categories": [
+        "AI Consulting and Expertise",
+        "AI Education",
+        "The Exponential Future",
+        "VC Firms",
         "AR VR Professionals and Community",
         "Founders and Entrepreneurs",
-        "PR and Communications",
-        "AI Education",
-        "Devs, Designers, DevRel",
-        "World News and Updates"
+        "PR and Communications"
       ]
     },
     {
-      "name": "Nano Banana",
+      "name": "ChatGPT",
       "stories": 6,
       "weeks": [
-        0,
-        0,
-        11,
+        4,
+        1,
+        4,
         6
       ],
       "categories": [
-        "AI Holodeck and Virtual Worlds",
-        "AI Companies and Ventures",
-        "Computer Vision and AI Applications"
+        "AI for Content Creation and Marketing",
+        "PR and Communications"
       ]
     },
     {
       "name": "OpenAI",
       "stories": 6,
       "weeks": [
-        11,
-        4,
-        1,
+        8,
+        3,
+        2,
         6
       ],
       "categories": [
+        "Decentralized AI",
         "AR VR Professionals and Community",
         "PR and Communications",
         "AI Education",
-        "Founders and Entrepreneurs",
-        "AI Organizations and Media"
+        "Founders and Entrepreneurs"
       ]
     }
   ]

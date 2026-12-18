@@ -1,11 +1,14 @@
 # DeepSeek
 
-DeepSeek and its open models. The 100 newest of 269 briefings that mention it, from every category, newest first.
+DeepSeek and its open models. The 100 newest of 272 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-18 | [AgentMerge role merging reduces tokens 47.1%-56.1% while improving accuracy](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-315.md#-agentmerge-role-merging-reduces-tokens-471-561-while-improving-accuracy) | AI Organizations and Media |
+| 2026-12-18 | [Mistral 5 Nano new open-weight model 95B 6.7B active](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-305.md#-mistral-5-nano-new-open-weight-model-95b-67b-active) | AI in Healthcare and Science |
+| 2026-12-18 | [DeepSeek RoboVerify beats GPT-6 Astra on RoboDojo, 2× success](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-295.md#-deepseek-roboverify-beats-gpt-6-astra-on-robodojo-2-success) | AI Driven Vehicles and Transportation |
 | 2026-12-16 | [DeepSeek V4.1 Flash 1214 Free on OrcaRouter – 1M-token context, no charge](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-319.md#-deepseek-v41-flash-1214-free-on-orcarouter--1m-token-context-no-charge) | AI Companies and Ventures |
 | 2026-12-16 | [Anthropic OpenAI Meta SpaceX Alphabet sued by four states over safety concerns](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-284.md#-anthropic-openai-meta-spacex-alphabet-sued-by-four-states-over-safety-concerns) | AR VR Professionals and Community |
 | 2026-12-07 | [NeurIPS 2026 submissions up 42% and trend highlights](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-320.md#-neurips-2026-submissions-up-42-and-trend-highlights) | Tech VIPs |
@@ -103,6 +106,3 @@ DeepSeek and its open models. The 100 newest of 269 briefings that mention it, f
 | 2026-01-01 | [AI Model Architecture - mHC Hyper-Connections](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-134.md#-ai-model-architecture---mhc-hyper-connections) | AI Companies and Ventures |
 | 2026-01-01 | [AI Research - HyperConnection and LatentMoE Similarities](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-132.md#-ai-research---hyperconnection-and-latentmoe-similarities) | AI Consulting and Expertise |
 | 2026-01-01 | [Deep Learning - Transformer Architecture Enhancements](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-127.md#-deep-learning---transformer-architecture-enhancements) | Computer Vision and AI Applications |
-| 2026-01-01 | [Deep Learning - Mitigating Depth Issues with mHC](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-126.md#-deep-learning---mitigating-depth-issues-with-mhc) | Quantum Computing |
-| 2025-12-13 | [Large Language Models - Architecture Reuse for Scaling](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-116.md#-large-language-models---architecture-reuse-for-scaling) | Quantum Computing |
-| 2025-12-09 | [AI Models - DeepSeek-OCR and Long Context](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-135.md#-ai-models---deepseek-ocr-and-long-context) | CS Academics |

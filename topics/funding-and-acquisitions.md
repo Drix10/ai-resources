@@ -1,11 +1,12 @@
 # Funding & acquisitions
 
-Rounds, raises and deals. The 100 newest of 1,265 briefings that mention it, from every category, newest first.
+Rounds, raises and deals. The 100 newest of 1,266 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-18 | [Marble raises $3.6M pre-seed funding for interactive learning world](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-263.md#-marble-raises-36m-pre-seed-funding-for-interactive-learning-world) | Quantum Computing |
 | 2026-12-16 | [Daimon Robotics raises hundreds of millions yuan, launches touch-feedback controller](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-322.md#-daimon-robotics-raises-hundreds-of-millions-yuan-launches-touch-feedback-controller) | VC Firms |
 | 2026-12-14 | [TransBnkIndia Series C $30M raise led by Unbound](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-321.md#-transbnkindia-series-c-30m-raise-led-by-unbound) | VC Firms |
 | 2026-12-14 | [OpenAI bust odds 2027 vs IPO, 20bn round, 1.2tr valuation](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-284.md#-openai-bust-odds-2027-vs-ipo-20bn-round-12tr-valuation) | Founders and Entrepreneurs |
@@ -105,4 +106,3 @@ Rounds, raises and deals. The 100 newest of 1,265 briefings that mention it, fro
 | 2026-11-02 | [Applied Compute crosses $100M ARR, raises $350M](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-297.md#-applied-compute-crosses-100m-arr-raises-350m) | VC Firms |
 | 2026-11-02 | [Marvell acquire Lumentum definitive agreement](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-297.md#-marvell-acquire-lumentum-definitive-agreement) | VC Firms |
 | 2026-11-02 | [Tutor Intelligence raises $75M Series B, targets 1,000 robots by 2027](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-277.md#-tutor-intelligence-raises-75m-series-b-targets-1000-robots-by-2027) | AI and Robotics Applications |
-| 2026-11-02 | [Tutor Intelligence $75M Series B and AI interviews](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-266.md#-tutor-intelligence-75m-series-b-and-ai-interviews) | Founders and Entrepreneurs |

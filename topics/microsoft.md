@@ -1,11 +1,12 @@
 # Microsoft
 
-Microsoft, Copilot, Azure AI and the Phi models. The 100 newest of 631 briefings that mention it, from every category, newest first.
+Microsoft, Copilot, Azure AI and the Phi models. The 100 newest of 632 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-18 | [Microsoft post-quantum target end of 2027 JP Morgan July 1 2027](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-280.md#-microsoft-post-quantum-target-end-of-2027-jp-morgan-july-1-2027) | The Exponential Future |
 | 2026-12-16 | [rusty teams native client for Teams released](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-296.md#-rusty-teams-native-client-for-teams-released) | Tech Infrastructure |
 | 2026-12-16 | [Microsoft Copilot surpasses 80 million weekly users](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-263.md#-microsoft-copilot-surpasses-80-million-weekly-users) | PR and Communications |
 | 2026-12-14 | [Langfuse AI Gateway adds AWS Bedrock IAM, Azure Entra ID](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-330.md#-langfuse-ai-gateway-adds-aws-bedrock-iam-azure-entra-id) | AI Developer Tools |
@@ -105,4 +106,3 @@ Microsoft, Copilot, Azure AI and the Phi models. The 100 newest of 631 briefings
 | 2026-10-07 | [Copilot on Windows gains Hybrid Intelligence features](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-288.md#-copilot-on-windows-gains-hybrid-intelligence-features) | Tech VIPs |
 | 2026-10-07 | [Replit builds on Windows using Microsoft Execution Containers and Nvidia OpenShell](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-281.md#-replit-builds-on-windows-using-microsoft-execution-containers-and-nvidia-openshell) | AI Companies and Ventures |
 | 2026-10-07 | [Microsoft Purview Communication Compliance flags AI agents; Agent 365 blocks file access](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-264.md#-microsoft-purview-communication-compliance-flags-ai-agents-agent-365-blocks-file-access) | Tech Infrastructure |
-| 2026-10-07 | [Constellation-Microsoft 20‑year Power Deal for Unit 1 Restart](https://github.com/Drix10/ai-resources/blob/main/Climate%20and%20Weather%20Technology/resources-252.md#-constellation-microsoft-20year-power-deal-for-unit1-restart) | Climate and Weather Technology |

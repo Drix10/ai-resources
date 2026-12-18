@@ -1,11 +1,13 @@
 # Mistral AI
 
-Mistral AI and its models. All 57 briefings that mention it, from every category, newest first.
+Mistral AI and its models. All 59 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-18 | [Mistral 5 Nano new open-weight model 95B 6.7B active](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-305.md#-mistral-5-nano-new-open-weight-model-95b-67b-active) | AI in Healthcare and Science |
+| 2026-12-18 | [Mistral 5 preview launches two open-weight MoE models](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-291.md#-mistral-5-preview-launches-two-open-weight-moe-models) | AI Consulting and Expertise |
 | 2026-12-08 | [European industrial AI alliance takes shape – eight giants join](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-272.md#-european-industrial-ai-alliance-takes-shape--eight-giants-join) | Investors and Venture Capital |
 | 2026-11-03 | [Axolotl adds Mistral Large 4, QLoRA export to GGUF](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-261.md#-axolotl-adds-mistral-large-4-qlora-export-to-gguf) | AI in Real Estate and Property Tech |
 | 2026-10-29 | [zml/llmd 20261029.0 release with Mistral Large 4, GLM 5.2/5.3, LFM 3](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-301.md#-zmlllmd-202610290-release-with-mistral-large-4-glm-5253-lfm-3) | AI Developer Tools |

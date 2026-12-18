@@ -1,11 +1,15 @@
 # Chips & compute
 
-GPUs, TPUs, accelerators and data centers. The 100 newest of 1,201 briefings that mention it, from every category, newest first.
+GPUs, TPUs, accelerators and data centers. The 100 newest of 1,205 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-18 | [vLLM critical CVSS 10.0 vulnerability in Intel GPU CI workflow](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-287.md#-vllm-critical-cvss-100-vulnerability-in-intel-gpu-ci-workflow) | AI in Enterprise Applications |
+| 2026-12-18 | [Susuki engine – pixel-art game engine runs on WebGPU, draws 118k slices in 2 ms](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-284.md#-susuki-engine--pixel-art-game-engine-runs-on-webgpu-draws-118k-slices-in-2-ms) | AI in Real Estate and Property Tech |
+| 2026-12-18 | [Verda spot GPUs 30B model trained on spare capacity](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-282.md#-verda-spot-gpus-30b-model-trained-on-spare-capacity) | Decentralized AI |
+| 2026-12-18 | [Private reactor cleared in Utah, fusion plasma held 5.5 hours](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-263.md#-private-reactor-cleared-in-utah-fusion-plasma-held-55-hours) | Quantum Computing |
 | 2026-12-16 | [Union multi-node job allocation now all-or-nothing](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-331.md#-union-multi-node-job-allocation-now-all-or-nothing) | AI Developer Tools |
 | 2026-12-16 | [omarchy kernel Linux 7.3 boots natively on Pixel 10 Pro](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-322.md#-omarchy-kernel-linux-73-boots-natively-on-pixel-10-pro) | Devs, Designers, DevRel |
 | 2026-12-16 | [viczx-sculpt – text-to-3D modelling engine announced, no GPU required](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-283.md#-viczx-sculpt--text-to-3d-modelling-engine-announced-no-gpu-required) | AI in Real Estate and Property Tech |
@@ -102,7 +106,3 @@ GPUs, TPUs, accelerators and data centers. The 100 newest of 1,201 briefings tha
 | 2026-11-16 | [Sarvam Token Factory launch with single API key](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-317.md#-sarvam-token-factory-launch-with-single-api-key) | AI Developer Tools |
 | 2026-11-16 | [Global semiconductor company raises $24M Seed round](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-308.md#-global-semiconductor-company-raises-24m-seed-round) | VC Firms |
 | 2026-11-16 | [GPU market report shows 2x price gap and $730B capex plan](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-305.md#-gpu-market-report-shows-2x-price-gap-and-730b-capex-plan) | AI Companies and Ventures |
-| 2026-11-14 | [Modly desktop app creates 3D meshes locally](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-316.md#-modly-desktop-app-creates-3d-meshes-locally) | AI Developer Tools |
-| 2026-11-14 | [LG Electronics signs chiller supply for >5 GW North American data centers](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-307.md#-lg-electronics-signs-chiller-supply-for-5-gw-north-american-data-centers) | VC Firms |
-| 2026-11-14 | [Jade 26x faster MSA than BLASTN GPU engine](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-292.md#-jade-26x-faster-msa-than-blastn-gpu-engine) | AI in Healthcare and Science |
-| 2026-11-14 | [Jade lightweight GPU-accelerated homology search engine open source soon](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-292.md#-jade-lightweight-gpu-accelerated-homology-search-engine-open-source-soon) | AI in Healthcare and Science |
