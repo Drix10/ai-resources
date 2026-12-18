@@ -1,11 +1,16 @@
 # Meta AI
 
-Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 674 briefings that mention it, from every category, newest first.
+Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 679 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-18 | [Instagram Muse AI agent to organize saved posts, 3 billion MAU](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-323.md#-instagram-muse-ai-agent-to-organize-saved-posts-3-billion-mau) | VC Firms |
+| 2026-12-18 | [Founder ads 4.5x ROAS drops to 1x after handoff](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-320.md#-founder-ads-45x-roas-drops-to-1x-after-handoff) | AI Companies and Ventures |
+| 2026-12-18 | [Muse 2 Video $0.04 per second pricing on Arcads](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-293.md#-muse-2-video-004-per-second-pricing-on-arcads) | AI for Content Creation and Marketing |
+| 2026-12-18 | [Muse Video 2 market lowest price 720p $0.04 per second](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-291.md#-muse-video-2-market-lowest-price-720p-004-per-second) | AI Artists and Creators |
+| 2026-12-18 | [HBO Max, Paramount+, AMC+, Kanopy, Letterboxd arrive on Quest; Peacock adds 3D movies](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-289.md#-hbo-max-paramount-amc-kanopy-letterboxd-arrive-on-quest-peacock-adds-3d-movies) | AR VR Companies and Development |
 | 2026-12-16 | [Anthropic OpenAI Meta SpaceX Alphabet sued by four states over safety concerns](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-284.md#-anthropic-openai-meta-spacex-alphabet-sued-by-four-states-over-safety-concerns) | AR VR Professionals and Community |
 | 2026-12-16 | [OpenAI, Anthropic, Google, Meta sued ultrahazardous AI](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-263.md#-openai-anthropic-google-meta-sued-ultrahazardous-ai) | PR and Communications |
 | 2026-12-14 | [Meta outage disrupts Instagram, Facebook and WhatsApp](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-295.md#-meta-outage-disrupts-instagram-facebook-and-whatsapp) | Tech Infrastructure |
@@ -101,8 +106,3 @@ Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 674 brie
 | 2026-10-16 | [Muse Spark Open open-sourced, 816B params, 42B active MoE](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-270.md#-muse-spark-open-open-sourced-816b-params-42b-active-moe) | AI Education |
 | 2026-10-16 | [Xreal Aura Prices $1,279, Sony Transfers XR Patents to Meta](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-260.md#-xreal-aura-prices-1279-sony-transfers-xr-patents-to-meta) | AR VR Companies and Development |
 | 2026-10-16 | [Fabula Rasa estreia no Meta Quest em novembro](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-260.md#-fabula-rasa-estreia-no-meta-quest-em-novembro) | AR VR Companies and Development |
-| 2026-10-15 | [Muse Wonder coding scaffold used with 5M health records](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-294.md#-muse-wonder-coding-scaffold-used-with-5m-health-records) | AI Developer Tools |
-| 2026-10-09 | [ChatGPT ads will have joint business plans](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-233.md#-chatgpt-ads-will-have-joint-business-plans) | PR and Communications |
-| 2026-10-08 | [AI‑Guided Museum Tour with Meta Project Aria](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-257.md#-aiguided-museum-tour-with-meta-project-aria) | AR VR Companies and Development |
-| 2026-10-08 | [Vercel Meta VR Template v0 Enables Quick Quest Deployment](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-257.md#-vercel-meta-vr-template-v0-enables-quick-quest-deployment) | AR VR Companies and Development |
-| 2026-10-07 | [Biohub $1.8B virtual cell effort backed by DeepMind, Meta, Isomorphic Labs](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-270.md#-biohub-18b-virtual-cell-effort-backed-by-deepmind-meta-isomorphic-labs) | AI in Healthcare and Science |

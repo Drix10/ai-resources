@@ -1,11 +1,13 @@
 # Apple
 
-Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 707 briefings that mention it, from every category, newest first.
+Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 709 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-18 | [Gridline – Grafana app for Vision Pro launch](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-261.md#-gridline--grafana-app-for-vision-pro-launch) | Spatial Computing |
+| 2026-12-18 | [The Vanishing Edge Apple Immersive Video released](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-261.md#-the-vanishing-edge-apple-immersive-video-released) | Spatial Computing |
 | 2026-12-14 | [Apple Inc - AI Score 8/10 BUY rating with 57.60% market-beat probability](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-318.md#-apple-inc---ai-score-810-buy-rating-with-5760-market-beat-probability) | AI Companies and Ventures |
 | 2026-12-14 | [Meta Muse Charm – $299 AI device announced](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-275.md#-meta-muse-charm--299-ai-device-announced) | Investors and Venture Capital |
 | 2026-12-14 | [vphone-cli v2.20.0 released with virtual iPhone management](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-257.md#-vphone-cli-v2200-released-with-virtual-iphone-management) | Cybersecurity and Tech |
@@ -104,5 +106,3 @@ Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 707 br
 | 2026-09-27 | [Meta VR Glasses and Apple Vision Pro](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-281.md#-meta-vr-glasses-and-apple-vision-pro) | Tech VIPs |
 | 2026-09-27 | [XR - Vision Pro](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-225.md#-xr---vision-pro) | Spatial Computing |
 | 2026-09-27 | [RollerCoaster Tycoon - Spatial](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-225.md#-rollercoaster-tycoon---spatial) | Spatial Computing |
-| 2026-09-27 | [Apple's Product Development Process](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-225.md#-apples-product-development-process) | Spatial Computing |
-| 2026-09-27 | [Apple's Upgrade Cycle](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-225.md#-apples-upgrade-cycle) | Spatial Computing |

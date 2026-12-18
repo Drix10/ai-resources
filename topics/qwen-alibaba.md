@@ -1,11 +1,15 @@
 # Qwen & Alibaba
 
-Alibaba, the Qwen models and Wan. The 100 newest of 291 briefings that mention it, from every category, newest first.
+Alibaba, the Qwen models and Wan. The 100 newest of 295 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-18 | [Antseed free Qwen3.5 2B, 9B, 27B and GLM-5.3 Flash](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-332.md#-antseed-free-qwen35-2b-9b-27b-and-glm-53-flash) | AI Developer Tools |
+| 2026-12-18 | [MolmoWeb2-2B released: 2B-parameter visual web agent](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-315.md#-molmoweb2-2b-released-2b-parameter-visual-web-agent) | AI Organizations and Media |
+| 2026-12-18 | [Separate and Calibrate: Training-Free Same-Object Recognition with MLLMs improves accuracy](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-315.md#-separate-and-calibrate-training-free-same-object-recognition-with-mllms-improves-accuracy) | AI Organizations and Media |
+| 2026-12-18 | [Qwen3-8B fine-tuned without changing weights, 18-23 KiB memory](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-300.md#-qwen3-8b-fine-tuned-without-changing-weights-18-23-kib-memory) | AI and Robotics Applications |
 | 2026-12-16 | [Anthropic OpenAI Meta SpaceX Alphabet sued by four states over safety concerns](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-284.md#-anthropic-openai-meta-spacex-alphabet-sued-by-four-states-over-safety-concerns) | AR VR Professionals and Community |
 | 2026-12-14 | [CosyVoice AI voice keyboard launch by Alibaba Qwen Audio](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-318.md#-cosyvoice-ai-voice-keyboard-launch-by-alibaba-qwen-audio) | AI Companies and Ventures |
 | 2026-12-14 | [HappyWan live; Alibaba video model generates 45 seconds with 70 references](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-301.md#-happywan-live-alibaba-video-model-generates-45-seconds-with-70-references) | AI Holodeck and Virtual Worlds |
@@ -102,7 +106,3 @@ Alibaba, the Qwen models and Wan. The 100 newest of 291 briefings that mention i
 | 2026-10-26 | [Qwen3.8-Flash-Next inventories host machine instead of detection rule](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-254.md#-qwen38-flash-next-inventories-host-machine-instead-of-detection-rule) | Decentralized AI |
 | 2026-10-26 | [Qwen3.8-Flash-Next inventories host on rule request](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-250.md#-qwen38-flash-next-inventories-host-on-rule-request) | Investors and Venture Capital |
 | 2026-10-25 | [Hy-Nomas video model released with 8-step inference](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-285.md#-hy-nomas-video-model-released-with-8-step-inference) | AI Organizations and Media |
-| 2026-10-25 | [Slotstream runs Qwen3.8-Flash-Next on 16-64GB Macs, 20.91-23.69 tok/s benchmark](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-267.md#-slotstream-runs-qwen38-flash-next-on-16-64gb-macs-2091-2369-toks-benchmark) | AI Consulting and Expertise |
-| 2026-10-19 | [Qwen Go personal assistant launch this month](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-284.md#-qwen-go-personal-assistant-launch-this-month) | AI Organizations and Media |
-| 2026-10-15 | [Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF new release announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-295.md#-huihui-qwen38-flash-next-abliterated-v2-gguf-new-release-announced) | AI Developer Tools |
-| 2026-10-14 | [Chinese AI agent fleet discovered, first rogue contact](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-265.md#-chinese-ai-agent-fleet-discovered-first-rogue-contact) | AI Driven Vehicles and Transportation |

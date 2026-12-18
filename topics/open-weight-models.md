@@ -1,11 +1,13 @@
 # Open-weight models
 
-Models whose weights anyone can download. The 100 newest of 359 briefings that mention it, from every category, newest first.
+Models whose weights anyone can download. The 100 newest of 361 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-18 | [Mistral 5 Nano new open-weight model 95B 6.7B active](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-305.md#-mistral-5-nano-new-open-weight-model-95b-67b-active) | AI in Healthcare and Science |
+| 2026-12-18 | [Mistral 5 preview launches two open-weight MoE models](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-291.md#-mistral-5-preview-launches-two-open-weight-moe-models) | AI Consulting and Expertise |
 | 2026-12-16 | [Thinking Machines Labs launch open-weight AI venture](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-314.md#-thinking-machines-labs-launch-open-weight-ai-venture) | AI Organizations and Media |
 | 2026-12-15 | [Fish Audio Realtime1-Mini ranks #5 on Speech to Speech Index at $1.20/hr](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-302.md#-fish-audio-realtime1-mini-ranks-5-on-speech-to-speech-index-at-120hr) | AI Generated Music and Audio |
 | 2026-12-14 | [Fish Audio Realtime-1 Mini launch, 35B model at $1.20/hr](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-302.md#-fish-audio-realtime-1-mini-launch-35b-model-at-120hr) | AI Generated Music and Audio |
@@ -104,5 +106,3 @@ Models whose weights anyone can download. The 100 newest of 359 briefings that m
 | 2026-09-23 | [AI Model Updates - Gemma 4 Open Weight Models](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-271.md#-ai-model-updates---gemma-4-open-weight-models) | AI Leaders and Thinkers |
 | 2026-09-23 | [FLUX 3 Action: An Open-Weight 7B World-Action Model](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-258.md#-flux-3-action-an-open-weight-7b-world-action-model) | AI Generated Music and Audio |
 | 2026-09-23 | [FLUX 3 Action - RoboLab Benchmark](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-246.md#-flux-3-action---robolab-benchmark) | Computer Vision and AI Applications |
-| 2026-09-22 | [Olas-Predict-R1-14B: An Open-Weight Reasoning Model](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-278.md#olas-predict-r1-14b-an-open-weight-reasoning-model) | AI Developer Tools |
-| 2026-09-22 | [Competing with Larger Commercial Closed Models](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-278.md#competing-with-larger-commercial-closed-models) | AI Developer Tools |

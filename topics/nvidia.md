@@ -1,11 +1,14 @@
 # NVIDIA
 
-NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 876 briefings that mention it, from every category, newest first.
+NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 879 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-18 | [Nebius AI Builder Hackathon live on Devpost with $50K prizes](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-332.md#-nebius-ai-builder-hackathon-live-on-devpost-with-50k-prizes) | AI Developer Tools |
+| 2026-12-18 | [Borderless joins Nvidia Inception VC Alliance](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-323.md#-borderless-joins-nvidia-inception-vc-alliance) | VC Firms |
+| 2026-12-18 | [Verda spot GPUs 30B model trained on spare capacity](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-282.md#-verda-spot-gpus-30b-model-trained-on-spare-capacity) | Decentralized AI |
 | 2026-12-16 | [Nvidia stock loses half its value in just over two months](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-279.md#-nvidia-stock-loses-half-its-value-in-just-over-two-months) | The Exponential Future |
 | 2026-12-14 | [Devansh – 3k MRR, NVIDIA & Google grants, Vercel X acceptance](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-320.md#-devansh--3k-mrr-nvidia--google-grants-vercel-x-acceptance) | AI Leaders and Thinkers |
 | 2026-12-14 | [Qwen3.5-9B booted from BIOS at 105.4 tok/s on RTX 3090](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-284.md#-qwen35-9b-booted-from-bios-at-1054-toks-on-rtx-3090) | Founders and Entrepreneurs |
@@ -103,6 +106,3 @@ NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 876 briefin
 | 2026-11-09 | [Nvidia board opens independent investigation after CEO admits affair](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-248.md#-nvidia-board-opens-independent-investigation-after-ceo-admits-affair) | PR and Communications |
 | 2026-11-09 | [Microsoft is winding down its deal to rent AI computing from Oracle, $80B contracts](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-248.md#-microsoft-is-winding-down-its-deal-to-rent-ai-computing-from-oracle-80b-contracts) | PR and Communications |
 | 2026-11-09 | [Nvidia H200 chips – Chinese buyers non-existent or military-linked](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-244.md#-nvidia-h200-chips--chinese-buyers-non-existent-or-military-linked) | Tech Journalists and VIPs |
-| 2026-11-08 | [NVIDIA plans investments in four German AI firms](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-259.md#-nvidia-plans-investments-in-four-german-ai-firms) | Investors and Venture Capital |
-| 2026-11-08 | [TSMC considers 3D DRAM production at Nvidia's request](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-241.md#-tsmc-considers-3d-dram-production-at-nvidias-request) | Tech Companies and News |
-| 2026-11-07 | [AutoAlign open-sourced by NVIDIA, no benchmarks shipped](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-279.md#-autoalign-open-sourced-by-nvidia-no-benchmarks-shipped) | AI Education |

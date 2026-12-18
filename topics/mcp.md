@@ -1,11 +1,12 @@
 # MCP
 
-The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 478 briefings that mention it, from every category, newest first.
+The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 479 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-18 | [Quant by LuxAlgo: AI coding agent now free in LuxAlgo MCP](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-332.md#-quant-by-luxalgo-ai-coding-agent-now-free-in-luxalgo-mcp) | AI Developer Tools |
 | 2026-12-16 | [Seedance 2.6 coming soon, video model test with 30-second script](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-302.md#-seedance-26-coming-soon-video-model-test-with-30-second-script) | AI Holodeck and Virtual Worlds |
 | 2026-12-16 | [Kling 4.5 Preview – 45-second scene generation, 4-minute 480p draft, 1080p upscale](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-292.md#-kling-45-preview--45-second-scene-generation-4-minute-480p-draft-1080p-upscale) | AI for Content Creation and Marketing |
 | 2026-12-16 | [viczx-sculpt – text-to-3D modelling engine announced, no GPU required](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-283.md#-viczx-sculpt--text-to-3d-modelling-engine-announced-no-gpu-required) | AI in Real Estate and Property Tech |
@@ -105,4 +106,3 @@ The Model Context Protocol: servers, clients and the tools built on it. The 100 
 | 2026-10-05 | [Morphic Workspace launch with multilingual bots](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-285.md#-morphic-workspace-launch-with-multilingual-bots) | AI Leaders and Thinkers |
 | 2026-10-01 | [Building a Reliable Risk Agent](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-254.md#-building-a-reliable-risk-agent) | AI in Enterprise Applications |
 | 2026-09-30 | [AI Systems - Linear MCP Disconnection](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-261.md#-ai-systems---linear-mcp-disconnection) | AI Professionals and Community |
-| 2026-09-30 | [MCP Events Spec](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-261.md#-mcp-events-spec) | Tech Infrastructure |

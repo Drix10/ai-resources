@@ -1,11 +1,14 @@
 # xAI
 
-xAI and Grok. The 100 newest of 661 briefings that mention it, from every category, newest first.
+xAI and Grok. The 100 newest of 664 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-18 | [Anthropic adds voice call to Claude with Claude Code](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-291.md#-anthropic-adds-voice-call-to-claude-with-claude-code) | AI Consulting and Expertise |
+| 2026-12-18 | [GrokBot.Rocks reviews 14,000 bots, 10k human and 24k bot visits daily](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-280.md#-grokbotrocks-reviews-14000-bots-10k-human-and-24k-bot-visits-daily) | The Exponential Future |
+| 2026-12-18 | [Grok Build Mac - Cloud Agents run iOS builds in Xcode](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-279.md#-grok-build-mac---cloud-agents-run-ios-builds-in-xcode) | Crypto and Web3 |
 | 2026-12-16 | [YuBot live launch as decentralized Grok Bot competitor](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-319.md#-yubot-live-launch-as-decentralized-grok-bot-competitor) | AI Companies and Ventures |
 | 2026-12-15 | [Fish Audio Realtime1-Mini ranks #5 on Speech to Speech Index at $1.20/hr](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-302.md#-fish-audio-realtime1-mini-ranks-5-on-speech-to-speech-index-at-120hr) | AI Generated Music and Audio |
 | 2026-12-12 | [xAI cofounder $100M ARR claim, Qwen 35B beats Claude](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-321.md#-xai-cofounder-100m-arr-claim-qwen-35b-beats-claude) | Tech VIPs |
@@ -103,6 +106,3 @@ xAI and Grok. The 100 newest of 661 briefings that mention it, from every catego
 | 2026-09-18 | [xAI's Grok Imagine Image 2.0](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-270.md#-xais-grok-imagine-image-20) | AI Developer Tools |
 | 2026-09-18 | [Grok](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-268.md#-grok) | AI Developer Tools |
 | 2026-09-18 | [AI & Productivity](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-251.md#-ai--productivity) | AI Powered Film and Media |
-| 2026-09-18 | [Google's AI Acquisition Strategy: A Critical Analysis](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-215.md#-googles-ai-acquisition-strategy-a-critical-analysis) | Tech Companies and News |
-| 2026-09-17 | [AI/ML - Tell Grok an Idea, and it Builds a Working Version Live in Your Chat](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-276.md#-aiml---tell-grok-an-idea-and-it-builds-a-working-version-live-in-your-chat) | Tech VIPs |
-| 2026-09-17 | [Commuter Bikes - Sign-in Issues with Grok](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-213.md#-commuter-bikes---sign-in-issues-with-grok) | Tech Companies and News |

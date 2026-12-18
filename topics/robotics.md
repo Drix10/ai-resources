@@ -1,11 +1,19 @@
 # Robotics
 
-Robots, humanoids and robot learning. The 100 newest of 2,587 briefings that mention it, from every category, newest first.
+Robots, humanoids and robot learning. The 100 newest of 2,595 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-18 | [Borderless joins Nvidia Inception VC Alliance](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-323.md#-borderless-joins-nvidia-inception-vc-alliance) | VC Firms |
+| 2026-12-18 | [No Trojan Robots Act introduced to block adversary robots](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-315.md#-no-trojan-robots-act-introduced-to-block-adversary-robots) | AI Organizations and Media |
+| 2026-12-18 | [SuperSONIC release – announced new humanoid navigation capabilities](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-300.md#-supersonic-release--announced-new-humanoid-navigation-capabilities) | AI and Robotics Applications |
+| 2026-12-18 | [RhodaAI DVA model in production at automotive manufacturer](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-300.md#-rhodaai-dva-model-in-production-at-automotive-manufacturer) | AI and Robotics Applications |
+| 2026-12-18 | [EmbodiChain unified platform for generative simulation and model learning](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-300.md#-embodichain-unified-platform-for-generative-simulation-and-model-learning) | AI and Robotics Applications |
+| 2026-12-18 | [Alpamayo 2 for Robotics best navigation VLA, 75% run completion](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-295.md#-alpamayo-2-for-robotics-best-navigation-vla-75-run-completion) | AI Driven Vehicles and Transportation |
+| 2026-12-18 | [FAR-1 60B model improves data efficiency over 2B baseline](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-293.md#-far-1-60b-model-improves-data-efficiency-over-2b-baseline) | AI Professionals and Community |
+| 2026-12-18 | [China restricts exports of humanoid robots and tech](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-280.md#-china-restricts-exports-of-humanoid-robots-and-tech) | The Exponential Future |
 | 2026-12-16 | [Daimon Robotics raises hundreds of millions yuan, launches touch-feedback controller](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-322.md#-daimon-robotics-raises-hundreds-of-millions-yuan-launches-touch-feedback-controller) | VC Firms |
 | 2026-12-16 | [Creators 2026 year in review funding doubled to over £800m](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-322.md#-creators-2026-year-in-review-funding-doubled-to-over-800m) | VC Firms |
 | 2026-12-16 | [Physical AI World co-located with AWE USA 2027 June 14-17](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-314.md#-physical-ai-world-co-located-with-awe-usa-2027-june-14-17) | AI Organizations and Media |
@@ -98,11 +106,3 @@ Robots, humanoids and robot learning. The 100 newest of 2,587 briefings that men
 | 2026-11-13 | [CodeAI HourofAI activities launch Nov 16](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-283.md#-codeai-hourofai-activities-launch-nov-16) | AI Education |
 | 2026-11-13 | [atlas-humanoid humanoid with no System 1 shown at CoRL 2026](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-275.md#-atlas-humanoid-humanoid-with-no-system-1-shown-at-corl-2026) | Computer Vision and AI Applications |
 | 2026-11-13 | [Bureau des agents – pixel art office for Claude Code agents](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-269.md#-bureau-des-agents--pixel-art-office-for-claude-code-agents) | AI in Real Estate and Property Tech |
-| 2026-11-13 | [Melty Gym launch – train robots in any game at massive scale](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-263.md#-melty-gym-launch--train-robots-in-any-game-at-massive-scale) | Investors and Venture Capital |
-| 2026-11-12 | [Gazebo Sim – open source robotics simulator announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-302.md#-gazebo-sim--open-source-robotics-simulator-announced) | AI Companies and Ventures |
-| 2026-11-12 | [Agile Robots raises $500M at $8.5B valuation](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-285.md#-agile-robots-raises-500m-at-85b-valuation) | AI and Robotics Applications |
-| 2026-11-12 | [Agile Robots Series F $500M raise at $8.5B valuation](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-285.md#-agile-robots-series-f-500m-raise-at-85b-valuation) | AI and Robotics Applications |
-| 2026-11-12 | [FIDO robot dog learns dynamics model playing fetch](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-285.md#-fido-robot-dog-learns-dynamics-model-playing-fetch) | AI and Robotics Applications |
-| 2026-11-11 | [OpenWAM on AlohaMini achieves ~60% success on tangram](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-290.md#-openwam-on-alohamini-achieves-60-success-on-tangram) | AI and Robotics Applications |
-| 2026-11-11 | [origin_trail demo enables same-day safety decision](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-282.md#-origin_trail-demo-enables-same-day-safety-decision) | AI Education |
-| 2026-11-10 | [Humanoid Loco-Manipulation RL policy learns pick-place](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-301.md#-humanoid-loco-manipulation-rl-policy-learns-pick-place) | AI Companies and Ventures |
