@@ -15,6 +15,7 @@ test('an unknown category on /api/signals is not cached publicly', async () => {
   assert.ok(header, 'the 400 carries a Cache-Control header');
   assert.doesNotMatch(header, /public/);
   assert.doesNotMatch(header, /s-maxage/);
+  assert.match(header, /no-store/);
 });
 
 test('an unknown category on /api/articles is not cached publicly', async () => {
@@ -24,6 +25,7 @@ test('an unknown category on /api/articles is not cached publicly', async () => 
   assert.ok(header, 'the 400 carries a Cache-Control header');
   assert.doesNotMatch(header, /public/);
   assert.doesNotMatch(header, /s-maxage/);
+  assert.match(header, /no-store/);
 });
 
 test('a bad limit stays cacheable, because it never becomes valid', async () => {
