@@ -350,8 +350,9 @@ export function createServer({
       // A public name ("Mistral AI", "Amazon & AWS") is not its file name: look it up in the topics index.
       const index = await rawFile('topics/README.md', `${BLOB_BASE}topics/README.md`, 'topic index');
       const entries = index.error ? [] : [...index.body.matchAll(/\[([^\]]+)\]\(([a-z0-9-]+)\.md\)/g)].map((m) => ({ name: m[1], slug: m[2] }));
-      const want = name.trim().toLowerCase();
-      const hit = entries.find((e) => e.name.toLowerCase() === want && e.slug !== direct);
+      const normalize = (value) => value.trim().replace(/\s+/g, ' ').toLowerCase();
+      const want = normalize(name);
+      const hit = entries.find((e) => normalize(e.name) === want && e.slug !== direct);
       if (hit) {
         const file = await fetchTopic(hit.slug);
         if (!file.error) return rawText(file);
