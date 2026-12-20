@@ -50,9 +50,18 @@ const matches = (topic, text) => topic.match.test(text);
 const isRelease = (row, topics = TOPICS) => RELEASE_RE.test(row.title) && (VERSIONED_RE.test(row.title) || topics.some((t) => t.lab && matches(t, row.title)));
 
 // Dated rows newest first, then undated ones by digest number (newer within a category), one row per headline.
+// The order is total (ties end on the row's own link), so the pages do not change with the order rows are read in.
 const newestFirst = (rows) => {
   const day = (r) => r.date || "";
-  const sorted = [...rows].sort((a, b) => (day(a) < day(b) ? 1 : day(a) > day(b) ? -1 : b.digest_number - a.digest_number));
+  // Code-unit comparison, not localeCompare: the same on every machine and locale.
+  const cmp = (x, y) => (x < y ? -1 : x > y ? 1 : 0);
+  const sorted = [...rows].sort((a, b) =>
+    cmp(day(b), day(a)) ||
+    (b.digest_number || 0) - (a.digest_number || 0) ||
+    cmp(String(a.category || ""), String(b.category || "")) ||
+    cmp(String(a.title || ""), String(b.title || "")) ||
+    cmp(link(a), link(b))
+  );
   const seen = new Set();
   return sorted.filter((r) => {
     const key = r.title.toLowerCase();
