@@ -22,7 +22,7 @@ What changed for people who use the data: the API, the MCP server, the digests a
 - A page declared windows-1252 is decoded correctly on Node 20.
 - The DEV.to key is checked once per pass.
 - Each X list is read back to its last finished read (36 hours the first time), not just its newest 40 posts, and the best posts of that whole window are picked. A folder with too few good posts keeps them for the next run instead of skipping them.
-- A list read that stops early (X stopped loading, or the read cap) no longer moves the read window past the posts it missed, and sources the writer lost to a network error are read and tried again next run.
+- A list read that stops early because X stopped loading no longer moves the read window past the posts it missed, and sources the writer lost to a network error are read and tried again next run.
 - Topic pages and the timeline come out the same whatever order the archive is read in.
 
 ### Repository

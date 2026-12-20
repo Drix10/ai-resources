@@ -471,7 +471,7 @@ class TwitterService {
 
   // The folder's posts were judged or published (or there were none): the next run reads back to this read.
   // Not called when the folder failed, so that run's posts are read again next time. Two cases keep the window
-  // open further back: a read that stopped before the last one (X stopped loading, or a cap) keeps it where it
+  // open further back: a read that stopped before the last one because X stopped loading keeps it where it
   // was, so the unread stretch is read next run; and `retryTweets` (sources the writer lost to a transport
   // error) keep it back to the oldest of them, so they are read and tried again.
   confirmListRead(folder, { retryTweets = [] } = {}) {
@@ -848,13 +848,14 @@ class TwitterService {
       }
 
       const backToText = `${new Date(backTo).toISOString().slice(0, 16)}Z${lastRead ? "" : ` (no earlier read: ${FIRST_READ_HOURS} h)`}`;
-      // Complete: the read reached the last one, or ran into two-week-old posts (nothing older matters).
-      // Otherwise X stopped loading or a cap hit first, and cron keeps the window for the next run.
-      const readComplete = reachedLastRead || oldStreak >= MAX_OLD_STREAK;
-      if (readComplete) logger.info(`Read ${seenTweetIds.size} posts, back to ${backToText}.`);
-      else if (seenTweetIds.size >= LIST_MAX_POSTS || scrollAttempts >= MAX_SCROLL_ATTEMPTS) {
-        logger.warn(`Read cap (${seenTweetIds.size} posts, ${scrollAttempts} scrolls) hit before ${backToText}; the rest is read next run.`);
-      } else logger.info(`Read ${seenTweetIds.size} posts: the list stopped loading before ${backToText}; the rest is read next run.`);
+      // Complete unless X stopped loading short of the last read: cron then keeps the window for the next run.
+      // A cap is a deliberate stop (a reread starts from the newest posts and would hit it again), so it counts.
+      const capped = seenTweetIds.size >= LIST_MAX_POSTS || scrollAttempts >= MAX_SCROLL_ATTEMPTS;
+      const readComplete = reachedLastRead || oldStreak >= MAX_OLD_STREAK || capped;
+      if (reachedLastRead) logger.info(`Read ${seenTweetIds.size} posts, back to ${backToText}.`);
+      else if (capped) {
+        logger.warn(`Read cap (${seenTweetIds.size} posts, ${scrollAttempts} scrolls) hit before ${backToText}: older posts on this list were not read.`);
+      } else if (!readComplete) logger.info(`Read ${seenTweetIds.size} posts: the list stopped loading before ${backToText}; the rest is read next run.`);
 
       // A post's own page shows all of it; the list is reopened for the next folder. The busiest are read first.
       longPosts.sort((a, b) => engagementPerHour(b) - engagementPerHour(a));

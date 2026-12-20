@@ -99,7 +99,7 @@ test("a read is remembered only when the folder is confirmed, and is used next t
     service.holdListRead(fresh);
     assert.equal(readBackTo(loadListReads(readsFile)[333]), Date.parse("2026-12-19T18:00:00Z"));
 
-    // A read that stopped before the last one (X stopped loading, a cap) is confirmed like a hold: the window
+    // A read that stopped before the last one because X stopped loading is confirmed like a hold: the window
     // stays, so the unread stretch is read next run.
     service.pendingReads.set("111", read("2026-12-22T06:00:00Z", "2026-12-20T05:00:00Z", false));
     service.confirmListRead(folder);
@@ -135,6 +135,12 @@ test("a list that stops loading before the last read is reported as an incomplet
     // A read that reaches the last read is complete.
     service.driver = scrollingDriver([...since, ...Array.from({ length: 30 }, (_, i) => post(idAt(now - 21 * HOUR - i * 60000)))]);
     await service.findContent("AI Companies and Ventures", { lastRead: new Date(now - 20 * HOUR).toISOString() });
+    assert.equal(service.lastReadComplete, true);
+
+    // A capped read counts as complete: a reread starts from the newest posts and would hit the cap again.
+    const busy = Array.from({ length: 300 }, (_, i) => post(idAt(now - (i + 1) * 4 * 60000)));
+    service.driver = scrollingDriver(busy, 24);
+    await service.findContent("AI Developer Tools", { lastRead: new Date(now - 22 * HOUR).toISOString() });
     assert.equal(service.lastReadComplete, true);
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });
