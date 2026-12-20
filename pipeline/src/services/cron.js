@@ -375,12 +375,13 @@ const runDataPipeline = async (folder, { prefetched = null, onFetched = () => {}
           return null;
         }
 
-        // The read is not confirmed: these posts are read again next run with the new ones, so a quiet
+        // The read window is held: these posts are read again next run with the new ones, so a quiet
         // list gathers enough for a file over a few runs instead of being skipped every day.
         if (fetched.length < MIN_PUBLISHABLE_CANDIDATES) {
           logger.info(
             `Skipping ${folder.name}: only ${fetched.length} vetted posts (fewer than ${MIN_PUBLISHABLE_CANDIDATES}); kept for the next run.`
           );
+          TwitterService.holdListRead(folder);
           return null;
         }
         // A writer retry reuses these instead of scraping X again.

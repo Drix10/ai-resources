@@ -437,25 +437,37 @@ class TwitterService {
     this.reservedIds = new Set();
     this.processedTweetIds = this.loadProcessedIds();
     this.listReadsPath = options.listReadsPath || path.join(path.dirname(this.storePath), ".list-reads.json");
-    // Read start times of lists read this run, kept until cron confirms the folder finished.
+    // { startedAt, backTo } of the lists read this run, kept until cron says how the folder ended.
     this.pendingReads = new Map();
   }
 
-  // The folder's list was read and its posts judged or published: the next run reads it back to this read.
-  // Not called when the folder failed, so that run's posts are read again next time.
-  confirmListRead(folder) {
-    // A folder with several lists confirms the one it read (getSearchQuery picks one at random).
+  // Settles the read of the folder's list (a folder with several lists: the one getSearchQuery picked).
+  settleListRead(folder, timeOf) {
     for (const id of folder?.lists || []) {
-      const at = this.pendingReads.get(String(id));
-      if (!at) continue;
+      const read = this.pendingReads.get(String(id));
+      if (!read) continue;
       this.pendingReads.delete(String(id));
-      const reads = { ...loadListReads(this.listReadsPath), [id]: new Date(at).toISOString() };
+      const reads = loadListReads(this.listReadsPath);
+      const at = timeOf(read, reads[id]);
+      if (at == null) continue;
       try {
-        fs.writeFileSync(this.listReadsPath, `${JSON.stringify(reads, null, 2)}\n`);
+        fs.writeFileSync(this.listReadsPath, `${JSON.stringify({ ...reads, [id]: new Date(at).toISOString() }, null, 2)}\n`);
       } catch (error) {
         logger.warn(`Could not save list read times: ${error.message}`);
       }
     }
+  }
+
+  // The folder's posts were judged or published (or there were none): the next run reads back to this read.
+  // Not called when the folder failed, so that run's posts are read again next time.
+  confirmListRead(folder) {
+    this.settleListRead(folder, (read) => read.startedAt);
+  }
+
+  // Too few good posts to write: they are kept for the next run, so the window must not move. A list with an
+  // earlier read keeps it; one without gets this read's own start point, or "36 h ago" would slide past them.
+  holdListRead(folder) {
+    this.settleListRead(folder, (read, saved) => (saved ? null : read.backTo + READ_OVERLAP_MS));
   }
 
   // Called by cron right after it takes the pipeline lock: reread the store (a second
@@ -909,9 +921,11 @@ class TwitterService {
         const readStartedAt = Date.now();
         await this.openList(listId);
 
-        const found = await this.findContent(name, { lastRead: loadListReads(this.listReadsPath)[listId] });
-        // Kept until cron confirms the folder finished (confirmListRead); a failed folder is read back further next run.
-        this.pendingReads.set(String(listId), readStartedAt);
+        const lastRead = loadListReads(this.listReadsPath)[listId];
+        const found = await this.findContent(name, { lastRead });
+        // Kept until cron says how the folder ended (confirmListRead / holdListRead); a failed folder is read
+        // back further next run.
+        this.pendingReads.set(String(listId), { startedAt: readStartedAt, backTo: readBackTo(lastRead, readStartedAt) });
         return found;
       } catch (error) {
         // Logged out, locked, rate limited: retrying only hammers X. cron ends the X phase.

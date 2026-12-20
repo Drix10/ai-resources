@@ -73,8 +73,10 @@ test("a read is remembered only when the folder is confirmed, and is used next t
     assert.equal(path.dirname(readsFile), dir, "kept next to the published-ID store");
     const folder = { name: "AI Developer Tools", lists: ["111", "222"] };
 
-    // Read but not confirmed (the folder failed): nothing is saved, the next run reads back further.
-    service.pendingReads.set("111", Date.parse("2026-12-20T06:00:00Z"));
+    const read = (startedAt, backTo) => ({ startedAt: Date.parse(startedAt), backTo: Date.parse(backTo) });
+
+    // Read but not settled (the folder failed): nothing is saved, the next run reads back further.
+    service.pendingReads.set("111", read("2026-12-20T06:00:00Z", "2026-12-18T18:00:00Z"));
     assert.deepEqual(loadListReads(readsFile), {});
 
     service.confirmListRead(folder);
@@ -83,9 +85,19 @@ test("a read is remembered only when the folder is confirmed, and is used next t
 
     // A second confirmation without a new read changes nothing; another list keeps its own time.
     service.confirmListRead(folder);
-    service.pendingReads.set("222", Date.parse("2026-12-20T07:00:00Z"));
+    service.pendingReads.set("222", read("2026-12-20T07:00:00Z", "2026-12-18T19:00:00Z"));
     service.confirmListRead(folder);
     assert.deepEqual(loadListReads(readsFile), { 111: "2026-12-20T06:00:00.000Z", 222: "2026-12-20T07:00:00.000Z" });
+
+    // Held (too few posts): a list with a saved read keeps it ...
+    service.pendingReads.set("111", read("2026-12-21T06:00:00Z", "2026-12-20T05:00:00Z"));
+    service.holdListRead(folder);
+    assert.equal(loadListReads(readsFile)[111], "2026-12-20T06:00:00.000Z");
+    // ... and a first read saves its own start point, so the next run reads back to the same place.
+    const fresh = { name: "Quiet list", lists: ["333"] };
+    service.pendingReads.set("333", read("2026-12-21T06:00:00Z", "2026-12-19T18:00:00Z"));
+    service.holdListRead(fresh);
+    assert.equal(readBackTo(loadListReads(readsFile)[333]), Date.parse("2026-12-19T18:00:00Z"));
 
     // An unreadable file means one wider read, never a crash.
     fs.writeFileSync(readsFile, "{not json");

@@ -28,6 +28,7 @@ class FakeTwitter {
   markContentAsPublished(t) { calls.push(`mark:${t.length}`); return state.markOk ?? true; }
   persistProcessedIds() { calls.push("persist"); return state.persistOk ?? true; }
   confirmListRead(folder) { (state.confirmed ||= []).push(folder?.name); }
+  holdListRead(folder) { (state.held ||= []).push(folder?.name); }
   cleanupScreenshots() {}
   async cleanup() { calls.push("x-cleanup"); }
 }
@@ -116,9 +117,11 @@ test("a list read is confirmed when nothing new was there, and kept for the next
   await cron.processAllFolders();
   assert.equal(state.confirmed.length, 4, "an empty read is confirmed");
   state.confirmed = [];
+  state.held = [];
   state.fetch = () => tweets(2);
   await cron.processAllFolders();
   assert.deepEqual(state.confirmed, [], "too few posts: the read is not confirmed, so they are read again with the next ones");
+  assert.equal(state.held.length, 4, "and its window is held");
   state.fetch = () => [];
 });
 
