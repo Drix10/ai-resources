@@ -41,6 +41,11 @@ test("an ordinary word before a count does not make it a version", () => {
   assert.match(check("Used 3 models. Two regions were available. Google released the model today after the test.", startsPost).join(" | "), /"3 models" does not match the post/);
 });
 
+test("a dictionary-word model name that starts the post's sentence still counts when the article names it mid-sentence", () => {
+  const source = "Llama 3 has a 1 million token context window. Google released the model today in 3 regions. Two models are available.";
+  assert.deepEqual(check("The Llama 3 model has a 1 million token context window. Google released it today in 3 regions.", source), []);
+});
+
 test("a model name the post gives counts even at the start of an article sentence", () => {
   assert.deepEqual(check("Gemini 3 model has a 1 million token context window. Google released it today in 3 regions."), []);
 });

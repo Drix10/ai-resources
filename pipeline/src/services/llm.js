@@ -823,14 +823,16 @@ class LLMService {
     const sourceStems = new Set((sourceNumberNorm.match(/[a-z][a-z'-]*/g) || []).map(nounStem));
     // Skip just the version in "Gemini 3 model", not a later count such as "in 3 regions".
     // Match offsets in the same normalized string, since removing commas can shift them.
-    // The post decides what is a model name: a word that is not plain English, or a capitalised one that is not just
-    // starting a sentence ("Llama 3" yes; "used 3 regions" or a sentence-initial "Used 3" no).
+    // A model name is a word that is not plain English, or a capitalised one that is not just starting a sentence
+    // ("Llama 3" yes; "used 3 regions" or a sentence-initial "Used 3" no). The post decides; when its only use is
+    // capitalised at a sentence start ("Llama 3 is out."), the article's own mid-sentence capital settles it.
+    const midCapital = (v, text) => /^[A-Z]/.test(v.shown) && !/(?:^|[.!?]\s+|\n\s*)$/.test(text.slice(0, v.at));
     const sourceRaw = String(sourceText || "");
-    const sourceModelKeys = new Set(sourceVersions.filter((s) => !NOUN_PAIR_SKIP.has(s.name)
-      && (!ENGLISH_WORDS.has(s.name) || (/^[A-Z]/.test(s.shown) && !/(?:^|[.!?]\s+)$/.test(sourceRaw.slice(0, s.at)))))
-      .map((s) => s.key));
+    const sourceKeys = (keep) => new Set(sourceVersions.filter((s) => !NOUN_PAIR_SKIP.has(s.name) && keep(s)).map((s) => s.key));
+    const sourceModelKeys = sourceKeys((s) => !ENGLISH_WORDS.has(s.name) || midCapital(s, sourceRaw));
+    const sourceCapitalKeys = sourceKeys((s) => /^[A-Z]/.test(s.shown));
     const versionNumbers = new Set(articleVersionedNames(bodyNumberNorm)
-      .filter((v) => sourceModelKeys.has(v.key))
+      .filter((v) => sourceModelKeys.has(v.key) || (sourceCapitalKeys.has(v.key) && midCapital(v, bodyNumberNorm)))
       .map((v) => v.numberAt));
     const badPair = articleNounPairs(bodyNumberNorm).find((b) => !versionNumbers.has(b.numberAt) && !NOUN_PAIR_SKIP.has(b.next)
       && sourceStems.has(nounStem(b.next))
