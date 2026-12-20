@@ -224,7 +224,7 @@ export default function ArticlePage({ params }: { params: { slug: string[] } }) 
             Topics:{' '}
             {topics.map((topic, index) => (
               <span key={topic.slug}>
-                {index > 0 ? ' ' : null}
+                {index > 0 ? ', ' : null}
                 <Link href={`/topics/${topic.slug}`} className="link">{topic.name}</Link>
               </span>
             ))}
