@@ -29,3 +29,9 @@ test("may as a verb in the post is not read as a month", () => {
   const errors = llm.validateArticle(article("Acme may reach 5 teams. Fooql is open source."), post).join(" | ");
   assert.doesNotMatch(errors, /"May" is not in the post/, "a verb may is not a month in the post");
 });
+
+test("a verb may in the post does not let the article invent the month May", () => {
+  const post = "This may change things. Acme shipped Fooql in march. It is open source.";
+  const errors = llm.validateArticle(article("Acme shipped Fooql in May. It is open source."), post).join(" | ");
+  assert.match(errors, /"May" is not in the post/);
+});

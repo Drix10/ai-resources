@@ -170,14 +170,13 @@ const articleMonths = (text) => [...String(text || "").matchAll(MONTH_RE)].map((
   const shown = m[0].match(/[A-Z][a-z]+/g).pop(); // the month, not a capitalised "In" before it
   return { key: shown.slice(0, 3).toLowerCase(), shown };
 });
-// The post is often written in lower case ("shipped in march"), so its months are read case-insensitively. The
-// article side keeps the rule above, including that a bare "may" is the verb, never the month.
-const POST_MONTH_RE = new RegExp(MONTH_RE.source, "gi");
-const MONTH_WORD = /^(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i;
-const postMonths = (text) => [...String(text || "").matchAll(POST_MONTH_RE)].map((m) => {
-  const shown = m[0].match(/[A-Za-z]+/g).filter((w) => MONTH_WORD.test(w)).pop();
-  return { key: shown.slice(0, 3).toLowerCase(), shown };
-});
+// The post is often written in lower case ("shipped in march"), so its other months are read case-insensitively.
+// "May" keeps the article rule above (capitalised, in a date context): "this may change" is the verb, never the month.
+const POST_MONTH_RE = /\b(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\b/gi;
+const postMonths = (text) => [
+  ...articleMonths(text),
+  ...[...String(text || "").matchAll(POST_MONTH_RE)].map((m) => ({ key: m[0].slice(0, 3).toLowerCase(), shown: m[0] })),
+];
 
 // A number and the words after it ("3 GPUs", "70 days"). Function words after a number ("20% of", "5 times") are not its noun.
 const NOUN_PAIR_SKIP = new Set("a an and as at be been but by can could for from has have in is it its of on or per percent than that the their then this times to was were while with within".split(" "));
