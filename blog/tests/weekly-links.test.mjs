@@ -32,4 +32,5 @@ test('llms.txt points an agent at the weekly page and its feed', async () => {
   const text = await res.text();
   assert.match(text, /\/weekly\b/);
   assert.match(text, /\/weekly\/feed\.xml/);
+  assert.doesNotMatch(text, /\/api\/signals\/history/, 'no link to a route that does not exist yet (#214)');
 });
