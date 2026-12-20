@@ -21,6 +21,8 @@ What changed for people who use the data: the API, the MCP server, the digests a
 - Briefing numbers continue past every run branch, and the branch list is fetched once per batch.
 - A page declared windows-1252 is decoded correctly on Node 20.
 - The DEV.to key is checked once per pass.
+- Each X list is read back to its last finished read (36 hours the first time), not just its newest 40 posts, and the best posts of that whole window are picked. A folder with too few good posts keeps them for the next run instead of skipping them.
+- Topic pages and the timeline come out the same whatever order the archive is read in.
 
 ### Repository
 - CI runs the blog (Node 24) and pipeline (Node 20) tests on pull requests; the MCP tests already ran.

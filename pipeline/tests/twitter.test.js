@@ -245,7 +245,8 @@ test("findContent skips ads, replies, truncated, stale and already-reserved post
     assert.ok(first.every((c) => c.tweets[0].tweetId && c.tweets[0].url), "tweetId is stored on every collected post");
 
     // A second folder whose list overlaps never yields the same post in the same run.
-    const more = Array.from({ length: 12 }, (_, i) => idAt(now - 2 * DAY - i * 1000));
+    // (30 h old: inside the 36 h a list with no earlier read is read back to)
+    const more = Array.from({ length: 12 }, (_, i) => idAt(now - 30 * 3600000 - i * 1000));
     service.driver = fakeDriver([...fresh, ...more].map((id) => post(id)));
     const second = await service.findContent("AI Companies and Ventures");
     const secondIds = second.map((c) => c.tweets[0].tweetId);

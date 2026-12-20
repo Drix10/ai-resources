@@ -371,12 +371,15 @@ const runDataPipeline = async (folder, { prefetched = null, onFetched = () => {}
 
         if (fetched.length === 0) {
           logger.info(`No new content found on X for folder: ${folder.name}`);
+          TwitterService.confirmListRead(folder);
           return null;
         }
 
+        // The read is not confirmed: these posts are read again next run with the new ones, so a quiet
+        // list gathers enough for a file over a few runs instead of being skipped every day.
         if (fetched.length < MIN_PUBLISHABLE_CANDIDATES) {
           logger.info(
-            `Skipping ${folder.name}: only ${fetched.length} vetted posts (fewer than ${MIN_PUBLISHABLE_CANDIDATES}).`
+            `Skipping ${folder.name}: only ${fetched.length} vetted posts (fewer than ${MIN_PUBLISHABLE_CANDIDATES}); kept for the next run.`
           );
           return null;
         }
@@ -409,6 +412,7 @@ const runDataPipeline = async (folder, { prefetched = null, onFetched = () => {}
         // does not spend calls on them again. The error carries them, so log only its message.
         if (Array.isArray(error.usedTweets) && error.usedTweets.length) markPublished(error.usedTweets);
         logger.warn(`${folder.name}: no file this run (${error.message}); ${error.usedTweets?.length || 0} judged source(s) will not be retried.`);
+        TwitterService.confirmListRead(folder);
         return null;
       }
       // A stop is no failure: nothing is retried or reported, and the sources judged before it are kept.
@@ -552,7 +556,10 @@ const processAllFolders = async () => {
             prepared,
             // Only a confirmed GitHub commit consumes the source IDs, and they are marked the moment
             // it lands, before anything else: a kill afterwards never leaves committed items unmarked.
-            onCommitted: (committed) => markCommittedClaims(committed),
+            onCommitted: (committed) => {
+              markCommittedClaims(committed);
+              for (const item of committed) TwitterService.confirmListRead(item.folder);
+            },
           }
         );
 

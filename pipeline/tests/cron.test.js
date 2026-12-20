@@ -27,6 +27,7 @@ class FakeTwitter {
   async fetchTweets({ folder }) { calls.push(`fetch:${folder.name}`); await hold("x"); return state.fetch(folder); }
   markContentAsPublished(t) { calls.push(`mark:${t.length}`); return state.markOk ?? true; }
   persistProcessedIds() { calls.push("persist"); return state.persistOk ?? true; }
+  confirmListRead(folder) { (state.confirmed ||= []).push(folder?.name); }
   cleanupScreenshots() {}
   async cleanup() { calls.push("x-cleanup"); }
 }
@@ -84,9 +85,11 @@ test("a run commits, marks only the sources used, engages beside the articles an
   calls.length = 0;
   overlaps.length = 0;
   state.fetch = () => tweets(10);
+  state.confirmed = [];
   const r = await cron.processAllFolders();
   assert.equal(r.ran, true);
   assert.equal(r.articles, 4);
+  assert.equal(state.confirmed.length, 4, "each committed folder's list read is confirmed");
   assert.ok(calls.indexOf("beginRun") < calls.indexOf("init"), "the ID store is reloaded before X starts");
   assert.ok(calls.includes("llm-beginRun"));
   const marks = calls.filter((c) => c.startsWith("mark:"));
@@ -105,6 +108,18 @@ test("a run commits, marks only the sources used, engages beside the articles an
   assert.ok(redditPasses.length && hnPasses.length, "every add-on pass ran");
   assert.ok(calls.includes("x-cleanup") && calls.includes("addon-cleanup"), "browsers released at the end of every run");
   assert.ok(!fs.existsSync(LOCK), "lock released");
+});
+
+test("a list read is confirmed when nothing new was there, and kept for the next run when too few posts were", { timeout: 60000 }, async () => {
+  state.confirmed = [];
+  state.fetch = () => tweets(0);
+  await cron.processAllFolders();
+  assert.equal(state.confirmed.length, 4, "an empty read is confirmed");
+  state.confirmed = [];
+  state.fetch = () => tweets(2);
+  await cron.processAllFolders();
+  assert.deepEqual(state.confirmed, [], "too few posts: the read is not confirmed, so they are read again with the next ones");
+  state.fetch = () => [];
 });
 
 test("three folder failures in a row end the X phase, and the rest of the run still happens", { timeout: 60000 }, async () => {
