@@ -35,4 +35,12 @@ test("a thousands separator before the model does not move the exemption", () =>
 test("an ordinary word before a count does not make it a version", () => {
   const source = "Google used 3 regions. Two models were available. Google released the model today.";
   assert.match(check("Google used 3 models. Two regions were available. Google released the model today after the test.", source).join(" | "), /"3 models" does not match the post/);
+  // Capitalised only because it starts a sentence: still an ordinary word, in the article or in the post.
+  assert.match(check("Used 3 models. Two regions were available. Google released the model today after the test.", source).join(" | "), /"3 models" does not match the post/);
+  const startsPost = "Used 3 regions. Two models were available. Google released the model today.";
+  assert.match(check("Used 3 models. Two regions were available. Google released the model today after the test.", startsPost).join(" | "), /"3 models" does not match the post/);
+});
+
+test("a model name the post gives counts even at the start of an article sentence", () => {
+  assert.deepEqual(check("Gemini 3 model has a 1 million token context window. Google released it today in 3 regions."), []);
 });

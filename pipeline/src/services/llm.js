@@ -152,7 +152,7 @@ function articleVersionedNames(text) {
   return [...String(text || "").matchAll(re)]
     // A lone "v" is a release prefix ("vLLM v0.32"), not a model name: the number check covers its release line.
     .filter((m) => m[1].length > 1 || (!ENGLISH_WORDS.has(m[1].toLowerCase()) && m[1].toLowerCase() !== "v"))
-    .map((m) => ({ numberAt: m.index + m[0].length - m[2].length, name: m[1].toLowerCase(), key: `${m[1]}${m[2].replace(/^v/i, "")}`.toLowerCase(), shown: m[0] }));
+    .map((m) => ({ at: m.index, numberAt: m.index + m[0].length - m[2].length, name: m[1].toLowerCase(), key: `${m[1]}${m[2].replace(/^v/i, "")}`.toLowerCase(), shown: m[0] }));
 }
 
 // Time and size units after a number: "120 ms", "24GB". Each unit is kept in one form ("GiB" is "gb").
@@ -823,9 +823,14 @@ class LLMService {
     const sourceStems = new Set((sourceNumberNorm.match(/[a-z][a-z'-]*/g) || []).map(nounStem));
     // Skip just the version in "Gemini 3 model", not a later count such as "in 3 regions".
     // Match offsets in the same normalized string, since removing commas can shift them.
+    // The post decides what is a model name: a word that is not plain English, or a capitalised one that is not just
+    // starting a sentence ("Llama 3" yes; "used 3 regions" or a sentence-initial "Used 3" no).
+    const sourceRaw = String(sourceText || "");
+    const sourceModelKeys = new Set(sourceVersions.filter((s) => !NOUN_PAIR_SKIP.has(s.name)
+      && (!ENGLISH_WORDS.has(s.name) || (/^[A-Z]/.test(s.shown) && !/(?:^|[.!?]\s+)$/.test(sourceRaw.slice(0, s.at)))))
+      .map((s) => s.key));
     const versionNumbers = new Set(articleVersionedNames(bodyNumberNorm)
-      .filter((v) => !NOUN_PAIR_SKIP.has(v.name) && (/^[A-Z]/.test(v.shown) || !ENGLISH_WORDS.has(v.name)))
-      .filter((v) => sourceVersions.some((s) => s.key === v.key))
+      .filter((v) => sourceModelKeys.has(v.key))
       .map((v) => v.numberAt));
     const badPair = articleNounPairs(bodyNumberNorm).find((b) => !versionNumbers.has(b.numberAt) && !NOUN_PAIR_SKIP.has(b.next)
       && sourceStems.has(nounStem(b.next))
