@@ -46,12 +46,16 @@ function formatItem(a, i) {
 }
 
 function formatList(data, pageUrl, requested = 1, filtered = false) {
+  const page = data.page ?? requested;
   if (!data.items?.length) {
+    if (data.total > 0) {
+      const matches = `${data.total} ${data.total === 1 ? 'briefing' : 'briefings'}`;
+      const pages = data.totalPages ? ` in ${data.totalPages} ${data.totalPages === 1 ? 'page' : 'pages'}` : '';
+      return text(`Page ${page} is past the end: ${matches}${pages}.\nSource: ${pageUrl}\n${DATA_LINE}`);
+    }
     const hint = filtered ? ' Check the category name or slug with list_categories.' : '';
     return text(`No briefings found.${hint}\nSource: ${pageUrl}\n${DATA_LINE}`);
   }
-  // The API's own page and totalPages: a requested page past the end is not shown as if it were that page.
-  const page = data.page ?? requested;
   const total = data.totalPages ?? page;
   // Only for a caller who asked for a later page, so the first page's text is unchanged for everyone.
   const label = requested > 1 && total > 1 ? ` (page ${page} of ${total})` : '';
