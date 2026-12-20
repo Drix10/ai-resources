@@ -52,7 +52,14 @@ const isRelease = (row, topics = TOPICS) => RELEASE_RE.test(row.title) && (VERSI
 // Dated rows newest first, then undated ones by digest number (newer within a category), one row per headline.
 const newestFirst = (rows) => {
   const day = (r) => r.date || "";
-  const sorted = [...rows].sort((a, b) => (day(a) < day(b) ? 1 : day(a) > day(b) ? -1 : b.digest_number - a.digest_number));
+  const text = (s) => String(s || "");
+  const sorted = [...rows].sort((a, b) =>
+    day(a) < day(b) ? 1 :
+    day(a) > day(b) ? -1 :
+    (b.digest_number || 0) - (a.digest_number || 0) ||
+    text(a.category).localeCompare(text(b.category)) ||
+    text(a.title).localeCompare(text(b.title))
+  );
   const seen = new Set();
   return sorted.filter((r) => {
     const key = r.title.toLowerCase();
