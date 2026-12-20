@@ -8,7 +8,7 @@ import { getWeeks } from '@/lib/weekly';
 export const metadata: Metadata = {
   title: 'Weekly signals',
   description: 'See which names gained attention and which drew the most coverage in each week of AI briefings.',
-  alternates: { canonical: absolute('/weekly') },
+  alternates: { canonical: absolute('/weekly'), types: { 'application/rss+xml': absolute('/weekly/feed.xml') } },
 };
 
 export const revalidate = false;
@@ -26,6 +26,9 @@ export default function WeeklyPage() {
         <h1 className="display text-[clamp(2.4rem,7vw,4.5rem)] font-bold leading-[1.02] text-ink">Weekly signals</h1>
         <p className="mt-5 max-w-[54ch] font-serif text-[1.25rem] leading-[1.6] text-body">
           These are counts from the briefing archive. No model generates the weekly summaries.
+        </p>
+        <p className="mt-4 text-sm text-faint">
+          <a href="/weekly/feed.xml" className="hover:text-accent hover:underline">RSS</a>
         </p>
       </header>
 
