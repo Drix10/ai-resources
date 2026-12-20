@@ -493,6 +493,7 @@ test("usedTweets holds published and judged sources, not transport failures or u
     assert.equal(out.expectedArticleCount, 2);
     assert.deepEqual(out.usedTweets.map(idOf), ["1", "2", "4"]);
     assert.ok(out.usedTweets.every((c) => c.tweets), "the caller's own objects come back");
+    assert.deepEqual(out.retryTweets.map(idOf), ["3"], "the transport failure is handed back to be read again");
   });
 });
 

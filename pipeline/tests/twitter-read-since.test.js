@@ -73,7 +73,7 @@ test("a read is remembered only when the folder is confirmed, and is used next t
     assert.equal(path.dirname(readsFile), dir, "kept next to the published-ID store");
     const folder = { name: "AI Developer Tools", lists: ["111", "222"] };
 
-    const read = (startedAt, backTo) => ({ startedAt: Date.parse(startedAt), backTo: Date.parse(backTo) });
+    const read = (startedAt, backTo, complete = true) => ({ startedAt: Date.parse(startedAt), backTo: Date.parse(backTo), complete });
 
     // Read but not settled (the folder failed): nothing is saved, the next run reads back further.
     service.pendingReads.set("111", read("2026-12-20T06:00:00Z", "2026-12-18T18:00:00Z"));
@@ -99,9 +99,67 @@ test("a read is remembered only when the folder is confirmed, and is used next t
     service.holdListRead(fresh);
     assert.equal(readBackTo(loadListReads(readsFile)[333]), Date.parse("2026-12-19T18:00:00Z"));
 
+    // A read that stopped before the last one (X stopped loading, a cap) is confirmed like a hold: the window
+    // stays, so the unread stretch is read next run.
+    service.pendingReads.set("111", read("2026-12-22T06:00:00Z", "2026-12-20T05:00:00Z", false));
+    service.confirmListRead(folder);
+    assert.equal(loadListReads(readsFile)[111], "2026-12-20T06:00:00.000Z");
+
+    // Sources the writer lost to a transport error keep the window open back to the oldest of them.
+    const lostAt = Date.parse("2026-12-21T20:00:00Z");
+    service.pendingReads.set("111", read("2026-12-22T06:00:00Z", "2026-12-21T05:00:00Z"));
+    service.confirmListRead(folder, { retryTweets: [{ tweets: [{ tweetId: idAt(lostAt) }], timestamp: "" }] });
+    assert.equal(loadListReads(readsFile)[111], new Date(lostAt).toISOString());
+    assert.ok(readBackTo(loadListReads(readsFile)[111]) <= lostAt, "the lost source is inside the next read");
+
     // An unreadable file means one wider read, never a crash.
     fs.writeFileSync(readsFile, "{not json");
     assert.deepEqual(loadListReads(readsFile), {});
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("a list that stops loading before the last read is reported as an incomplete read", async () => {
+  const dir = tmpDir();
+  try {
+    const service = new TwitterService({ storePath: path.join(dir, "ids.json") });
+    const now = Date.now();
+    // 90 posts since the last read, but X never shows more than the first 24 (it stalls).
+    const since = Array.from({ length: 90 }, (_, i) => post(idAt(now - (i + 1) * 13 * 60000)));
+    const shown = since.slice(0, 24);
+    service.driver = { wait: async () => true, executeScript: async (s) => (typeof s === "function" ? shown : undefined) };
+    await service.findContent("AI Developer Tools", { lastRead: new Date(now - 20 * HOUR).toISOString() });
+    assert.equal(service.lastReadComplete, false);
+
+    // A read that reaches the last read is complete.
+    service.driver = scrollingDriver([...since, ...Array.from({ length: 30 }, (_, i) => post(idAt(now - 21 * HOUR - i * 60000)))]);
+    await service.findContent("AI Companies and Ventures", { lastRead: new Date(now - 20 * HOUR).toISOString() });
+    assert.equal(service.lastReadComplete, true);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("fetchTweets reads a list back to its saved read and keeps the read pending until cron settles it", async () => {
+  const dir = tmpDir();
+  try {
+    const service = new TwitterService({ storePath: path.join(dir, "ids.json") });
+    fs.writeFileSync(service.listReadsPath, JSON.stringify({ 555: "2026-12-19T06:00:00.000Z" }));
+    let asked = null;
+    Object.assign(service, {
+      ensureDriverConnected: async () => {},
+      ensureTab: async () => {},
+      checkRateLimit: async () => {},
+      openList: async () => {},
+      findContent: async (name, opts) => { asked = opts; service.lastReadComplete = true; return []; },
+    });
+    await service.fetchTweets({ folder: { name: "F", lists: ["555"] }, maxRetries: 1, reinitializeOnFailure: false });
+    assert.equal(asked.lastRead, "2026-12-19T06:00:00.000Z", "the saved read reaches findContent");
+    const pending = service.pendingReads.get("555");
+    assert.equal(pending.complete, true);
+    assert.equal(pending.backTo, readBackTo("2026-12-19T06:00:00.000Z"));
+    assert.deepEqual(loadListReads(service.listReadsPath), { 555: "2026-12-19T06:00:00.000Z" }, "nothing saved before cron settles it");
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });
   }
