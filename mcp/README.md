@@ -14,6 +14,7 @@ An MCP server that gives any AI agent the [AI Resources](https://github.com/Drix
 | `topic(name)` | Full Markdown topic page gathering briefings by company or theme (slug or name, e.g. `openai`, `MCP`, `open-weight-models`), with source links. |
 | `timeline(month?)` | Full release timeline of model and product launches with briefing links, or one month (`YYYY-MM` or `December 2026`). |
 | `trending(category?, limit?)` | The names covered well above their usual level this week (models, companies, products), with weekly counts and sample headlines with source links, plus the most covered names. `category` keeps the rising and most covered names covered in one category (an unknown category is an error); counts stay archive-wide. Updated daily; says so when no newer briefings exist. |
+| `weekly(weeks?)` | The last `weeks` (1-12, default 4) weeks of AI signals, newest first: story counts, rising names with expected baselines, and most covered names, from `signals/history.json`. |
 
 Every result ends with its source link and `Data: github.com/Drix10/ai-resources (CC BY 4.0)`, so answers stay citable.
 

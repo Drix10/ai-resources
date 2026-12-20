@@ -290,6 +290,48 @@ export function createServer({
     }),
   );
 
+  function formatWeek(w) {
+    const rising = Array.isArray(w.rising) && w.rising.length
+      ? w.rising.map((r) => `${r.name} (${r.stories}, expected ${r.expected})`).join(', ')
+      : 'none';
+    const covered = Array.isArray(w.mostCovered) && w.mostCovered.length
+      ? w.mostCovered.map((m) => `${m.name} (${m.stories})`).join(', ')
+      : 'none';
+    return `Week to ${w.asOf}: ${w.stories} stories. Rising: ${rising}. Most covered: ${covered}.`;
+  }
+
+  server.registerTool(
+    'weekly',
+    {
+      title: 'Weekly AI signals history',
+      description: 'The last 1-12 weeks of AI signals (newest first): story counts, rising names with expected baselines, and most covered names, read from signals/history.json.',
+      inputSchema: {
+        weeks: z.number().int().min(1).max(12).optional().describe('How many weeks to return, newest first (1-12, default 4)'),
+      },
+    },
+    guard(async ({ weeks = 4 }) => {
+      const link = BLOB_BASE + 'signals/history.json';
+      const file = await rawFile('signals/history.json', link, 'weekly signals history');
+      if (file.error) return file.error;
+      let history;
+      try {
+        history = JSON.parse(file.body);
+      } catch {
+        return fail(`Invalid JSON in ${link}.`);
+      }
+      if (!Array.isArray(history)) return fail('unexpected signals/history.json shape');
+      if (!history.length) return text(`No weekly signals yet.\nSource: ${link}\n${DATA_LINE}`);
+      const slice = history.slice(0, weeks);
+      for (const w of slice) {
+        if (!w || typeof w !== 'object' || typeof w.asOf !== 'string') {
+          return fail('unexpected signals/history.json shape');
+        }
+      }
+      const body = slice.map(formatWeek).join('\n');
+      return rawText({ ...file, body });
+    }),
+  );
+
   server.registerTool(
     'topic',
     {
