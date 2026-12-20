@@ -34,6 +34,9 @@ const GENERIC = new Set(
 
 const statusOf = (url) => /(?:x|twitter)\.com\/([A-Za-z0-9_]{1,15})\/status\/(\d+)/i.exec(String(url || ""));
 const dayOf = (s) => String(s || "").slice(0, 10);
+const briefingLink = (r) => `${r.github_url}${r.anchor ? `#${r.anchor}` : ""}`;
+// Use the same code-unit ordering on every machine, regardless of locale.
+const cmp = (x, y) => (x < y ? -1 : x > y ? 1 : 0);
 const daysBetween = (a, b) => Math.round((Date.parse(`${dayOf(a)}T00:00:00Z`) - Date.parse(`${dayOf(b)}T00:00:00Z`)) / DAY);
 
 // Headline words with their outer punctuation and possessive removed.
@@ -87,7 +90,12 @@ function recentStories(rows, asOf, vocab) {
   const seen = new Map(); // story id -> its recent story (or null before the window)
   const out = [];
   const history = { stories: 0, names: new Map() };
-  const sorted = rows.filter((r) => r.date).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  const sorted = rows.filter((r) => r.date).sort((a, b) =>
+    cmp(b.date, a.date) ||
+    cmp(String(a.category || ""), String(b.category || "")) ||
+    cmp(String(a.title || ""), String(b.title || "")) ||
+    cmp(briefingLink(a), briefingLink(b))
+  );
   for (const r of sorted) {
     const age = daysBetween(asOf, r.date);
     if (age < 0) continue;
@@ -112,7 +120,7 @@ function recentStories(rows, asOf, vocab) {
       categories: new Set([r.category]),
       handle: post ? post[1].toLowerCase() : "",
       url: post ? `https://${post[0]}` : (r.source_urls || [])[0] || "",
-      briefing: `${r.github_url}${r.anchor ? `#${r.anchor}` : ""}`,
+      briefing: briefingLink(r),
       runs: nameRuns(r.title, vocab),
     };
     seen.set(id, story);
@@ -169,6 +177,10 @@ function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.
     const shows = (s) => s.title.toLowerCase().includes(name.toLowerCase());
     const curStories = cur.map((i) => stories[i]);
     const sampled = [...curStories.filter(shows), ...curStories.filter((s) => !shows(s))];
+    const counts = new Map();
+    for (const s of curStories) {
+      for (const category of s.categories) counts.set(category, (counts.get(category) || 0) + 1);
+    }
     return {
       key,
       name,
@@ -181,7 +193,7 @@ function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.
       score: (cur.length - expected) / Math.sqrt(expected + 1),
       accounts: new Set(curStories.map((s) => s.handle).filter(Boolean)).size,
       days: new Set(curStories.map((s) => s.date)).size,
-      categories: [...new Set(curStories.flatMap((s) => [...s.categories]))],
+      categories: [...counts.keys()].sort((a, b) => counts.get(b) - counts.get(a) || cmp(a, b)),
       samples: sampled.slice(0, SAMPLES).map((s) => ({ headline: s.title, date: s.date, category: s.category, url: s.url, briefing: s.briefing })),
     };
   };
