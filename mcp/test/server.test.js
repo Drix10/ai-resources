@@ -133,7 +133,7 @@ test('timeline reports an unknown month or missing file as a tool error', async 
 test('lists the tools', async () => {
   const { client } = await connect({});
   const { tools } = await client.listTools();
-  assert.deepEqual(tools.map((t) => t.name).sort(), ['get_briefing', 'latest', 'latest_by_company', 'list_categories', 'search_briefings', 'timeline', 'topic', 'trending']);
+  assert.deepEqual(tools.map((t) => t.name).sort(), ['get_briefing', 'latest', 'latest_by_company', 'list_categories', 'search_briefings', 'timeline', 'topic', 'trending', 'weekly']);
 });
 
 test('latest_by_company sends q, since (today minus days) and limit', async () => {

@@ -12,6 +12,7 @@ What changed for people who use the data: the API, the MCP server, the digests a
 - Search matches the start of words (`agent` finds `agents`).
 
 ### MCP server (not yet released; npm has 1.3.0)
+- New tool `weekly(weeks?)` reading the last 1-12 weeks (default 4) from `signals/history.json`.
 - New tools `topic(name)` and `timeline(month?)`. A topic can be named as on the site ("Mistral AI") or by slug.
 - `latest`, `search_briefings` and `latest_by_company` pass through `page`, `until` and `source`; `trending` takes a category.
 - A stalled response body is retried, and the request timeout is configurable.
