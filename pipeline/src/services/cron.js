@@ -389,14 +389,15 @@ const runDataPipeline = async (folder, { prefetched = null, onFetched = () => {}
         onFetched();
       }
 
-      const { markdown: markdownContent, usedTweets, deferredTweets, keys } = await llmService.generateMarkdownBatched(tweets, folder?.name);
+      const { markdown: markdownContent, usedTweets, deferredTweets, keys, retryTweets } = await llmService.generateMarkdownBatched(tweets, folder?.name);
 
       return {
         folder,
         queryName: folder.name,
-        // Only the sources the writer consumed are marked after the commit; the rest stay
-        // available for the next run.
+        // Only the sources the writer consumed are marked after the commit. Those lost to a transport error
+        // (retryTweets) keep the list's read window open, so the next run reads and tries them again.
         tweets: Array.isArray(usedTweets) ? usedTweets : tweets,
+        retryTweets: Array.isArray(retryTweets) ? retryTweets : [],
         // Duplicates of another folder's post, and the post/page keys this file publishes: the
         // duplicates are marked once the file holding their original commits.
         deferredDuplicates: Array.isArray(deferredTweets) ? deferredTweets : [],
@@ -413,7 +414,7 @@ const runDataPipeline = async (folder, { prefetched = null, onFetched = () => {}
         // does not spend calls on them again. The error carries them, so log only its message.
         if (Array.isArray(error.usedTweets) && error.usedTweets.length) markPublished(error.usedTweets);
         logger.warn(`${folder.name}: no file this run (${error.message}); ${error.usedTweets?.length || 0} judged source(s) will not be retried.`);
-        TwitterService.confirmListRead(folder);
+        TwitterService.confirmListRead(folder, { retryTweets: error.retryTweets || [] });
         return null;
       }
       // A stop is no failure: nothing is retried or reported, and the sources judged before it are kept.
@@ -559,7 +560,7 @@ const processAllFolders = async () => {
             // it lands, before anything else: a kill afterwards never leaves committed items unmarked.
             onCommitted: (committed) => {
               markCommittedClaims(committed);
-              for (const item of committed) TwitterService.confirmListRead(item.folder);
+              for (const item of committed) TwitterService.confirmListRead(item.folder, { retryTweets: item.retryTweets || [] });
             },
           }
         );

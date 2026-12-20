@@ -27,7 +27,7 @@ class FakeTwitter {
   async fetchTweets({ folder }) { calls.push(`fetch:${folder.name}`); await hold("x"); return state.fetch(folder); }
   markContentAsPublished(t) { calls.push(`mark:${t.length}`); return state.markOk ?? true; }
   persistProcessedIds() { calls.push("persist"); return state.persistOk ?? true; }
-  confirmListRead(folder) { (state.confirmed ||= []).push(folder?.name); }
+  confirmListRead(folder, { retryTweets = [] } = {}) { (state.confirmed ||= []).push(folder?.name); (state.retried ||= []).push(retryTweets.length); }
   holdListRead(folder) { (state.held ||= []).push(folder?.name); }
   cleanupScreenshots() {}
   async cleanup() { calls.push("x-cleanup"); }
@@ -123,6 +123,24 @@ test("a list read is confirmed when nothing new was there, and kept for the next
   assert.deepEqual(state.confirmed, [], "too few posts: the read is not confirmed, so they are read again with the next ones");
   assert.equal(state.held.length, 4, "and its window is held");
   state.fetch = () => [];
+});
+
+test("sources the writer lost to a transport error reach the read confirmation, with or without a file", { timeout: 60000 }, async () => {
+  const generate = state.generate;
+  state.fetch = () => tweets(10);
+  try {
+    state.retried = [];
+    state.generate = (t) => ({ markdown: "# md", usedTweets: t.slice(0, 2), retryTweets: t.slice(2, 5) });
+    await cron.processAllFolders();
+    assert.deepEqual(state.retried, [3, 3, 3, 3], "committed: the lost sources keep the window open");
+    state.retried = [];
+    state.generate = (t) => { throw Object.assign(new Error("too few"), { code: "MARKDOWN_QUALITY_REJECTED", usedTweets: t.slice(0, 2), retryTweets: t.slice(2, 4) }); };
+    await cron.processAllFolders();
+    assert.deepEqual(state.retried, [2, 2, 2, 2], "no file: the same");
+  } finally {
+    state.generate = generate;
+    state.fetch = () => [];
+  }
 });
 
 test("three folder failures in a row end the X phase, and the rest of the run still happens", { timeout: 60000 }, async () => {

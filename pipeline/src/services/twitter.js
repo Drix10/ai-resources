@@ -47,6 +47,17 @@ function readBackTo(lastRead, now = Date.now()) {
   return Number.isFinite(t) ? t - READ_OVERLAP_MS : now - FIRST_READ_HOURS * 3600000;
 }
 
+// A read whose window must not move: a list with a saved read keeps it (null: no change); one without gets this
+// read's own start point, or "FIRST_READ_HOURS ago" would slide past the posts it left behind.
+const heldReadTime = (read, saved) => (saved ? null : read.backTo + READ_OVERLAP_MS);
+
+// When a collected post (findContent's item, or a bare tweet) was posted.
+function postTime(item) {
+  const tweet = item?.tweets?.[0] || item || {};
+  const age = tweetAgeMs(tweet.tweetId, tweet.timestamp || item?.timestamp);
+  return Number.isFinite(age) ? Date.now() - age : NaN;
+}
+
 // X snowflake IDs carry their creation time (ms since the Twitter epoch in the top bits).
 function snowflakeTime(id) {
   try {
@@ -459,15 +470,23 @@ class TwitterService {
   }
 
   // The folder's posts were judged or published (or there were none): the next run reads back to this read.
-  // Not called when the folder failed, so that run's posts are read again next time.
-  confirmListRead(folder) {
-    this.settleListRead(folder, (read) => read.startedAt);
+  // Not called when the folder failed, so that run's posts are read again next time. Two cases keep the window
+  // open further back: a read that stopped before the last one because X stopped loading keeps it where it
+  // was, so the unread stretch is read next run; and `retryTweets` (sources to try again: lost to a transport
+  // error, or written into a file that did not ship) keep it back to the oldest of them.
+  confirmListRead(folder, { retryTweets = [] } = {}) {
+    this.settleListRead(folder, (read, saved) => {
+      // A repost carries its original's time but shows near the top, so no deeper than this read went.
+      const lost = retryTweets.map(postTime).filter(Number.isFinite).map((t) => Math.max(t, read.backTo + READ_OVERLAP_MS));
+      const keep = read.complete ? read.startedAt : heldReadTime(read, saved) ?? Date.parse(saved);
+      const at = Math.min(keep, ...lost);
+      return Number.isFinite(at) ? at : null;
+    });
   }
 
-  // Too few good posts to write: they are kept for the next run, so the window must not move. A list with an
-  // earlier read keeps it; one without gets this read's own start point, or "36 h ago" would slide past them.
+  // Too few good posts to write: they are kept for the next run, so the window must not move.
   holdListRead(folder) {
-    this.settleListRead(folder, (read, saved) => (saved ? null : read.backTo + READ_OVERLAP_MS));
+    this.settleListRead(folder, heldReadTime);
   }
 
   // Called by cron right after it takes the pipeline lock: reread the store (a second
@@ -831,10 +850,14 @@ class TwitterService {
       }
 
       const backToText = `${new Date(backTo).toISOString().slice(0, 16)}Z${lastRead ? "" : ` (no earlier read: ${FIRST_READ_HOURS} h)`}`;
+      // Complete unless X stopped loading short of the last read: cron then keeps the window for the next run.
+      // A cap is a deliberate stop (a reread starts from the newest posts and would hit it again), so it counts.
+      const capped = seenTweetIds.size >= LIST_MAX_POSTS || scrollAttempts >= MAX_SCROLL_ATTEMPTS;
+      const readComplete = reachedLastRead || oldStreak >= MAX_OLD_STREAK || capped;
       if (reachedLastRead) logger.info(`Read ${seenTweetIds.size} posts, back to ${backToText}.`);
-      else if (seenTweetIds.size >= LIST_MAX_POSTS || scrollAttempts >= MAX_SCROLL_ATTEMPTS) {
+      else if (capped) {
         logger.warn(`Read cap (${seenTweetIds.size} posts, ${scrollAttempts} scrolls) hit before ${backToText}: older posts on this list were not read.`);
-      } else logger.info(`Read ${seenTweetIds.size} posts (the list ended before ${backToText}).`);
+      } else if (!readComplete) logger.info(`Read ${seenTweetIds.size} posts: the list stopped loading before ${backToText}; the rest is read next run.`);
 
       // A post's own page shows all of it; the list is reopened for the next folder. The busiest are read first.
       longPosts.sort((a, b) => engagementPerHour(b) - engagementPerHour(a));
@@ -862,6 +885,7 @@ class TwitterService {
       for (const c of collectedContent) this.reservedIds.add(c.tweets[0].tweetId);
       const skipSummary = Object.entries(skipped).map(([k, v]) => `${k}: ${v}`).join(", ");
       logger.info(`Collected ${collectedContent.length} valid high-signal content pieces${skipSummary ? ` (skipped ${skipSummary})` : ""}`);
+      this.lastReadComplete = readComplete;
       return collectedContent;
     } catch (error) {
       logger.error("Error in findContent:", error);
@@ -925,7 +949,7 @@ class TwitterService {
         const found = await this.findContent(name, { lastRead });
         // Kept until cron says how the folder ended (confirmListRead / holdListRead); a failed folder is read
         // back further next run.
-        this.pendingReads.set(String(listId), { startedAt: readStartedAt, backTo: readBackTo(lastRead, readStartedAt) });
+        this.pendingReads.set(String(listId), { startedAt: readStartedAt, backTo: readBackTo(lastRead, readStartedAt), complete: this.lastReadComplete });
         return found;
       } catch (error) {
         // Logged out, locked, rate limited: retrying only hammers X. cron ends the X phase.

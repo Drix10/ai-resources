@@ -493,6 +493,7 @@ test("usedTweets holds published and judged sources, not transport failures or u
     assert.equal(out.expectedArticleCount, 2);
     assert.deepEqual(out.usedTweets.map(idOf), ["1", "2", "4"]);
     assert.ok(out.usedTweets.every((c) => c.tweets), "the caller's own objects come back");
+    assert.deepEqual(out.retryTweets.map(idOf), ["3"], "the transport failure is handed back to be read again");
   });
 });
 
@@ -558,6 +559,7 @@ test("a file that does not ship frees its posts and pages, and keeps their dupli
     assert.equal(rejected.code, "MARKDOWN_QUALITY_REJECTED");
     assert.deepEqual(rejected.usedTweets, [], "neither the unshipped article nor its duplicate is consumed");
     assert.deepEqual(rejected.deferredTweets.map((d) => idOf(d.raw)), ["2"], "the duplicate is handed back, not dropped");
+    assert.deepEqual(rejected.retryTweets.map(idOf), ["1"], "the unshipped article's source is tried again next run");
     const next = await llm.generateMarkdownBatched([shared(2), collection(3)], "B", 2);
     assert.equal(next.expectedArticleCount, 2, "the page is free again");
   } finally {

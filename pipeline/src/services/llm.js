@@ -1266,8 +1266,10 @@ ${feedback.length ? `\nYour previous attempt was rejected. Fix this:\n${feedback
   // One article per source, six at a time (a 429 is retried with backoff), stopping once a file's worth has passed.
   // Sources with nothing concrete are skipped; the file ships only when enough real
   // articles survive. Returns usedTweets: the caller's own source objects that were
-  // published or judged (thin, rejected, duplicate). Sources never tried, or lost to a
-  // transport error, are left out so the next run can try them again.
+  // published or judged (thin, rejected, duplicate), and retryTweets: the ones lost to a transport error (or, when the
+  // file falls short of the minimum, also the ones that passed), which
+  // the next run reads again (cron keeps the list's read window open back to them). Sources never tried
+  // (the file was already full) are left unmarked; they are the lower-ranked ones of that read.
   async generateMarkdownBatched(threads, folderName = "", concurrency = 6) {
     const entries = (Array.isArray(threads) ? threads : [])
       .map((raw) => ({ raw, source: this.normalizeCollectedThreads([raw])[0] }))
@@ -1324,11 +1326,14 @@ ${feedback.length ? `\nYour previous attempt was rejected. Fix this:\n${feedback
     }
     const count = (o) => outcomes.filter((x) => x === o).length;
     logger.info(`LLMService: "${folderName}" wrote ${articles.length}/${entries.length} articles (${count("rejected")} thin or failed the quality checks, ${count("duplicate")} duplicates, ${count("failed")} transport failures, ${count(null)} not tried).`);
+    const retryTweets = entries.filter((e, i) => outcomes[i] === "failed").map((e) => e.raw);
     if (articles.length < MIN_ARTICLES_PER_FILE) {
       const error = new Error(`Only ${articles.length}/${entries.length} sources produced a publishable article (minimum ${MIN_ARTICLES_PER_FILE}).`);
       error.code = "MARKDOWN_QUALITY_REJECTED";
       error.usedTweets = judged;
       error.deferredTweets = duplicates;
+      // The ones that did pass were not shipped: they are tried again with the next run's posts.
+      error.retryTweets = [...retryTweets, ...entries.filter((e, i) => outcomes[i] === "published").map((e) => e.raw)];
       throw error;
     }
     // A duplicate of an article in this same batch commits with it. A duplicate of another folder's
@@ -1345,7 +1350,7 @@ ${feedback.length ? `\nYour previous attempt was rejected. Fix this:\n${feedback
     // Signals accrue only for shipped articles (same fate as published keys: a file
     // that does not ship publishes nothing, so its rows must never exist).
     const mdJoined = articles.map((a) => a.md).join("\n\n---\n\n");
-    return { markdown: mdJoined, expectedArticleCount: articles.length, usedTweets, deferredTweets, keys };
+    return { markdown: mdJoined, expectedArticleCount: articles.length, usedTweets, deferredTweets, keys, retryTweets };
   }
 
   normalizeCollectedThreads(collections) {
