@@ -175,7 +175,7 @@ const config = {
     },
     {
       name: "AI Powered Film and Media",
-      lists: ["1846645136064995788"],
+      lists: ["2134557933367406725"],
     },
     {
       name: "AI Holodeck and Virtual Worlds",
