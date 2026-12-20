@@ -24,6 +24,29 @@ const TWEET_MAX_AGE_DAYS = envDays("TWEET_MAX_AGE_DAYS", 14);
 const PROCESSED_ID_RETENTION_DAYS = Math.max(120, TWEET_MAX_AGE_DAYS + 30);
 const MAX_PROCESSED_IDS = 100000;
 
+// A list is read back to where its last finished read started, so nothing posted between two runs is missed.
+// With no record (a new list, a first run) the read goes back this far. A post up to an hour before that
+// point is still read, for one that loaded late on the last run.
+const FIRST_READ_HOURS = 36;
+const READ_OVERLAP_MS = 60 * 60 * 1000;
+
+// { listId: ISO time a finished read of it started }. Losing it only means one wider read (36 h).
+function loadListReads(filePath) {
+  try {
+    const data = JSON.parse(fs.readFileSync(filePath, "utf8"));
+    return data && typeof data === "object" && !Array.isArray(data) ? data : {};
+  } catch (error) {
+    if (error.code !== "ENOENT") logger.warn(`List read times ${filePath} unreadable (${error.message}); reading back ${FIRST_READ_HOURS} h`);
+    return {};
+  }
+}
+
+// Where to read a list back to: its last finished read (less the overlap), else FIRST_READ_HOURS ago.
+function readBackTo(lastRead, now = Date.now()) {
+  const t = Date.parse(lastRead || "");
+  return Number.isFinite(t) ? t - READ_OVERLAP_MS : now - FIRST_READ_HOURS * 3600000;
+}
+
 // X snowflake IDs carry their creation time (ms since the Twitter epoch in the top bits).
 function snowflakeTime(id) {
   try {
@@ -413,6 +436,38 @@ class TwitterService {
     // IDs handed out this run, so overlapping lists never yield the same post twice.
     this.reservedIds = new Set();
     this.processedTweetIds = this.loadProcessedIds();
+    this.listReadsPath = options.listReadsPath || path.join(path.dirname(this.storePath), ".list-reads.json");
+    // { startedAt, backTo } of the lists read this run, kept until cron says how the folder ended.
+    this.pendingReads = new Map();
+  }
+
+  // Settles the read of the folder's list (a folder with several lists: the one getSearchQuery picked).
+  settleListRead(folder, timeOf) {
+    for (const id of folder?.lists || []) {
+      const read = this.pendingReads.get(String(id));
+      if (!read) continue;
+      this.pendingReads.delete(String(id));
+      const reads = loadListReads(this.listReadsPath);
+      const at = timeOf(read, reads[id]);
+      if (at == null) continue;
+      try {
+        fs.writeFileSync(this.listReadsPath, `${JSON.stringify({ ...reads, [id]: new Date(at).toISOString() }, null, 2)}\n`);
+      } catch (error) {
+        logger.warn(`Could not save list read times: ${error.message}`);
+      }
+    }
+  }
+
+  // The folder's posts were judged or published (or there were none): the next run reads back to this read.
+  // Not called when the folder failed, so that run's posts are read again next time.
+  confirmListRead(folder) {
+    this.settleListRead(folder, (read) => read.startedAt);
+  }
+
+  // Too few good posts to write: they are kept for the next run, so the window must not move. A list with an
+  // earlier read keeps it; one without gets this read's own start point, or "36 h ago" would slide past them.
+  holdListRead(folder) {
+    this.settleListRead(folder, (read, saved) => (saved ? null : read.backTo + READ_OVERLAP_MS));
   }
 
   // Called by cron right after it takes the pipeline lock: reread the store (a second
@@ -634,17 +689,24 @@ class TwitterService {
     }
   }
 
-  // The posts worth an article on the open list (newest first): never one published or reserved this run,
-  // an ad, a reply, a stale or a still-truncated post, an off-topic or thin one. Of those, the
-  // THREADS_NEEDED that readers engage with most per hour.
-  async findContent(folderName = "") {
+  // The posts worth an article on the open list (newest first), read back to `lastRead` (the list's last
+  // finished read; none: FIRST_READ_HOURS) so nothing posted between two runs is missed: never one published
+  // or reserved this run, an ad, a reply, a stale or a still-truncated post, an off-topic or thin one. Of
+  // those, the THREADS_NEEDED that readers engage with most per hour.
+  async findContent(folderName = "", { lastRead = null } = {}) {
     try {
       // The writer skips roughly half of what it is given (opinion, PR, thin posts),
       // so collect a deeper pool; generation keeps at most 8 articles per file.
       const THREADS_NEEDED = 16;
-      // How many list posts are read before the best are picked.
-      const LIST_MAX_POSTS = 40;
-      const MAX_SCROLL_ATTEMPTS = 24;
+      // Caps on one read, so a very busy list (or a long gap between runs) cannot hold the run up.
+      const LIST_MAX_POSTS = 250;
+      const MAX_SCROLL_ATTEMPTS = 150;
+      // Lists run newest first, but a repost shows its original (older) time: only this many posts in a row
+      // from before the last read mean the read has reached it.
+      const MAX_BEFORE_STREAK = 10;
+      const backTo = readBackTo(lastRead);
+      let beforeStreak = 0;
+      let reachedLastRead = false;
       const SCROLL_PAUSE = 700;
       const INITIAL_LOAD_TIMEOUT = 10000;
       const MIN_TOTAL_WORDS = 30;
@@ -717,6 +779,13 @@ class TwitterService {
           seenTweetIds.add(tweetId);
           newInScroll++;
 
+          const created = Date.now() - tweetAgeMs(tweetId, timestamp);
+          if (Number.isFinite(created) && created < backTo) {
+            if (++beforeStreak >= MAX_BEFORE_STREAK) { reachedLastRead = true; break; }
+          } else {
+            beforeStreak = 0;
+          }
+
           // Published before, or already taken by another folder this run.
           if (this.isKnownId(tweetId)) { skip("already published or reserved this run", tweetId); continue; }
           if (isAd) { skip("promoted post", tweetId); continue; }
@@ -733,6 +802,7 @@ class TwitterService {
           consider(item);
         }
 
+        if (reachedLastRead) break;
         if (oldStreak >= MAX_OLD_STREAK) {
           logger.info(`Reached ${MAX_OLD_STREAK} posts older than ${TWEET_MAX_AGE_DAYS} days in a row, finishing list.`);
           break;
@@ -759,6 +829,12 @@ class TwitterService {
         await sleep(SCROLL_PAUSE);
         scrollAttempts++;
       }
+
+      const backToText = `${new Date(backTo).toISOString().slice(0, 16)}Z${lastRead ? "" : ` (no earlier read: ${FIRST_READ_HOURS} h)`}`;
+      if (reachedLastRead) logger.info(`Read ${seenTweetIds.size} posts, back to ${backToText}.`);
+      else if (seenTweetIds.size >= LIST_MAX_POSTS || scrollAttempts >= MAX_SCROLL_ATTEMPTS) {
+        logger.warn(`Read cap (${seenTweetIds.size} posts, ${scrollAttempts} scrolls) hit before ${backToText}: older posts on this list were not read.`);
+      } else logger.info(`Read ${seenTweetIds.size} posts (the list ended before ${backToText}).`);
 
       // A post's own page shows all of it; the list is reopened for the next folder. The busiest are read first.
       longPosts.sort((a, b) => engagementPerHour(b) - engagementPerHour(a));
@@ -842,9 +918,15 @@ class TwitterService {
         const gap = LIST_GAP_MS * (0.85 + Math.random() * 0.3) - (Date.now() - (this.lastListAt || 0));
         if (gap > 0) await sleep(gap);
         this.lastListAt = Date.now();
+        const readStartedAt = Date.now();
         await this.openList(listId);
 
-        return await this.findContent(name);
+        const lastRead = loadListReads(this.listReadsPath)[listId];
+        const found = await this.findContent(name, { lastRead });
+        // Kept until cron says how the folder ended (confirmListRead / holdListRead); a failed folder is read
+        // back further next run.
+        this.pendingReads.set(String(listId), { startedAt: readStartedAt, backTo: readBackTo(lastRead, readStartedAt) });
+        return found;
       } catch (error) {
         // Logged out, locked, rate limited: retrying only hammers X. cron ends the X phase.
         if (error.code === "X_UNAVAILABLE") throw error;
@@ -945,6 +1027,8 @@ TwitterService.tweetAgeMs = tweetAgeMs;
 TwitterService.pageTools = { withTimeout, classifyXUrl, xUnavailable, readPosts, isSessionError };
 // Pure helpers for tests/twitter.test.js; not part of the runtime interface.
 module.exports.__test = {
+  readBackTo,
+  loadListReads,
   classifyTweetText,
   isOfftopicTweet,
   snowflakeTime,

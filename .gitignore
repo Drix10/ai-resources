@@ -29,3 +29,4 @@ Thumbs.db
 
 # Host-specific deploy scripts (kept locally, not published)
 blog/deploy/
+pipeline/.list-reads.json

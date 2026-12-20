@@ -1,0 +1,108 @@
+require("./_env"); // isolated even when run on its own
+const test = require("node:test");
+const assert = require("node:assert/strict");
+const fs = require("fs");
+const os = require("os");
+const path = require("path");
+const TwitterService = require("../src/services/twitter");
+const helpers = require("../src/utils/helpers");
+
+for (const t of helpers.logger.transports) t.silent = true;
+const { readBackTo, loadListReads } = TwitterService.__test;
+
+const HOUR = 3600000;
+const idAt = (ms) => ((BigInt(Math.round(ms)) - 1288834974657n) << 22n).toString();
+const tmpDir = () => fs.mkdtempSync(path.join(os.tmpdir(), "x-reads-test-"));
+const words = (n, seed) => Array.from({ length: n }, (_, i) => `${seed}${i}`).join(" ") + " with benchmarks on GPUs";
+const post = (id) => ({
+  tweetId: id, url: `https://x.com/u/status/${id}`, timestamp: "", text: words(35, `w${id}x`), mainText: "x",
+  links: [], images: [], truncated: false, isAd: false, isReply: false,
+});
+
+// A list that loads `perScroll` more posts each time it is scrolled, like X's timeline; counts the reads.
+function scrollingDriver(posts, perScroll = 8) {
+  let shown = perScroll;
+  const driver = {
+    reads: 0,
+    wait: async () => true,
+    executeScript: async (script) => {
+      if (typeof script === "function") { driver.reads++; return posts.slice(Math.max(0, shown - perScroll * 2), shown); }
+      shown += perScroll; // the scroll
+      return undefined;
+    },
+  };
+  return driver;
+}
+
+test("readBackTo: the last read less an hour, else 36 hours back", () => {
+  const now = Date.parse("2026-12-20T12:00:00Z");
+  assert.equal(readBackTo("2026-12-19T12:00:00.000Z", now), Date.parse("2026-12-19T11:00:00Z"));
+  assert.equal(readBackTo(null, now), now - 36 * HOUR);
+  assert.equal(readBackTo("not a date", now), now - 36 * HOUR);
+});
+
+test("a list is read past the old 40-post cap, back to its last read, and no further", async () => {
+  const dir = tmpDir();
+  try {
+    const service = new TwitterService({ storePath: path.join(dir, "ids.json") });
+    const now = Date.now();
+    // 90 posts in the 20 h since the last read, then 60 from before it.
+    const since = Array.from({ length: 90 }, (_, i) => post(idAt(now - (i + 1) * 13 * 60000)));
+    const before = Array.from({ length: 60 }, (_, i) => post(idAt(now - 21 * HOUR - i * 60000)));
+    // The busiest post of the window sits at position 81, far past where the old 40-post read stopped;
+    // an even busier one sits well before the last read, where the read must not go.
+    since[80].likes = 5000;
+    before[40].likes = 100000;
+    service.driver = scrollingDriver([...since, ...before]);
+    const lastRead = new Date(now - 20 * HOUR).toISOString();
+    const ids = (await service.findContent("AI Developer Tools", { lastRead })).map((c) => c.tweets[0].tweetId);
+    assert.equal(ids.length, 16);
+    assert.equal(ids[0], since[80].tweetId, "the busiest post of the whole window is picked first");
+    assert.ok(!ids.includes(before[40].tweetId), "the read stopped at the last read");
+    assert.ok(service.driver.reads * 8 < 90 + 40, `stopped soon after the last read (${service.driver.reads} reads)`);
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("a read is remembered only when the folder is confirmed, and is used next time", async () => {
+  const dir = tmpDir();
+  try {
+    const service = new TwitterService({ storePath: path.join(dir, "ids.json") });
+    const readsFile = service.listReadsPath;
+    assert.equal(path.dirname(readsFile), dir, "kept next to the published-ID store");
+    const folder = { name: "AI Developer Tools", lists: ["111", "222"] };
+
+    const read = (startedAt, backTo) => ({ startedAt: Date.parse(startedAt), backTo: Date.parse(backTo) });
+
+    // Read but not settled (the folder failed): nothing is saved, the next run reads back further.
+    service.pendingReads.set("111", read("2026-12-20T06:00:00Z", "2026-12-18T18:00:00Z"));
+    assert.deepEqual(loadListReads(readsFile), {});
+
+    service.confirmListRead(folder);
+    assert.deepEqual(loadListReads(readsFile), { 111: "2026-12-20T06:00:00.000Z" });
+    assert.equal(service.pendingReads.size, 0);
+
+    // A second confirmation without a new read changes nothing; another list keeps its own time.
+    service.confirmListRead(folder);
+    service.pendingReads.set("222", read("2026-12-20T07:00:00Z", "2026-12-18T19:00:00Z"));
+    service.confirmListRead(folder);
+    assert.deepEqual(loadListReads(readsFile), { 111: "2026-12-20T06:00:00.000Z", 222: "2026-12-20T07:00:00.000Z" });
+
+    // Held (too few posts): a list with a saved read keeps it ...
+    service.pendingReads.set("111", read("2026-12-21T06:00:00Z", "2026-12-20T05:00:00Z"));
+    service.holdListRead(folder);
+    assert.equal(loadListReads(readsFile)[111], "2026-12-20T06:00:00.000Z");
+    // ... and a first read saves its own start point, so the next run reads back to the same place.
+    const fresh = { name: "Quiet list", lists: ["333"] };
+    service.pendingReads.set("333", read("2026-12-21T06:00:00Z", "2026-12-19T18:00:00Z"));
+    service.holdListRead(fresh);
+    assert.equal(readBackTo(loadListReads(readsFile)[333]), Date.parse("2026-12-19T18:00:00Z"));
+
+    // An unreadable file means one wider read, never a crash.
+    fs.writeFileSync(readsFile, "{not json");
+    assert.deepEqual(loadListReads(readsFile), {});
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
