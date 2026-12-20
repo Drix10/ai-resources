@@ -1,5 +1,7 @@
 # ai-resources-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-drix10-ai-resources-0c54c55d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-drix10-ai-resources-0c54c55d)
+
 An MCP server that gives any AI agent the [AI Resources](https://github.com/Drix10/ai-resources) news layer: daily briefings on AI models, companies, funding rounds, tools and research, searchable and citable. It reads the public API of [blogs.drix10.com](https://blogs.drix10.com); no key needed.
 
 | Tool | What it does |
