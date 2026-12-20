@@ -33,7 +33,9 @@ test('a bad limit stays cacheable, because it never becomes valid', async () => 
 });
 
 test('a known category keeps the normal public header', async () => {
-  const res = await signalsGET(req('/api/signals'));
-  assert.equal(res.status, 200);
-  assert.match(cacheControl(res), /public/);
+  for (const [GET, path] of [[signalsGET, '/api/signals'], [articlesGET, '/api/articles']]) {
+    const res = await GET(req(`${path}?category=ai-companies-and-ventures`));
+    assert.equal(res.status, 200, path);
+    assert.match(cacheControl(res), /public/, path);
+  }
 });
