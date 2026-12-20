@@ -170,12 +170,16 @@ const articleMonths = (text) => [...String(text || "").matchAll(MONTH_RE)].map((
   const shown = m[0].match(/[A-Z][a-z]+/g).pop(); // the month, not a capitalised "In" before it
   return { key: shown.slice(0, 3).toLowerCase(), shown };
 });
-// The post is often written in lower case ("shipped in march"), so its other months are read case-insensitively.
-// "May" keeps the article rule above (capitalised, in a date context): "this may change" is the verb, never the month.
-const POST_MONTH_RE = /\b(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\b/gi;
+// The post is often written in lower case ("shipped in march"). A lower-case month counts only in a date context
+// ("in march", "early april", "march 3"), so "bugs mar the launch" is no month; and for may, "this" is no date
+// context, so "this may help" stays the verb while "in may" is the month.
+const POST_MONTH_RE = /\b(?:in|on|since|by|until|through|from|of|early|late|mid|last|next|this|during)\s+(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\b|\b(?:in|since|by|until|from|early|late|mid)\s+(may)\b|\b(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\s+\d/gi;
 const postMonths = (text) => [
   ...articleMonths(text),
-  ...[...String(text || "").matchAll(POST_MONTH_RE)].map((m) => ({ key: m[0].slice(0, 3).toLowerCase(), shown: m[0] })),
+  ...[...String(text || "").matchAll(POST_MONTH_RE)].map((m) => {
+    const shown = m[1] || m[2] || m[3];
+    return { key: shown.slice(0, 3).toLowerCase(), shown };
+  }),
 ];
 
 // A number and the words after it ("3 GPUs", "70 days"). Function words after a number ("20% of", "5 times") are not its noun.
