@@ -152,7 +152,7 @@ function articleVersionedNames(text) {
   return [...String(text || "").matchAll(re)]
     // A lone "v" is a release prefix ("vLLM v0.32"), not a model name: the number check covers its release line.
     .filter((m) => m[1].length > 1 || (!ENGLISH_WORDS.has(m[1].toLowerCase()) && m[1].toLowerCase() !== "v"))
-    .map((m) => ({ name: m[1].toLowerCase(), key: `${m[1]}${m[2].replace(/^v/i, "")}`.toLowerCase(), shown: m[0] }));
+    .map((m) => ({ numberAt: m.index + m[0].length - m[2].length, name: m[1].toLowerCase(), key: `${m[1]}${m[2].replace(/^v/i, "")}`.toLowerCase(), shown: m[0] }));
 }
 
 // Time and size units after a number: "120 ms", "24GB". Each unit is kept in one form ("GiB" is "gb").
@@ -191,7 +191,7 @@ const NOUN_PAIR_RE = /(?<![\w.-])(\d+(?:\.\d+)?)((?:[ \t]+[A-Za-z][A-Za-z'-]*){1
 function articleNounPairs(text) {
   return [...String(text || "").matchAll(NOUN_PAIR_RE)].map((m) => {
     const words = m[2].trim().split(/[ \t]+/);
-    return { num: m[1], next: words[0].toLowerCase(), stems: new Set(words.filter((w) => !NOUN_PAIR_SKIP.has(w.toLowerCase())).map(nounStem)), shown: `${m[1]} ${words[0]}` };
+    return { numberAt: m.index, num: m[1], next: words[0].toLowerCase(), stems: new Set(words.filter((w) => !NOUN_PAIR_SKIP.has(w.toLowerCase())).map(nounStem)), shown: `${m[1]} ${words[0]}` };
   });
 }
 
@@ -792,7 +792,8 @@ class LLMService {
 
     const sourceNorm = String(sourceText || "").replace(/(\d),(?=\d)/g, "$1").replace(/[\u2019]/g, "'").toLowerCase();
     const sourceNumberNorm = articleNormalizeNumbers(sourceText).replace(/(\d),(?=\d)/g, "$1").replace(/[\u2019]/g, "'").toLowerCase();
-    const numbers = articleNormalizeNumbers(body, { body: true }).replace(/(\d),(?=\d)/g, "$1").match(/\d+(?:\.\d+)?/g) || [];
+    const bodyNumberNorm = articleNormalizeNumbers(body, { body: true }).replace(/(\d),(?=\d)/g, "$1");
+    const numbers = bodyNumberNorm.match(/\d+(?:\.\d+)?/g) || [];
     // (a release line is the post's own: "0.32" for its "v0.32.0"; a whole number never is: "2" is not its "2.5")
     const inSource = (n) => new RegExp(`(?<![\\d.])${n.replace(/\./g, "\\.")}(?!\\d|\\.\\d)`).test(sourceNumberNorm)
       || (n.includes(".") && new RegExp(`(?<![\\d.])${n.replace(/\./g, "\\.")}\\.\\d+(?!\\.?\\d)`).test(sourceNumberNorm));
@@ -820,7 +821,13 @@ class LLMService {
     // A number is only as true as its noun: "70 GPUs" is not the post's "3 GPUs for 70 days". A number the post gives no noun is not checked.
     const sourcePairs = articleNounPairs(sourceNumberNorm);
     const sourceStems = new Set((sourceNumberNorm.match(/[a-z][a-z'-]*/g) || []).map(nounStem));
-    const badPair = articleNounPairs(articleNormalizeNumbers(body, { body: true }).replace(/(\d),(?=\d)/g, "$1")).find((b) => !NOUN_PAIR_SKIP.has(b.next)
+    // Skip just the version in "Gemini 3 model", not a later count such as "in 3 regions".
+    // Match offsets in the same normalized string, since removing commas can shift them.
+    const versionNumbers = new Set(articleVersionedNames(bodyNumberNorm)
+      .filter((v) => !NOUN_PAIR_SKIP.has(v.name) && (/^[A-Z]/.test(v.shown) || !ENGLISH_WORDS.has(v.name)))
+      .filter((v) => sourceVersions.some((s) => s.key === v.key))
+      .map((v) => v.numberAt));
+    const badPair = articleNounPairs(bodyNumberNorm).find((b) => !versionNumbers.has(b.numberAt) && !NOUN_PAIR_SKIP.has(b.next)
       && sourceStems.has(nounStem(b.next))
       && sourcePairs.some((s) => s.num === b.num)
       && !sourcePairs.some((s) => s.num === b.num && [...b.stems].some((st) => s.stems.has(st))));
