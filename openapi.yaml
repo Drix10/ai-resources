@@ -225,7 +225,7 @@ paths:
           example: ai-developer-tools
         - name: limit
           in: query
-          description: Maximum number of rising names, 1-100 (default 20; invalid values use 20).
+          description: Maximum number of rising names, 1-100 (default 20). A value that is not a whole number from 1 to 100 is a 400.
           schema:
             type: integer
             minimum: 1
@@ -234,7 +234,7 @@ paths:
           example: 5
       responses:
         '400':
-          description: Unknown `category`; the body lists the valid category slugs.
+          description: Unknown `category` or invalid `limit`; for a category, the body lists the valid category slugs.
         '429':
           description: Rate limit exceeded (180 requests a minute per client); retry after 60 seconds.
         '200':

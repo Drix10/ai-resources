@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { checkRateLimit, getClientIp } from '@/lib/rate-limiter';
 import { getSignals, isStale } from '@/lib/signals';
 import { API_HEADERS, LICENSE_NOTE, NOT_FOUND_HEADERS } from '@/lib/api';
-import { findCategory, inSignalCategory } from '@/lib/filters';
+import { findCategory, inSignalCategory, parseLimit } from '@/lib/filters';
 import { getAllCategories } from '@/lib/markdown';
 
 // Public JSON API: what is accelerating in AI this week (see SIGNALS.md for the method).
@@ -25,11 +25,15 @@ export async function GET(request: NextRequest) {
     // A category that does not exist today can exist tomorrow, so a CDN must not keep the 400.
     return NextResponse.json({ error: `Unknown category "${raw}". Valid slugs: ${categories.join(', ')}`, categories }, { status: 400, headers: NOT_FOUND_HEADERS });
   }
+  const rawLimit = p.get('limit') || '';
+  const limit = rawLimit ? parseLimit(rawLimit) : 20;
+  if (limit === null) {
+    return NextResponse.json({ error: `limit must be a whole number from 1 to 100, got "${rawLimit}"` }, { status: 400, headers: API_HEADERS });
+  }
   const file = getSignals();
   if (!file) {
     return NextResponse.json({ asOf: null, stale: false, stories: 0, rising: [], mostCovered: [], license: LICENSE_NOTE }, { headers: API_HEADERS });
   }
-  const limit = Math.min(Math.max(parseInt(p.get('limit') || '20', 10) || 20, 1), 100);
   const rising = file.rising.filter((s) => inSignalCategory(s.categories, found)).slice(0, limit);
   const mostCovered = file.mostCovered.filter((m) => inSignalCategory(m.categories, found));
   return NextResponse.json({ asOf: file.asOf, stale: isStale(file.asOf), stories: file.stories, rising, mostCovered, license: LICENSE_NOTE }, { headers: API_HEADERS });
