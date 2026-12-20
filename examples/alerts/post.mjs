@@ -17,6 +17,10 @@ export function formatRisingMessage(item) {
 
 const DISCORD_LIMIT = 1900; // Discord rejects a message over 2000 characters; leave room
 
+// Slack reads text as mrkdwn, so a name can become a mention or a link. Escape the three
+// characters Slack documents before the text reaches the webhook.
+const escapeSlackText = (text) => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+
 // The webhook bodies for these items: one for Slack, one or more for Discord (split between names so no message
 // passes its limit; a single message that is too long is cut). Discord gets no mentions, whatever a name says.
 export function buildWebhookPayloads(items, webhookUrl = '') {
@@ -26,7 +30,7 @@ export function buildWebhookPayloads(items, webhookUrl = '') {
 // Keep each chunk's names alongside the payload, even when a long message is truncated.
 function webhookBatches(items, webhookUrl) {
   if (!/(discord|discordapp)\.com\/api\/webhooks/.test(webhookUrl)) {
-    return [{ payload: { text: items.map(formatRisingMessage).join('\n\n') }, names: items.map((item) => item.name) }];
+    return [{ payload: { text: items.map(formatRisingMessage).map(escapeSlackText).join('\n\n') }, names: items.map((item) => item.name) }];
   }
   const chunks = [];
   for (const item of items) {
