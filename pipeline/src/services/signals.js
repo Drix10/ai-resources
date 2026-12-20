@@ -135,10 +135,11 @@ function recentStories(dated, asOf, vocab) {
  *                accounts, categories, samples: [{ headline, date, category, url, briefing }] }.
  */
 function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.date) > d ? dayOf(r.date) : d), "") } = {}) {
-  // Learn names from exactly the rows available that day, before deduplicating posts.
-  const dated = rows.filter((r) => r.date && dayOf(r.date) <= asOf);
-  const vocab = vocabulary(dated);
-  const { stories, history } = recentStories(dated, asOf, vocab);
+  // Learn names only from rows published by that day. Undated rows are the archive's oldest digests (from before
+  // dates were recorded), so they are past for every week and stay in.
+  const known = rows.filter((r) => !r.date || dayOf(r.date) <= asOf);
+  const vocab = vocabulary(known);
+  const { stories, history } = recentStories(known.filter((r) => r.date), asOf, vocab);
   const perWeek = Array(WEEKS).fill(0);
   for (const s of stories) perWeek[s.week]++;
   const thisWeek = perWeek[WEEKS - 1];
