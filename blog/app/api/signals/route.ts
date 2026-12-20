@@ -28,7 +28,7 @@ export async function GET(request: NextRequest) {
   const rawLimit = p.get('limit') || '';
   const limit = rawLimit ? parseLimit(rawLimit) : 20;
   if (limit === null) {
-    return NextResponse.json({ error: `limit must be a whole number from 1 to 100, got "${rawLimit}"` }, { status: 400, headers: API_HEADERS });
+    return NextResponse.json({ error: `limit must be a whole number of at least 1 (values above 100 are capped at 100), got "${rawLimit}"` }, { status: 400, headers: API_HEADERS });
   }
   const file = getSignals();
   if (!file) {
