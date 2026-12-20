@@ -322,8 +322,11 @@ export function createServer({
       if (!Array.isArray(history)) return fail('unexpected signals/history.json shape');
       if (!history.length) return text(`No weekly signals yet.\nSource: ${link}\n${DATA_LINE}`);
       const slice = history.slice(0, weeks);
+      // Every field formatWeek prints must be there, or the answer would read "undefined".
+      const named = (list, extra) => Array.isArray(list)
+        && list.every((x) => x && typeof x.name === 'string' && typeof x.stories === 'number' && (!extra || typeof x[extra] === 'number'));
       for (const w of slice) {
-        if (!w || typeof w !== 'object' || typeof w.asOf !== 'string') {
+        if (!w || typeof w.asOf !== 'string' || typeof w.stories !== 'number' || !named(w.rising, 'expected') || !named(w.mostCovered)) {
           return fail('unexpected signals/history.json shape');
         }
       }

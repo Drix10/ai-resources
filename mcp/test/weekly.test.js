@@ -141,7 +141,9 @@ test('weekly handles empty history and malformed payloads', async () => {
   assert.match(rEmpty.text, /No weekly signals yet\./);
   assert.ok(rEmpty.text.trimEnd().endsWith(DATA_LINE));
 
-  for (const body of ['not json', { not: 'an array' }, [{ stories: 1 }]]) {
+  const week = { asOf: '2026-12-20', stories: 10, rising: [], mostCovered: [] };
+  for (const body of ['not json', { not: 'an array' }, [{ stories: 1 }], [{ asOf: '2026-12-20' }],
+    [{ ...week, rising: [{}] }], [{ ...week, mostCovered: [{ name: 'X' }] }], [{ ...week, rising: null }]]) {
     const bad = await connect({ [HISTORY_PATH]: [200, body] });
     const rBad = await bad.call('weekly', {});
     assert.equal(rBad.isError, true);
