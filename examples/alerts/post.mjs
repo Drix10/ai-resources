@@ -20,15 +20,27 @@ const DISCORD_LIMIT = 1900; // Discord rejects a message over 2000 characters; l
 // The webhook bodies for these items: one for Slack, one or more for Discord (split between names so no message
 // passes its limit; a single message that is too long is cut). Discord gets no mentions, whatever a name says.
 export function buildWebhookPayloads(items, webhookUrl = '') {
-  const messages = items.map(formatRisingMessage);
-  if (!/(discord|discordapp)\.com\/api\/webhooks/.test(webhookUrl)) return [{ text: messages.join('\n\n') }];
-  const chunks = [];
-  for (const message of messages) {
-    const last = chunks.length - 1;
-    if (last >= 0 && chunks[last].length + 2 + message.length <= DISCORD_LIMIT) chunks[last] += `\n\n${message}`;
-    else chunks.push(message.slice(0, DISCORD_LIMIT));
+  return webhookBatches(items, webhookUrl).map(({ payload }) => payload);
+}
+
+// Keep each chunk's names alongside the payload, even when a long message is truncated.
+function webhookBatches(items, webhookUrl) {
+  if (!/(discord|discordapp)\.com\/api\/webhooks/.test(webhookUrl)) {
+    return [{ payload: { text: items.map(formatRisingMessage).join('\n\n') }, names: items.map((item) => item.name) }];
   }
-  return chunks.map((content) => ({ content, allowed_mentions: { parse: [] } }));
+  const chunks = [];
+  for (const item of items) {
+    const message = formatRisingMessage(item);
+    const last = chunks.at(-1);
+    if (last && last.payload.content.length + 2 + message.length <= DISCORD_LIMIT) {
+      last.payload.content += `\n\n${message}`;
+      last.names.push(item.name);
+    } else {
+      const payload = { content: message.slice(0, DISCORD_LIMIT), allowed_mentions: { parse: [] } };
+      chunks.push({ payload, names: [item.name] });
+    }
+  }
+  return chunks;
 }
 
 export async function loadPreviousNames(statePath) {
@@ -55,12 +67,18 @@ export async function runAlerts({
     throw new Error(`Failed to fetch signals: ${res.status} ${res.statusText}`);
   }
   const data = await res.json();
-  const rising = Array.isArray(data?.rising) ? data.rising : [];
+  if (!Array.isArray(data?.rising)) throw new Error('Expected rising to be an array in the signals response.');
+  const rising = data.rising;
   const previousNames = await loadPreviousNames(statePath);
   const fresh = findNewRising(rising, previousNames);
+  const currentNames = rising.map((item) => item?.name).filter(Boolean);
+  const save = (names) => writeFile(statePath, `${JSON.stringify({ names }, null, 2)}\n`, 'utf8');
 
-  if (fresh.length > 0) {
-    for (const payload of buildWebhookPayloads(fresh, webhookUrl)) {
+  if (fresh.length === 0) {
+    await save(currentNames);
+  } else {
+    const delivered = new Set(previousNames);
+    for (const { payload, names } of webhookBatches(fresh, webhookUrl)) {
       const postRes = await fetchImpl(webhookUrl, {
         method: 'POST',
         headers: { 'content-type': 'application/json' },
@@ -69,11 +87,11 @@ export async function runAlerts({
       if (!postRes.ok) {
         throw new Error(`Webhook post failed: ${postRes.status} ${postRes.statusText}`);
       }
+      for (const name of names) delivered.add(name);
+      await save(currentNames.filter((name) => delivered.has(name)));
     }
   }
 
-  const nextNames = rising.map((item) => item?.name).filter(Boolean);
-  await writeFile(statePath, `${JSON.stringify({ names: nextNames }, null, 2)}\n`, 'utf8');
   return { fresh, totalRising: rising.length };
 }
 
