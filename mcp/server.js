@@ -220,7 +220,7 @@ export function createServer({
     'latest',
     {
       title: 'Latest AI briefings',
-      description: 'The newest AI news briefings, optionally for one category or a date range/source. Use for "what is new in AI" questions.',
+      description: 'The newest AI news briefings, optionally filtered by category, an inclusive end date (until) or a cited X handle (source). Use for "what is new in AI" questions.',
       inputSchema: { category, limit, page, until: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().describe('Only briefings on or before this date (YYYY-MM-DD)'), source: z.string().max(80).optional().describe('Only briefings citing an X post from this handle, e.g. "sama"') },
     },
     guard(async ({ category, limit = 10, page, until, source }) => {

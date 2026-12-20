@@ -14,8 +14,8 @@ What changed for people who use the data: the API, the MCP server, the digests a
 ### MCP server (not yet released; npm has 1.3.0)
 - New tool `weekly(weeks?)` reading the last 1-12 weeks (default 4) from `signals/history.json`.
 - New tools `topic(name)` and `timeline(month?)`. A topic can be named as on the site ("Mistral AI") or by slug.
-- `latest`, `search_briefings` and `latest_by_company` pass through `page`, `until` and `source`; `trending` takes a category.
-- A stalled response body is retried, and the request timeout is configurable.
+- `latest`, `search_briefings` and `latest_by_company` accept `page`. Only `latest` and `search_briefings` accept `until` and `source`. `trending` takes a category.
+- A stalled response body is retried. When embedding the server, use `createServer({ timeoutMs })` to change the request timeout. The CLI uses the 10-second default.
 
 ### Pipeline
 - The fact gate accepts number words, multipliers, `v`-prefixed versions and unit spellings, and checks months named in a briefing against its source.
