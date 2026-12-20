@@ -32,3 +32,13 @@ test("buildPages output is identical regardless of input order for same-day same
   assert.deepEqual(pagesA, pagesB);
   assert.ok(pagesA["topics/anthropic.md"].includes("#dev-claude"));
 });
+
+test("rows that tie on date, digest, category and title still keep one fixed order (by their link)", () => {
+  // Same headline twice in one digest (e.g. a "(Continued)" section); only one names OpenAI in its opening paragraph.
+  const rows = [
+    row({ title: "Model update", anchor: "model-update", text: "OpenAI released GPT 6.1 today." }),
+    row({ title: "Model update", anchor: "model-update-1", text: "A lab released a new model." }),
+  ];
+  const page = (r) => kb.buildPages(r).find((f) => f.path === "topics/openai.md").content;
+  assert.equal(page(rows), page([...rows].reverse()));
+});
