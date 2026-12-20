@@ -128,6 +128,26 @@ function recentStories(dated, asOf, vocab) {
   return { stories: out, history };
 }
 
+// The day each row was published by. A dated row has its post's day. An undated one (no X post link) takes the day
+// of the first dated digest at or after its own in its category (digests are numbered in order), so a later briefing
+// never reaches an earlier week; with no dated digest after it, the archive's newest day.
+function publishedDays(rows) {
+  const newest = rows.reduce((d, r) => (r.date && dayOf(r.date) > d ? dayOf(r.date) : d), "");
+  const digests = new Map(); // category -> Map(digest number -> newest dated day)
+  for (const r of rows) {
+    if (!r.date) continue;
+    const m = digests.get(r.category) || digests.set(r.category, new Map()).get(r.category);
+    const n = Number(r.digest_number) || 0;
+    if (!(m.get(n) >= dayOf(r.date))) m.set(n, dayOf(r.date));
+  }
+  const numbers = new Map([...digests].map(([c, m]) => [c, [...m.keys()].sort((a, b) => a - b)]));
+  return (r) => {
+    if (r.date) return dayOf(r.date);
+    const n = (numbers.get(r.category) || []).find((x) => x >= (Number(r.digest_number) || 0));
+    return n === undefined ? newest : digests.get(r.category).get(n);
+  };
+}
+
 /**
  * The signals as of `asOf` (default: the newest briefing's day, so an unchanged corpus gives the same output):
  * { asOf, stories, rising: [...], mostCovered: [...] }.
@@ -135,9 +155,9 @@ function recentStories(dated, asOf, vocab) {
  *                accounts, categories, samples: [{ headline, date, category, url, briefing }] }.
  */
 function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.date) > d ? dayOf(r.date) : d), "") } = {}) {
-  // Learn names only from rows published by that day. Undated rows are the archive's oldest digests (from before
-  // dates were recorded), so they are past for every week and stay in.
-  const known = rows.filter((r) => !r.date || dayOf(r.date) <= asOf);
+  // Learn names only from rows published by that day.
+  const publishedBy = publishedDays(rows);
+  const known = rows.filter((r) => publishedBy(r) <= asOf);
   const vocab = vocabulary(known);
   const { stories, history } = recentStories(known.filter((r) => r.date), asOf, vocab);
   const perWeek = Array(WEEKS).fill(0);

@@ -25,14 +25,21 @@ test("a later name cannot change the signals published at an earlier cutoff", ()
   assert.deepEqual(signalsHistory(archive, 2)[1], signalsHistory(first, 1)[0]);
 });
 
-test("undated headlines are the oldest archive, so they still teach names for every week", () => {
-  // "Aster" only starts these headlines; only the five teaching rows use it mid-headline.
-  const week = [5, 6, 7, 8, 9].map((id) => row(id, id < 7 ? "2026-11-07" : "2026-11-08", "Aster adds search"));
-  const teach = (date) => [10, 11, 12, 13, 14].map((id) => row(id, date, "Benchmarks for Aster"));
-  const names = (extra) => computeSignals([...first, ...week, ...extra]).mostCovered.map((m) => m.name);
-  assert.deepEqual(names([]), []);
-  assert.deepEqual(names(teach(null)), ["Aster"], "undated rows count, like rows dated long before");
-  assert.deepEqual(names(teach("2020-01-01")), ["Aster"]);
+test("an undated headline counts from its digest's date, so a later one never reaches an earlier week", () => {
+  // Digest 1 holds the first week, digest 2 the later one. "Aster" only starts the dated headlines; the five
+  // undated rows use it mid-headline, which makes it a name wherever they count.
+  const inDigest = (n, rows) => rows.map((r) => ({ ...r, digest_number: n }));
+  const week = inDigest(2, [5, 6, 7, 8, 9].map((id) => row(id, id < 7 ? "2026-11-07" : "2026-11-08", "Aster adds search")));
+  const undated = (n) => inDigest(n, [10, 11, 12, 13, 14].map((id) => row(id, null, "Benchmarks for Aster")));
+  const base = [...inDigest(1, first), ...week];
+  const at = (rows, asOf) => computeSignals(rows, { asOf });
+
+  // In digest 2 (published with the later week): no effect on the first week, counted in the newest.
+  assert.deepEqual(at([...base, ...undated(2)], "2026-11-01"), at(base, "2026-11-01"));
+  assert.deepEqual(computeSignals([...base, ...undated(2)]).mostCovered.map((m) => m.name), ["Aster"]);
+  assert.deepEqual(computeSignals(base).mostCovered.map((m) => m.name), []);
+  // In digest 1 (published by the first week): counted there too.
+  assert.notDeepEqual(at([...base, ...undated(1)], "2026-11-01"), at(base, "2026-11-01"));
 });
 
 test("the newest week still uses all dated evidence, including the earlier stories", () => {
