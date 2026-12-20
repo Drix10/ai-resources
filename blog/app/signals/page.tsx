@@ -136,7 +136,8 @@ export default function SignalsPage() {
           </li>
           <li>Shares, not raw counts, so a quiet week with fewer runs does not read as a fall.</li>
           <li>
-            The same data as JSON: <a href="/api/signals" className="link">/api/signals</a>.
+            The same data as JSON: <a href="/api/signals" className="link">/api/signals</a>, and each week&rsquo;s own
+            page, the last 12 weeks: <a href="/weekly" className="link">/weekly</a>.
           </li>
         </ul>
       </section>

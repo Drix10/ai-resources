@@ -45,6 +45,7 @@ Drishtant Ghosh (alias Drix10) is a technical founder and engineer working acros
 - One briefing with full Markdown: ${baseUrl}/api/articles?slug=<category-slug>/<article-slug>
 - Categories: ${baseUrl}/api/categories
 - Rising this week: ${baseUrl}/api/signals?category=<slug>&limit=<n> (page: ${baseUrl}/signals)
+- The last 12 weeks of signals: ${baseUrl}/weekly (feed: ${baseUrl}/weekly/feed.xml)
 - MCP server: npx ai-resources-mcp (https://github.com/Drix10/ai-resources/tree/main/mcp)
 - Agent Skill: https://github.com/Drix10/ai-resources/tree/main/skills/ai-news
 - Setup guide: https://github.com/Drix10/ai-resources/blob/main/USE-WITH-AI.md
