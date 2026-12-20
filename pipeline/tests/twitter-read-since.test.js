@@ -112,6 +112,18 @@ test("a read is remembered only when the folder is confirmed, and is used next t
     assert.equal(loadListReads(readsFile)[111], new Date(lostAt).toISOString());
     assert.ok(readBackTo(loadListReads(readsFile)[111]) <= lostAt, "the lost source is inside the next read");
 
+    // A lost repost carries its original's (older) time: the window goes back no further than this read did.
+    service.pendingReads.set("111", read("2026-12-23T06:00:00Z", "2026-12-22T05:00:00Z"));
+    service.confirmListRead(folder, { retryTweets: [{ tweets: [{ tweetId: idAt(Date.parse("2026-12-01T00:00:00Z")) }] }] });
+    assert.equal(readBackTo(loadListReads(readsFile)[111]), Date.parse("2026-12-22T05:00:00Z"));
+
+    // A stalled read keeps its window, and still moves it back for an older lost source.
+    fs.writeFileSync(readsFile, JSON.stringify({ 111: "2026-12-23T00:00:00.000Z" }));
+    const lostEarly = Date.parse("2026-12-22T20:00:00Z");
+    service.pendingReads.set("111", read("2026-12-24T06:00:00Z", "2026-12-22T18:00:00Z", false));
+    service.confirmListRead(folder, { retryTweets: [{ tweets: [{ tweetId: idAt(lostEarly) }] }] });
+    assert.equal(loadListReads(readsFile)[111], new Date(lostEarly).toISOString());
+
     // An unreadable file means one wider read, never a crash.
     fs.writeFileSync(readsFile, "{not json");
     assert.deepEqual(loadListReads(readsFile), {});

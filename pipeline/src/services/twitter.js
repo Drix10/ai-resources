@@ -472,13 +472,15 @@ class TwitterService {
   // The folder's posts were judged or published (or there were none): the next run reads back to this read.
   // Not called when the folder failed, so that run's posts are read again next time. Two cases keep the window
   // open further back: a read that stopped before the last one because X stopped loading keeps it where it
-  // was, so the unread stretch is read next run; and `retryTweets` (sources the writer lost to a transport
-  // error) keep it back to the oldest of them, so they are read and tried again.
+  // was, so the unread stretch is read next run; and `retryTweets` (sources to try again: lost to a transport
+  // error, or written into a file that did not ship) keep it back to the oldest of them.
   confirmListRead(folder, { retryTweets = [] } = {}) {
     this.settleListRead(folder, (read, saved) => {
-      if (!read.complete) return heldReadTime(read, saved);
-      const lost = retryTweets.map(postTime).filter(Number.isFinite);
-      return Math.min(read.startedAt, ...lost);
+      // A repost carries its original's time but shows near the top, so no deeper than this read went.
+      const lost = retryTweets.map(postTime).filter(Number.isFinite).map((t) => Math.max(t, read.backTo + READ_OVERLAP_MS));
+      const keep = read.complete ? read.startedAt : heldReadTime(read, saved) ?? Date.parse(saved);
+      const at = Math.min(keep, ...lost);
+      return Number.isFinite(at) ? at : null;
     });
   }
 
