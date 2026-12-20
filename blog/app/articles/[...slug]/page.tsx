@@ -1,5 +1,6 @@
 import { cleanTitle, formatDate, getAllArticles, getArticleBySlug } from '@/lib/markdown';
 import { jsonLd } from '@/lib/url';
+import { topicsFor } from '@/lib/topics';
 import { PERSON_ID, PORTFOLIO_URL, SITE_NAME, SITE_URL, absolute, topicHref } from '@/lib/site';
 import ReadingProgress from '@/components/ReadingProgress';
 import DigestToc from '@/components/DigestToc';
@@ -88,6 +89,23 @@ export default function ArticlePage({ params }: { params: { slug: string[] } }) 
   const githubFileUrl = isFolderResource
     ? `https://github.com/Drix10/ai-resources/blob/main/${encodeURIComponent(article.category)}/${encodeURIComponent(article.filename)}`
     : 'https://github.com/Drix10/ai-resources';
+
+  const topics = isFolderResource
+    ? (() => {
+        const seen = new Map<string, number>();
+        const bySlug = new Map<string, { slug: string; name: string }>();
+        for (const chunk of article.content.split(/^(?=### )/m).filter((part) => part.startsWith('### '))) {
+          const newline = chunk.indexOf('\n');
+          const heading = chunk.slice(4, newline < 0 ? undefined : newline).trim();
+          const anchor = heading.toLowerCase().replace(/[^\p{L}\p{N} _-]/gu, '').replace(/ /g, '-');
+          const repeat = seen.get(anchor) ?? 0;
+          seen.set(anchor, repeat + 1);
+          const briefing = `${githubFileUrl}#${anchor}${repeat ? `-${repeat}` : ''}`;
+          for (const topic of topicsFor(briefing)) bySlug.set(topic.slug, topic);
+        }
+        return [...bySlug.values()];
+      })()
+    : [];
 
   const isEssay = article.category.toLowerCase() === 'personal';
   const headlineText = cleanTitle(article.title);
@@ -201,6 +219,18 @@ export default function ArticlePage({ params }: { params: { slug: string[] } }) 
       </div>
 
       <div className="mt-16 space-y-12 border-t border-rule pt-10">
+        {topics.length > 0 && (
+          <p className="text-[0.9375rem] text-body">
+            Topics:{' '}
+            {topics.map((topic, index) => (
+              <span key={topic.slug}>
+                {index > 0 ? ' ' : null}
+                <Link href={`/topics/${topic.slug}`} className="link">{topic.name}</Link>
+              </span>
+            ))}
+          </p>
+        )}
+
         {isFolderResource && (
           <p className="text-[0.9375rem] text-body">
             This digest is also a plain Markdown file in the{' '}
