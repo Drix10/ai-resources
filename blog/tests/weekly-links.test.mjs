@@ -30,7 +30,7 @@ test('with no weeks at all, neither weekly URL is listed', () => {
 test('llms.txt points an agent at the weekly page and its feed', async () => {
   const res = await llmsTxt();
   const text = await res.text();
-  assert.match(text, /\/weekly\b/);
+  assert.match(text, /\/weekly(?![\w/])/, 'the page itself, not only the feed');
   assert.match(text, /\/weekly\/feed\.xml/);
   assert.doesNotMatch(text, /\/api\/signals\/history/, 'no link to a route that does not exist yet (#214)');
 });
