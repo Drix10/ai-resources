@@ -1,11 +1,14 @@
 # Apple
 
-Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 709 briefings that mention it, from every category, newest first.
+Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 712 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-20 | [Ardia open-source Chromium browser with Arc-style sidebar](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-316.md#-ardia-open-source-chromium-browser-with-arc-style-sidebar) | AI Organizations and Media |
+| 2026-12-20 | [Muse Glimmer 1.5 runs 142 tok/s on laptop](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-285.md#-muse-glimmer-15-runs-142-toks-on-laptop) | AR VR Professionals and Community |
+| 2026-12-19 | [The Vanishing Edge Apple Immersive Video free 27-minute launch](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-290.md#-the-vanishing-edge-apple-immersive-video-free-27-minute-launch) | AR VR Companies and Development |
 | 2026-12-18 | [Gridline – Grafana app for Vision Pro launch](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-261.md#-gridline--grafana-app-for-vision-pro-launch) | Spatial Computing |
 | 2026-12-18 | [The Vanishing Edge Apple Immersive Video released](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-261.md#-the-vanishing-edge-apple-immersive-video-released) | Spatial Computing |
 | 2026-12-14 | [Apple Inc - AI Score 8/10 BUY rating with 57.60% market-beat probability](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-318.md#-apple-inc---ai-score-810-buy-rating-with-5760-market-beat-probability) | AI Companies and Ventures |
@@ -103,6 +106,3 @@ Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 709 br
 | 2026-09-29 | [Measure Reality with Apple Vision Pro](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-226.md#-measure-reality-with-apple-vision-pro) | Tech Companies and News |
 | 2026-09-28 | [Apple's Reality Composer Pro 3 and Vision Pro](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-226.md#-apples-reality-composer-pro-3-and-vision-pro) | Spatial Computing |
 | 2026-09-27 | [GPT-6 Astra on Apple Vision Pro](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-285.md#-gpt-6-astra-on-apple-vision-pro) | Devs, Designers, DevRel |
-| 2026-09-27 | [Meta VR Glasses and Apple Vision Pro](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-281.md#-meta-vr-glasses-and-apple-vision-pro) | Tech VIPs |
-| 2026-09-27 | [XR - Vision Pro](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-225.md#-xr---vision-pro) | Spatial Computing |
-| 2026-09-27 | [RollerCoaster Tycoon - Spatial](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-225.md#-rollercoaster-tycoon---spatial) | Spatial Computing |
