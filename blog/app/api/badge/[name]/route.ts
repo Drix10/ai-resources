@@ -4,6 +4,11 @@ import { checkRateLimit, getClientIp } from '@/lib/rate-limiter';
 import { getSignals } from '@/lib/signals';
 
 const MAX_NAME_LENGTH = 40;
+
+// XML cannot carry these: the C0 controls other than tab, newline and carriage return, the two
+// noncharacters at the end of the BMP, and a lone surrogate. A badge is an XML document, so a name
+// holding one of them has no answer that a parser accepts.
+const NOT_XML = /[\u0000-\u0008\u000B\u000C\u000E-\u001F\uFFFE\uFFFF]|[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/;
 const SVG_HEADERS = {
   ...API_HEADERS,
   'Content-Type': 'image/svg+xml; charset=utf-8',
@@ -73,9 +78,17 @@ export async function GET(
   // and turns "%2541" into "A". A malformed escape never reaches this handler (Next answers it itself).
   const name = (resolvedParams?.name ?? '').trim();
 
-  if (!name || name.length > MAX_NAME_LENGTH) {
+  // Count characters, not UTF-16 units, so 21 emoji are 21 characters rather than 42.
+  if (!name || [...name].length > MAX_NAME_LENGTH) {
     return NextResponse.json(
       { error: `Name must be between 1 and ${MAX_NAME_LENGTH} characters` },
+      { status: 400, headers: API_HEADERS },
+    );
+  }
+
+  if (NOT_XML.test(name)) {
+    return NextResponse.json(
+      { error: 'Name must not hold a character XML cannot carry' },
       { status: 400, headers: API_HEADERS },
     );
   }
