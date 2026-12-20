@@ -86,11 +86,11 @@ function nameRuns(title, { mid, common }) {
  * each { week (0 = oldest, WEEKS-1 = this week), date, title, category, handle, url, briefing, runs }.
  * `history`: the dated stories before them, as a count and the number naming each word.
  */
-function recentStories(rows, asOf, vocab) {
+function recentStories(dated, asOf, vocab) {
   const seen = new Map(); // story id -> its recent story (or null before the window)
   const out = [];
   const history = { stories: 0, names: new Map() };
-  const sorted = rows.filter((r) => r.date).sort((a, b) =>
+  const sorted = dated.sort((a, b) =>
     cmp(b.date, a.date) ||
     cmp(String(a.category || ""), String(b.category || "")) ||
     cmp(String(a.title || ""), String(b.title || "")) ||
@@ -98,7 +98,6 @@ function recentStories(rows, asOf, vocab) {
   );
   for (const r of sorted) {
     const age = daysBetween(asOf, r.date);
-    if (age < 0) continue;
     const post = (r.source_urls || []).map(statusOf).find(Boolean);
     const id = post ? `post:${post[2]}` : `title:${r.title.toLowerCase()}`;
     if (seen.has(id)) {
@@ -136,8 +135,10 @@ function recentStories(rows, asOf, vocab) {
  *                accounts, categories, samples: [{ headline, date, category, url, briefing }] }.
  */
 function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.date) > d ? dayOf(r.date) : d), "") } = {}) {
-  const vocab = vocabulary(rows);
-  const { stories, history } = recentStories(rows, asOf, vocab);
+  // Learn names from exactly the rows available that day, before deduplicating posts.
+  const dated = rows.filter((r) => r.date && dayOf(r.date) <= asOf);
+  const vocab = vocabulary(dated);
+  const { stories, history } = recentStories(dated, asOf, vocab);
   const perWeek = Array(WEEKS).fill(0);
   for (const s of stories) perWeek[s.week]++;
   const thisWeek = perWeek[WEEKS - 1];
