@@ -1,11 +1,12 @@
 # Cursor
 
-Cursor, the AI code editor. The 100 newest of 226 briefings that mention it, from every category, newest first.
+Cursor, the AI code editor. The 100 newest of 227 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-20 | [DBX lightweight database client supports 100+ databases](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-333.md#-dbx-lightweight-database-client-supports-100-databases) | AI Developer Tools |
 | 2026-12-16 | [viczx-sculpt – text-to-3D modelling engine announced, no GPU required](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-283.md#-viczx-sculpt--text-to-3d-modelling-engine-announced-no-gpu-required) | AI in Real Estate and Property Tech |
 | 2026-12-12 | [Laminary layer free beta with model connectors](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-laminary-layer-free-beta-with-model-connectors) | AI Developer Tools |
 | 2026-12-12 | [ElevenCreative integration steps for Claude and Cursor](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-300.md#-elevencreative-integration-steps-for-claude-and-cursor) | AI Holodeck and Virtual Worlds |
@@ -31,8 +32,8 @@ Cursor, the AI code editor. The 100 newest of 226 briefings that mention it, fro
 | 2026-11-07 | [Membase shared long-term memory layer announced, free and multi-model support](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-310.md#-membase-shared-long-term-memory-layer-announced-free-and-multi-model-support) | AI Developer Tools |
 | 2026-11-06 | [Swarms Skills released with 2 agent skills for marketplace access](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-273.md#-swarms-skills-released-with-2-agent-skills-for-marketplace-access) | AI for Content Creation and Marketing |
 | 2026-11-02 | [Runway is now on Cursor – single-plugin integration](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-274.md#-runway-is-now-on-cursor--single-plugin-integration) | AI Powered Film and Media |
-| 2026-11-02 | [EntelligenceAI Memory launch with shared memory, 53% fewer repeat errors](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-236.md#-entelligenceai-memory-launch-with-shared-memory-53-fewer-repeat-errors) | Tech Companies and News |
 | 2026-11-02 | [3D OS by Scenario open-sources full 3D studio with 80 skills](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-236.md#-3d-os-by-scenario-open-sources-full-3d-studio-with-80-skills) | Tech Companies and News |
+| 2026-11-02 | [EntelligenceAI Memory launch with shared memory, 53% fewer repeat errors](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-236.md#-entelligenceai-memory-launch-with-shared-memory-53-fewer-repeat-errors) | Tech Companies and News |
 | 2026-10-29 | [Vibecode adds app building from ChatGPT, Claude, Codex, Cursor](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-304.md#-vibecode-adds-app-building-from-chatgpt-claude-codex-cursor) | AI Developer Tools |
 | 2026-10-29 | [Vibecode adds multi-model app building from ChatGPT, Claude, Codex, Cursor](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-304.md#-vibecode-adds-multi-model-app-building-from-chatgpt-claude-codex-cursor) | AI Developer Tools |
 | 2026-10-29 | [Vibecode adds multi-model app building and in-chat preview](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-302.md#-vibecode-adds-multi-model-app-building-and-in-chat-preview) | AI Developer Tools |
@@ -59,8 +60,8 @@ Cursor, the AI code editor. The 100 newest of 226 briefings that mention it, fro
 | 2026-05-07 | [Cursor SDK - Agent Orchestration with /orchestrate](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-194.md#-cursor-sdk---agent-orchestration-with-orchestrate) | AI Developer Tools |
 | 2026-04-24 | [AI Video Generation - Cursor and Scenario](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-178.md#-ai-video-generation---cursor-and-scenario) | AI Holodeck and Virtual Worlds |
 | 2026-04-23 | [AI Development Strategy - Cursor and SpaceX Partnership](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-167.md#-ai-development-strategy---cursor-and-spacex-partnership) | Founders and Entrepreneurs |
-| 2026-04-22 | [AI Partnerships - Grok and Cursor Collaboration Model](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-184.md#-ai-partnerships---grok-and-cursor-collaboration-model) | Tech VIPs |
 | 2026-04-22 | [AI Collaboration - xAI and Cursor Partnership Structure](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-184.md#-ai-collaboration---xai-and-cursor-partnership-structure) | Tech VIPs |
+| 2026-04-22 | [AI Partnerships - Grok and Cursor Collaboration Model](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-184.md#-ai-partnerships---grok-and-cursor-collaboration-model) | Tech VIPs |
 | 2026-04-22 | [Technology Trends - Compute Power Dominance](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-166.md#-technology-trends---compute-power-dominance) | Founders and Entrepreneurs |
 | 2026-04-22 | [AI Development - SpaceX Acquires Coding Startup Cursor](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-165.md#-ai-development---spacex-acquires-coding-startup-cursor) | Investors and Venture Capital |
 | 2026-04-18 | [Cursor - AI Code Editor Features](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-166.md#-cursor---ai-code-editor-features) | Computer Vision and AI Applications |
@@ -70,8 +71,8 @@ Cursor, the AI code editor. The 100 newest of 226 briefings that mention it, fro
 | 2026-04-02 | [AI Development Tools - Cursor's Daily Utility](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-170.md#-ai-development-tools---cursors-daily-utility) | AI Consulting and Expertise |
 | 2026-02-18 | [Product Development - Internal Adoption & Quality Standards](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-141.md#-product-development---internal-adoption--quality-standards) | Founders and Entrepreneurs |
 | 2026-02-17 | [AI Model Integration - Sonnet 4.6 in Cursor AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-157.md#-ai-model-integration---sonnet-46-in-cursor-ai) | AI Companies and Ventures |
-| 2026-02-17 | [React Optimization - Vercel Plugin for Cursor](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-157.md#-react-optimization---vercel-plugin-for-cursor) | AI Companies and Ventures |
 | 2026-02-17 | [AWS Development - Agent Plugins for Cursor](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-157.md#-aws-development---agent-plugins-for-cursor) | AI Companies and Ventures |
+| 2026-02-17 | [React Optimization - Vercel Plugin for Cursor](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-157.md#-react-optimization---vercel-plugin-for-cursor) | AI Companies and Ventures |
 | 2026-02-16 | [CLI Automation - Live Output Streaming](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-155.md#-cli-automation---live-output-streaming) | AI Companies and Ventures |
 | 2026-02-12 | [Software Development - Future of Coding](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-137.md#-software-development---future-of-coding) | Investors and Venture Capital |
 | 2026-02-03 | [Product Development - Accelerating Build Speed with Cursor AI](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-138.md#-product-development---accelerating-build-speed-with-cursor-ai) | Founders and Entrepreneurs |
@@ -105,4 +106,3 @@ Cursor, the AI code editor. The 100 newest of 226 briefings that mention it, fro
 | 2025-03-06 | [AI Assistants - Claude and MCPs](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-021.md#-ai-assistants---claude-and-mcps) | AI Organizations and Media |
 | 2025-03-04 | [Tools - Cursor AI Agent Mode](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-020.md#-tools---cursor-ai-agent-mode) | AI Powered Film and Media |
 | 2025-03-02 | [Game Development - Cursor and Claude Sonnet 3.7](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-019.md#-game-development----cursor-and-claude-sonnet-37) | Spatial Computing |
-|  | [AI Model Updates - Claude Integration](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-249.md#-ai-model-updates---claude-integration) | AI Companies and Ventures |

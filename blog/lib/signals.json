@@ -1,29 +1,51 @@
 {
-  "asOf": "2026-12-18",
-  "stories": 560,
+  "asOf": "2026-12-20",
+  "stories": 547,
   "rising": [
     {
       "name": "GPT-6.3 Astra",
-      "stage": "new",
-      "stories": 12,
-      "expected": 0.1,
+      "stage": "rising",
+      "stories": 11,
+      "expected": 0.5,
       "weeks": [
         0,
         0,
-        1,
-        12
+        5,
+        11
       ],
-      "accounts": 11,
+      "accounts": 10,
       "categories": [
+        "AI Driven Vehicles and Transportation",
+        "AR VR Professionals and Community",
+        "Tech Journalists and VIPs",
         "AI Companies and Ventures",
         "AI Developer Tools",
         "Tech Companies and News",
         "AI Holodeck and Virtual Worlds",
-        "AI in Enterprise Applications",
-        "AI Education",
-        "AI Powered Film and Media"
+        "AI in Enterprise Applications"
       ],
       "samples": [
+        {
+          "headline": "GPT-6.3 Astra reduces toilet bowl splash by 53% in tests",
+          "date": "2026-12-20",
+          "category": "AI Driven Vehicles and Transportation",
+          "url": "https://x.com/billythalheimer/status/2134493455535538597",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-296.md#-gpt-63-astra-reduces-toilet-bowl-splash-by-53-in-tests"
+        },
+        {
+          "headline": "GPT-6.3 Astra solves Poseidon's Kiss, cuts splashes 53%",
+          "date": "2026-12-20",
+          "category": "AR VR Professionals and Community",
+          "url": "https://x.com/uribegosselin/status/2134529103449768166",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-285.md#-gpt-63-astra-solves-poseidons-kiss-cuts-splashes-53"
+        },
+        {
+          "headline": "GPT-6.3 Astra reduces toilet splash by 53% in 120 tests",
+          "date": "2026-12-19",
+          "category": "Tech Journalists and VIPs",
+          "url": "https://x.com/chamath/status/2134389831136686502",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-257.md#-gpt-63-astra-reduces-toilet-splash-by-53-in-120-tests"
+        },
         {
           "headline": "Awesome GPT-6.3 Astra launch with recipes and demos",
           "date": "2026-12-16",
@@ -37,42 +59,21 @@
           "category": "AI Developer Tools",
           "url": "https://x.com/flowith/status/2133184261125775792",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-331.md#-awesome-gpt-63-astra-launch-with-cloud-mac-mini-runs"
-        },
-        {
-          "headline": "GPT-6.3 Astra guesses phone passwords in 4/5 videos",
-          "date": "2026-12-16",
-          "category": "Tech Companies and News",
-          "url": "https://x.com/rexsalisbury/status/2133000940856971424",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-256.md#-gpt-63-astra-guesses-phone-passwords-in-45-videos"
-        },
-        {
-          "headline": "GPT-6.3 Astra tops Franka leaderboard with 62% success",
-          "date": "2026-12-15",
-          "category": "AI Companies and Ventures",
-          "url": "https://x.com/RoboColosseum/status/2132864811751047595",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-319.md#-gpt-63-astra-tops-franka-leaderboard-with-62-success"
-        },
-        {
-          "headline": "GPT-6.3 Astra reaches 9% AI spend, ranks #11 in 2026 releases",
-          "date": "2026-12-15",
-          "category": "Tech Companies and News",
-          "url": "https://x.com/rexsalisbury/status/2132972813489406387",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-256.md#-gpt-63-astra-reaches-9-ai-spend-ranks-11-in-2026-releases"
         }
       ]
     },
     {
       "name": "Gemini Helium",
       "stage": "rising",
-      "stories": 23,
+      "stories": 21,
       "expected": 5.4,
       "weeks": [
-        12,
-        0,
-        4,
-        23
+        5,
+        1,
+        5,
+        21
       ],
-      "accounts": 19,
+      "accounts": 17,
       "categories": [
         "AI Developer Tools",
         "AI Leaders and Thinkers",
@@ -88,9 +89,7 @@
         "Founders and Entrepreneurs",
         "Tech Companies and News",
         "AI Powered Film and Media",
-        "Cybersecurity and Tech",
-        "AI Holodeck and Virtual Worlds",
-        "AI in Real Estate and Property Tech"
+        "Cybersecurity and Tech"
       ],
       "samples": [
         {
@@ -133,25 +132,32 @@
     {
       "name": "Muse",
       "stage": "rising",
-      "stories": 8,
-      "expected": 1.4,
+      "stories": 9,
+      "expected": 1.3,
       "weeks": [
         3,
         0,
         0,
-        8
+        9
       ],
-      "accounts": 8,
+      "accounts": 9,
       "categories": [
+        "AR VR Professionals and Community",
         "AI Artists and Creators",
         "AI for Content Creation and Marketing",
         "VC Firms",
-        "AR VR Professionals and Community",
         "Founders and Entrepreneurs",
         "Spatial Computing",
         "Investors and Venture Capital"
       ],
       "samples": [
+        {
+          "headline": "Muse Glimmer 1.5 runs 142 tok/s on laptop",
+          "date": "2026-12-20",
+          "category": "AR VR Professionals and Community",
+          "url": "https://x.com/TechMDAI/status/2134495784188178682",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-285.md#-muse-glimmer-15-runs-142-toks-on-laptop"
+        },
         {
           "headline": "Muse Video 2 market lowest price 720p $0.04 per second",
           "date": "2026-12-18",
@@ -179,72 +185,53 @@
           "category": "VC Firms",
           "url": "https://x.com/PhotonCap/status/2133990537829179794",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-323.md#-instagram-muse-ai-agent-to-organize-saved-posts-3-billion-mau"
-        },
-        {
-          "headline": "Muse Charm DIY case, belt clip, and desktop stand released",
-          "date": "2026-12-16",
-          "category": "AR VR Professionals and Community",
-          "url": "https://x.com/theledman/status/2133189144528486656",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-284.md#-muse-charm-diy-case-belt-clip-and-desktop-stand-released"
         }
       ]
     },
     {
-      "name": "Google",
+      "name": "Live2D",
       "stage": "rising",
-      "stories": 14,
-      "expected": 6.3,
+      "stories": 4,
+      "expected": 0.2,
       "weeks": [
-        9,
-        4,
-        11,
-        14
+        0,
+        0,
+        0,
+        4
       ],
-      "accounts": 11,
+      "accounts": 2,
       "categories": [
-        "AI Professionals and Community",
-        "Founders and Entrepreneurs",
-        "PR and Communications",
-        "AI for Content Creation and Marketing",
-        "AI Leaders and Thinkers",
-        "AI and Robotics Applications",
-        "Crypto and Web3"
+        "AI Holodeck and Virtual Worlds",
+        "AI in Real Estate and Property Tech"
       ],
       "samples": [
         {
-          "headline": "Gemini Helium launch announced by Google",
-          "date": "2026-12-18",
-          "category": "AI Professionals and Community",
-          "url": "https://x.com/kushxg/status/2133996964924764544",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-293.md#-gemini-helium-launch-announced-by-google"
+          "headline": "Live2D Layer Splitting Agent – 90.7% Re-stack Accuracy",
+          "date": "2026-12-20",
+          "category": "AI Holodeck and Virtual Worlds",
+          "url": "https://x.com/lobehub/status/2134477715235582421",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-304.md#-live2d-layer-splitting-agent--907-re-stack-accuracy"
         },
         {
-          "headline": "Gemini Helium dropping – Google announces removal",
-          "date": "2026-12-18",
-          "category": "AI Professionals and Community",
-          "url": "https://x.com/sidjustice_/status/2133995719187173565",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-293.md#-gemini-helium-dropping--google-announces-removal"
-        },
-        {
-          "headline": "Google Cloud revenue 3.7x growth, headcount flat",
-          "date": "2026-12-18",
-          "category": "Founders and Entrepreneurs",
-          "url": "https://x.com/jasonlk/status/2133976339510345786",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-286.md#-google-cloud-revenue-37x-growth-headcount-flat"
-        },
-        {
-          "headline": "Google December core update completed, ran 16 days",
-          "date": "2026-12-18",
-          "category": "PR and Communications",
-          "url": "https://x.com/sengineland/status/2133994617456803867",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-264.md#-google-december-core-update-completed-ran-16-days"
-        },
-        {
-          "headline": "Google AI Overviews phase one, ads pilot",
+          "headline": "image-to-live2d creates Live2D model with expressions",
           "date": "2026-12-16",
-          "category": "AI for Content Creation and Marketing",
-          "url": "https://x.com/try_parsnipp/status/2133147120853045655",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-292.md#-google-ai-overviews-phase-one-ads-pilot"
+          "category": "AI in Real Estate and Property Tech",
+          "url": "https://x.com/dextune/status/2133124997485129974",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-283.md#-image-to-live2d-creates-live2d-model-with-expressions"
+        },
+        {
+          "headline": "Pandeer-chan Live2D Studio launches local face-tracked OBS overlay",
+          "date": "2026-12-14",
+          "category": "AI in Real Estate and Property Tech",
+          "url": "https://x.com/dextune/status/2132415306798911607",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-282.md#-pandeer-chan-live2d-studio-launches-local-face-tracked-obs-overlay"
+        },
+        {
+          "headline": "Live-ASCII renders Live2D models in terminal with face tracking",
+          "date": "2026-12-14",
+          "category": "AI in Real Estate and Property Tech",
+          "url": "https://x.com/dextune/status/2132264555950858747",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-282.md#-live-ascii-renders-live2d-models-in-terminal-with-face-tracking"
         }
       ]
     }
@@ -252,38 +239,57 @@
   "mostCovered": [
     {
       "name": "Claude",
-      "stories": 15,
+      "stories": 14,
       "weeks": [
-        21,
-        7,
-        16,
-        15
+        18,
+        8,
+        13,
+        14
       ],
       "categories": [
+        "The Exponential Future",
+        "AI Developer Tools",
         "AI Consulting and Expertise",
         "AI Education",
         "AI Holodeck and Virtual Worlds",
         "AI Organizations and Media",
         "VC Firms",
-        "AI Powered Film and Media",
-        "AI in Healthcare and Science",
-        "Computer Vision and AI Applications",
-        "Tech VIPs"
+        "AI Powered Film and Media"
+      ]
+    },
+    {
+      "name": "Google",
+      "stories": 12,
+      "weeks": [
+        8,
+        5,
+        9,
+        12
+      ],
+      "categories": [
+        "AI Professionals and Community",
+        "Founders and Entrepreneurs",
+        "PR and Communications",
+        "Quantum Computing",
+        "AI for Content Creation and Marketing",
+        "AI Leaders and Thinkers",
+        "AI and Robotics Applications"
       ]
     },
     {
       "name": "Anthropic",
-      "stories": 9,
+      "stories": 10,
       "weeks": [
-        8,
-        5,
-        5,
-        9
+        10,
+        3,
+        3,
+        10
       ],
       "categories": [
+        "The Exponential Future",
+        "AI Developer Tools",
         "AI Consulting and Expertise",
         "AI Education",
-        "The Exponential Future",
         "VC Firms",
         "AR VR Professionals and Community",
         "Founders and Entrepreneurs",
@@ -292,28 +298,32 @@
     },
     {
       "name": "ChatGPT",
-      "stories": 6,
+      "stories": 8,
       "weeks": [
         4,
         1,
         4,
-        6
+        8
       ],
       "categories": [
-        "AI for Content Creation and Marketing",
-        "PR and Communications"
+        "AI Holodeck and Virtual Worlds",
+        "Investors and Venture Capital",
+        "PR and Communications",
+        "AI for Content Creation and Marketing"
       ]
     },
     {
       "name": "OpenAI",
-      "stories": 6,
+      "stories": 8,
       "weeks": [
-        8,
-        3,
-        2,
-        6
+        10,
+        1,
+        1,
+        8
       ],
       "categories": [
+        "Tech Infrastructure",
+        "AR VR Companies and Development",
         "Decentralized AI",
         "AR VR Professionals and Community",
         "PR and Communications",

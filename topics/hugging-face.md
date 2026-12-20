@@ -1,11 +1,13 @@
 # Hugging Face
 
-Hugging Face: the Hub, its libraries and the models shared there. The 100 newest of 243 briefings that mention it, from every category, newest first.
+Hugging Face: the Hub, its libraries and the models shared there. The 100 newest of 245 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-20 | [NostrFace archive of open-weight models and datasets released](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-333.md#-nostrface-archive-of-open-weight-models-and-datasets-released) | AI Developer Tools |
+| 2026-12-20 | [EcoHuman-1 release and benchmark result](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-294.md#-ecohuman-1-release-and-benchmark-result) | AI for Content Creation and Marketing |
 | 2026-12-18 | [Mistral 5 preview launches two open-weight MoE models](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-291.md#-mistral-5-preview-launches-two-open-weight-moe-models) | AI Consulting and Expertise |
 | 2026-12-16 | [JFrog AI Security routes HuggingFace models, flags 495 malicious models](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-296.md#-jfrog-ai-security-routes-huggingface-models-flags-495-malicious-models) | Tech Infrastructure |
 | 2026-12-10 | [PirateFace – KYC bill for open-weight models introduced in Congress](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-320.md#-pirateface--kyc-bill-for-open-weight-models-introduced-in-congress) | Tech VIPs |
@@ -100,9 +102,7 @@ Hugging Face: the Hub, its libraries and the models shared there. The 100 newest
 | 2026-05-07 | [AI Benchmarking - Leaderboards and Evaluation](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-197.md#-ai-benchmarking---leaderboards-and-evaluation) | Tech VIPs |
 | 2026-05-07 | [Multimodal AI - SenseNovaU1 Model](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-177.md#-multimodal-ai---sensenovau1-model) | Computer Vision and AI Applications |
 | 2026-05-05 | [AI/ML Platforms - Hugging Face Space Recognition](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-186.md#-aiml-platforms---hugging-face-space-recognition) | AI Powered Film and Media |
-| 2026-04-24 | [AI Model Performance - DeepSeek-V4 Trending Status](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-186.md#-ai-model-performance---deepseek-v4-trending-status) | Tech VIPs |
 | 2026-04-24 | [AI Model Evaluation - DeepSeek-V4 Benchmarks](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-186.md#-ai-model-evaluation---deepseek-v4-benchmarks) | Tech VIPs |
+| 2026-04-24 | [AI Model Performance - DeepSeek-V4 Trending Status](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-186.md#-ai-model-performance---deepseek-v4-trending-status) | Tech VIPs |
 | 2026-04-22 | [AI Models - Qwen3.6-35B-A3B Trends](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-180.md#-ai-models---qwen36-35b-a3b-trends) | AI Developer Tools |
 | 2026-04-21 | [AI Agents - Defensive Cybersecurity & Openness](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-150.md#-ai-agents---defensive-cybersecurity--openness) | Cybersecurity and Tech |
-| 2026-04-14 | [ML Deployment - GPU Kernel Management on Hugging Face Hub](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-164.md#-ml-deployment---gpu-kernel-management-on-hugging-face-hub) | Computer Vision and AI Applications |
-| 2026-04-14 | [ML Optimization - Training Loop Enhancement with Kernels](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-164.md#-ml-optimization---training-loop-enhancement-with-kernels) | Computer Vision and AI Applications |

@@ -1,22 +1,22 @@
 # Signals: what is accelerating in AI
 
-<sub>Week to 2026-12-18 · 560 stories · counted from the briefings, not written by a model. JSON: [signals/signals.json](signals/signals.json) · page: [blogs.drix10.com/signals](https://blogs.drix10.com/signals). See [Method](#method).</sub>
+<sub>Week to 2026-12-20 · 547 stories · counted from the briefings, not written by a model. JSON: [signals/signals.json](signals/signals.json) · page: [blogs.drix10.com/signals](https://blogs.drix10.com/signals). See [Method](#method).</sub>
 
 ## Rising
 
-### GPT-6.3 Astra · new
+### GPT-6.3 Astra
 
-<sub>12 stories this week (usual: 0.1) · 11 accounts · 0 → 0 → 1 → 12 stories a week</sub>
+<sub>11 stories this week (usual: 0.5) · 10 accounts · 0 → 0 → 5 → 11 stories a week</sub>
 
+- 2026-12-20 · [GPT-6.3 Astra reduces toilet bowl splash by 53% in tests](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-296.md#-gpt-63-astra-reduces-toilet-bowl-splash-by-53-in-tests) · [post](https://x.com/billythalheimer/status/2134493455535538597) <sub>AI Driven Vehicles and Transportation</sub>
+- 2026-12-20 · [GPT-6.3 Astra solves Poseidon's Kiss, cuts splashes 53%](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-285.md#-gpt-63-astra-solves-poseidons-kiss-cuts-splashes-53) · [post](https://x.com/uribegosselin/status/2134529103449768166) <sub>AR VR Professionals and Community</sub>
+- 2026-12-19 · [GPT-6.3 Astra reduces toilet splash by 53% in 120 tests](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-257.md#-gpt-63-astra-reduces-toilet-splash-by-53-in-120-tests) · [post](https://x.com/chamath/status/2134389831136686502) <sub>Tech Journalists and VIPs</sub>
 - 2026-12-16 · [Awesome GPT-6.3 Astra launch with recipes and demos](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-319.md#-awesome-gpt-63-astra-launch-with-recipes-and-demos) · [post](https://x.com/matrix_build/status/2133185786397020320) <sub>AI Companies and Ventures</sub>
 - 2026-12-16 · [Awesome GPT-6.3 Astra launch with cloud Mac mini runs](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-331.md#-awesome-gpt-63-astra-launch-with-cloud-mac-mini-runs) · [post](https://x.com/flowith/status/2133184261125775792) <sub>AI Developer Tools</sub>
-- 2026-12-16 · [GPT-6.3 Astra guesses phone passwords in 4/5 videos](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-256.md#-gpt-63-astra-guesses-phone-passwords-in-45-videos) · [post](https://x.com/rexsalisbury/status/2133000940856971424) <sub>Tech Companies and News</sub>
-- 2026-12-15 · [GPT-6.3 Astra tops Franka leaderboard with 62% success](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-319.md#-gpt-63-astra-tops-franka-leaderboard-with-62-success) · [post](https://x.com/RoboColosseum/status/2132864811751047595) <sub>AI Companies and Ventures</sub>
-- 2026-12-15 · [GPT-6.3 Astra reaches 9% AI spend, ranks #11 in 2026 releases](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-256.md#-gpt-63-astra-reaches-9-ai-spend-ranks-11-in-2026-releases) · [post](https://x.com/rexsalisbury/status/2132972813489406387) <sub>Tech Companies and News</sub>
 
 ### Gemini Helium
 
-<sub>23 stories this week (usual: 5.4) · 19 accounts · 12 → 0 → 4 → 23 stories a week</sub>
+<sub>21 stories this week (usual: 5.4) · 17 accounts · 5 → 1 → 5 → 21 stories a week</sub>
 
 - 2026-12-18 · [Gemini Helium matches Hydrogen with 40% fewer tokens](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-332.md#-gemini-helium-matches-hydrogen-with-40-fewer-tokens) · [post](https://x.com/AIinPublic/status/2133995615319474227) <sub>AI Developer Tools</sub>
 - 2026-12-18 · [Gemini Helium model launch with $1.5 in, $7 out pricing](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-321.md#-gemini-helium-model-launch-with-15-in-7-out-pricing) · [post](https://x.com/suroorwijdan/status/2133995208203518305) <sub>AI Leaders and Thinkers</sub>
@@ -26,32 +26,32 @@
 
 ### Muse
 
-<sub>8 stories this week (usual: 1.4) · 8 accounts · 3 → 0 → 0 → 8 stories a week</sub>
+<sub>9 stories this week (usual: 1.3) · 9 accounts · 3 → 0 → 0 → 9 stories a week</sub>
 
+- 2026-12-20 · [Muse Glimmer 1.5 runs 142 tok/s on laptop](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-285.md#-muse-glimmer-15-runs-142-toks-on-laptop) · [post](https://x.com/TechMDAI/status/2134495784188178682) <sub>AR VR Professionals and Community</sub>
 - 2026-12-18 · [Muse Video 2 market lowest price 720p $0.04 per second](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-291.md#-muse-video-2-market-lowest-price-720p-004-per-second) · [post](https://x.com/Artoid_XYZ/status/2133997447714427264) <sub>AI Artists and Creators</sub>
 - 2026-12-18 · [Muse Video 2 cost $0.04 per second at 720p](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-291.md#-muse-video-2-cost-004-per-second-at-720p) · [post](https://x.com/ZephyraLeigh/status/2133996970607820847) <sub>AI Artists and Creators</sub>
 - 2026-12-18 · [Muse 2 Video $0.04 per second pricing on Arcads](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-293.md#-muse-2-video-004-per-second-pricing-on-arcads) · [post](https://x.com/arcads_ai/status/2133984996205768856) <sub>AI for Content Creation and Marketing</sub>
 - 2026-12-18 · [Instagram Muse AI agent to organize saved posts, 3 billion MAU](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-323.md#-instagram-muse-ai-agent-to-organize-saved-posts-3-billion-mau) · [post](https://x.com/PhotonCap/status/2133990537829179794) <sub>VC Firms</sub>
-- 2026-12-16 · [Muse Charm DIY case, belt clip, and desktop stand released](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-284.md#-muse-charm-diy-case-belt-clip-and-desktop-stand-released) · [post](https://x.com/theledman/status/2133189144528486656) <sub>AR VR Professionals and Community</sub>
 
-### Google
+### Live2D
 
-<sub>14 stories this week (usual: 6.3) · 11 accounts · 9 → 4 → 11 → 14 stories a week</sub>
+<sub>4 stories this week (usual: 0.2) · 2 accounts · 0 → 0 → 0 → 4 stories a week</sub>
 
-- 2026-12-18 · [Gemini Helium launch announced by Google](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-293.md#-gemini-helium-launch-announced-by-google) · [post](https://x.com/kushxg/status/2133996964924764544) <sub>AI Professionals and Community</sub>
-- 2026-12-18 · [Gemini Helium dropping – Google announces removal](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-293.md#-gemini-helium-dropping--google-announces-removal) · [post](https://x.com/sidjustice_/status/2133995719187173565) <sub>AI Professionals and Community</sub>
-- 2026-12-18 · [Google Cloud revenue 3.7x growth, headcount flat](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-286.md#-google-cloud-revenue-37x-growth-headcount-flat) · [post](https://x.com/jasonlk/status/2133976339510345786) <sub>Founders and Entrepreneurs</sub>
-- 2026-12-18 · [Google December core update completed, ran 16 days](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-264.md#-google-december-core-update-completed-ran-16-days) · [post](https://x.com/sengineland/status/2133994617456803867) <sub>PR and Communications</sub>
-- 2026-12-16 · [Google AI Overviews phase one, ads pilot](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-292.md#-google-ai-overviews-phase-one-ads-pilot) · [post](https://x.com/try_parsnipp/status/2133147120853045655) <sub>AI for Content Creation and Marketing</sub>
+- 2026-12-20 · [Live2D Layer Splitting Agent – 90.7% Re-stack Accuracy](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-304.md#-live2d-layer-splitting-agent--907-re-stack-accuracy) · [post](https://x.com/lobehub/status/2134477715235582421) <sub>AI Holodeck and Virtual Worlds</sub>
+- 2026-12-16 · [image-to-live2d creates Live2D model with expressions](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-283.md#-image-to-live2d-creates-live2d-model-with-expressions) · [post](https://x.com/dextune/status/2133124997485129974) <sub>AI in Real Estate and Property Tech</sub>
+- 2026-12-14 · [Pandeer-chan Live2D Studio launches local face-tracked OBS overlay](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-282.md#-pandeer-chan-live2d-studio-launches-local-face-tracked-obs-overlay) · [post](https://x.com/dextune/status/2132415306798911607) <sub>AI in Real Estate and Property Tech</sub>
+- 2026-12-14 · [Live-ASCII renders Live2D models in terminal with face tracking](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-282.md#-live-ascii-renders-live2d-models-in-terminal-with-face-tracking) · [post](https://x.com/dextune/status/2132264555950858747) <sub>AI in Real Estate and Property Tech</sub>
 
 ## Most covered this week
 
 | Name | Stories | Last four weeks |
 | --- | ---: | --- |
-| Claude | 15 | 21 → 7 → 16 → 15 |
-| Anthropic | 9 | 8 → 5 → 5 → 9 |
-| ChatGPT | 6 | 4 → 1 → 4 → 6 |
-| OpenAI | 6 | 8 → 3 → 2 → 6 |
+| Claude | 14 | 18 → 8 → 13 → 14 |
+| Google | 12 | 8 → 5 → 9 → 12 |
+| Anthropic | 10 | 10 → 3 → 3 → 10 |
+| ChatGPT | 8 | 4 → 1 → 4 → 8 |
+| OpenAI | 8 | 10 → 1 → 1 → 8 |
 
 ## Method
 
