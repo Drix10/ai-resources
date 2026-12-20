@@ -225,7 +225,7 @@ paths:
           example: ai-developer-tools
         - name: limit
           in: query
-          description: Maximum number of rising names, 1-100 (default 20). A value that is not a whole number from 1 to 100 is a 400.
+          description: Maximum number of rising names, 1-100 (default 20). A value that is not a whole number of at least 1 is a 400; a larger one is capped at 100.
           schema:
             type: integer
             minimum: 1

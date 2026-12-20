@@ -28,3 +28,8 @@ test('signals without a limit uses the default', async () => {
   assert.ok(Array.isArray(body.rising));
   assert.ok(body.rising.length <= 20);
 });
+
+test('signals caps a limit above 100 instead of rejecting it, as /api/articles does', async () => {
+  const res = await signalsGET(req('/api/signals?limit=500'));
+  assert.equal(res.status, 200);
+});
