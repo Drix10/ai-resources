@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { checkRateLimit, getClientIp } from '@/lib/rate-limiter';
 import { getSignals, isStale } from '@/lib/signals';
-import { API_HEADERS, LICENSE_NOTE } from '@/lib/api';
+import { API_HEADERS, LICENSE_NOTE, NOT_FOUND_HEADERS } from '@/lib/api';
 import { findCategory, inSignalCategory } from '@/lib/filters';
 import { getAllCategories } from '@/lib/markdown';
 
@@ -22,7 +22,8 @@ export async function GET(request: NextRequest) {
   const found = raw ? findCategory(raw, getAllCategories()) : null;
   if (raw && !found) {
     const categories = getAllCategories().map((c) => c.slug);
-    return NextResponse.json({ error: `Unknown category "${raw}". Valid slugs: ${categories.join(', ')}`, categories }, { status: 400, headers: API_HEADERS });
+    // A category that does not exist today can exist tomorrow, so a CDN must not keep the 400.
+    return NextResponse.json({ error: `Unknown category "${raw}". Valid slugs: ${categories.join(', ')}`, categories }, { status: 400, headers: NOT_FOUND_HEADERS });
   }
   const file = getSignals();
   if (!file) {

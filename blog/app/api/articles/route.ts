@@ -34,7 +34,8 @@ export async function GET(request: NextRequest) {
   const category = (p.get('category') || '').trim().slice(0, 80);
   if (category && !findCategory(category, getAllCategories())) {
     const categories = getAllCategories().map((c) => c.slug);
-    return NextResponse.json({ error: `Unknown category "${category}". Valid slugs: ${categories.join(', ')}`, categories }, { status: 400, headers: API_HEADERS });
+    // A category that does not exist today can exist tomorrow, so a CDN must not keep the 400.
+    return NextResponse.json({ error: `Unknown category "${category}". Valid slugs: ${categories.join(', ')}`, categories }, { status: 400, headers: NOT_FOUND_HEADERS });
   }
   const since = (p.get('since') || '').trim().slice(0, 40); // long enough that trailing junk is not cut off and accepted
   if (since && !isRealDate(since)) {
