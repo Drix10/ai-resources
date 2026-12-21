@@ -3,8 +3,7 @@ const crypto = require("crypto");
 const fs = require("fs");
 const path = require("path");
 const config = require("../../config");
-const { logger, handleError, generateSeoSlug, digestLead, rebuildBlogIndex, redactSecrets, blogDir } = require("../utils/helpers");
-const syndicationService = require("./syndication");
+const { logger, handleError, generateSeoSlug, rebuildBlogIndex, redactSecrets, blogDir } = require("../utils/helpers");
 
 // Files are zero-padded to 3 digits but keep growing past 999
 // (resources-1000.md), so match 3 or more digits.
@@ -45,7 +44,7 @@ const digestHeadlines = (markdown, max = README_HEADLINES_PER_CATEGORY) =>
 
 // The blog's page for a category (same slug rule as the blog index), or null without a blog address.
 const blogCategoryUrl = (name) => {
-  const base = config.syndication?.canonicalBaseUrl;
+  const base = config.blog.canonicalBaseUrl;
   if (!base) return null;
   const slug = String(name).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80);
   return `${base}/categories/${slug}`;
@@ -74,7 +73,7 @@ const renderCategoryIndex = (sections) => {
 const readmeFooter = (owner, repo) => {
   const home = `https://github.com/${owner}/${repo}`;
   const by = config.author?.name ? ` © ${config.author.name}` : "";
-  const blog = config.syndication?.canonicalBaseUrl;
+  const blog = config.blog.canonicalBaseUrl;
   const more = [
     blog && `[Read on the blog](${blog})`,
     blog && `[RSS feed](${blog}/rss.xml)`,
@@ -243,8 +242,8 @@ class GithubService {
       throw error;
     }
 
-    // The sources are consumed the moment the branch holds the files: before the local copies, the
-    // DEV.to queue or any post, so a crash in between cannot leave them to be curated again.
+    // The sources are consumed the moment the branch holds the files: before the local copies or any
+    // post, so a crash in between cannot leave them to be curated again.
     if (onCommitted) {
       try {
         await onCommitted(preparedItems);
@@ -253,7 +252,7 @@ class GithubService {
       }
     }
 
-    // 3. Post-commit operations for each file (local blog copy & syndication)
+    // 3. Post-commit: the local blog copy of each file
     for (const item of preparedItems) {
       try {
         const localBlogContentDir = path.join(blogDir(), "content", item.decodedFolder);
@@ -270,26 +269,6 @@ class GithubService {
       rebuildBlogIndex();
     } catch (idxErr) {
       logger.warn(`Blog index rebuild warning (non-fatal): ${idxErr.message}`);
-    }
-
-    // DEV.to is only queued here: the canonical blog page does not exist until the blog is
-    // pushed and deployed. syndicationService.processQueue() posts once that URL is live.
-    for (const item of preparedItems) {
-      try {
-        // The lead item's headline and summary are the search title and snippet, as on the blog page.
-        const lead = digestLead(item.content);
-        await syndicationService.queueMarkdownArticle({
-          title: lead.title || `${item.decodedFolder} #${item.nextNumber}`,
-          description: lead.summary,
-          markdown: item.content,
-          tags: syndicationService.topicTags(item.decodedFolder),
-          category: item.decodedFolder,
-          relativePath: item.filePath,
-          seoSlug: item.seoSlug,
-        });
-      } catch (err) {
-        logger.warn(`Syndication queue error (non-fatal): ${err.message}`);
-      }
     }
 
     return preparedItems.map(it => ({
@@ -345,7 +324,7 @@ class GithubService {
         const titleMatch = content.match(/^#\s+(.+)$/m) || content.match(/^###\s+(.+)$/m);
         const rawTitle = titleMatch ? titleMatch[1] : (`${decodedFolder} #${nextNumber}`);
         seoSlug = generateSeoSlug(rawTitle, content, fileName, decodedFolder);
-        const blogArticleUrl = config.syndication.canonicalBaseUrl ? `${config.syndication.canonicalBaseUrl}/articles/${categorySlug}/${seoSlug}` : "";
+        const blogArticleUrl = config.blog.canonicalBaseUrl ? `${config.blog.canonicalBaseUrl}/articles/${categorySlug}/${seoSlug}` : "";
         const footer = articleFooter(blogArticleUrl);
 
         if (footer && !content.includes("Read More & Connect") && !content.includes("Read on the AI Knowledge Hub")) {

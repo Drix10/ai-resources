@@ -771,7 +771,7 @@ class LLMService {
     if ([title, summary, ...points.map((p) => `${p.label} ${p.text}`)].some((t) => /<[A-Za-z/!?]|`|\]\(|\[[^\]]*\]/.test(t))) {
       errors.push("Use plain text only: no HTML, backticks, brackets or links.");
     }
-    // GitHub, DEV.to and the blog autolink bare URLs, www. hosts and emails; the only links an
+    // GitHub and the blog autolink bare URLs, www. hosts and emails; the only links an
     // article carries are the resources built in code from the post itself.
     const link = body.match(ARTICLE_LINK_RE);
     if (link) errors.push(`Do not write web addresses, domains or emails ("${link[0]}"); the sources are linked separately.`);
@@ -1326,7 +1326,7 @@ ${feedback.length ? `\nYour previous attempt was rejected. Fix this:\n${feedback
     };
     await Promise.all(Array.from({ length: Math.min(concurrency, entries.length) }, worker));
     // The most substantive item leads: its title and first sentence become the page's search title,
-    // meta description, URL slug and DEV.to title. Ties keep source order.
+    // meta description and URL slug. Ties keep source order.
     const articles = results.map((md, i) => ({ md, i, value: contexts[i]?.value || 0 }))
       .filter((a) => a.md)
       .sort((a, b) => b.value - a.value || a.i - b.i);
