@@ -844,7 +844,7 @@ class TwitterService {
             if (isSessionError(e)) throw e;
           }
           stallSteps++;
-          if (atEnd) endStallSteps++;
+          endStallSteps = atEnd ? endStallSteps + 1 : 0;
           if (endStallSteps >= END_STALL_STEPS || stallSteps >= MAX_STALL_STEPS) {
             logger.info("No more posts loading at the end of the list, finishing list.");
             break;
