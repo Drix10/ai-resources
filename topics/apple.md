@@ -1,11 +1,14 @@
 # Apple
 
-Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 712 briefings that mention it, from every category, newest first.
+Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 715 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-21 | [Apple Vision Pro availability reduced, Muse on Meta glasses](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-291.md#-apple-vision-pro-availability-reduced-muse-on-meta-glasses) | AR VR Companies and Development |
+| 2026-12-21 | [3D printing goes metal: the advance that could show up in your next smartphone or watch](https://github.com/Drix10/ai-resources/blob/main/Neuroscience%20and%20AI/resources-268.md#-3d-printing-goes-metal-the-advance-that-could-show-up-in-your-next-smartphone-or-watch) | Neuroscience and AI |
+| 2026-12-21 | [scenery_app adds MCP for AI agent editing in Apple Vision Pro](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-262.md#-scenery_app-adds-mcp-for-ai-agent-editing-in-apple-vision-pro) | Spatial Computing |
 | 2026-12-20 | [Ardia open-source Chromium browser with Arc-style sidebar](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-316.md#-ardia-open-source-chromium-browser-with-arc-style-sidebar) | AI Organizations and Media |
 | 2026-12-20 | [Muse Glimmer 1.5 runs 142 tok/s on laptop](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-285.md#-muse-glimmer-15-runs-142-toks-on-laptop) | AR VR Professionals and Community |
 | 2026-12-19 | [The Vanishing Edge Apple Immersive Video free 27-minute launch](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-290.md#-the-vanishing-edge-apple-immersive-video-free-27-minute-launch) | AR VR Companies and Development |
@@ -103,6 +106,3 @@ Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 712 br
 | 2026-09-30 | [Tech News - Apple Pay in India](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-284.md#-tech-news---apple-pay-in-india) | Tech VIPs |
 | 2026-09-29 | [Tech News - Meta VR Glasses](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-250.md#-tech-news---meta-vr-glasses) | AR VR Professionals and Community |
 | 2026-09-29 | [America.gov - Rebooting the Federal Government](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-247.md#-americagov---rebooting-the-federal-government) | Crypto and Web3 |
-| 2026-09-29 | [Measure Reality with Apple Vision Pro](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-226.md#-measure-reality-with-apple-vision-pro) | Tech Companies and News |
-| 2026-09-28 | [Apple's Reality Composer Pro 3 and Vision Pro](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-226.md#-apples-reality-composer-pro-3-and-vision-pro) | Spatial Computing |
-| 2026-09-27 | [GPT-6 Astra on Apple Vision Pro](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-285.md#-gpt-6-astra-on-apple-vision-pro) | Devs, Designers, DevRel |

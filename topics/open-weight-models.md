@@ -1,11 +1,12 @@
 # Open-weight models
 
-Models whose weights anyone can download. The 100 newest of 363 briefings that mention it, from every category, newest first.
+Models whose weights anyone can download. The 100 newest of 364 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-21 | [Iris-360 Dev open weights release, runs on 16GB GPU](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-305.md#-iris-360-dev-open-weights-release-runs-on-16gb-gpu) | AI Holodeck and Virtual Worlds |
 | 2026-12-20 | [NostrFace archive of open-weight models and datasets released](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-333.md#-nostrface-archive-of-open-weight-models-and-datasets-released) | AI Developer Tools |
 | 2026-12-20 | [EcoHuman-1 release and benchmark result](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-294.md#-ecohuman-1-release-and-benchmark-result) | AI for Content Creation and Marketing |
 | 2026-12-18 | [Mistral 5 Nano new open-weight model 95B 6.7B active](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-305.md#-mistral-5-nano-new-open-weight-model-95b-67b-active) | AI in Healthcare and Science |
@@ -105,4 +106,3 @@ Models whose weights anyone can download. The 100 newest of 363 briefings that m
 | 2026-09-25 | [AI Metrics - 33ms Open-Weight Decision Models](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-223.md#-ai-metrics---33ms-open-weight-decision-models) | Tech Journalists and VIPs |
 | 2026-09-24 | [AI - AI's Jagged Frontier Captures Uneven Progress](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-280.md#-ai---ais-jagged-frontier-captures-uneven-progress) | AI Developer Tools |
 | 2026-09-24 | [Inference Cloud for Open Source LLMs: Prism](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-222.md#-inference-cloud-for-open-source-llms-prism) | Tech Journalists and VIPs |
-| 2026-09-23 | [AI Model Updates - Gemma 4 Open Weight Models](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-271.md#-ai-model-updates---gemma-4-open-weight-models) | AI Leaders and Thinkers |

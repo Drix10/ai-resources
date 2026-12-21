@@ -1,11 +1,14 @@
 # xAI
 
-xAI and Grok. The 100 newest of 665 briefings that mention it, from every category, newest first.
+xAI and Grok. The 100 newest of 668 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-21 | [Claude Opus 5.6 and Sonnet 5.6 available in Grok Build](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-321.md#-claude-opus-56-and-sonnet-56-available-in-grok-build) | AI Companies and Ventures |
+| 2026-12-21 | [Nubank connects 100M+ accounts to ChatGPT, Claude, Grok](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-299.md#-nubank-connects-100m-accounts-to-chatgpt-claude-grok) | AI Education |
+| 2026-12-21 | [cencori supports 12 models from OpenAI, Anthropic, Google, xAI in one chat](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-288.md#-cencori-supports-12-models-from-openai-anthropic-google-xai-in-one-chat) | AI in Enterprise Applications |
 | 2026-12-20 | [Echo runs on xAI's hosted Grok Bot, using ReplicantOS account](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-333.md#-echo-runs-on-xais-hosted-grok-bot-using-replicantos-account) | AI Developer Tools |
 | 2026-12-18 | [Anthropic adds voice call to Claude with Claude Code](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-291.md#-anthropic-adds-voice-call-to-claude-with-claude-code) | AI Consulting and Expertise |
 | 2026-12-18 | [GrokBot.Rocks reviews 14,000 bots, 10k human and 24k bot visits daily](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-280.md#-grokbotrocks-reviews-14000-bots-10k-human-and-24k-bot-visits-daily) | The Exponential Future |
@@ -103,6 +106,3 @@ xAI and Grok. The 100 newest of 665 briefings that mention it, from every catego
 | 2026-09-21 | [AI - Grok 4.7: A Powerful AI Tool](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-238.md#-ai---grok-47-a-powerful-ai-tool) | Crypto and Web3 |
 | 2026-09-20 | [AI - SpaceXAI's Image Generation](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-272.md#-ai---spacexais-image-generation) | Tech VIPs |
 | 2026-09-19 | [AI - Grok Imagine Prompt](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-268.md#-ai---grok-imagine-prompt) | VC Firms |
-| 2026-09-19 | [Built this Grok Bot, fully offline index of all your saved instagram videos via @karpathy -wiki-style .md.](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-217.md#built-this-grok-bot-fully-offline-index-of-all-your-saved-instagram-videos-via-karpathy--wiki-style-md) | Tech Companies and News |
-| 2026-09-18 | [xAI's Grok Imagine Image 2.0](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-270.md#-xais-grok-imagine-image-20) | AI Developer Tools |
-| 2026-09-18 | [Grok](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-268.md#-grok) | AI Developer Tools |
