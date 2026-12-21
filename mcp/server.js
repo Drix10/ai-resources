@@ -1,7 +1,7 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 
-export const VERSION = '1.3.0';
+export const VERSION = '1.4.0';
 export const DATA_LINE = 'Data: github.com/Drix10/ai-resources (CC BY 4.0)';
 export const DEFAULT_BASE = 'https://blogs.drix10.com';
 const REPO = 'Drix10/ai-resources';
