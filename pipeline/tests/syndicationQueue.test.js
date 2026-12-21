@@ -22,7 +22,11 @@ async function withQueue({ live = () => true, devto, keyOk = () => true }, fn) {
   syndication.RATE_LIMIT_DELAY_MS = 0;
   syndication._blockedUntil = 0;
   global.fetch = async (url, opts = {}) => {
-    if (String(url).startsWith(BLOG)) return new Response(null, { status: live(String(url), opts.method) ? 200 : 404 });
+    if (String(url).startsWith(BLOG)) {
+      const l = live(String(url), opts.method); // true/false, an HTTP status, or an Error to throw
+      if (l instanceof Error) throw l;
+      return new Response(null, { status: typeof l === "number" ? l : l ? 200 : 404 });
+    }
     if (String(url) === "https://dev.to/api/users/me") return keyOk() ? json(200, { id: 1 }) : json(401, { error: "unauthorized" });
     if (String(url) === "https://dev.to/api/articles") {
       const body = JSON.parse(opts.body);
@@ -171,6 +175,23 @@ test("finished items are dropped after 30 days; pending ones stay whatever their
     assert.deepEqual(Object.keys(after).sort(), urls.slice(1).sort(), "only the old finished item is gone");
     assert.equal(after[urls[1]].markdown, undefined, "a failed item keeps no body");
     assert.ok(after[urls[2]].markdown && after[urls[3]].markdown);
+  });
+});
+
+test("an item past the wait fails only on a 404 or 410, never on a 5xx or a network error", async () => {
+  const answers = { 1: 503, 2: new Error("ECONNRESET"), 3: 404, 4: 410 };
+  const n = (url) => Number(url.match(/article-(\d+)/)[1]);
+  await withQueue({ live: (url) => answers[n(url)], devto: () => assert.fail("nothing is live") }, async ({ file }) => {
+    for (const k of [1, 2, 3, 4]) await queueOne(k);
+    const raw = JSON.parse(fs.readFileSync(file, "utf8"));
+    const old = new Date(Date.now() - 15 * 24 * 3600 * 1000).toISOString();
+    for (const item of Object.values(raw.items)) item.createdAt = old;
+    fs.writeFileSync(file, JSON.stringify(raw));
+    const summary = await syndication.processQueue();
+    assert.equal(summary.failed, 2);
+    const status = Object.fromEntries(Object.values(items(file)).map((it) => [n(it.canonicalUrl), it.status]));
+    assert.deepEqual(status, { 1: "pending", 2: "pending", 3: "failed", 4: "failed" });
+    assert.ok(Object.values(items(file)).filter((it) => it.status === "pending").every((it) => it.markdown), "a waiting item keeps its body");
   });
 });
 

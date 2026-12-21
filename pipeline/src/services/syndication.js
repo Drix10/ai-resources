@@ -374,8 +374,8 @@ class SyndicationService {
     });
   }
 
-  // True only when the canonical page answers 200 (HEAD, or GET where HEAD is not allowed).
-  async isCanonicalLive(url) {
+  // The canonical page's HTTP status (HEAD, or GET where HEAD is not allowed); null when it could not be reached.
+  async canonicalStatus(url) {
     for (const method of ["HEAD", "GET"]) {
       const controller = new AbortController();
       const timeout = setTimeout(() => controller.abort(), this.LIVE_CHECK_TIMEOUT_MS);
@@ -383,14 +383,14 @@ class SyndicationService {
         const res = await fetch(url, { method, redirect: "follow", signal: controller.signal, headers: { "User-Agent": userAgent() } });
         try { await res.body?.cancel(); } catch { /* nothing to release */ }
         if (method === "HEAD" && (res.status === 405 || res.status === 501)) continue;
-        return res.status === 200;
+        return res.status;
       } catch (error) {
-        return false;
+        return null;
       } finally {
         clearTimeout(timeout);
       }
     }
-    return false;
+    return null;
   }
 
   /**
@@ -455,10 +455,12 @@ class SyndicationService {
     for (const item of pending) {
       if (attempted >= maxItems) break;
       if (Date.now() < this._blockedUntil) { summary.paused = true; break; }
-      if (!(await this.isCanonicalLive(item.canonicalUrl))) {
+      const status = await this.canonicalStatus(item.canonicalUrl);
+      if (status !== 200) {
         summary.notLive++;
         const ageMs = Date.now() - Date.parse(item.createdAt || 0);
-        if (ageMs > this.MAX_PENDING_MS) {
+        // Only a page that is definitely gone ends the wait: a 5xx, a timeout or a blog move stays pending.
+        if (ageMs > this.MAX_PENDING_MS && (status === 404 || status === 410)) {
           await this.updateQueueItem(item.canonicalUrl, { status: "failed", lastError: "canonical page never went live", markdown: undefined });
           summary.failed++;
         }
