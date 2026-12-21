@@ -443,12 +443,6 @@ const runDataPipeline = async (folder, { prefetched = null, onFetched = () => {}
   }
 };
 
-// A long wait that ends as soon as a stop is requested.
-const pauseUnlessStopped = async (ms) => {
-  const end = Date.now() + ms;
-  while (!stopping() && Date.now() < end) await sleep(Math.min(1000, end - Date.now()));
-};
-
 // The IDs of committed sources are only in memory: keep trying to write them before the run ends.
 const saveIdsBeforeExit = async () => {
   for (let attempt = 1; attempt <= 4; attempt++) {
@@ -463,7 +457,7 @@ const saveIdsBeforeExit = async () => {
 
 /**
  * One run: curates every folder and commits the articles in batches while the add-on's passes (if any) run
- * beside them, then updates the README, syncs the blog and runs the DEV.to queue.
+ * beside them, then updates the README and syncs the blog.
  */
 const processAllFolders = async () => {
   if (!acquirePipelineLock()) return { ran: false };
@@ -724,9 +718,8 @@ const processAllFolders = async () => {
     }
 
     if (successfulArticles.length > 0) {
-      logger.info(`Cycle End: Successfully processed and syndicated ${successfulArticles.length} curated guide(s).`);
+      logger.info(`Cycle End: Successfully processed ${successfulArticles.length} curated guide(s).`);
     }
-    let blogPushed = false;
 
     // Rebuild the blog index, then publish every new article in one blog commit.
     try {
@@ -737,27 +730,9 @@ const processAllFolders = async () => {
       }
 
       // Commit and push the blog content, but only after the blog still builds with it.
-      blogPushed = await syncBlogToGit();
+      await syncBlogToGit();
     } catch (indexErr) {
       logger.warn("Cycle End: Index rebuild skipped:", indexErr.message);
-    }
-
-    // DEV.to copies go out only once their canonical blog page is live, so this runs last: the blog
-    // server pulls and rebuilds within a few minutes of the push.
-    // Anything not live yet stays queued for the next run.
-    if (!stopping()) {
-      try {
-        const syndication = require("./syndication");
-        if (typeof syndication.processQueue === "function") {
-          if (blogPushed) await pauseUnlessStopped(4 * 60 * 1000);
-          if (!stopping()) {
-            const synd = await syndication.processQueue();
-            if (synd) logger.info(`Cycle End: DEV.to queue: ${JSON.stringify(synd)}`);
-          }
-        }
-      } catch (syndErr) {
-        logger.warn(`Cycle End: DEV.to queue failed (non-fatal): ${syndErr?.message ?? syndErr}`);
-      }
     }
 
     // Delete failure screenshots older than three days.
@@ -793,8 +768,7 @@ const cleanupAddon = async () => {
 };
 
 /**
- * One full run, started by `npm start`: articles and batch commits, the add-on's passes, the blog push
- * and DEV.to.
+ * One full run, started by `npm start`: articles and batch commits, the add-on's passes and the blog push.
  * Resolves "ok", "locked" (another run holds the lock), "stopped" or "failed".
  */
 const runPipeline = async () => {

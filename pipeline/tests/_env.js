@@ -16,11 +16,9 @@ process.env.GITHUB_CO_AUTHOR = "";
 // Secrets (key names from .env.example, plus the GitHub tokens the gh CLI reads): blank, so a
 // stray call cannot authenticate or spend money.
 for (const key of [
-  "OPENROUTER_API_KEY", "NVIDIA_API_KEY", "DEVTO_API_KEY", "GITHUB_TOKEN", "GH_TOKEN", "HF_TOKEN",
+  "OPENROUTER_API_KEY", "NVIDIA_API_KEY", "GITHUB_TOKEN", "GH_TOKEN", "HF_TOKEN",
 ]) process.env[key] = "";
 process.env.HF_DATASET_REPO = "";
-// Posting flags: off.
-process.env.DEVTO_AUTO_PUBLISH = "false";
 // LLM providers: the documented default (openrouter, with no key) for every job, and the claude CLI
 // settings at their defaults. Tests that need claude set the provider and CLAUDE_BIN themselves.
 process.env.LLM_PROVIDER = "openrouter";
@@ -42,7 +40,6 @@ if (!process.env.NODE_TEST_CONTEXT && !process.execArgv.includes("--test")) proc
 const dir = fs.mkdtempSync(path.join(os.tmpdir(), "pipeline-test-"));
 process.env.PROCESSED_IDS_PATH = path.join(dir, ".processed-tweet-ids.json");
 process.env.PIPELINE_LOCK_PATH = path.join(dir, ".pipeline.lock");
-process.env.SYNDICATION_QUEUE_PATH = path.join(dir, "data", "syndication-queue.json");
 process.env.HF_DATASET_STATE_PATH = path.join(dir, "data", "hf-dataset.json");
 process.env.KB_TOPICS_STATE_PATH = path.join(dir, "data", "kb-topics.json");
 // Neither exists: the blog index rebuild and the blog's git sync find nothing to do.

@@ -81,7 +81,7 @@ const handleError = (error, message = "An error occurred", additionalContext = {
 
 // Read from env at call time: requiring config here would make every script
 // that loads helpers fail without GitHub credentials, and helpers can load
-// before dotenv runs. Same values as config.syndication.canonicalBaseUrl and config.author.byline.
+// before dotenv runs. Same values as config.blog.canonicalBaseUrl and config.author.byline.
 const canonicalBaseUrl = () => String(process.env.CANONICAL_BASE_URL || "").trim().replace(/\/$/, "");
 const authorByline = () => {
   const name = String(process.env.AUTHOR_NAME || "").trim();
@@ -232,13 +232,6 @@ const parseDigestItems = (content) => {
   }
   const lead = items.find((i) => i.summary);
   return { items, summary: lead ? cutAtSentence(lead.summary, 200) : "" };
-};
-
-// A digest's first item: the headline its page and DEV.to copy lead with, and the
-// summary its page description and DEV.to description are taken from.
-const digestLead = (content) => {
-  const { items, summary } = parseDigestItems(content);
-  return { title: (items[0] || {}).title || "", summary };
 };
 
 const isPersonalEntry = (name) => String(name).toLowerCase() === "personal";
@@ -403,7 +396,6 @@ module.exports = Object.freeze({
   sleep,
   redactSecrets,
   generateSeoSlug,
-  digestLead,
   rebuildBlogIndex,
   localDate,
 });

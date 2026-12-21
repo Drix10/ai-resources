@@ -19,7 +19,6 @@ export async function GET() {
 > - LinkedIn: https://www.linkedin.com/in/drix10
 > - Peerlist: https://peerlist.io/drix10
 > - Medium: https://medium.com/@drix10
-> - DEV.to: https://dev.to/drix10
 
 ## About the Author & Entity
 Drishtant Ghosh (alias Drix10) is a technical founder and engineer working across AI systems, developer infrastructure, and cybersecurity. He is the author of personal engineering essays and maintainer of Drix10 Blogs (${baseUrl}).
