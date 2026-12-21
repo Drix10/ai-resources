@@ -45,6 +45,9 @@ export async function GET(request: NextRequest) {
   if (until && !isRealDate(until)) {
     return NextResponse.json({ error: `until must be a real date in YYYY-MM-DD form, got "${until}"`, items: [] }, { status: 400, headers: API_HEADERS });
   }
+  if (since && until && since > until) {
+    return NextResponse.json({ error: `since is after until (${since} > ${until})`, items: [] }, { status: 400, headers: NOT_FOUND_HEADERS });
+  }
   const source = (p.get('source') || '').trim().slice(0, 80);
   const rawLimit = p.get('limit') || p.get('latest') || '';
   const limit = rawLimit ? parseLimit(rawLimit) : 20;
