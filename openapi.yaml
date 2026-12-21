@@ -595,8 +595,7 @@ components:
           description: Every briefing that mentions the topic, which can be more than the items returned.
         newest:
           type: string
-          format: date
-          description: The newest briefing's day.
+          description: The newest briefing's day (YYYY-MM-DD), or empty when none of the topic's briefings is dated.
         items:
           type: array
           description: The newest briefings that mention the topic, newest first, capped by `limit`.
