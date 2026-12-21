@@ -57,7 +57,7 @@ To subscribe to a single topic, append `/feed.xml` to its category page, for exa
 | MCP tool | What it does |
 | --- | --- |
 | `search_briefings(query, category?, limit?, since?, until?, source?, page?)` | Keyword search, newest first. All words must match. `since` and `until` are `YYYY-MM-DD` bounds; `source` keeps briefings citing an X post from that handle (case-insensitive, `@` optional). `page` (1-1000) reads further pages; the result says `More:` when there are more. |
-| `latest(category?, limit?, until?, source?)` | The newest briefings, overall or for one category, optionally bounded by date or source handle |
+| `latest(category?, limit?, until?, source?, page?)` | The newest briefings, overall or for one category, optionally bounded by `until` or a cited X `source` handle. `page` (1-1000) reads further pages. |
 | `latest_by_company(company, days?, limit?, page?)` | The newest briefings that mention one company, lab or product, within the last `days` (1-365, default 30). Use `page` (1-1000, default 1) to read more results for the same time window. |
 | `get_briefing(id)` | One briefing in full, with every source link |
 | `list_categories()` | Every category with its count |
