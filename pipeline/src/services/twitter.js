@@ -718,8 +718,14 @@ class TwitterService {
       // so collect a deeper pool; generation keeps at most 8 articles per file.
       const THREADS_NEEDED = 16;
       // Caps on one read, so a very busy list (or a long gap between runs) cannot hold the run up.
+      // A step yields about one post (tall posts with media span several steps), so the scroll cap is set above
+      // the post cap: either can end a busy list.
       const LIST_MAX_POSTS = 250;
-      const MAX_SCROLL_ATTEMPTS = 150;
+      const MAX_SCROLL_ATTEMPTS = 300;
+      // Steps with nothing new before the list counts as finished: at the end of what X has loaded (it fetches
+      // the next page there), or anywhere, for a page that stopped scrolling.
+      const END_STALL_STEPS = 8;
+      const MAX_STALL_STEPS = 40;
       // Lists run newest first, but a repost shows its original (older) time: only this many posts in a row
       // from before the last read mean the read has reached it.
       const MAX_BEFORE_STREAK = 10;
@@ -738,7 +744,8 @@ class TwitterService {
       const eligible = [];
       let scrollAttempts = 0;
       const seenTweetIds = new Set();
-      let sameContentCount = 0;
+      let stallSteps = 0;
+      let endStallSteps = 0;
       let oldStreak = 0;
       const skipped = {};
       const skip = (reason, tweetId) => {
@@ -828,13 +835,23 @@ class TwitterService {
         }
 
         if (newInScroll === 0) {
-          sameContentCount++;
-          if (sameContentCount >= 5) {
-            logger.info("No more new tweets loading after multiple fast scrolls, finishing list.");
+          // Mid-page, a step can land inside one tall post: only steps at the end of the loaded timeline say
+          // X has nothing more to give.
+          let atEnd = true;
+          try {
+            atEnd = await this.driver.executeScript("return document.documentElement.scrollHeight - window.scrollY - window.innerHeight < window.innerHeight;");
+          } catch (e) {
+            if (isSessionError(e)) throw e;
+          }
+          stallSteps++;
+          endStallSteps = atEnd ? endStallSteps + 1 : 0;
+          if (endStallSteps >= END_STALL_STEPS || stallSteps >= MAX_STALL_STEPS) {
+            logger.info("No more posts loading at the end of the list, finishing list.");
             break;
           }
         } else {
-          sameContentCount = 0;
+          stallSteps = 0;
+          endStallSteps = 0;
         }
 
         // Under one screen per step: the timeline is virtualised, so a bigger jump
