@@ -11,7 +11,7 @@ What changed for people who use the data: the API, the MCP server, the digests a
 - Per-category RSS feeds at `/categories/<slug>/feed.xml`; `/sitemap.xml` is a single cached route; unknown `/og/<slug>` pages are a 404.
 - Search matches the start of words (`agent` finds `agents`).
 
-### MCP server (not yet released; npm has 1.3.0)
+### MCP server 1.4.0
 - New tool `weekly(weeks?)` reading the last 1-12 weeks (default 4) from `signals/history.json`.
 - New tools `topic(name)` and `timeline(month?)`. A topic can be named as on the site ("Mistral AI") or by slug.
 - `latest`, `search_briefings` and `latest_by_company` accept `page`. Only `latest` and `search_briefings` accept `until` and `source`. `trending` takes a category.
