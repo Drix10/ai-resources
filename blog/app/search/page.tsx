@@ -8,9 +8,13 @@ import SearchBar from '@/components/SearchBar';
 import DigestList from '@/components/DigestList';
 import Pagination from '@/components/Pagination';
 
+type ParamValue = string | string[] | undefined;
+
 interface PageProps {
-  searchParams: { q?: string; search?: string; topic?: string; sort?: string; page?: string };
+  searchParams: { q?: ParamValue; search?: ParamValue; topic?: ParamValue; sort?: ParamValue; page?: ParamValue };
 }
+
+const firstParam = (value: ParamValue): string => (Array.isArray(value) ? (value[0] ?? '') : (value ?? ''));
 
 // Search results are for readers, not for the index: every query is a new URL with thin content.
 export const metadata: Metadata = {
@@ -20,10 +24,11 @@ export const metadata: Metadata = {
 };
 
 export default function SearchPage({ searchParams }: PageProps) {
-  const q = (searchParams.q || searchParams.search || '').slice(0, 100);
-  const topic = searchParams.topic || '';
-  const sort = ['newest', 'quick', 'alphabetical'].includes(searchParams.sort || '') ? (searchParams.sort as string) : 'newest';
-  const rawPage = parseInt(searchParams.page || '1', 10);
+  const q = (firstParam(searchParams.q) || firstParam(searchParams.search)).slice(0, 100);
+  const topic = firstParam(searchParams.topic);
+  const sortParam = firstParam(searchParams.sort);
+  const sort = ['newest', 'quick', 'alphabetical'].includes(sortParam) ? sortParam : 'newest';
+  const rawPage = parseInt(firstParam(searchParams.page) || '1', 10);
 
   const topics = getAllCategories();
   let result = searchArticles({ q, category: topic, sort, page: Number.isInteger(rawPage) ? rawPage : 1, limit: 20 });
