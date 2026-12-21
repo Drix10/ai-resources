@@ -55,7 +55,8 @@ test('articles follow OpenAPI types, limits, statuses and the accepted sort orde
   // A fixed pair makes ignoring the quickest alias observable even on a quiet day.
   const articles = [8, 2].map(minutes => ({
     title: 'Read ' + minutes, slug: 'notes/' + minutes, category: 'Notes', categorySlug: 'notes',
-    date: '2026-12-12', description: 'Briefing', readingTimeMinutes: minutes, filename: minutes + '.md',
+    date: '2026-12-12', description: 'Briefing [Original post](https://example.org/' + minutes + ')',
+    items: ['Headline ' + minutes], readingTimeMinutes: minutes, filename: minutes + '.md',
   }));
   const index = new URL('../lib/articles-index.json', import.meta.url).href;
   const hook = registerHooks({
