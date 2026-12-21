@@ -2,10 +2,10 @@ name: MCP server tests
 
 on:
   pull_request:
-    paths: ["mcp/**"]
+    paths: ["mcp/**", ".github/workflows/mcp.yml"]
   push:
     branches: [main]
-    paths: ["mcp/**"]
+    paths: ["mcp/**", ".github/workflows/mcp.yml"]
 
 permissions:
   contents: read
@@ -13,6 +13,9 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node-version: [18, 20, 22]
     defaults:
       run:
         working-directory: mcp
@@ -20,6 +23,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: ${{ matrix.node-version }}
       - run: npm ci
       - run: npm test

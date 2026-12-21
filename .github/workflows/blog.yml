@@ -3,7 +3,7 @@ name: Blog tests
 # Pull requests only, and not the daily run's own branch (it merges itself and must never wait on a check).
 on:
   pull_request:
-    paths: ["blog/**", ".github/workflows/blog.yml"]
+    paths: ["blog/**", "openapi.yaml", ".github/workflows/blog.yml"]
 
 permissions:
   contents: read
