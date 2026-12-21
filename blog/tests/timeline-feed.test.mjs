@@ -51,3 +51,9 @@ test('an empty timeline produces a channel without items', async (t) => {
   assert.match(xml, /<channel>.*<\/channel>/s);
   assert.doesNotMatch(xml, /<item>/);
 });
+
+test('a real GitHub digest link becomes an absolute article link on this blog', () => {
+  const real = JSON.parse(fs.readFileSync(new URL('../lib/topics.json', import.meta.url), 'utf8')).timeline[0];
+  const [item] = timelineFeedItems([real]);
+  assert.ok(item.link.startsWith(absolute('/articles/')), item.link);
+});
