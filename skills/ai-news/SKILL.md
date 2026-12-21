@@ -11,8 +11,11 @@ The AI Resources knowledge base publishes daily briefings on AI models, companie
 
 ## Pick the access path
 
-1. **MCP server installed** (tools named `search_briefings`, `latest`, `latest_by_company`, `get_briefing`, `list_categories`, `trending`): use those tools and skip the rest of this section.
+1. **MCP server installed** (tools named `search_briefings`, `latest`, `latest_by_company`, `get_briefing`, `list_categories`, `topic`, `timeline`, `trending`, `weekly`): use those tools and skip the rest of this section.
    - For "what is trending / heating up in AI" questions, use `trending` (the names rising this week, with sample headlines and sources).
+   - For "what's the latest on <company or theme>" questions, use `topic` (the full topic page gathering briefings by company or theme, with source links).
+   - For model or product launch dates, or "what launched in <month>", use `timeline`.
+   - For how coverage evolved over recent weeks, use `weekly` (story counts, rising names with expected baselines, and most covered names).
    - If the installed server predates v1.3.0 and has no `trending` tool, use `/api/signals` below for trending questions instead of skipping them.
 2. **Otherwise use web fetch on the JSON API** (no key, CORS open):
    - Search: `https://blogs.drix10.com/api/articles?q=<words>&limit=10`
