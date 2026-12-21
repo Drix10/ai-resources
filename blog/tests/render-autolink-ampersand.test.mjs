@@ -22,3 +22,8 @@ test('javascript and data angle-bracket autolinks render no link', () => {
     assert.doesNotMatch(out, /<a\b/i, `${md} -> ${out}`);
   }
 });
+
+test('an unknown named entity in a link stays as written', () => {
+  const out = renderMarkdown('[x](https://a.com/?q=&constructor;)');
+  assert.ok(out.includes('href="https://a.com/?q=&amp;constructor;"'), out);
+});
