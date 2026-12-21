@@ -82,14 +82,14 @@ paths:
           example: ai-developer-tools
         - name: since
           in: query
-          description: Only briefings published on or after this day (YYYY-MM-DD; any other value is a 400).
+          description: Only briefings published on or after this day (YYYY-MM-DD; any other value is a 400). Together with `until`, gives an inclusive range; `since` after `until` is a 400.
           schema:
             type: string
             format: date
           example: '2026-10-01'
         - name: until
           in: query
-          description: Only briefings published on or before this day (YYYY-MM-DD; any other value is a 400). Together with `since`, gives an inclusive range; `until` before `since` returns no results.
+          description: Only briefings published on or before this day (YYYY-MM-DD; any other value is a 400). Together with `since`, gives an inclusive range; `since` after `until` is a 400.
           schema:
             type: string
             format: date
