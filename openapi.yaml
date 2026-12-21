@@ -26,6 +26,8 @@ tags:
     description: The category catalog.
   - name: signals
     description: The names rising in AI this week.
+  - name: topics
+    description: The topics the briefings mention, and their briefings.
 paths:
   /api/health:
     get:
@@ -269,6 +271,63 @@ paths:
                         stories: 17
                         weeks: [15, 26, 6, 17]
                         categories: [AI Developer Tools, Tech VIPs]
+                    license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
+  /api/topics/{slug}:
+    get:
+      operationId: getTopic
+      tags: [topics]
+      summary: One topic and the briefings that mention it.
+      description: |
+        Returns the topic with its newest briefings first, as the topic page
+        shows them. Each item keeps its GitHub `briefing` link and gains
+        `url`, the same briefing on this blog as an absolute URL. `count`
+        counts every briefing that mentions the topic, which can be more
+        than the items returned.
+      parameters:
+        - name: slug
+          in: path
+          required: true
+          description: Topic slug, as used by the topic pages.
+          schema:
+            type: string
+          example: openai
+        - name: limit
+          in: query
+          description: Maximum number of briefings, 1-100 (default 20). A value that is not a whole number of at least 1 is a 400; a larger one is capped at 100.
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 100
+            default: 20
+          example: 5
+      responses:
+        '400':
+          description: Invalid `limit` value.
+        '404':
+          description: Unknown topic slug; the body lists the valid slugs in `topics`.
+        '429':
+          description: Rate limit exceeded (180 requests a minute per client); retry after 60 seconds.
+        '200':
+          description: The topic and its briefings.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Topic'
+              examples:
+                sample:
+                  summary: The OpenAI topic with one briefing
+                  value:
+                    slug: openai
+                    name: OpenAI
+                    about: OpenAI, ChatGPT, GPT models, Sora and Codex.
+                    count: 2462
+                    newest: '2026-12-20'
+                    items:
+                      - date: '2026-12-20'
+                        title: HeyGen plugin video generation in ChatGPT for Marketing
+                        category: AI Holodeck and Virtual Worlds
+                        briefing: https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-304.md#-heygen-plugin-video-generation-in-chatgpt-for-marketing
+                        url: https://blogs.drix10.com/articles/ai-holodeck-and-virtual-worlds/live2d-layer-splitting-agent-90-7-re-stack-accuracy-304#item-2-heygen-plugin-video-generation-in-chatgpt-for-marketing
                     license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
   /api/badge/{name}:
     get:
@@ -518,3 +577,51 @@ components:
           description: The categories this week's stories naming it appear in.
           items:
             type: string
+    Topic:
+      type: object
+      required: [slug, name, about, count, newest, items, license]
+      properties:
+        slug:
+          type: string
+          description: The topic slug.
+        name:
+          type: string
+          description: Human-readable topic name.
+        about:
+          type: string
+          description: One line on what the topic covers.
+        count:
+          type: integer
+          description: Every briefing that mentions the topic, which can be more than the items returned.
+        newest:
+          type: string
+          description: The newest briefing's day (YYYY-MM-DD), or empty when none of the topic's briefings is dated.
+        items:
+          type: array
+          description: The newest briefings that mention the topic, newest first, capped by `limit`.
+          items:
+            $ref: '#/components/schemas/TopicItem'
+        license:
+          type: string
+          description: The attribution line to show with the data.
+    TopicItem:
+      type: object
+      required: [date, title, category, briefing, url]
+      properties:
+        date:
+          type: string
+          description: Day of the briefing (YYYY-MM-DD), or empty if the briefing is undated.
+        title:
+          type: string
+          description: Headline of the briefing item.
+        category:
+          type: string
+          description: Human-readable category name.
+        briefing:
+          type: string
+          format: uri
+          description: The briefing in the repository (GitHub digest link with the item's anchor).
+        url:
+          type: string
+          format: uri
+          description: The same briefing on this blog, as an absolute URL; the GitHub link when the blog article is unknown.
