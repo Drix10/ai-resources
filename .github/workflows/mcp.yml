@@ -2,7 +2,7 @@ name: MCP server tests
 
 on:
   pull_request:
-    paths: ["mcp/**"]
+    paths: ["mcp/**", "openapi.yaml"]
   push:
     branches: [main]
     paths: ["mcp/**"]
@@ -20,6 +20,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: [18, 20, 22]
       - run: npm ci
       - run: npm test
