@@ -19,7 +19,11 @@ function check(value, schema, at) {
   if (schema.enum) assert.ok(schema.enum.includes(value), at + ' enum');
   if (schema.minimum != null) assert.ok(value >= schema.minimum, at + ' minimum');
   if (schema.maximum != null) assert.ok(value <= schema.maximum, at + ' maximum');
-  if (type === 'array') value.forEach((item, i) => check(item, schema.items, at + '[' + i + ']'));
+  if (type === 'array') {
+    if (schema.minItems != null) assert.ok(value.length >= schema.minItems, at + ' minItems');
+    if (schema.maxItems != null) assert.ok(value.length <= schema.maxItems, at + ' maxItems');
+    value.forEach((item, i) => check(item, schema.items, at + '[' + i + ']'));
+  }
   if (type === 'object') {
     for (const key of schema.required ?? []) assert.ok(Object.hasOwn(value, key), at + '.' + key);
     for (const [key, item] of Object.entries(value)) check(item, schema.properties[key], at + '.' + key);
@@ -82,7 +86,7 @@ test('signals follow OpenAPI types, stages, limits and statuses even without a d
   const { get } = await route('signals');
   assert.equal((await get('limit=1')).asOf, null);
   fs.mkdirSync('lib');
-  const entry = { name: 'Example', stories: 3, weeks: [1, 3], categories: ['Notes'] };
+  const entry = { name: 'Example', stories: 3, weeks: [0, 1, 1, 3], categories: ['Notes'] };
   const rising = Array.from({ length: 101 }, (_, i) => ({
     ...entry, name: 'Example ' + i, stage: i ? 'rising' : 'new', expected: 1.5, accounts: 2, samples: [],
   }));
