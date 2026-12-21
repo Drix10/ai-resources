@@ -7,7 +7,10 @@ import { getTopics } from '@/lib/topics';
 export const metadata: Metadata = {
   title: 'AI release timeline',
   description: 'Follow model and product releases by month, with links to the original briefings.',
-  alternates: { canonical: absolute('/timeline') },
+  alternates: {
+    canonical: absolute('/timeline'),
+    types: { 'application/rss+xml': absolute('/timeline/feed.xml') },
+  },
 };
 
 export const revalidate = false;
