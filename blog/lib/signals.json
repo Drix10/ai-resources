@@ -1,95 +1,305 @@
 {
-  "asOf": "2026-12-20",
-  "stories": 547,
+  "asOf": "2026-12-21",
+  "stories": 630,
   "rising": [
     {
-      "name": "GPT-6.3 Astra",
+      "name": "Opus",
       "stage": "rising",
-      "stories": 11,
-      "expected": 0.5,
+      "stories": 38,
+      "expected": 4.7,
       "weeks": [
-        0,
-        0,
         5,
-        11
+        3,
+        3,
+        38
       ],
-      "accounts": 10,
+      "accounts": 32,
       "categories": [
-        "AI Driven Vehicles and Transportation",
-        "AR VR Professionals and Community",
-        "Tech Journalists and VIPs",
         "AI Companies and Ventures",
         "AI Developer Tools",
-        "Tech Companies and News",
+        "AI in Enterprise Applications",
+        "Investors and Venture Capital",
+        "Tech Infrastructure",
+        "The Exponential Future",
+        "AI Driven Vehicles and Transportation",
         "AI Holodeck and Virtual Worlds",
-        "AI in Enterprise Applications"
+        "AI Leaders and Thinkers",
+        "AI Policy and Ethical Considerations",
+        "AI Powered Film and Media",
+        "AI Professionals and Community",
+        "Spatial Computing",
+        "AI and Robotics Applications",
+        "AI for Content Creation and Marketing",
+        "Devs, Designers, DevRel",
+        "Tech Journalists and VIPs"
       ],
       "samples": [
         {
-          "headline": "GPT-6.3 Astra reduces toilet bowl splash by 53% in tests",
-          "date": "2026-12-20",
-          "category": "AI Driven Vehicles and Transportation",
-          "url": "https://x.com/billythalheimer/status/2134493455535538597",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-296.md#-gpt-63-astra-reduces-toilet-bowl-splash-by-53-in-tests"
-        },
-        {
-          "headline": "GPT-6.3 Astra solves Poseidon's Kiss, cuts splashes 53%",
-          "date": "2026-12-20",
-          "category": "AR VR Professionals and Community",
-          "url": "https://x.com/uribegosselin/status/2134529103449768166",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-285.md#-gpt-63-astra-solves-poseidons-kiss-cuts-splashes-53"
-        },
-        {
-          "headline": "GPT-6.3 Astra reduces toilet splash by 53% in 120 tests",
-          "date": "2026-12-19",
-          "category": "Tech Journalists and VIPs",
-          "url": "https://x.com/chamath/status/2134389831136686502",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-257.md#-gpt-63-astra-reduces-toilet-splash-by-53-in-120-tests"
-        },
-        {
-          "headline": "Awesome GPT-6.3 Astra launch with recipes and demos",
-          "date": "2026-12-16",
+          "headline": "Claude Opus 5.6 and Claude Sonnet 5.6 live on OpenRouter, scores improve",
+          "date": "2026-12-21",
           "category": "AI Companies and Ventures",
-          "url": "https://x.com/matrix_build/status/2133185786397020320",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-319.md#-awesome-gpt-63-astra-launch-with-recipes-and-demos"
+          "url": "https://x.com/OpenRouter/status/2135106567611822242",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-321.md#-claude-opus-56-and-claude-sonnet-56-live-on-openrouter-scores-improve"
         },
         {
-          "headline": "Awesome GPT-6.3 Astra launch with cloud Mac mini runs",
-          "date": "2026-12-16",
+          "headline": "Claude Opus 5.6 and Sonnet 5.6 available in Grok Build",
+          "date": "2026-12-21",
+          "category": "AI Companies and Ventures",
+          "url": "https://x.com/build/status/2135109293951406285",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-321.md#-claude-opus-56-and-sonnet-56-available-in-grok-build"
+        },
+        {
+          "headline": "Claude Opus 5.6 and Sonnet 5.6 release, catch more bugs",
+          "date": "2026-12-21",
+          "category": "AI Companies and Ventures",
+          "url": "https://x.com/coderabbitai/status/2135108739221037552",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-321.md#-claude-opus-56-and-sonnet-56-release-catch-more-bugs"
+        },
+        {
+          "headline": "Opus 5.6 and Sonnet 5.6 pricing announced",
+          "date": "2026-12-21",
+          "category": "AI Companies and Ventures",
+          "url": "https://x.com/build/status/2135109296333713532",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-321.md#-opus-56-and-sonnet-56-pricing-announced"
+        },
+        {
+          "headline": "Claude Code prompt-audit updated for Opus 5.6 and Sonnet 5.6",
+          "date": "2026-12-21",
           "category": "AI Developer Tools",
-          "url": "https://x.com/flowith/status/2133184261125775792",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-331.md#-awesome-gpt-63-astra-launch-with-cloud-mac-mini-runs"
+          "url": "https://x.com/ClaudeDevs/status/2135116572239057194",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-334.md#-claude-code-prompt-audit-updated-for-opus-56-and-sonnet-56"
+        }
+      ]
+    },
+    {
+      "name": "Muse",
+      "stage": "rising",
+      "stories": 14,
+      "expected": 1.6,
+      "weeks": [
+        3,
+        0,
+        1,
+        14
+      ],
+      "accounts": 14,
+      "categories": [
+        "Computer Vision and AI Applications",
+        "AI Artists and Creators",
+        "AR VR Professionals and Community",
+        "AI Education",
+        "AI Powered Film and Media",
+        "AI for Content Creation and Marketing",
+        "AR VR Companies and Development",
+        "Founders and Entrepreneurs",
+        "Spatial Computing",
+        "VC Firms"
+      ],
+      "samples": [
+        {
+          "headline": "Muse Glimmer 1.5 runs on single GPU with 32GB RAM",
+          "date": "2026-12-21",
+          "category": "AI Education",
+          "url": "https://x.com/iblai_/status/2135072894711394525",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-299.md#-muse-glimmer-15-runs-on-single-gpu-with-32gb-ram"
+        },
+        {
+          "headline": "Higgsfield MCP: Claude Opus 5.6 + Muse Video 2 Meta Ads",
+          "date": "2026-12-21",
+          "category": "AI Powered Film and Media",
+          "url": "https://x.com/higgsfield/status/2135119063030415656",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-285.md#-higgsfield-mcp-claude-opus-56--muse-video-2-meta-ads"
+        },
+        {
+          "headline": "Apple Vision Pro availability reduced, Muse on Meta glasses",
+          "date": "2026-12-21",
+          "category": "AR VR Companies and Development",
+          "url": "https://x.com/SkarredGhost/status/2135053935241007158",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-291.md#-apple-vision-pro-availability-reduced-muse-on-meta-glasses"
+        },
+        {
+          "headline": "Anthropic CEO concerned as Meta Muse Glimmer 1.5 30B matches GPT-6 Luna 77.9% on CyberGym",
+          "date": "2026-12-21",
+          "category": "Computer Vision and AI Applications",
+          "url": "https://x.com/TimDarcet/status/2134965585297715454",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-289.md#-anthropic-ceo-concerned-as-meta-muse-glimmer-15-30b-matches-gpt-6-luna-779-on-cybergym"
+        },
+        {
+          "headline": "Muse network launch announced, connect your muses",
+          "date": "2026-12-21",
+          "category": "Computer Vision and AI Applications",
+          "url": "https://x.com/LerrelPinto/status/2135114713956814923",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-289.md#-muse-network-launch-announced-connect-your-muses"
+        }
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "stage": "rising",
+      "stories": 21,
+      "expected": 4.1,
+      "weeks": [
+        8,
+        1,
+        2,
+        21
+      ],
+      "accounts": 19,
+      "categories": [
+        "PR and Communications",
+        "AI Driven Vehicles and Transportation",
+        "AR VR Professionals and Community",
+        "Decentralized AI",
+        "AI Companies and Ventures",
+        "AI Education",
+        "AI Leaders and Thinkers",
+        "AI and Robotics Applications",
+        "AI in Enterprise Applications",
+        "AR VR Companies and Development",
+        "Devs, Designers, DevRel",
+        "Founders and Entrepreneurs",
+        "Neuroscience and AI",
+        "Tech Companies and News",
+        "Tech Infrastructure",
+        "The Exponential Future"
+      ],
+      "samples": [
+        {
+          "headline": "Greptile partners with OpenAI, 80% cheaper reviews",
+          "date": "2026-12-21",
+          "category": "AI Companies and Ventures",
+          "url": "https://x.com/greptile/status/2135111272744267980",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-321.md#-greptile-partners-with-openai-80-cheaper-reviews"
+        },
+        {
+          "headline": "OpenAI Voyager program announced, new AI access initiative",
+          "date": "2026-12-21",
+          "category": "AI Driven Vehicles and Transportation",
+          "url": "https://x.com/don_burnette/status/2135081554150039755",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-297.md#-openai-voyager-program-announced-new-ai-access-initiative"
+        },
+        {
+          "headline": "OpenAI Voyager program launch, first model announced",
+          "date": "2026-12-21",
+          "category": "AI Driven Vehicles and Transportation",
+          "url": "https://x.com/_rajanagarwal/status/2135063189893324890",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-297.md#-openai-voyager-program-launch-first-model-announced"
+        },
+        {
+          "headline": "OpenAI Voyager program announced, first model preview",
+          "date": "2026-12-21",
+          "category": "AI Leaders and Thinkers",
+          "url": "https://x.com/yunyu_l/status/2135049748633755873",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-322.md#-openai-voyager-program-announced-first-model-preview"
+        },
+        {
+          "headline": "OpenAI Voyager program announced, first model upcoming",
+          "date": "2026-12-21",
+          "category": "AI and Robotics Applications",
+          "url": "https://x.com/ChestnutRobotic/status/2135119734723211527",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-302.md#-openai-voyager-program-announced-first-model-upcoming"
+        }
+      ]
+    },
+    {
+      "name": "Claude",
+      "stage": "rising",
+      "stories": 38,
+      "expected": 16.4,
+      "weeks": [
+        16,
+        8,
+        15,
+        38
+      ],
+      "accounts": 34,
+      "categories": [
+        "AI Education",
+        "AI Companies and Ventures",
+        "AI Developer Tools",
+        "AI Holodeck and Virtual Worlds",
+        "Devs, Designers, DevRel",
+        "The Exponential Future",
+        "AI Leaders and Thinkers",
+        "AI Policy and Ethical Considerations",
+        "AI Powered Film and Media",
+        "AI in Enterprise Applications",
+        "Tech Infrastructure",
+        "AI Artists and Creators",
+        "AI Consulting and Expertise",
+        "AI Driven Vehicles and Transportation",
+        "AI Organizations and Media",
+        "AI for Content Creation and Marketing",
+        "Investors and Venture Capital",
+        "Spatial Computing",
+        "Tech Companies and News",
+        "VC Firms"
+      ],
+      "samples": [
+        {
+          "headline": "Claude 2x usage boost until Jan 3 4pm PT",
+          "date": "2026-12-21",
+          "category": "AI Artists and Creators",
+          "url": "https://x.com/BlakeC/status/2135119392098943103",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-292.md#-claude-2x-usage-boost-until-jan-3-4pm-pt"
+        },
+        {
+          "headline": "Claude Opus 5.6 and Claude Sonnet 5.6 live on OpenRouter, scores improve",
+          "date": "2026-12-21",
+          "category": "AI Companies and Ventures",
+          "url": "https://x.com/OpenRouter/status/2135106567611822242",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-321.md#-claude-opus-56-and-claude-sonnet-56-live-on-openrouter-scores-improve"
+        },
+        {
+          "headline": "Claude Opus 5.6 and Sonnet 5.6 available in Grok Build",
+          "date": "2026-12-21",
+          "category": "AI Companies and Ventures",
+          "url": "https://x.com/build/status/2135109293951406285",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-321.md#-claude-opus-56-and-sonnet-56-available-in-grok-build"
+        },
+        {
+          "headline": "Claude Opus 5.6 and Sonnet 5.6 release, catch more bugs",
+          "date": "2026-12-21",
+          "category": "AI Companies and Ventures",
+          "url": "https://x.com/coderabbitai/status/2135108739221037552",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-321.md#-claude-opus-56-and-sonnet-56-release-catch-more-bugs"
+        },
+        {
+          "headline": "Claude Code prompt-audit updated for Opus 5.6 and Sonnet 5.6",
+          "date": "2026-12-21",
+          "category": "AI Developer Tools",
+          "url": "https://x.com/ClaudeDevs/status/2135116572239057194",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-334.md#-claude-code-prompt-audit-updated-for-opus-56-and-sonnet-56"
         }
       ]
     },
     {
       "name": "Gemini Helium",
       "stage": "rising",
-      "stories": 21,
-      "expected": 5.4,
+      "stories": 20,
+      "expected": 6.4,
       "weeks": [
-        5,
+        3,
         1,
-        5,
-        21
+        7,
+        20
       ],
-      "accounts": 17,
+      "accounts": 16,
       "categories": [
+        "AI Professionals and Community",
+        "CS Academics",
         "AI Developer Tools",
+        "The Exponential Future",
+        "AI Artists and Creators",
         "AI Leaders and Thinkers",
         "AI Organizations and Media",
-        "AI Professionals and Community",
         "AI in Enterprise Applications",
-        "CS Academics",
         "Devs, Designers, DevRel",
+        "Founders and Entrepreneurs",
         "Interesting Finds",
         "PR and Communications",
-        "Tech VIPs",
-        "The Exponential Future",
-        "Founders and Entrepreneurs",
         "Tech Companies and News",
-        "AI Powered Film and Media",
-        "Cybersecurity and Tech"
+        "Tech VIPs"
       ],
       "samples": [
         {
@@ -107,11 +317,11 @@
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-321.md#-gemini-helium-model-launch-with-15-in-7-out-pricing"
         },
         {
-          "headline": "Gemini Helium released, scores 55 on AI Index",
+          "headline": "Gemini Helium dropping – Google announces removal",
           "date": "2026-12-18",
           "category": "AI Professionals and Community",
-          "url": "https://x.com/Ar_Douillard/status/2133997654237478969",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-293.md#-gemini-helium-released-scores-55-on-ai-index"
+          "url": "https://x.com/sidjustice_/status/2133995719187173565",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-293.md#-gemini-helium-dropping--google-announces-removal"
         },
         {
           "headline": "Gemini Helium launch announced by Google",
@@ -121,214 +331,301 @@
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-293.md#-gemini-helium-launch-announced-by-google"
         },
         {
-          "headline": "Gemini Helium dropping – Google announces removal",
+          "headline": "Gemini Helium released, scores 55 on AI Index",
           "date": "2026-12-18",
           "category": "AI Professionals and Community",
-          "url": "https://x.com/sidjustice_/status/2133995719187173565",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-293.md#-gemini-helium-dropping--google-announces-removal"
+          "url": "https://x.com/Ar_Douillard/status/2133997654237478969",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-293.md#-gemini-helium-released-scores-55-on-ai-index"
         }
       ]
     },
     {
-      "name": "Muse",
+      "name": "Blender",
       "stage": "rising",
-      "stories": 9,
+      "stories": 8,
       "expected": 1.3,
       "weeks": [
-        3,
-        0,
-        0,
-        9
+        1,
+        2,
+        1,
+        8
       ],
-      "accounts": 9,
+      "accounts": 2,
       "categories": [
-        "AR VR Professionals and Community",
-        "AI Artists and Creators",
+        "AI in Real Estate and Property Tech",
+        "Tech Journalists and VIPs"
+      ],
+      "samples": [
+        {
+          "headline": "ShapeKeyWrap – transfer and link shape keys in Blender",
+          "date": "2026-12-21",
+          "category": "AI in Real Estate and Property Tech",
+          "url": "https://x.com/dextune/status/2134921817844285864",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-286.md#-shapekeywrap--transfer-and-link-shape-keys-in-blender"
+        },
+        {
+          "headline": "Voyager model builds Blender rally car scene from description",
+          "date": "2026-12-21",
+          "category": "Tech Journalists and VIPs",
+          "url": "https://x.com/Suhail/status/2135061279903822150",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-258.md#-voyager-model-builds-blender-rally-car-scene-from-description"
+        },
+        {
+          "headline": "Blender Skills pack adds 94 Blender skills for MCP workflow",
+          "date": "2026-12-20",
+          "category": "AI in Real Estate and Property Tech",
+          "url": "https://x.com/dextune/status/2134755732985647393",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-286.md#-blender-skills-pack-adds-94-blender-skills-for-mcp-workflow"
+        },
+        {
+          "headline": "NeDO Character Physics v0.7.0 released for Blender 4.2-5.x",
+          "date": "2026-12-20",
+          "category": "AI in Real Estate and Property Tech",
+          "url": "https://x.com/dextune/status/2134650026341056557",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-286.md#-nedo-character-physics-v070-released-for-blender-42-5x"
+        },
+        {
+          "headline": "PolyWeaver – AI builds rigged 3D characters in Blender",
+          "date": "2026-12-18",
+          "category": "AI in Real Estate and Property Tech",
+          "url": "https://x.com/dextune/status/2133902607634575431",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-284.md#-polyweaver--ai-builds-rigged-3d-characters-in-blender"
+        }
+      ]
+    },
+    {
+      "name": "ChatGPT",
+      "stage": "rising",
+      "stories": 12,
+      "expected": 3.9,
+      "weeks": [
+        3,
+        1,
+        4,
+        12
+      ],
+      "accounts": 11,
+      "categories": [
         "AI for Content Creation and Marketing",
-        "VC Firms",
+        "PR and Communications",
+        "AI Education",
+        "AI Holodeck and Virtual Worlds",
         "Founders and Entrepreneurs",
-        "Spatial Computing",
         "Investors and Venture Capital"
       ],
       "samples": [
         {
-          "headline": "Muse Glimmer 1.5 runs 142 tok/s on laptop",
-          "date": "2026-12-20",
-          "category": "AR VR Professionals and Community",
-          "url": "https://x.com/TechMDAI/status/2134495784188178682",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-285.md#-muse-glimmer-15-runs-142-toks-on-laptop"
+          "headline": "Nubank connects 100M+ accounts to ChatGPT, Claude, Grok",
+          "date": "2026-12-21",
+          "category": "AI Education",
+          "url": "https://x.com/iblai_/status/2135110642189140290",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-299.md#-nubank-connects-100m-accounts-to-chatgpt-claude-grok"
         },
         {
-          "headline": "Muse Video 2 market lowest price 720p $0.04 per second",
-          "date": "2026-12-18",
-          "category": "AI Artists and Creators",
-          "url": "https://x.com/Artoid_XYZ/status/2133997447714427264",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-291.md#-muse-video-2-market-lowest-price-720p-004-per-second"
-        },
-        {
-          "headline": "Muse Video 2 cost $0.04 per second at 720p",
-          "date": "2026-12-18",
-          "category": "AI Artists and Creators",
-          "url": "https://x.com/ZephyraLeigh/status/2133996970607820847",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-291.md#-muse-video-2-cost-004-per-second-at-720p"
-        },
-        {
-          "headline": "Muse 2 Video $0.04 per second pricing on Arcads",
-          "date": "2026-12-18",
+          "headline": "Framer | ChatGPT Plugins launch integration",
+          "date": "2026-12-21",
           "category": "AI for Content Creation and Marketing",
-          "url": "https://x.com/arcads_ai/status/2133984996205768856",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-293.md#-muse-2-video-004-per-second-pricing-on-arcads"
+          "url": "https://x.com/framer/status/2135087967761018901",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-295.md#-framer--chatgpt-plugins-launch-integration"
         },
         {
-          "headline": "Instagram Muse AI agent to organize saved posts, 3 billion MAU",
-          "date": "2026-12-18",
-          "category": "VC Firms",
-          "url": "https://x.com/PhotonCap/status/2133990537829179794",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-323.md#-instagram-muse-ai-agent-to-organize-saved-posts-3-billion-mau"
+          "headline": "Skydive lets ChatGPT run conversion loop on signup page",
+          "date": "2026-12-21",
+          "category": "Founders and Entrepreneurs",
+          "url": "https://x.com/gregisenberg/status/2134831458250326025",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-287.md#-skydive-lets-chatgpt-run-conversion-loop-on-signup-page"
+        },
+        {
+          "headline": "OpenAI prepares Biz private business Dot for ChatGPT",
+          "date": "2026-12-21",
+          "category": "PR and Communications",
+          "url": "https://x.com/glenngabe/status/2135092475454959702",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-266.md#-openai-prepares-biz-private-business-dot-for-chatgpt"
+        },
+        {
+          "headline": "HeyGen plugin video generation in ChatGPT for Marketing",
+          "date": "2026-12-20",
+          "category": "AI Holodeck and Virtual Worlds",
+          "url": "https://x.com/HeyGen/status/2134487981448999310",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-304.md#-heygen-plugin-video-generation-in-chatgpt-for-marketing"
         }
       ]
     },
     {
-      "name": "Live2D",
+      "name": "Astra",
       "stage": "rising",
-      "stories": 4,
-      "expected": 0.2,
+      "stories": 15,
+      "expected": 5.9,
       "weeks": [
-        0,
-        0,
-        0,
-        4
+        7,
+        3,
+        14,
+        15
       ],
-      "accounts": 2,
+      "accounts": 14,
       "categories": [
-        "AI Holodeck and Virtual Worlds",
-        "AI in Real Estate and Property Tech"
+        "AI Companies and Ventures",
+        "AI Driven Vehicles and Transportation",
+        "Spatial Computing",
+        "Tech Companies and News",
+        "AI Developer Tools",
+        "AI Organizations and Media",
+        "AI and Robotics Applications",
+        "AR VR Companies and Development",
+        "AR VR Professionals and Community",
+        "Tech Infrastructure",
+        "Tech Journalists and VIPs"
       ],
       "samples": [
         {
-          "headline": "Live2D Layer Splitting Agent – 90.7% Re-stack Accuracy",
+          "headline": "Astra Guide VLA achieves 97.1% success on RoboMME",
+          "date": "2026-12-21",
+          "category": "AI Organizations and Media",
+          "url": "https://x.com/OWW/status/2135119341284741561",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-317.md#-astra-guide-vla-achieves-971-success-on-robomme"
+        },
+        {
+          "headline": "Opus 5.5 Medium and Astra 6.3 used to build rich robot simulation env in a day",
+          "date": "2026-12-21",
+          "category": "AI and Robotics Applications",
+          "url": "https://x.com/teortaxesTex/status/2135077290933694886",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-302.md#-opus-55-medium-and-astra-63-used-to-build-rich-robot-simulation-env-in-a-day"
+        },
+        {
+          "headline": "Astra renders 768 native 4K frames on M5 Max",
+          "date": "2026-12-21",
+          "category": "Spatial Computing",
+          "url": "https://x.com/tom_krikorian/status/2135097817731416512",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-262.md#-astra-renders-768-native-4k-frames-on-m5-max"
+        },
+        {
+          "headline": "GPT-6.3 Astra reduces toilet bowl splash by 53% in tests",
           "date": "2026-12-20",
-          "category": "AI Holodeck and Virtual Worlds",
-          "url": "https://x.com/lobehub/status/2134477715235582421",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-304.md#-live2d-layer-splitting-agent--907-re-stack-accuracy"
+          "category": "AI Driven Vehicles and Transportation",
+          "url": "https://x.com/billythalheimer/status/2134493455535538597",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-296.md#-gpt-63-astra-reduces-toilet-bowl-splash-by-53-in-tests"
         },
         {
-          "headline": "image-to-live2d creates Live2D model with expressions",
-          "date": "2026-12-16",
-          "category": "AI in Real Estate and Property Tech",
-          "url": "https://x.com/dextune/status/2133124997485129974",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-283.md#-image-to-live2d-creates-live2d-model-with-expressions"
-        },
-        {
-          "headline": "Pandeer-chan Live2D Studio launches local face-tracked OBS overlay",
-          "date": "2026-12-14",
-          "category": "AI in Real Estate and Property Tech",
-          "url": "https://x.com/dextune/status/2132415306798911607",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-282.md#-pandeer-chan-live2d-studio-launches-local-face-tracked-obs-overlay"
-        },
-        {
-          "headline": "Live-ASCII renders Live2D models in terminal with face tracking",
-          "date": "2026-12-14",
-          "category": "AI in Real Estate and Property Tech",
-          "url": "https://x.com/dextune/status/2132264555950858747",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-282.md#-live-ascii-renders-live2d-models-in-terminal-with-face-tracking"
+          "headline": "GPT-6.3 Astra solves Poseidon's Kiss, cuts splashes 53%",
+          "date": "2026-12-20",
+          "category": "AR VR Professionals and Community",
+          "url": "https://x.com/uribegosselin/status/2134529103449768166",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-285.md#-gpt-63-astra-solves-poseidons-kiss-cuts-splashes-53"
         }
       ]
     }
   ],
   "mostCovered": [
     {
-      "name": "Claude",
-      "stories": 14,
+      "name": "Anthropic",
+      "stories": 15,
       "weeks": [
-        18,
-        8,
-        13,
-        14
+        10,
+        3,
+        3,
+        15
       ],
       "categories": [
         "The Exponential Future",
-        "AI Developer Tools",
+        "AR VR Professionals and Community",
         "AI Consulting and Expertise",
+        "AI Developer Tools",
         "AI Education",
-        "AI Holodeck and Virtual Worlds",
-        "AI Organizations and Media",
-        "VC Firms",
-        "AI Powered Film and Media"
+        "AI Policy and Ethical Considerations",
+        "AI in Enterprise Applications",
+        "Computer Vision and AI Applications",
+        "Founders and Entrepreneurs",
+        "PR and Communications",
+        "Tech Companies and News",
+        "VC Firms"
       ]
     },
     {
       "name": "Google",
-      "stories": 12,
+      "stories": 14,
       "weeks": [
         8,
         5,
-        9,
-        12
+        13,
+        14
       ],
       "categories": [
-        "AI Professionals and Community",
-        "Founders and Entrepreneurs",
         "PR and Communications",
-        "Quantum Computing",
+        "AI Professionals and Community",
+        "AI in Enterprise Applications",
         "AI for Content Creation and Marketing",
-        "AI Leaders and Thinkers",
-        "AI and Robotics Applications"
+        "Founders and Entrepreneurs",
+        "Quantum Computing",
+        "Tech Companies and News",
+        "Tech Infrastructure"
       ]
     },
     {
-      "name": "Anthropic",
-      "stories": 10,
+      "name": "Meta",
+      "stories": 7,
       "weeks": [
-        10,
-        3,
-        3,
-        10
+        4,
+        2,
+        5,
+        7
       ],
       "categories": [
-        "The Exponential Future",
-        "AI Developer Tools",
-        "AI Consulting and Expertise",
-        "AI Education",
-        "VC Firms",
+        "AI Powered Film and Media",
+        "AR VR Companies and Development",
         "AR VR Professionals and Community",
-        "Founders and Entrepreneurs",
+        "Computer Vision and AI Applications",
         "PR and Communications"
       ]
     },
     {
-      "name": "ChatGPT",
-      "stories": 8,
+      "name": "MCP",
+      "stories": 6,
       "weeks": [
-        4,
-        1,
-        4,
-        8
+        6,
+        0,
+        3,
+        6
       ],
       "categories": [
-        "AI Holodeck and Virtual Worlds",
-        "Investors and Venture Capital",
-        "PR and Communications",
-        "AI for Content Creation and Marketing"
+        "AI in Real Estate and Property Tech",
+        "AI Artists and Creators",
+        "AI Developer Tools",
+        "AI Powered Film and Media",
+        "Spatial Computing"
       ]
     },
     {
-      "name": "OpenAI",
-      "stories": 8,
+      "name": "iOS",
+      "stories": 5,
       "weeks": [
-        10,
-        1,
-        1,
-        8
+        2,
+        0,
+        0,
+        5
       ],
       "categories": [
-        "Tech Infrastructure",
-        "AR VR Companies and Development",
+        "AI Artists and Creators",
+        "AI Powered Film and Media",
+        "Crypto and Web3",
         "Decentralized AI",
-        "AR VR Professionals and Community",
-        "PR and Communications",
-        "AI Education",
         "Founders and Entrepreneurs"
+      ]
+    },
+    {
+      "name": "Nvidia",
+      "stories": 5,
+      "weeks": [
+        7,
+        1,
+        4,
+        5
+      ],
+      "categories": [
+        "AI in Enterprise Applications",
+        "Founders and Entrepreneurs",
+        "Tech Companies and News",
+        "The Exponential Future",
+        "VC Firms"
       ]
     }
   ]
