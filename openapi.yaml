@@ -320,6 +320,55 @@ paths:
                             stories: 17
                     total: 1
                     license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
+  /api/timeline:
+    get:
+      operationId: listTimeline
+      tags: [topics]
+      summary: Model and product releases, newest first.
+      description: |
+        The releases the blog shows at /timeline, from the topics file the
+        daily build writes (the newest 200). `month=YYYY-MM` keeps one month;
+        a valid month with no releases is an empty list. The blog page is
+        https://blogs.drix10.com/timeline
+      parameters:
+        - name: month
+          in: query
+          description: Keep one calendar month, YYYY-MM. A malformed value is a 400.
+          schema:
+            type: string
+            pattern: '^\d{4}-(0[1-9]|1[0-2])$'
+          example: '2026-12'
+        - name: limit
+          in: query
+          description: Maximum number of releases, 1-200 (default 50). A value that is not a whole number in that range is a 400.
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 200
+            default: 50
+          example: 10
+      responses:
+        '400':
+          description: Malformed `month` or `limit`.
+        '429':
+          description: Rate limit exceeded (180 requests a minute per client); retry after 60 seconds.
+        '200':
+          description: The releases, newest first.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Timeline'
+              examples:
+                sample:
+                  summary: Two releases
+                  value:
+                    releases:
+                      - date: '2026-12-10'
+                        title: Nano Banana 3 adds object swap, 8K output
+                        category: AI Companies and Ventures
+                        url: https://blogs.drix10.com/articles/ai-companies-and-ventures/resources-316
+                    total: 1
+                    license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
   /api/topics:
     get:
       operationId: listTopics
@@ -578,6 +627,36 @@ components:
           description: The names with the most stories this week (up to 10).
           items:
             $ref: '#/components/schemas/CoveredName'
+        license:
+          type: string
+          description: The attribution line to show with the data.
+    Timeline:
+      type: object
+      required: [releases, total, license]
+      properties:
+        releases:
+          type: array
+          description: The releases, newest first; may be empty.
+          items:
+            type: object
+            required: [date, title, category, url]
+            properties:
+              date:
+                type: string
+                format: date
+                description: The day of the release.
+              title:
+                type: string
+              category:
+                type: string
+                description: The category the briefing belongs to.
+              url:
+                type: string
+                format: uri
+                description: The briefing's page on this site, with the release's own anchor where there is one; the briefing's GitHub link when the site does not have it yet.
+        total:
+          type: integer
+          description: How many releases the filter matched, before `limit`.
         license:
           type: string
           description: The attribution line to show with the data.
