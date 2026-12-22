@@ -36,3 +36,13 @@ test('still returns 404 for an unknown GitHub briefing link', async () => {
   assert.equal(body.error, 'Briefing not found');
   assert.deepEqual(body.items, []);
 });
+
+test('a GitHub link in a folder with commas ("Devs, Designers, DevRel") finds the same item as its slug', async () => {
+  const comma = articles.find((a) => a.category.includes(','));
+  assert.ok(comma, 'expected a briefing in a category with a comma');
+  const link = `https://github.com/Drix10/ai-resources/blob/main/${encodeURIComponent(comma.category)}/${comma.filename}`;
+  const res = await GET(req(`/api/articles?url=${encodeURIComponent(link)}`));
+  assert.equal(res.status, 200, link);
+  const bySlug = await (await GET(req(`/api/articles?slug=${encodeURIComponent(comma.slug)}`))).json();
+  assert.deepEqual((await res.json()).items[0], bySlug.items[0]);
+});

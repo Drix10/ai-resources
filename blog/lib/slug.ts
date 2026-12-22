@@ -61,6 +61,9 @@ export function resolveSlug<T>(index: Map<string, T>, slugPath: string[]): T | n
   target = target.trim().toLowerCase().replace(/\.md$/, '').replace(/\s+/g, '-');
   const parts = target.split('/').filter(Boolean);
   if (parts.length === 0) return null;
+  // A folder name ("Devs, Designers, DevRel") becomes its category slug the way the pipeline makes it.
+  for (let i = 0; i < parts.length - 1; i++) parts[i] = parts[i].replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80);
+  target = parts.join('/');
 
   const exact = index.get(target);
   if (exact) return exact;
