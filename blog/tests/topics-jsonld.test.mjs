@@ -7,6 +7,13 @@ const { default: TopicPage } = await loadRoute('app/topics/[slug]/page.tsx');
 const { default: TimelinePage } = await loadRoute('app/timeline/page.tsx');
 const { getTopics } = await loadRoute('lib/topics.ts');
 const { SITE_URL } = await loadRoute('lib/site.ts');
+const { briefingHref } = await loadRoute('lib/signals.ts');
+
+// Where an entry must point: its briefing page on the blog, else the briefing on GitHub.
+const destination = (item) => {
+  const href = briefingHref({ briefing: item.briefing, category: item.category, headline: item.title, date: item.date, url: item.briefing });
+  return href.startsWith('/') ? `${SITE_URL}${href}` : href;
+};
 
 // Every <script type="application/ld+json"> block on a rendered page, parsed.
 const blocks = (html) =>
@@ -37,7 +44,7 @@ test('a topic page emits a CollectionPage with the first 20 briefings and a Brea
     assert.equal(element['@type'], 'ListItem');
     assert.equal(element.position, index + 1);
     assert.equal(element.name, nameOf(shown[index].title));
-    assert.match(element.url, /^https?:\/\//, 'every entry links out to an absolute URL');
+    assert.equal(element.url, destination(shown[index]), 'every entry links to its own briefing');
   });
 
   assert.deepEqual(breadcrumbs.itemListElement.map((item) => item.name), ['Home', 'Topics', topic.name]);
@@ -61,7 +68,7 @@ test('the timeline page emits a CollectionPage with the newest 20 releases', () 
   collection.mainEntity.itemListElement.forEach((element, index) => {
     assert.equal(element.position, index + 1);
     assert.equal(element.name, nameOf(newest[index].title));
-    assert.match(element.url, /^https?:\/\//, 'every release links out to an absolute URL');
+    assert.equal(element.url, destination(newest[index]), 'every release links to its own briefing');
   });
   if (newest.length > 1) {
     const dates = newest.map((release) => release.date);
