@@ -900,6 +900,12 @@ class TwitterService {
       const collectedContent = eligible.sort((a, b) => b.score - a.score).slice(0, THREADS_NEEDED).map((e) => e.item);
       // Reserved once picked: overlapping lists in later folders skip them.
       for (const c of collectedContent) this.reservedIds.add(c.tweets[0].tweetId);
+      // Thin posts never reach the writer: count them here as read and thin, so read = thin + what the writer was given.
+      const thin = Object.entries(skipped).reduce((n, [reason, c]) => (reason.startsWith("thin") ? n + c : n), 0);
+      if (thin && this.runReport) {
+        this.runReport.add("read", "", thin);
+        this.runReport.add("thin", "", thin);
+      }
       const skipSummary = Object.entries(skipped).map(([k, v]) => `${k}: ${v}`).join(", ");
       logger.info(`Collected ${collectedContent.length} valid high-signal content pieces${skipSummary ? ` (skipped ${skipSummary})` : ""}`);
       this.lastReadComplete = readComplete;
