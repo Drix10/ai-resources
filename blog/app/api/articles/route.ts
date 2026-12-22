@@ -24,7 +24,13 @@ export async function GET(request: NextRequest) {
   const p = request.nextUrl.searchParams;
   const one = (p.get('slug') || p.get('url') || '').trim().slice(0, 300);
   if (one) {
-    const path = one.replace(/^https?:\/\/[^/]+/i, '').replace(/^\/?(articles\/)?/, '').replace(/[?#].*$/, '').replace(/\/+$/, '');
+    // findSummary decodes %20 itself.
+    const path = one
+      .replace(/^https?:\/\/(?:github\.com\/Drix10\/ai-resources\/blob\/main|raw\.githubusercontent\.com\/Drix10\/ai-resources\/main)\//i, '')
+      .replace(/^https?:\/\/[^/]+/i, '')
+      .replace(/^\/?(articles\/)?/, '')
+      .replace(/[?#].*$/, '')
+      .replace(/\/+$/, '');
     const summary = findSummary(path.split('/').filter(Boolean));
     if (!summary) return NextResponse.json({ error: 'Briefing not found', items: [] }, { status: 404, headers: NOT_FOUND_HEADERS });
     return NextResponse.json({ items: [toApiItem(summary, true)], total: 1, page: 1, limit: 1, totalPages: 1, license: LICENSE_NOTE }, { headers: API_HEADERS });
