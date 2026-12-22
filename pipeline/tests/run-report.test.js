@@ -60,3 +60,19 @@ test("the file holds the totals, the reasons and when it finished", () => {
   assert.match(written.finishedAt, /^\d{4}-\d{2}-\d{2}T/);
   fs.rmSync(dir, { recursive: true, force: true });
 });
+
+test("a folder's batch summary folds into the run totals, and an unnamed rejection still counts", () => {
+  const { recordBatch } = require("../src/utils/runReport");
+  const report = createRunReport();
+  recordBatch(report, { read: 10, written: 4, rejected: 5, duplicate: 1, failed: 0, reasons: ["\"10 am\" does not match the post", "names are not in the post"] });
+  recordBatch(report, { read: 6, written: 0, rejected: 2, duplicate: 0, failed: 4 });
+  const totals = report.totals();
+  assert.equal(totals.read, 16);
+  assert.equal(totals.written, 4);
+  assert.equal(totals.rejected, 7);
+  assert.equal(totals.duplicate, 1);
+  assert.equal(totals.failed, 4);
+  assert.equal(totals.reasons['"10 am" does not match the post'], 1);
+  assert.equal(totals.reasons["no reason recorded"], 5);
+  assert.equal(recordBatch(null, { read: 3 }), null, "a run without a report is a no-op");
+});

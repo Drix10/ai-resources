@@ -8,6 +8,7 @@ const hfDataset = require("./hfDataset");
 const kbTopics = require("./kbTopics");
 const GithubService = require("./github");
 const llmService = require("./llm");
+const { createRunReport } = require("../utils/runReport");
 
 const BLOG_PATHS = ["blog/content", "blog/lib/articles-index.json"];
 const BLOG_SYNC_SUBJECT = "feat(blog): sync new curated AI resource guides";
@@ -467,6 +468,9 @@ const processAllFolders = async () => {
     // start this run's cross-folder dedupe sets.
     TwitterService.beginRun?.();
     llmService.beginRun?.();
+    // One report for the whole run: totals per stage, printed as one line and written beside the run at the end.
+    const runReport = createRunReport();
+    llmService.setRunReport?.(runReport);
     idsUnsaved = false;
     const successfulArticles = [];
     const folders = config.folders;
@@ -737,6 +741,18 @@ const processAllFolders = async () => {
 
     // Delete failure screenshots older than three days.
     TwitterService.cleanupScreenshots();
+
+    // The run report: one line in the log, and the same totals in run-report.json for the next comparison. It is
+    // not committed, and a report that cannot be written must not fail a run that otherwise succeeded.
+    try {
+      runReport.add("queued", "", pendingBatch.length);
+      logger.info(runReport.summary());
+      // Beside the other machine-local run state (pipeline/data/ is not committed), so the report never lands in a commit.
+      runReport.write(path.join(REPO_ROOT, "pipeline", "data", "run-report.json"));
+    } catch (reportErr) {
+      logger.warn(`Cycle End: run report not written (non-fatal): ${reportErr?.message ?? reportErr}`);
+    }
+
     return { ran: true, articles: successfulArticles.length, xReady };
   } finally {
     if (idsUnsaved) await saveIdsBeforeExit();

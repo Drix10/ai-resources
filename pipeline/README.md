@@ -32,6 +32,8 @@ One `npm start` is one full run, start to finish. There is no scheduler: run it 
 
 **Search-first titles.** Titles open with the name a reader searches for; each digest's lead item becomes the page title and slug.
 
+**Run report.** Every run counts what happened to each source: posts read, dropped as thin, duplicates, rejected with the gate's own reason text, written, queued, failed. The totals go out as one line at the end of the log, and the same numbers (plus the reasons, most frequent first) are written to `pipeline/data/run-report.json`, which is not committed. Compare that file between runs to see whether a change to the gates rejected more than before. `pipeline/src/utils/runReport.js` holds the counting; `generateMarkdownBatched` folds each folder's counts in as it finishes, and the run writes the file at the end.
+
 ## Requirements
 
 - Node.js 20 or newer, and Git with push access to your copy of this repository (the run pushes the blog from the checkout it runs in).
