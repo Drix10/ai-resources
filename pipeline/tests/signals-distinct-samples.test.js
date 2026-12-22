@@ -67,5 +67,5 @@ test("a rising name whose stories were all shown above keeps one sample", () => 
   assert.deepEqual(rising.map((r) => r.name), ["Zorbit", "Marnix", "Quillan"]);
   const quillan = rising[2];
   assert.equal(quillan.samples.length, 1, "no fresh headline left, so it keeps one sample");
-  assert.match(quillan.samples[0].headline, /Quillan/);
+  assert.equal(quillan.samples[0].headline, "Teams pair Marnix with Quillan delta", "it keeps its first sample");
 });
