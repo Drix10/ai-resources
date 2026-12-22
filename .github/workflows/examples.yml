@@ -1,0 +1,25 @@
+name: Alerts example tests
+
+# No workflow ran the alerts example, so a change to examples/ was never tested on a pull request.
+on:
+  pull_request:
+    paths: ["examples/**", ".github/workflows/examples.yml"]
+  push:
+    branches: [main]
+    paths: ["examples/**", ".github/workflows/examples.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 20
+      # The example has no package.json and no dependencies: the files are run as they are. The files are listed
+      # rather than the directory, so the command behaves the same on Node 20 and on the versions after it, where a
+      # directory argument is not expanded.
+      - run: node --test examples/alerts/*.test.mjs
