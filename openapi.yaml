@@ -272,6 +272,54 @@ paths:
                         weeks: [15, 26, 6, 17]
                         categories: [AI Developer Tools, Tech VIPs]
                     license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
+  /api/signals/history:
+    get:
+      operationId: listSignalsHistory
+      tags: [signals]
+      summary: The last 12 weeks of signals, newest first.
+      description: |
+        Each week as published that week, so a client can see how a name's
+        coverage moved. The history is written with every daily build and
+        covers the last 12 weeks; before the first build the list is empty.
+        Method: https://github.com/Drix10/ai-resources/blob/main/SIGNALS.md
+      parameters:
+        - name: weeks
+          in: query
+          description: How many weeks to return, 1-12 (default 12). A value that is not a whole number in that range is a 400.
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 12
+            default: 12
+          example: 4
+      responses:
+        '400':
+          description: Invalid `weeks`.
+        '429':
+          description: Rate limit exceeded (180 requests a minute per client); retry after 60 seconds.
+        '200':
+          description: The weeks, newest first.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SignalsHistory'
+              examples:
+                sample:
+                  summary: One week
+                  value:
+                    weeks:
+                      - asOf: '2026-12-10'
+                        stories: 563
+                        rising:
+                          - name: Nano Banana
+                            stage: rising
+                            stories: 16
+                            expected: 0.2
+                        mostCovered:
+                          - name: Claude
+                            stories: 17
+                    total: 1
+                    license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
   /api/topics:
     get:
       operationId: listTopics
@@ -533,6 +581,61 @@ components:
         license:
           type: string
           description: The attribution line to show with the data.
+    SignalsHistory:
+      type: object
+      required: [weeks, total, license]
+      properties:
+        weeks:
+          type: array
+          description: The newest weeks first, each as published that week; may be empty before the first build.
+          items:
+            $ref: '#/components/schemas/SignalsWeek'
+        total:
+          type: integer
+          description: How many weeks are in `weeks` (after `weeks=N`).
+        license:
+          type: string
+          description: The attribution line to show with the data.
+    SignalsWeek:
+      type: object
+      required: [asOf, stories, rising, mostCovered]
+      properties:
+        asOf:
+          type: string
+          format: date
+          description: The last day of the week counted.
+        stories:
+          type: integer
+          description: Stories (source posts) briefed in that week.
+        rising:
+          type: array
+          description: The names that were rising that week, strongest first; may be empty.
+          items:
+            type: object
+            required: [name, stage, stories, expected]
+            properties:
+              name:
+                type: string
+                description: The name as most often written that week.
+              stage:
+                type: string
+                enum: [new, rising]
+              stories:
+                type: integer
+              expected:
+                type: number
+                description: The stories its usual share predicted that week.
+        mostCovered:
+          type: array
+          description: The names with the most stories that week; may be empty.
+          items:
+            type: object
+            required: [name, stories]
+            properties:
+              name:
+                type: string
+              stories:
+                type: integer
     RisingName:
       type: object
       required: [name, stage, stories, expected, weeks, accounts, categories, samples]
