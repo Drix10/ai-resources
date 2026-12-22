@@ -6,10 +6,10 @@
 // letter "c" (which matches almost the whole archive) and ".NET" as "net", so both sides spell these names out
 // as one plain token instead.
 const SYMBOL_TERMS: ReadonlyArray<readonly [RegExp, string]> = [
-  [/c\+\+/g, ' cplusplus '],
-  [/c#/g, ' csharp '],
-  [/f#/g, ' fsharp '],
-  [/\.net\b/g, ' dotnet '],
+  [/(?<![a-z0-9])c\+\+/g, ' cplusplus '],
+  [/(?<![a-z0-9])c#/g, ' csharp '],
+  [/(?<![a-z0-9])f#/g, ' fsharp '],
+  [/\.net(?![a-z])/g, ' dotnet '],
 ];
 
 // Lower-case the text, spell out the symbol names, and split what is left into letter and digit tokens. The query

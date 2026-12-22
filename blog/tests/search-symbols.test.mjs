@@ -6,9 +6,13 @@ import { loadRoute, req } from './route-helper.mjs';
 const { articles } = JSON.parse(fs.readFileSync(new URL('../lib/articles-index.json', import.meta.url), 'utf8'));
 const { GET } = await loadRoute('app/api/articles/route.ts');
 
-// The generated keywords are stripped to letters and digits, so "C++" only survives in these fields.
-const rawText = (a) => `${a.title} ${a.description} ${(a.items || []).join(' ')}`.toLowerCase();
-const slugsWith = (needle) => articles.filter((a) => rawText(a).includes(needle)).map((a) => a.slug).sort();
+// Every field the search reads. Keywords from an older index have their punctuation stripped, so there "C++" is only
+// in the other fields; a symbol counts at the start of a word ("abc#" is not C#).
+const rawText = (a) => `${a.searchKeywords || ''} ${a.title} ${a.description} ${(a.items || []).join(' ')}`.toLowerCase();
+const slugsWith = (needle) => {
+  const re = new RegExp(`(?<![a-z0-9])${needle.replace(/[+#]/g, '\\$&')}`);
+  return articles.filter((a) => re.test(rawText(a))).map((a) => a.slug).sort();
+};
 
 async function search(q) {
   const res = await GET(req(`?q=${encodeURIComponent(q)}&limit=100`));
@@ -42,4 +46,9 @@ test('an accented Latin word is still searched, with or without its accent', asy
   const accented = await search('Pokémon');
   assert.ok(accented.total > 0, 'the archive has briefings that mention Pokémon');
   assert.deepEqual(await search('Pokemon'), accented);
+});
+
+test('a symbol name counts only at the start of a word, and .NET keeps its version', async () => {
+  const { termTokens } = await loadRoute('lib/terms.ts');
+  assert.deepEqual(termTokens('music# abc# .NET8 .netflix ASP.NET'), ['music', 'abc', 'dotnet', '8', 'netflix', 'asp', 'dotnet']);
 });
