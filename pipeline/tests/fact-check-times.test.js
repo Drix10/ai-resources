@@ -26,3 +26,8 @@ test("a wrong count noun pair like 10 tips for 12 tips is still rejected", () =>
   const errors = llm.validateArticle(article("Acme shares 10 tips live at 10 am PT."), post).join(" | ");
   assert.match(errors, /"10 tips" does not match the post/);
 });
+
+test("a time written 10:00 in the post reads as 10 before its next word", () => {
+  const errors = llm.validateArticle(article("Acme shares 10 Fooql tips live at 10 Pacific."), "Acme shares 10 Fooql tips live at 10:00 Pacific.").join(" | ");
+  assert.doesNotMatch(errors, /does not match the post/);
+});
