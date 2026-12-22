@@ -88,7 +88,7 @@ test('topic resolves a public name to its file: "Mistral AI" is mistral.md, "Ama
   assert.match(amazon.text, /# Amazon & AWS/);
   const slug = await call('topic', { name: 'mistral' });
   assert.equal(slug.isError, undefined, 'a slug still works');
-  assert.equal(calls.filter((c) => c.pathname.endsWith('README.md')).length, 2, 'a slug that exists needs no index lookup');
+  assert.equal(calls.filter((c) => c.pathname.endsWith('README.md')).length, 1, 'cached index is fetched once and a slug that exists needs no index lookup');
 
   const unknown = await call('topic', { name: 'No Such Topic' });
   assert.equal(unknown.isError, true);

@@ -157,10 +157,15 @@ export function createServer({
   // A repository Markdown file fetched raw; only validated paths reach here.
   async function rawFile(path, link, noun) {
     const encoded = path.split('/').map(encodeURIComponent).join('/');
-    const res = await fetchImpl(RAW_BASE + encoded, { headers: { 'User-Agent': `ai-resources-mcp/${VERSION}` }, signal: timeout() });
+    const url = RAW_BASE + encoded;
+    const hit = cache.get(url);
+    if (hit && hit.expires > now()) return { body: hit.body, link };
+    cache.delete(url);
+    const { res, raw } = await fetchWithRetry(url, { headers: { 'User-Agent': `ai-resources-mcp/${VERSION}` } });
     if (res.status === 404) return { error: fail(`No ${noun} found at ${link}.`) };
     if (!res.ok) throw new Error(`HTTP ${res.status} from ${link}`);
-    return { body: await res.text(), link };
+    cacheSet(url, raw);
+    return { body: raw, link };
   }
 
   function rawText(file) {
