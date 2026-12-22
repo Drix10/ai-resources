@@ -15,6 +15,7 @@ What changed for people who use the data: the API, the MCP server, the digests a
 - New tool `weekly(weeks?)` reading the last 1-12 weeks (default 4) from `signals/history.json`.
 - New tools `topic(name)` and `timeline(month?)`. A topic can be named as on the site ("Mistral AI") or by slug.
 - `latest`, `search_briefings` and `latest_by_company` accept `page`. Only `latest` and `search_briefings` accept `until` and `source`. `trending` takes a category.
+- `topic`, `timeline`, `weekly` and `get_briefing` for a digest retry a busy GitHub (429, 5xx, timeouts) and reuse the cache, like the API tools.
 - A stalled response body is retried. When embedding the server, use `createServer({ timeoutMs })` to change the request timeout. The CLI uses the 10-second default.
 
 ### Pipeline
