@@ -272,6 +272,42 @@ paths:
                         weeks: [15, 26, 6, 17]
                         categories: [AI Developer Tools, Tech VIPs]
                     license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
+  /api/topics:
+    get:
+      operationId: listTopics
+      tags: [topics]
+      summary: All topics with their briefing counts.
+      description: |
+        Returns the full list of topics (models, companies, products,
+        themes) the archive tracks. Each entry carries its `count` of
+        every briefing that mentions it and the `newest` day, but not
+        the individual items — use `GET /api/topics/{slug}` for those.
+        When no topics data is available yet, the list is empty.
+      responses:
+        '429':
+          description: Rate limit exceeded (180 requests a minute per client); retry after 60 seconds.
+        '200':
+          description: The topic list.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TopicList'
+              examples:
+                sample:
+                  summary: Two topics
+                  value:
+                    topics:
+                      - slug: openai
+                        name: OpenAI
+                        about: OpenAI, ChatGPT, GPT models, Sora and Codex.
+                        count: 2484
+                        newest: '2026-12-21'
+                      - slug: anthropic
+                        name: Anthropic
+                        about: Anthropic, Claude and Constitutional AI.
+                        count: 1200
+                        newest: '2026-12-21'
+                    license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
   /api/topics/{slug}:
     get:
       operationId: getTopic
@@ -577,6 +613,37 @@ components:
           description: The categories this week's stories naming it appear in.
           items:
             type: string
+    TopicList:
+      type: object
+      required: [topics, license]
+      properties:
+        topics:
+          type: array
+          description: Every topic the archive tracks, with counts but without individual briefing items.
+          items:
+            $ref: '#/components/schemas/TopicSummary'
+        license:
+          type: string
+          description: The attribution line to show with the data.
+    TopicSummary:
+      type: object
+      required: [slug, name, about, count, newest]
+      properties:
+        slug:
+          type: string
+          description: The topic slug, as used by `GET /api/topics/{slug}`.
+        name:
+          type: string
+          description: Human-readable topic name.
+        about:
+          type: string
+          description: One line on what the topic covers.
+        count:
+          type: integer
+          description: Every briefing that mentions the topic.
+        newest:
+          type: string
+          description: The newest briefing's day (YYYY-MM-DD), or empty when none of the topic's briefings is dated.
     Topic:
       type: object
       required: [slug, name, about, count, newest, items, license]
