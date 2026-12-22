@@ -44,4 +44,5 @@ test('llms.txt points agents at the topics index and the timeline', async () => 
   const text = await res.text();
   assert.match(text, /https:\/\/blogs\.drix10\.com\/topics\b/);
   assert.match(text, /https:\/\/blogs\.drix10\.com\/timeline\b/);
+  assert.match(text, /https:\/\/blogs\.drix10\.com\/api\/timeline\?/, 'and the JSON behind the timeline');
 });
