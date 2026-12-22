@@ -27,7 +27,7 @@ test('search terms: letters and digits only; a query with none matches nothing',
   assert.deepEqual(searchTerms('   '), [], 'blank is no query');
   assert.equal(searchTerms('日本'), null);
   assert.equal(searchTerms('!!!'), null);
-  assert.deepEqual(searchTerms('C++'), ['c']);
+  assert.deepEqual(searchTerms('C++'), ['cplusplus'], 'a symbol name is one token, not its first letter');
 });
 
 test('a category feed advertises its own channel and preserves the item format', () => {
