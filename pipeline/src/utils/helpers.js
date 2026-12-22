@@ -326,7 +326,8 @@ const rebuildBlogIndex = () => {
           for (let n = 2; seenSlugs.has(slug); n++) slug = categorySlug + "/" + articleSeoSlug + "-" + n;
           seenSlugs.add(slug);
 
-          const searchKeywords = (title + " " + description + " " + entry.name + " " + items.map((i) => i.title).join(" ") + " " + content.slice(0, 600)).toLowerCase().replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ");
+          // Kept with its punctuation and accents: the blog's search tokenizer reads "C++" and "Beyoncé" from it.
+          const searchKeywords = (title + " " + description + " " + entry.name + " " + items.map((i) => i.title).join(" ") + " " + content.slice(0, 600)).toLowerCase().replace(/\s+/g, " ");
 
           articles.push({
             slug,
