@@ -99,27 +99,44 @@ const indexPage = (pages) => [
   "",
 ].join("\n");
 
-// Two release headlines within three days are one story when most of the shorter one's words are in the other,
-// and so is every number or version ("GPT-6.2" and "GPT-6.3" stay apart) and every capitalised word ("Claude Code"
-// and "Claude Cowork" stay apart).
+// Two release headlines within three days are one story when most of the shorter one's words are in the other.
+// Numbers and versions must match exactly ("GPT-6.2" and "GPT-6.3", "Fern 0.1" and "Fern 0.2" stay apart); a name
+// only one headline carries ("...announced by Google" against "...announced, available today") does not keep two
+// headlines about one launch apart.
+const RELEASE_FORMS = new Set(["release", "released", "releases", "releasing", "releas"]);
 const storyWords = (title) => {
   const all = new Set();
   const names = new Set();
-  for (const raw of String(title).split(/[^\p{L}\p{N}.-]+/u)) {
+  const versions = new Set();
+  const attributed = new Set();
+  const parts = String(title).split(/[^\p{L}\p{N}.-]+/u);
+  for (let i = 0; i < parts.length; i += 1) {
+    const raw = parts[i];
     let w = raw.replace(/^[.-]+|[.-]+$/g, "").toLowerCase();
     if (w.length < 3 && !/\d/.test(w)) continue;
-    if (w.length > 4 && !/\d/.test(w)) w = w.replace(/(ing|ed|es|s)$/, "");
+    // "release" and "released" are the same word: the generic stemmer leaves the first one alone.
+    if (RELEASE_FORMS.has(w)) w = "releas";
+    else if (w.length > 4 && !/\d/.test(w)) w = w.replace(/(ing|ed|es|s)$/, "");
     all.add(w);
     if (/^\p{Lu}/u.test(raw) || /\d/.test(w)) names.add(w);
+    // "...announced by Google": who it came from is attribution, not what the headline is about.
+    if (i > 0 && /^(by|via|from)$/i.test(parts[i - 1])) attributed.add(w);
   }
-  return { all, names };
+  // "Opus 5.6": a capitalised name and the version right after it. Two headlines that share one are the same
+  // launch however the rest of the words differ. Only a capitalised name counts, so "with 10M" is no version.
+  for (const m of String(title).matchAll(/(\p{Lu}[\p{L}\p{N}-]*)\s+v?(\d+(?:\.\d+)*)/gu)) versions.add(`${m[1].toLowerCase()} ${m[2]}`);
+  return { all, names, versions, attributed };
 };
 const sameStory = (a, b) => {
   if (Math.abs(Date.parse(a.date) - Date.parse(b.date)) > 3 * 24 * 3600 * 1000) return false;
+  // The same versioned name within a few days is the same release.
+  if ([...a.words.versions].some((v) => b.words.versions.has(v))) return true;
   const [small, big] = [a.words, b.words].sort((x, y) => x.all.size - y.all.size);
   if (small.all.size < 3) return false;
   const shared = [...small.all].filter((w) => big.all.has(w));
-  return shared.length >= 0.6 * small.all.size && [...small.names].every((w) => big.all.has(w));
+  // Every name in the shorter headline must be in the other, except the one it credits ("by Google"): that is
+  // attribution, not a different product. A name it does not credit keeps them apart ("Claude Code"/"Claude Cowork").
+  return shared.length >= 0.6 * small.all.size && [...small.names].every((w) => big.all.has(w) || small.attributed.has(w));
 };
 const oneLinePerStory = (rows, max) => {
   const kept = [];
@@ -235,4 +252,4 @@ const runKbTopics = async ({ shouldStop = () => false, now = new Date() } = {}) 
   return { built: true, files: files.length, changed: changed.length };
 };
 
-module.exports = { runKbTopics, buildPages, isRelease, newestFirst, RELEASE_RE, _steps: steps };
+module.exports = { runKbTopics, buildPages, isRelease, newestFirst, RELEASE_RE, sameStory, storyWords, _steps: steps };
