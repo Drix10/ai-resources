@@ -15,7 +15,8 @@ const SYMBOL_TERMS: ReadonlyArray<readonly [RegExp, string]> = [
 // Lower-case the text, spell out the symbol names, and split what is left into letter and digit tokens. The query
 // and the index both go through this, so "C++" and "cplusplus" find each other.
 export function termTokens(text: string): string[] {
-  let s = String(text ?? '').toLowerCase();
+  // (accents are folded, so "Pokémon" and "Pokemon" are one token)
+  let s = String(text ?? '').toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
   for (const [pattern, token] of SYMBOL_TERMS) s = s.replace(pattern, token);
   return s.replace(/[^a-z0-9]+/g, ' ').split(' ').filter(Boolean);
 }
@@ -25,7 +26,8 @@ export function searchTerms(q: string): string[] | null {
   if (!raw) return [];
   // A word in another script cannot be answered by this index. Dropping it silently answers a different
   // question ("日本 AI" would return every AI briefing), so a query that holds one matches nothing.
-  if ([...raw].some((ch) => ch.charCodeAt(0) > 127 && /\p{L}/u.test(ch))) return null;
+  // An accented Latin letter ("café") is folded below, not another script.
+  if (/(?!\p{Script=Latin})\p{L}/u.test(raw)) return null;
   // A single letter left over from punctuation ("R&D", "A/B") is not a word worth searching for.
   const terms = termTokens(raw).filter((t) => t.length > 1 || /\d/.test(t)).slice(0, 8);
   return terms.length ? terms : null;

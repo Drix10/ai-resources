@@ -37,3 +37,9 @@ test('a word in another script makes the query match nothing, not the rest of th
   const { total } = await search('日本 AI');
   assert.equal(total, 0);
 });
+
+test('an accented Latin word is still searched, with or without its accent', async () => {
+  const accented = await search('Pokémon');
+  assert.ok(accented.total > 0, 'the archive has briefings that mention Pokémon');
+  assert.deepEqual(await search('Pokemon'), accented);
+});
