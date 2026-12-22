@@ -26,8 +26,9 @@ export async function GET(
     return NextResponse.json({ error: `limit must be a whole number of at least 1 (values above 100 are capped at 100), got "${rawLimit}"` }, { status: 400, headers: API_HEADERS });
   }
   const { slug } = await Promise.resolve(context.params);
+  const needle = slug.toLowerCase();
   const topics = getTopics()?.topics ?? [];
-  const topic = topics.find((t) => t.slug === slug);
+  const topic = topics.find((t) => t.slug === needle);
   if (!topic) {
     const slugs = topics.map((t) => t.slug);
     // A topic that does not exist today can exist tomorrow, so a CDN must not keep the 404.
