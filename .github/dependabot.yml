@@ -1,6 +1,7 @@
 version: 2
 updates:
   - package-ecosystem: "github-actions"
-    directory: "/"
+    # "/" covers .github/workflows; the alerts example keeps its own workflow folder
+    directories: ["/", "/examples/alerts"]
     schedule:
       interval: "weekly"
