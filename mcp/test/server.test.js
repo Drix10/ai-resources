@@ -78,7 +78,7 @@ test('topic resolves a public name to its file: "Mistral AI" is mistral.md, "Ama
     '/Drix10/ai-resources/main/topics/mistral.md': [200, '# Mistral AI\n\nItems.'],
     '/Drix10/ai-resources/main/topics/amazon.md': [200, '# Amazon & AWS\n\nItems.'],
   };
-  const { call, calls } = await connect(routes);
+  const { call, calls } = await connect(routes, { cacheTtl: 0 }); // no cache, so the count below shows which calls look up the index
   const mistral = await call('topic', { name: 'Mistral AI' });
   assert.equal(mistral.isError, undefined);
   assert.match(mistral.text, /# Mistral AI/);
@@ -88,7 +88,7 @@ test('topic resolves a public name to its file: "Mistral AI" is mistral.md, "Ama
   assert.match(amazon.text, /# Amazon & AWS/);
   const slug = await call('topic', { name: 'mistral' });
   assert.equal(slug.isError, undefined, 'a slug still works');
-  assert.equal(calls.filter((c) => c.pathname.endsWith('README.md')).length, 1, 'cached index is fetched once and a slug that exists needs no index lookup');
+  assert.equal(calls.filter((c) => c.pathname.endsWith('README.md')).length, 2, 'a slug that exists needs no index lookup');
 
   const unknown = await call('topic', { name: 'No Such Topic' });
   assert.equal(unknown.isError, true);
