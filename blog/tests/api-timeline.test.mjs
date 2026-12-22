@@ -51,3 +51,9 @@ test('a malformed month or limit is a 400', async () => {
     assert.ok((await res.json()).error, qs);
   }
 });
+
+test('a briefing the blog does not have keeps its GitHub link as the url', () => {
+  const unknown = 'https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-99999.md';
+  const [out] = apiReleases([{ date: '2026-03-02', title: 'E', category: 'AI Developer Tools', briefing: unknown }]);
+  assert.equal(out.url, unknown);
+});
