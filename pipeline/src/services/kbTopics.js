@@ -47,7 +47,46 @@ const writeState = (state) => {
 const lead = (row) => `${row.title}\n${String(row.text || "").split(/\n\s*\n/)[0]}`;
 const matches = (topic, text) => topic.match.test(text);
 
-const isRelease = (row, topics = TOPICS) => RELEASE_RE.test(row.title) && (VERSIONED_RE.test(row.title) || topics.some((t) => t.lab && matches(t, row.title)));
+// A release word can appear in a headline that is not a release: "Release Q&A", "release notes" and
+// "release schedule" talk about one, "December 14 release" and "2026 release" date one that already
+// happened, and "in 2026 releases" counts them.
+const RELEASE_WORD = new RegExp(RELEASE_RE.source, "gi");
+const NOTE_AFTER = /^\s*(?:notes?|q&a|qa|livestream|live stream|webinar|schedule|date|calendar|plan|roadmap|window|candidate|party)\b/i;
+const MONTH_NAME = "(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)";
+const DATED_BEFORE = new RegExp(`(?:\\b${MONTH_NAME}\\.?\\s+\\d{1,2}\\b|\\b(?:19|20)\\d{2}\\b|\\b\\d{1,2}\\s+${MONTH_NAME})[^\\p{L}\\p{N}]*$`, "iu");
+const COUNTED_BEFORE = /(?:#\s?\d[\d,]*|(?<![\d.])\b\d[\d,]*)\s*$/;
+// A named thing with a version, integer or not: what came out, ahead of the release word.
+const VERSIONED_NAME_RE = /\b[A-Z][\w-]*[ -]v?\d+(?:\.\d+)?\b/;
+
+// Where the headline states a release, or -1 when every release word is a note, a date or a count.
+const releaseIndex = (title) => {
+  RELEASE_WORD.lastIndex = 0;
+  let match;
+  while ((match = RELEASE_WORD.exec(title))) {
+    const after = title.slice(match.index + match[0].length);
+    const before = title.slice(0, match.index);
+    if (NOTE_AFTER.test(after)) continue;
+    if (DATED_BEFORE.test(before)) continue;
+    if (/^releases$/i.test(match[0]) && COUNTED_BEFORE.test(before)) continue;
+    return match.index;
+  }
+  return -1;
+};
+
+// A lab named only after the release word is usually the object of the release, not its subject
+// ("Polymarket launches pricing for Nvidia H100 to 2028"). A passive agent still counts as the subject
+// ("GR00T 2 released by NVIDIA"), and so does anything named before the release word.
+const OBJECT_AFTER = /\b(?:for)\s+([^,;]{0,40})/i;
+
+const isRelease = (row, topics = TOPICS) => {
+  const index = releaseIndex(row.title);
+  if (index < 0) return false;
+  if (!VERSIONED_RE.test(row.title) && !topics.some((t) => t.lab && matches(t, row.title))) return false;
+  const before = row.title.slice(0, index);
+  if (VERSIONED_NAME_RE.test(before) || topics.some((t) => t.lab && matches(t, before))) return true;
+  const object = OBJECT_AFTER.exec(row.title.slice(index));
+  return !(object && topics.some((t) => t.lab && matches(t, object[1])));
+};
 
 // Dated rows newest first, then undated ones by digest number (newer within a category), one row per headline.
 // The order is total (ties end on the row's own link), so the pages do not change with the order rows are read in.

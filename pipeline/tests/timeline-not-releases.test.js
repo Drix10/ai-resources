@@ -25,3 +25,10 @@ test("a versioned name or the lab before the release word still counts, passive 
   assert.equal(release("Opus 5.6 release – new version smarter at coding"), true);
   assert.equal(release("Clairic released on HuggingFace by Cloudflare"), true);
 });
+
+test("a count of releases is not a release, and a lab named first keeps its release whatever follows", () => {
+  // No year before it: only the count rule rejects this one.
+  assert.equal(release("Qwen 4 tops 12 releases on the open leaderboard"), false);
+  // OpenAI comes first: the release is OpenAI's, even with another lab after "for".
+  assert.equal(release("OpenAI launches GPT-6.3 for Microsoft Azure customers"), true);
+});
