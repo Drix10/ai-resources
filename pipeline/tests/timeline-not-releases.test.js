@@ -32,3 +32,11 @@ test("a count of releases is not a release, and a lab named first keeps its rele
   // OpenAI comes first: the release is OpenAI's, even with another lab after "for".
   assert.equal(release("OpenAI launches GPT-6.3 for Microsoft Azure customers"), true);
 });
+
+test("a product after a release verb is not a note, and a model's version is not a count", () => {
+  assert.equal(release("Google introduces Notes in Gemini 4 for Workspace"), true);
+  assert.equal(release("Llama 4 releases today with open weights from Meta"), true);
+  assert.equal(release("Qwen 3 releases new open models"), true);
+  // The nouns still take a note: "Release Notes", "launch date".
+  assert.equal(release("Gemini 4 launch date set for May 20"), false);
+});

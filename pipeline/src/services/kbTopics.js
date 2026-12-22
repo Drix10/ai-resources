@@ -55,6 +55,7 @@ const NOTE_AFTER = /^\s*(?:notes?|q&a|qa|livestream|live stream|webinar|schedule
 const MONTH_NAME = "(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)";
 const DATED_BEFORE = new RegExp(`(?:\\b${MONTH_NAME}\\.?\\s+\\d{1,2}\\b|\\b(?:19|20)\\d{2}\\b|\\b\\d{1,2}\\s+${MONTH_NAME})[^\\p{L}\\p{N}]*$`, "iu");
 const COUNTED_BEFORE = /(?:#\s?\d[\d,]*|(?<![\d.])\b\d[\d,]*)\s*$/;
+const NAMED_NUMBER_BEFORE = /\p{Lu}[\p{L}\p{N}-]*\s+\d[\d,]*\s*$/u;
 // A named thing with a version, integer or not: what came out, ahead of the release word.
 const VERSIONED_NAME_RE = /\b[A-Z][\w-]*[ -]v?\d+(?:\.\d+)?\b/;
 
@@ -65,9 +66,11 @@ const releaseIndex = (title) => {
   while ((match = RELEASE_WORD.exec(title))) {
     const after = title.slice(match.index + match[0].length);
     const before = title.slice(0, match.index);
-    if (NOTE_AFTER.test(after)) continue;
+    // Only the nouns take a note after them ("Release Notes", "launch date"); "introduces Notes" is a product.
+    if (/^(?:release|launch)$/i.test(match[0]) && NOTE_AFTER.test(after)) continue;
     if (DATED_BEFORE.test(before)) continue;
-    if (/^releases$/i.test(match[0]) && COUNTED_BEFORE.test(before)) continue;
+    // "12 releases" is a count; "Llama 4 releases" is a model and its version.
+    if (/^releases$/i.test(match[0]) && COUNTED_BEFORE.test(before) && !NAMED_NUMBER_BEFORE.test(before)) continue;
     return match.index;
   }
   return -1;
