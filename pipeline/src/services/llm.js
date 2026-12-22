@@ -146,12 +146,20 @@ function articleQuantities(text, opts) {
   return out;
 }
 
+// Month names and comparison words before a number ("December 25", "vs 178") are dates or comparisons, not model versions.
+const VERSION_NAME_SKIP = new Set("jan january feb february mar march apr april may jun june jul july aug august sep sept september oct october nov november dec december vs versus".split(" "));
+// The day after a month ("December 25"): a date, so its number is not a count the noun check asks about.
+const DATE_DAY_RE = /\b(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?[ \t]+(?=\d)/gi;
 // Name+number pairs such as "GPT-4", "Llama 3.1", "Falcon 2", keyed without the separator and without a leading "v" ("React v19" is "React 19").
 function articleVersionedNames(text) {
   const re = /\b([A-Za-z][A-Za-z0-9]*?)[- ]?(v?\d+(?:\.\d+)*[a-z]?)\b/gi;
   return [...String(text || "").matchAll(re)]
     // A lone "v" is a release prefix ("vLLM v0.32"), not a model name: the number check covers its release line.
-    .filter((m) => m[1].length > 1 || (!ENGLISH_WORDS.has(m[1].toLowerCase()) && m[1].toLowerCase() !== "v"))
+    .filter((m) => {
+      const lower = m[1].toLowerCase();
+      if (VERSION_NAME_SKIP.has(lower)) return false;
+      return m[1].length > 1 || (!ENGLISH_WORDS.has(lower) && lower !== "v");
+    })
     .map((m) => ({ at: m.index, numberAt: m.index + m[0].length - m[2].length, name: m[1].toLowerCase(), key: `${m[1]}${m[2].replace(/^v/i, "")}`.toLowerCase(), shown: m[0] }));
 }
 
@@ -835,6 +843,7 @@ class LLMService {
     const versionNumbers = new Set(articleVersionedNames(bodyNumberNorm)
       .filter((v) => sourceModelKeys.has(v.key) || (sourceCapitalKeys.has(v.key) && midCapital(v, bodyNumberNorm)))
       .map((v) => v.numberAt));
+    for (const m of bodyNumberNorm.matchAll(DATE_DAY_RE)) versionNumbers.add(m.index + m[0].length);
     const badPair = articleNounPairs(bodyNumberNorm).find((b) => !versionNumbers.has(b.numberAt) && !NOUN_PAIR_SKIP.has(b.next)
       && sourceStems.has(nounStem(b.next))
       && sourcePairs.some((s) => s.num === b.num)
