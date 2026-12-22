@@ -34,6 +34,10 @@ Drishtant Ghosh (alias Drix10) is a technical founder and engineer working acros
     text += `- [${cat.name}](${baseUrl}/categories/${cat.slug}): ${cat.count} verified engineering breakdowns\n`;
   }
 
+  text += `\n## Topics and the release timeline\n`;
+  text += `- [Topics](${baseUrl}/topics): every model, company and product the archive tracks, with its briefing count\n`;
+  text += `- [Release timeline](${baseUrl}/timeline): model and product releases, newest first (JSON: ${baseUrl}/api/timeline?month=<YYYY-MM>&limit=<1-200>)\n`;
+
   text += `\n## Latest Briefings per Category (llms.txt)\n`;
   for (const cat of categories) {
     text += `- [${cat.name}](${baseUrl}/llms/${cat.slug}.txt): the 50 newest briefings with sources\n`;
