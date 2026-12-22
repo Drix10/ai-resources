@@ -183,11 +183,11 @@ const postMonths = (text) => [
 ];
 
 // A number and the words after it ("3 GPUs", "70 days"). Function words after a number ("20% of", "5 times") are not its noun.
-const NOUN_PAIR_SKIP = new Set("a an and as at be been but by can could for from has have in is it its of on or per percent than that the their then this times to was were while with within".split(" "));
+const NOUN_PAIR_SKIP = new Set("a am an and as at be been but by can could for from has have in is it its of on or per percent pm than that the their then this times to was were while with within".split(" "));
 // (a unit word keeps its canonical form, so "120 ms" and "120 milliseconds" are the same noun)
 const nounStem = (w) => { const l = w.toLowerCase(); return UNIT_CANON[l] ?? l.replace(/'s$/, "").replace(/s$/, "").slice(0, 5); };
 // (the words run up to the next number or punctuation, three at most: "22,000 customer support tickets")
-const NOUN_PAIR_RE = /(?<![\w.-])(\d+(?:\.\d+)?)((?:[ \t]+[A-Za-z][A-Za-z'-]*){1,3})/g;
+const NOUN_PAIR_RE = /(?<![\w.-])(\d+(?:\.\d+)?)(?::\d{2})?((?:[ \t]+[A-Za-z][A-Za-z'-]*){1,3})/g;
 function articleNounPairs(text) {
   return [...String(text || "").matchAll(NOUN_PAIR_RE)].map((m) => {
     const words = m[2].trim().split(/[ \t]+/);
