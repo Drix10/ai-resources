@@ -122,9 +122,21 @@ const storyWords = (title) => {
     // "...announced by Google": who it came from is attribution, not what the headline is about.
     if (i > 0 && /^(by|via|from)$/i.test(parts[i - 1])) attributed.add(w);
   }
-  // "Opus 5.6": a capitalised name and the version right after it. Two headlines that share one are the same
-  // launch however the rest of the words differ. Only a capitalised name counts, so "with 10M" is no version.
-  for (const m of String(title).matchAll(/(\p{Lu}[\p{L}\p{N}-]*)\s+v?(\d+(?:\.\d+)*)/gu)) versions.add(`${m[1].toLowerCase()} ${m[2]}`);
+  // "Opus 5.6", "GPT-6.2 Sol", "Gemini 4 Carbon": a capitalised name, its version and any name after it. Two headlines that share
+  // one are the same launch however the rest of the words differ. Only the headline's subject counts (the names it
+  // opens with, up to the first lower-case word but "and"), so "...release with Mistral Large 4" is not that launch.
+  const subject = [];
+  for (const t of String(title).split(/\s+/)) {
+    if (/^\p{Ll}/u.test(t) && t !== "and") break;
+    subject.push(t);
+  }
+  for (const m of subject.join(" ").matchAll(/(\p{Lu}[\p{L}\p{N}]*)(?:\s+v?|-)(\d+(?:\.\d+)*)((?:\s+\p{Lu}[\p{L}\p{N}-]*)*)/gu)) {
+    versions.add(`${m[1]} ${m[2]}${m[3]}`.toLowerCase().replace(/\s+/g, " "));
+  }
+  // "Gemini Helium launch", "Gemini Helium model rolls out": a headline that opens with a name of two or more
+  // capitalised words and then the launch itself is that product's launch, version number or not.
+  const launch = String(title).match(/^((?:\p{Lu}[\p{L}\p{N}-]*\s+){1,4}\p{Lu}[\p{L}\p{N}-]*)\s+(?:(?:model|app)\s+)?(?:launch|launches|launched|release|released|releases|rolls out|is out|is live|goes live)\b/u);
+  if (launch) versions.add(launch[1].toLowerCase().replace(/\s+/g, " "));
   return { all, names, versions, attributed };
 };
 const sameStory = (a, b) => {
@@ -136,13 +148,18 @@ const sameStory = (a, b) => {
   const shared = [...small.all].filter((w) => big.all.has(w));
   // Every name in the shorter headline must be in the other, except the one it credits ("by Google"): that is
   // attribution, not a different product. A name it does not credit keeps them apart ("Claude Code"/"Claude Cowork").
-  return shared.length >= 0.6 * small.all.size && [...small.names].every((w) => big.all.has(w) || small.attributed.has(w));
+  // A credit only stands in when the other headline credits nobody else ("by OpenAI" against "by Google" stays apart).
+  const creditsOther = [...big.attributed].some((w) => !small.all.has(w));
+  return shared.length >= 0.6 * small.all.size && [...small.names].every((w) => big.all.has(w) || (small.attributed.has(w) && !creditsOther));
 };
 const oneLinePerStory = (rows, max) => {
   const kept = [];
   for (const r of rows) {
     const entry = { ...r, words: storyWords(r.title) };
-    if (!kept.some((k) => sameStory(entry, k))) kept.push(entry);
+    // Rows come newest first: an older row of a kept story replaces it, so a release is listed on the day it shipped.
+    const at = kept.findIndex((k) => sameStory(entry, k));
+    if (at === -1) kept.push(entry);
+    else if (entry.date < kept[at].date) kept[at] = entry;
     if (kept.length >= max) break;
   }
   return kept;
