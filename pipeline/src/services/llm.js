@@ -166,7 +166,8 @@ function articleUnits(text) {
 
 // Months: "in March", "May 3". A capitalised full or three-letter name; "May" only in a date ("in May", "May 3"), never the modal "may".
 const MONTH_RE = /\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b|\b(?:[Ii]n|[Oo]n|[Ss]ince|[Bb]y|[Uu]ntil|[Tt]hrough|[Ff]rom|[Oo]f|[Ee]arly|[Ll]ate|[Mm]id|[Ll]ast|[Nn]ext|[Tt]his|[Dd]uring)\s+May\b|\bMay\s+\d/g;
-const articleMonths = (text) => [...String(text || "").matchAll(MONTH_RE)].map((m) => {
+// (an all-caps "MAR 3" or "MARCH 3" is read as "Mar 3")
+const articleMonths = (text) => [...String(text || "").replace(/\b[A-Z]{3,9}\b/g, (w) => w[0] + w.slice(1).toLowerCase()).matchAll(MONTH_RE)].map((m) => {
   const shown = m[0].match(/[A-Z][a-z]+/g).pop(); // the month, not a capitalised "In" before it
   return { key: shown.slice(0, 3).toLowerCase(), shown };
 });

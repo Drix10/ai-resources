@@ -42,3 +42,9 @@ test("a short month the post does not give is still rejected by the month check"
   const errors = errorsFor(post, "Acme shipped Fooql on Mar 3. It is open source.");
   assert.match(errors, /"Mar" is not in the post/, errors);
 });
+
+test("an all-caps month the post does not give is rejected too", () => {
+  const post = "Acme shipped Fooql on December 3. It is open source.";
+  for (const month of ["MAR", "MARCH"]) assert.match(errorsFor(post, `Acme shipped Fooql on ${month} 3. It is open source.`), /is not in the post/, month);
+  assert.doesNotMatch(errorsFor(post, "Acme shipped Fooql on DEC 3. It is open source."), /is not in the post/);
+});
