@@ -67,7 +67,7 @@ const MAX_ARTICLES_PER_FILE = 8;
 const MAX_WRITER_TRANSPORT_FAILURES = 3;
 const ARTICLE_SLOP_RE = /\b(in this (?:article|post|thread)|we(?:'|’)ll explore|let(?:'|’)s (?:explore|dive)|(?:is|are) a (?:critical|crucial|key|vital|fundamental) (?:aspect|part|component|challenge)|game[- ]chang\w*|revolutioni[sz]\w*|brief description|best practices|tips for (?:improving|implementing)|the importance of|plays? a (?:crucial|key|vital) role|the author (?:argues|states|says|shares|notes)|(?:linked|link|thread|details|writeup|repo) (?:is )?below|below the post|(?:was|were) posted|posted on|the announcement was|the (?:post|page|article|blog(?: post)?|study|report|thread) (?:says|states|mentions|links|claims|observes|notes|announces|describes|argues|explains|discusses|reports|shows|finds))\b|\(\s*\)|\bn\/a\b/i;
 // Acronyms and generic capitalised words that need not appear in the post.
-const ENTITY_ALLOW = new Set("ai api apis cli llm llms sdk gpu gpus cpu ui ux mcp saas ml cto ceo cfo vc vcs us usa uk eu http https url json html css sql os ios arr mrr yoy qoq ipo roi kpi eps gmv ebitda q1 q2 q3 q4 h1 h2 x i a an the this that these those it its he she him her his hers they them their theirs we our ours you your yours me my mine in on at for to of and or but with from by as is are was were be been has have had will can may not no new now january february march april june july august september october november december monday tuesday wednesday thursday friday saturday sunday".split(" "));
+const ENTITY_ALLOW = new Set("ai api apis cli llm llms sdk gpu gpus cpu ui ux mcp saas ml cto ceo cfo vc vcs us usa uk eu http https url json html css sql os ios arr mrr yoy qoq ipo roi kpi eps gmv ebitda q1 q2 q3 q4 h1 h2 x i a an the this that these those it its he she him her his hers they them their theirs we our ours you your yours me my mine in on at for to of and or but with from by as is are was were be been has have had will can may not no new now january february march april june july august september october november december jan feb mar apr jun jul aug sep sept oct nov dec monday tuesday wednesday thursday friday saturday sunday".split(" "));
 const GROUNDING_STOPWORDS = new Set([
   "about", "after", "also", "article", "been", "between", "build", "content", "could", "data", "developers", "from", "have", "into", "model", "models", "more", "most", "only", "resource", "source", "system", "that", "their", "there", "these", "this", "those", "tool", "tools", "using", "with", "your",
 ]);
@@ -166,7 +166,8 @@ function articleUnits(text) {
 
 // Months: "in March", "May 3". A capitalised full or three-letter name; "May" only in a date ("in May", "May 3"), never the modal "may".
 const MONTH_RE = /\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b|\b(?:[Ii]n|[Oo]n|[Ss]ince|[Bb]y|[Uu]ntil|[Tt]hrough|[Ff]rom|[Oo]f|[Ee]arly|[Ll]ate|[Mm]id|[Ll]ast|[Nn]ext|[Tt]his|[Dd]uring)\s+May\b|\bMay\s+\d/g;
-const articleMonths = (text) => [...String(text || "").matchAll(MONTH_RE)].map((m) => {
+// (an all-caps "MAR 3" or "MARCH 3" is read as "Mar 3")
+const articleMonths = (text) => [...String(text || "").replace(/\b[A-Z]{3,9}\b/g, (w) => w[0] + w.slice(1).toLowerCase()).matchAll(MONTH_RE)].map((m) => {
   const shown = m[0].match(/[A-Z][a-z]+/g).pop(); // the month, not a capitalised "In" before it
   return { key: shown.slice(0, 3).toLowerCase(), shown };
 });
