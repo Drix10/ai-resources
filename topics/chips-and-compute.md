@@ -1,11 +1,16 @@
 # Chips & compute
 
-GPUs, TPUs, accelerators and data centers. The 100 newest of 1,208 briefings that mention it, from every category, newest first.
+GPUs, TPUs, accelerators and data centers. The 100 newest of 1,213 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-21 | [Iris-360 Dev open weights release, runs on 16GB GPU](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-305.md#-iris-360-dev-open-weights-release-runs-on-16gb-gpu) | AI Holodeck and Virtual Worlds |
+| 2026-12-21 | [Muse Glimmer 1.5 runs on single GPU with 32GB RAM](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-299.md#-muse-glimmer-15-runs-on-single-gpu-with-32gb-ram) | AI Education |
+| 2026-12-21 | [Google 2026 year in review: research breakthroughs](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-288.md#-google-2026-year-in-review-research-breakthroughs) | AI in Enterprise Applications |
+| 2026-12-21 | [NVIDIA DGX B300 offers 8 GPUs, 144 petaFLOPs inference](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-288.md#-nvidia-dgx-b300-offers-8-gpus-144-petaflops-inference) | AI in Enterprise Applications |
+| 2026-12-20 | [NeDO Character Physics v0.7.0 released for Blender 4.2-5.x](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-286.md#-nedo-character-physics-v070-released-for-blender-42-5x) | AI in Real Estate and Property Tech |
 | 2026-12-19 | [QVAC inference engine runs 2.6x faster, needs 60% fewer GPUs](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-298.md#-qvac-inference-engine-runs-26x-faster-needs-60-fewer-gpus) | AI Education |
 | 2026-12-19 | [Meta Realistic Hologram Avatars Early Access on Ray-Ban Display](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-290.md#-meta-realistic-hologram-avatars-early-access-on-ray-ban-display) | AR VR Companies and Development |
 | 2026-12-19 | [Swash - browser beach simulation with real-time GPU waves](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-285.md#-swash---browser-beach-simulation-with-real-time-gpu-waves) | AI in Real Estate and Property Tech |
@@ -101,8 +106,3 @@ GPUs, TPUs, accelerators and data centers. The 100 newest of 1,208 briefings tha
 | 2026-11-19 | [RapidRAW adds halo-free sharpening, cuts AI cache](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-271.md#-rapidraw-adds-halo-free-sharpening-cuts-ai-cache) | AI in Real Estate and Property Tech |
 | 2026-11-19 | [China 3D reconstruction model real-time 20 FPS](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-252.md#-china-3d-reconstruction-model-real-time-20-fps) | Spatial Computing |
 | 2026-11-19 | [Beam Cloud launch – GPU compute from $0.20/h, VMs from $0.06/h](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-249.md#-beam-cloud-launch--gpu-compute-from-020h-vms-from-006h) | Tech Journalists and VIPs |
-| 2026-11-19 | [Data Center Emissions – 25.7 million metric tons CO2](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-249.md#-data-center-emissions--257-million-metric-tons-co2) | Tech Journalists and VIPs |
-| 2026-11-19 | [LATO AI raises $4.7M and releases first report “Ear to the Ground”](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-249.md#-lato-ai-raises-47m-and-releases-first-report-ear-to-the-ground) | Tech Journalists and VIPs |
-| 2026-11-18 | [Akash Compute Forwards launch with 32-page white paper](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-269.md#-akash-compute-forwards-launch-with-32-page-white-paper) | Decentralized AI |
-| 2026-11-18 | [AMD models improve flagship GPU IP 14% PPA](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-246.md#-amd-models-improve-flagship-gpu-ip-14-ppa) | Tech Companies and News |
-| 2026-11-17 | [PyBot swarm of 1,000 Flash agents builds ELIZA-2026](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-308.md#-pybot-swarm-of-1000-flash-agents-builds-eliza-2026) | AI Leaders and Thinkers |

@@ -1,16 +1,22 @@
 # NVIDIA
 
-NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 881 briefings that mention it, from every category, newest first.
+NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 887 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-21 | [Kimi K3.1 Pro on AA-AgentPerf shows benchmark results](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-334.md#-kimi-k31-pro-on-aa-agentperf-shows-benchmark-results) | AI Developer Tools |
+| 2026-12-21 | [NVIDIA DGX B300 offers 8 GPUs, 144 petaFLOPs inference](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-288.md#-nvidia-dgx-b300-offers-8-gpus-144-petaflops-inference) | AI in Enterprise Applications |
+| 2026-12-21 | [Hugging Face acquisition, $13 billion announced by Nvidia](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-287.md#-hugging-face-acquisition-13-billion-announced-by-nvidia) | Founders and Entrepreneurs |
+| 2026-12-21 | [pbr 667 PBR materials library released with WebGL viewer](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-286.md#-pbr-667-pbr-materials-library-released-with-webgl-viewer) | AI in Real Estate and Property Tech |
+| 2026-12-21 | [Anthropic blocks Claude research, OpenAI agents drift, Senate tightens Nvidia chip exports](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-258.md#-anthropic-blocks-claude-research-openai-agents-drift-senate-tightens-nvidia-chip-exports) | Tech Companies and News |
 | 2026-12-19 | [QVAC inference engine runs 2.6x faster, needs 60% fewer GPUs](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-298.md#-qvac-inference-engine-runs-26x-faster-needs-60-fewer-gpus) | AI Education |
 | 2026-12-19 | [Meta Realistic Hologram Avatars Early Access on Ray-Ban Display](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-290.md#-meta-realistic-hologram-avatars-early-access-on-ray-ban-display) | AR VR Companies and Development |
 | 2026-12-18 | [Nebius AI Builder Hackathon live on Devpost with $50K prizes](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-332.md#-nebius-ai-builder-hackathon-live-on-devpost-with-50k-prizes) | AI Developer Tools |
 | 2026-12-18 | [Borderless joins Nvidia Inception VC Alliance](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-323.md#-borderless-joins-nvidia-inception-vc-alliance) | VC Firms |
 | 2026-12-18 | [Verda spot GPUs 30B model trained on spare capacity](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-282.md#-verda-spot-gpus-30b-model-trained-on-spare-capacity) | Decentralized AI |
+| 2026-12-17 | [Genie scores 79% on OfficeQA Pro V2 benchmark](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-288.md#-genie-scores-79-on-officeqa-pro-v2-benchmark) | AI in Enterprise Applications |
 | 2026-12-16 | [Nvidia stock loses half its value in just over two months](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-279.md#-nvidia-stock-loses-half-its-value-in-just-over-two-months) | The Exponential Future |
 | 2026-12-14 | [Devansh – 3k MRR, NVIDIA & Google grants, Vercel X acceptance](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-320.md#-devansh--3k-mrr-nvidia--google-grants-vercel-x-acceptance) | AI Leaders and Thinkers |
 | 2026-12-14 | [Qwen3.5-9B booted from BIOS at 105.4 tok/s on RTX 3090](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-284.md#-qwen35-9b-booted-from-bios-at-1054-toks-on-rtx-3090) | Founders and Entrepreneurs |
@@ -100,9 +106,3 @@ NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 881 briefin
 | 2026-11-09 | [NVIDIA AI Day Seoul Highlights Korea’s Advances in Sovereign, Agentic and Physical AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-279.md#-nvidia-ai-day-seoul-highlights-koreas-advances-in-sovereign-agentic-and-physical-ai) | AI Professionals and Community |
 | 2026-11-09 | [NVIDIA Dynamo recipes add Korean open models, 2x B200 speed](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-279.md#-nvidia-dynamo-recipes-add-korean-open-models-2x-b200-speed) | AI Professionals and Community |
 | 2026-11-09 | [NVIDIA NemoClaw, OpenShell, K-EXAONE-2.5 API access announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-279.md#-nvidia-nemoclaw-openshell-k-exaone-25-api-access-announced) | AI Professionals and Community |
-| 2026-11-09 | [GR00T 2 released by NVIDIA, predicts video and actions](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-273.md#-gr00t-2-released-by-nvidia-predicts-video-and-actions) | Computer Vision and AI Applications |
-| 2026-11-09 | [NVIDIA NVLink Fusion collaboration announced](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-270.md#-nvidia-nvlink-fusion-collaboration-announced) | AI in Enterprise Applications |
-| 2026-11-09 | [Nvidia H200 chips Chinese buyers non-existent or military-linked](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-270.md#-nvidia-h200-chips-chinese-buyers-non-existent-or-military-linked) | Founders and Entrepreneurs |
-| 2026-11-09 | [Nvidia CEO Affair Fallout – Binance NVDAUSDT drops 4.2%](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-263.md#-nvidia-ceo-affair-fallout--binance-nvdausdt-drops-42) | Crypto and Web3 |
-| 2026-11-09 | [Microsoft is winding down its deal to rent AI computing from Oracle, $80B contracts](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-248.md#-microsoft-is-winding-down-its-deal-to-rent-ai-computing-from-oracle-80b-contracts) | PR and Communications |
-| 2026-11-09 | [Nvidia board investigates Jensen Huang, 50-50 CEO odds](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-248.md#-nvidia-board-investigates-jensen-huang-50-50-ceo-odds) | PR and Communications |

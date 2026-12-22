@@ -114,13 +114,9 @@ const config = {
       requestTimeoutMs: parsePositiveInteger(process.env.OPENROUTER_REQUEST_TIMEOUT_MS, 120000),
     },
   },
-  syndication: {
-    // The blog's public address. Empty: articles get no canonical link and nothing is queued for DEV.to.
+  blog: {
+    // The blog's public address. Empty: articles get no canonical link.
     canonicalBaseUrl,
-    devto: {
-      apiKey: process.env.DEVTO_API_KEY || "",
-      enabled: process.env.DEVTO_AUTO_PUBLISH === "true",
-    },
   },
   // The resources repo as a Hugging Face dataset (src/services/hfDataset.js), refreshed weekly at the end of a
   // run; skipped, with one info line, until HF_TOKEN (a write token) is set.

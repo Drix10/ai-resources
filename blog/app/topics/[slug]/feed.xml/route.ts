@@ -9,8 +9,10 @@ export function GET(_request: Request, { params }: { params: { slug: string } })
 
   const channel = {
     title: `${topic.name} — Drix10 Blog`,
-    pageUrl: `https://github.com/Drix10/ai-resources/blob/main/topics/${topic.slug}.md`,
+    // The topic page exists now, so the channel points at it instead of the Markdown source.
+    pageUrl: absolute(`/topics/${topic.slug}`),
     feedUrl: absolute(`/topics/${topic.slug}/feed.xml`),
+    description: topic.about,
   };
   return new Response(rssDocument(SITE_URL, topicFeedItems(topic.items), channel), {
     headers: {

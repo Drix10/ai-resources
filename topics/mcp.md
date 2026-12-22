@@ -1,14 +1,18 @@
 # MCP
 
-The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 482 briefings that mention it, from every category, newest first.
+The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 486 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-21 | [MCP adds AI agent control for XWAVE VST plugins](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-292.md#-mcp-adds-ai-agent-control-for-xwave-vst-plugins) | AI Artists and Creators |
+| 2026-12-21 | [Higgsfield MCP: Claude Opus 5.6 + Muse Video 2 Meta Ads](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-285.md#-higgsfield-mcp-claude-opus-56--muse-video-2-meta-ads) | AI Powered Film and Media |
+| 2026-12-21 | [scenery_app adds MCP for AI agent editing in Apple Vision Pro](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-262.md#-scenery_app-adds-mcp-for-ai-agent-editing-in-apple-vision-pro) | Spatial Computing |
 | 2026-12-20 | [DBX lightweight database client supports 100+ databases](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-333.md#-dbx-lightweight-database-client-supports-100-databases) | AI Developer Tools |
 | 2026-12-20 | [Echo runs on xAI's hosted Grok Bot, using ReplicantOS account](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-333.md#-echo-runs-on-xais-hosted-grok-bot-using-replicantos-account) | AI Developer Tools |
 | 2026-12-20 | [Seedance 2.6 released on Dreamina with improved choreography](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-292.md#-seedance-26-released-on-dreamina-with-improved-choreography) | AI Consulting and Expertise |
+| 2026-12-20 | [Blender Skills pack adds 94 Blender skills for MCP workflow](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-286.md#-blender-skills-pack-adds-94-blender-skills-for-mcp-workflow) | AI in Real Estate and Property Tech |
 | 2026-12-18 | [Quant by LuxAlgo: AI coding agent now free in LuxAlgo MCP](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-332.md#-quant-by-luxalgo-ai-coding-agent-now-free-in-luxalgo-mcp) | AI Developer Tools |
 | 2026-12-16 | [Seedance 2.6 coming soon, video model test with 30-second script](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-302.md#-seedance-26-coming-soon-video-model-test-with-30-second-script) | AI Holodeck and Virtual Worlds |
 | 2026-12-16 | [Kling 4.5 Preview – 45-second scene generation, 4-minute 480p draft, 1080p upscale](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-292.md#-kling-45-preview--45-second-scene-generation-4-minute-480p-draft-1080p-upscale) | AI for Content Creation and Marketing |
@@ -102,7 +106,3 @@ The Model Context Protocol: servers, clients and the tools built on it. The 100 
 | 2026-10-09 | [Patient Journey Intelligence announced with multimodal data integration](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-283.md#-patient-journey-intelligence-announced-with-multimodal-data-integration) | AI Companies and Ventures |
 | 2026-10-08 | [paper MCP adds list_resources and rename features](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-270.md#-paper-mcp-adds-list_resources-and-rename-features) | AI Holodeck and Virtual Worlds |
 | 2026-10-07 | [Antigravity integrates StitchByGoogle MCP for native Android builds](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-301.md#-antigravity-integrates-stitchbygoogle-mcp-for-native-android-builds) | CS Academics |
-| 2026-10-07 | [Hebbia launches Headless Hebbia API and MCP server](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-290.md#-hebbia-launches-headless-hebbia-api-and-mcp-server) | AI Developer Tools |
-| 2026-10-07 | [Pictory MCP Connector enables AI-driven video creation from prompts](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-256.md#-pictory-mcp-connector-enables-ai-driven-video-creation-from-prompts) | AI for Content Creation and Marketing |
-| 2026-10-07 | [WinDbg update adds official MCP server](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-230.md#-windbg-update-adds-official-mcp-server) | Cybersecurity and Tech |
-| 2026-10-06 | [Minerva MCP launches in ChatGPT, Claude, Muse and adds Personas](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-285.md#-minerva-mcp-launches-in-chatgpt-claude-muse-and-adds-personas) | VC Firms |

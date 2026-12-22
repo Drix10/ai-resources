@@ -1,11 +1,18 @@
 # Robotics
 
-Robots, humanoids and robot learning. The 100 newest of 2,599 briefings that mention it, from every category, newest first.
+Robots, humanoids and robot learning. The 100 newest of 2,606 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-21 | [Astra Guide VLA achieves 97.1% success on RoboMME](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-317.md#-astra-guide-vla-achieves-971-success-on-robomme) | AI Organizations and Media |
+| 2026-12-21 | [GPT-Ada controlled a robot doing household and manufacturing tasks](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-302.md#-gpt-ada-controlled-a-robot-doing-household-and-manufacturing-tasks) | AI and Robotics Applications |
+| 2026-12-21 | [GPT-Ada robot control household and manufacturing tasks](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-302.md#-gpt-ada-robot-control-household-and-manufacturing-tasks) | AI and Robotics Applications |
+| 2026-12-21 | [OpenAI Voyager program announced, first model upcoming](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-302.md#-openai-voyager-program-announced-first-model-upcoming) | AI and Robotics Applications |
+| 2026-12-21 | [Opus 5.5 Medium and Astra 6.3 used to build rich robot simulation env in a day](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-302.md#-opus-55-medium-and-astra-63-used-to-build-rich-robot-simulation-env-in-a-day) | AI and Robotics Applications |
+| 2026-12-21 | [Filics robot lifts 1.2 t, saves 66% at automatica 2025](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-293.md#-filics-robot-lifts-12-t-saves-66-at-automatica-2025) | AI Consulting and Expertise |
+| 2026-12-21 | [Opus 5.6 shows progress over Opus 4.5 by end of 2026](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-282.md#-opus-56-shows-progress-over-opus-45-by-end-of-2026) | The Exponential Future |
 | 2026-12-20 | [RTGR: Request, Teach, Ground, and Reuse for Robot Skill Learning announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-316.md#-rtgr-request-teach-ground-and-reuse-for-robot-skill-learning-announced) | AI Organizations and Media |
 | 2026-12-20 | [Badminton World Champion crushed by robot 21-4](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-301.md#-badminton-world-champion-crushed-by-robot-21-4) | AI and Robotics Applications |
 | 2026-12-20 | [Humanoid robot project builds body with pump.fun token rewards](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-301.md#-humanoid-robot-project-builds-body-with-pumpfun-token-rewards) | AI and Robotics Applications |
@@ -99,10 +106,3 @@ Robots, humanoids and robot learning. The 100 newest of 2,599 briefings that men
 | 2026-11-19 | [Histotripsy robot destroys tumors with sound, 90% control](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-249.md#-histotripsy-robot-destroys-tumors-with-sound-90-control) | Tech Journalists and VIPs |
 | 2026-11-18 | [FloMo world action model uses 3D motion as bridge](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-277.md#-flomo-world-action-model-uses-3d-motion-as-bridge) | Computer Vision and AI Applications |
 | 2026-11-16 | [Hebbian RUA public beta launch with robot control](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-307.md#-hebbian-rua-public-beta-launch-with-robot-control) | AI Leaders and Thinkers |
-| 2026-11-15 | [End2End pipeline wins first prize at Junction2026](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-307.md#-end2end-pipeline-wins-first-prize-at-junction2026) | AI Leaders and Thinkers |
-| 2026-11-14 | [LG Electronics signs chiller supply for >5 GW North American data centers](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-307.md#-lg-electronics-signs-chiller-supply-for-5-gw-north-american-data-centers) | VC Firms |
-| 2026-11-14 | [Eden learning framework announced, 4× faster coding](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-287.md#-eden-learning-framework-announced-4-faster-coding) | AI and Robotics Applications |
-| 2026-11-14 | [Eden learning framework announced, built on Genesis](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-287.md#-eden-learning-framework-announced-built-on-genesis) | AI and Robotics Applications |
-| 2026-11-14 | [FLoRe robot-free imitation pipeline achieves 80% success on force tasks](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-287.md#-flore-robot-free-imitation-pipeline-achieves-80-success-on-force-tasks) | AI and Robotics Applications |
-| 2026-11-14 | [OpenAI robotics team disbanded after five months](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-287.md#-openai-robotics-team-disbanded-after-five-months) | AI and Robotics Applications |
-| 2026-11-13 | [CoMind-Be My Eye robots team up on housework with vision gains](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-303.md#-comind-be-my-eye-robots-team-up-on-housework-with-vision-gains) | AI Companies and Ventures |

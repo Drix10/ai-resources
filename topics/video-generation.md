@@ -1,11 +1,13 @@
 # Video generation
 
-Models and tools that make video. The 100 newest of 857 briefings that mention it, from every category, newest first.
+Models and tools that make video. The 100 newest of 859 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-21 | [StereoGraft training-free text-to-stereo video generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-305.md#-stereograft-training-free-text-to-stereo-video-generation) | AI Holodeck and Virtual Worlds |
+| 2026-12-21 | [Midjourney V6 release with realistic lighting and prompting](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-285.md#-midjourney-v6-release-with-realistic-lighting-and-prompting) | AI Powered Film and Media |
 | 2026-12-20 | [HeyGen plugin video generation in ChatGPT for Marketing](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-304.md#-heygen-plugin-video-generation-in-chatgpt-for-marketing) | AI Holodeck and Virtual Worlds |
 | 2026-12-16 | [Seedance 2.6 coming soon, video model test with 30-second script](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-302.md#-seedance-26-coming-soon-video-model-test-with-30-second-script) | AI Holodeck and Virtual Worlds |
 | 2026-12-16 | [Kling 4.5 Preview – 45-second scene generation, 4-minute 480p draft, 1080p upscale](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-292.md#-kling-45-preview--45-second-scene-generation-4-minute-480p-draft-1080p-upscale) | AI for Content Creation and Marketing |
@@ -104,5 +106,3 @@ Models and tools that make video. The 100 newest of 857 briefings that mention i
 | 2026-09-18 | [Engineering Reality - Lift vs Runway](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-232.md#-engineering-reality---lift-vs-runway) | Investors and Venture Capital |
 | 2026-09-17 | [P-Video-2-Pro by PrunaAI](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-267.md#p-video-2-pro-by-prunaai) | AI Developer Tools |
 | 2026-09-17 | [AI Video Generation](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-264.md#-ai-video-generation) | VC Firms |
-| 2026-09-16 | [Cinematic Music Video Generator with SoundBoost](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-248.md#-cinematic-music-video-generator-with-soundboost) | AI Generated Music and Audio |
-| 2026-09-16 | [Aerospace - X-BAT Multirole Capability](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-241.md#-aerospace---x-bat-multirole-capability) | AI Driven Vehicles and Transportation |

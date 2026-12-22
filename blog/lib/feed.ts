@@ -15,7 +15,7 @@ const AUTHOR = 'ggdrishtant@gmail.com (Drishtant Ghosh)';
 const TITLE = 'Drishtant Ghosh (Drix10) — Technical Research & Engineering Hub';
 const DESCRIPTION = 'Curated technical research, system architectures, cybersecurity breakdowns, and AI engineering notes by Drishtant Ghosh (Drix10).';
 
-export function rssDocument(siteUrl: string, items: FeedItem[], channel?: { title: string; pageUrl: string; feedUrl: string }): string {
+export function rssDocument(siteUrl: string, items: FeedItem[], channel?: { title: string; pageUrl: string; feedUrl: string; description?: string }): string {
   const rssItems = items
     .map(
       (i) => `
@@ -36,7 +36,7 @@ export function rssDocument(siteUrl: string, items: FeedItem[], channel?: { titl
   <channel>
     <title>${xml(channel?.title ?? TITLE)}</title>
     <link>${xml(channel?.pageUrl ?? siteUrl)}</link>
-    <description>${xml(DESCRIPTION)}</description>
+    <description>${xml(channel?.description ?? DESCRIPTION)}</description>
     <language>en</language>
     <managingEditor>${xml(AUTHOR)}</managingEditor>
     <webMaster>${xml(AUTHOR)}</webMaster>

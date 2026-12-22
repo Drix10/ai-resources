@@ -11,9 +11,13 @@ The AI Resources knowledge base publishes daily briefings on AI models, companie
 
 ## Pick the access path
 
-1. **MCP server installed** (tools named `search_briefings`, `latest`, `latest_by_company`, `get_briefing`, `list_categories`, `trending`): use those tools and skip the rest of this section.
+1. **MCP server installed** (tools named `search_briefings`, `latest`, `latest_by_company`, `get_briefing`, `list_categories`, `topic`, `timeline`, `trending`, `weekly`): use those tools and skip the rest of this section.
    - For "what is trending / heating up in AI" questions, use `trending` (the names rising this week, with sample headlines and sources).
+   - For "what's the latest on <company or theme>" questions, use `topic` (the full topic page gathering briefings by company or theme, with source links). If it answers `Unknown topic`, use `latest_by_company` with the name instead.
+   - For model or product launch dates, or "what launched in <month>", use `timeline`. It keeps the latest 200 releases, dated by the source post, so an older month can be partial: search the archive too, and open the linked briefing before stating a launch date.
+   - For how coverage evolved over recent weeks, use `weekly` (story counts, rising names with expected baselines, and most covered names).
    - If the installed server predates v1.3.0 and has no `trending` tool, use `/api/signals` below for trending questions instead of skipping them.
+   - If it has no `topic`, `timeline` or `weekly` tool (before v1.4.0), use `latest_by_company` or the search below for those questions, and suggest updating the server.
 2. **Otherwise use web fetch on the JSON API** (no key, CORS open):
    - Search: `https://blogs.drix10.com/api/articles?q=<words>&limit=10`
      - all words must match; keep queries to 1-3 distinctive words (`anthropic`, `series a`, `gemini`)

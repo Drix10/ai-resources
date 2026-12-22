@@ -73,7 +73,8 @@ export function briefingHref(sample: SignalSample): string {
   const category = getAllCategories().find((c) => c.name === sample.category);
   const summary = file && category ? findSummary([category.slug, `resources-${file}`]) : null;
   if (!summary) return sample.briefing;
-  const title = cleanTitle(sample.headline);
-  const section = getArticleBySlug(summary.slug.split('/'))?.sections.find((s) => s.title === title);
+  const normalize = (value: string) => value.replace(/\s+/g, ' ').trim();
+  const title = normalize(cleanTitle(sample.headline));
+  const section = getArticleBySlug(summary.slug.split('/'))?.sections.find((s) => normalize(s.title) === title);
   return `/articles/${summary.slug}${section ? `#${section.id}` : ''}`;
 }

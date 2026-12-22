@@ -26,6 +26,8 @@ tags:
     description: The category catalog.
   - name: signals
     description: The names rising in AI this week.
+  - name: topics
+    description: The topics the briefings mention, and their briefings.
 paths:
   /api/health:
     get:
@@ -80,14 +82,14 @@ paths:
           example: ai-developer-tools
         - name: since
           in: query
-          description: Only briefings published on or after this day (YYYY-MM-DD; any other value is a 400).
+          description: Only briefings published on or after this day (YYYY-MM-DD; any other value is a 400). Together with `until`, gives an inclusive range; `since` after `until` is a 400.
           schema:
             type: string
             format: date
           example: '2026-10-01'
         - name: until
           in: query
-          description: Only briefings published on or before this day (YYYY-MM-DD; any other value is a 400). Together with `since`, gives an inclusive range; `until` before `since` returns no results.
+          description: Only briefings published on or before this day (YYYY-MM-DD; any other value is a 400). Together with `since`, gives an inclusive range; `since` after `until` is a 400.
           schema:
             type: string
             format: date
@@ -225,7 +227,7 @@ paths:
           example: ai-developer-tools
         - name: limit
           in: query
-          description: Maximum number of rising names, 1-100 (default 20; invalid values use 20).
+          description: Maximum number of rising names, 1-100 (default 20). A value that is not a whole number of at least 1 is a 400; a larger one is capped at 100.
           schema:
             type: integer
             minimum: 1
@@ -234,7 +236,7 @@ paths:
           example: 5
       responses:
         '400':
-          description: Unknown `category`; the body lists the valid category slugs.
+          description: Unknown `category` or invalid `limit`; for a category, the body lists the valid category slugs.
         '429':
           description: Rate limit exceeded (180 requests a minute per client); retry after 60 seconds.
         '200':
@@ -269,6 +271,196 @@ paths:
                         stories: 17
                         weeks: [15, 26, 6, 17]
                         categories: [AI Developer Tools, Tech VIPs]
+                    license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
+  /api/signals/history:
+    get:
+      operationId: listSignalsHistory
+      tags: [signals]
+      summary: The last 12 weeks of signals, newest first.
+      description: |
+        Each week as published that week, so a client can see how a name's
+        coverage moved. The history is written with every daily build and
+        covers the last 12 weeks; before the first build the list is empty.
+        Method: https://github.com/Drix10/ai-resources/blob/main/SIGNALS.md
+      parameters:
+        - name: weeks
+          in: query
+          description: How many weeks to return, 1-12 (default 12). A value that is not a whole number in that range is a 400.
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 12
+            default: 12
+          example: 4
+      responses:
+        '400':
+          description: Invalid `weeks`.
+        '429':
+          description: Rate limit exceeded (180 requests a minute per client); retry after 60 seconds.
+        '200':
+          description: The weeks, newest first.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SignalsHistory'
+              examples:
+                sample:
+                  summary: One week
+                  value:
+                    weeks:
+                      - asOf: '2026-12-10'
+                        stories: 563
+                        rising:
+                          - name: Nano Banana
+                            stage: rising
+                            stories: 16
+                            expected: 0.2
+                        mostCovered:
+                          - name: Claude
+                            stories: 17
+                    total: 1
+                    license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
+  /api/timeline:
+    get:
+      operationId: listTimeline
+      tags: [topics]
+      summary: Model and product releases, newest first.
+      description: |
+        The releases the blog shows at /timeline, from the topics file the
+        daily build writes (the newest 200). `month=YYYY-MM` keeps one month;
+        a valid month with no releases is an empty list. The blog page is
+        https://blogs.drix10.com/timeline
+      parameters:
+        - name: month
+          in: query
+          description: Keep one calendar month, YYYY-MM. A malformed value is a 400.
+          schema:
+            type: string
+            pattern: '^\d{4}-(0[1-9]|1[0-2])$'
+          example: '2026-12'
+        - name: limit
+          in: query
+          description: Maximum number of releases, 1-200 (default 50). A value that is not a whole number in that range is a 400.
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 200
+            default: 50
+          example: 10
+      responses:
+        '400':
+          description: Malformed `month` or `limit`.
+        '429':
+          description: Rate limit exceeded (180 requests a minute per client); retry after 60 seconds.
+        '200':
+          description: The releases, newest first.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Timeline'
+              examples:
+                sample:
+                  summary: Two releases
+                  value:
+                    releases:
+                      - date: '2026-12-10'
+                        title: Nano Banana 3 adds object swap, 8K output
+                        category: AI Companies and Ventures
+                        url: https://blogs.drix10.com/articles/ai-companies-and-ventures/resources-316
+                    total: 1
+                    license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
+  /api/topics:
+    get:
+      operationId: listTopics
+      tags: [topics]
+      summary: All topics with their briefing counts.
+      description: |
+        Returns the full list of topics (models, companies, products,
+        themes) the archive tracks. Each entry carries its `count` of
+        every briefing that mentions it and the `newest` day, but not
+        the individual items — use `GET /api/topics/{slug}` for those.
+        When no topics data is available yet, the list is empty.
+      responses:
+        '429':
+          description: Rate limit exceeded (180 requests a minute per client); retry after 60 seconds.
+        '200':
+          description: The topic list.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TopicList'
+              examples:
+                sample:
+                  summary: Two topics
+                  value:
+                    topics:
+                      - slug: openai
+                        name: OpenAI
+                        about: OpenAI, ChatGPT, GPT models, Sora and Codex.
+                        count: 2484
+                        newest: '2026-12-21'
+                      - slug: anthropic
+                        name: Anthropic
+                        about: Anthropic, Claude and Constitutional AI.
+                        count: 1200
+                        newest: '2026-12-21'
+                    license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
+  /api/topics/{slug}:
+    get:
+      operationId: getTopic
+      tags: [topics]
+      summary: One topic and the briefings that mention it.
+      description: |
+        Returns the topic with its newest briefings first, as the topic page
+        shows them. Each item keeps its GitHub `briefing` link and gains
+        `url`, the same briefing on this blog as an absolute URL. `count`
+        counts every briefing that mentions the topic, which can be more
+        than the items returned.
+      parameters:
+        - name: slug
+          in: path
+          required: true
+          description: Topic slug, as used by the topic pages.
+          schema:
+            type: string
+          example: openai
+        - name: limit
+          in: query
+          description: Maximum number of briefings, 1-100 (default 20). A value that is not a whole number of at least 1 is a 400; a larger one is capped at 100.
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 100
+            default: 20
+          example: 5
+      responses:
+        '400':
+          description: Invalid `limit` value.
+        '404':
+          description: Unknown topic slug; the body lists the valid slugs in `topics`.
+        '429':
+          description: Rate limit exceeded (180 requests a minute per client); retry after 60 seconds.
+        '200':
+          description: The topic and its briefings.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Topic'
+              examples:
+                sample:
+                  summary: The OpenAI topic with one briefing
+                  value:
+                    slug: openai
+                    name: OpenAI
+                    about: OpenAI, ChatGPT, GPT models, Sora and Codex.
+                    count: 2462
+                    newest: '2026-12-20'
+                    items:
+                      - date: '2026-12-20'
+                        title: HeyGen plugin video generation in ChatGPT for Marketing
+                        category: AI Holodeck and Virtual Worlds
+                        briefing: https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-304.md#-heygen-plugin-video-generation-in-chatgpt-for-marketing
+                        url: https://blogs.drix10.com/articles/ai-holodeck-and-virtual-worlds/live2d-layer-splitting-agent-90-7-re-stack-accuracy-304#item-2-heygen-plugin-video-generation-in-chatgpt-for-marketing
                     license: 'Data: github.com/Drix10/ai-resources (CC BY 4.0)'
   /api/badge/{name}:
     get:
@@ -438,6 +630,91 @@ components:
         license:
           type: string
           description: The attribution line to show with the data.
+    Timeline:
+      type: object
+      required: [releases, total, license]
+      properties:
+        releases:
+          type: array
+          description: The releases, newest first; may be empty.
+          items:
+            type: object
+            required: [date, title, category, url]
+            properties:
+              date:
+                type: string
+                format: date
+                description: The day of the release.
+              title:
+                type: string
+              category:
+                type: string
+                description: The category the briefing belongs to.
+              url:
+                type: string
+                format: uri
+                description: The briefing's page on this site, with the release's own anchor where there is one; the briefing's GitHub link when the site does not have it yet.
+        total:
+          type: integer
+          description: How many releases the filter matched, before `limit`.
+        license:
+          type: string
+          description: The attribution line to show with the data.
+    SignalsHistory:
+      type: object
+      required: [weeks, total, license]
+      properties:
+        weeks:
+          type: array
+          description: The newest weeks first, each as published that week; may be empty before the first build.
+          items:
+            $ref: '#/components/schemas/SignalsWeek'
+        total:
+          type: integer
+          description: How many weeks are in `weeks` (after `weeks=N`).
+        license:
+          type: string
+          description: The attribution line to show with the data.
+    SignalsWeek:
+      type: object
+      required: [asOf, stories, rising, mostCovered]
+      properties:
+        asOf:
+          type: string
+          format: date
+          description: The last day of the week counted.
+        stories:
+          type: integer
+          description: Stories (source posts) briefed in that week.
+        rising:
+          type: array
+          description: The names that were rising that week, strongest first; may be empty.
+          items:
+            type: object
+            required: [name, stage, stories, expected]
+            properties:
+              name:
+                type: string
+                description: The name as most often written that week.
+              stage:
+                type: string
+                enum: [new, rising]
+              stories:
+                type: integer
+              expected:
+                type: number
+                description: The stories its usual share predicted that week.
+        mostCovered:
+          type: array
+          description: The names with the most stories that week; may be empty.
+          items:
+            type: object
+            required: [name, stories]
+            properties:
+              name:
+                type: string
+              stories:
+                type: integer
     RisingName:
       type: object
       required: [name, stage, stories, expected, weeks, accounts, categories, samples]
@@ -518,3 +795,82 @@ components:
           description: The categories this week's stories naming it appear in.
           items:
             type: string
+    TopicList:
+      type: object
+      required: [topics, license]
+      properties:
+        topics:
+          type: array
+          description: Every topic the archive tracks, with counts but without individual briefing items.
+          items:
+            $ref: '#/components/schemas/TopicSummary'
+        license:
+          type: string
+          description: The attribution line to show with the data.
+    TopicSummary:
+      type: object
+      required: [slug, name, about, count, newest]
+      properties:
+        slug:
+          type: string
+          description: The topic slug, as used by `GET /api/topics/{slug}`.
+        name:
+          type: string
+          description: Human-readable topic name.
+        about:
+          type: string
+          description: One line on what the topic covers.
+        count:
+          type: integer
+          description: Every briefing that mentions the topic.
+        newest:
+          type: string
+          description: The newest briefing's day (YYYY-MM-DD), or empty when none of the topic's briefings is dated.
+    Topic:
+      type: object
+      required: [slug, name, about, count, newest, items, license]
+      properties:
+        slug:
+          type: string
+          description: The topic slug.
+        name:
+          type: string
+          description: Human-readable topic name.
+        about:
+          type: string
+          description: One line on what the topic covers.
+        count:
+          type: integer
+          description: Every briefing that mentions the topic, which can be more than the items returned.
+        newest:
+          type: string
+          description: The newest briefing's day (YYYY-MM-DD), or empty when none of the topic's briefings is dated.
+        items:
+          type: array
+          description: The newest briefings that mention the topic, newest first, capped by `limit`.
+          items:
+            $ref: '#/components/schemas/TopicItem'
+        license:
+          type: string
+          description: The attribution line to show with the data.
+    TopicItem:
+      type: object
+      required: [date, title, category, briefing, url]
+      properties:
+        date:
+          type: string
+          description: Day of the briefing (YYYY-MM-DD), or empty if the briefing is undated.
+        title:
+          type: string
+          description: Headline of the briefing item.
+        category:
+          type: string
+          description: Human-readable category name.
+        briefing:
+          type: string
+          format: uri
+          description: The briefing in the repository (GitHub digest link with the item's anchor).
+        url:
+          type: string
+          format: uri
+          description: The same briefing on this blog, as an absolute URL; the GitHub link when the blog article is unknown.

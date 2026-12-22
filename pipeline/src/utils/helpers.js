@@ -81,7 +81,7 @@ const handleError = (error, message = "An error occurred", additionalContext = {
 
 // Read from env at call time: requiring config here would make every script
 // that loads helpers fail without GitHub credentials, and helpers can load
-// before dotenv runs. Same values as config.syndication.canonicalBaseUrl and config.author.byline.
+// before dotenv runs. Same values as config.blog.canonicalBaseUrl and config.author.byline.
 const canonicalBaseUrl = () => String(process.env.CANONICAL_BASE_URL || "").trim().replace(/\/$/, "");
 const authorByline = () => {
   const name = String(process.env.AUTHOR_NAME || "").trim();
@@ -234,13 +234,6 @@ const parseDigestItems = (content) => {
   return { items, summary: lead ? cutAtSentence(lead.summary, 200) : "" };
 };
 
-// A digest's first item: the headline its page and DEV.to copy lead with, and the
-// summary its page description and DEV.to description are taken from.
-const digestLead = (content) => {
-  const { items, summary } = parseDigestItems(content);
-  return { title: (items[0] || {}).title || "", summary };
-};
-
 const isPersonalEntry = (name) => String(name).toLowerCase() === "personal";
 // YYYY-MM-DD in local time: the day the article was written where it was written, not in UTC.
 const localDate = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -333,7 +326,8 @@ const rebuildBlogIndex = () => {
           for (let n = 2; seenSlugs.has(slug); n++) slug = categorySlug + "/" + articleSeoSlug + "-" + n;
           seenSlugs.add(slug);
 
-          const searchKeywords = (title + " " + description + " " + entry.name + " " + items.map((i) => i.title).join(" ") + " " + content.slice(0, 600)).toLowerCase().replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ");
+          // Kept with its punctuation and accents: the blog's search tokenizer reads "C++" and "Beyoncé" from it.
+          const searchKeywords = (title + " " + description + " " + entry.name + " " + items.map((i) => i.title).join(" ") + " " + content.slice(0, 600)).toLowerCase().replace(/\s+/g, " ");
 
           articles.push({
             slug,
@@ -403,7 +397,6 @@ module.exports = Object.freeze({
   sleep,
   redactSecrets,
   generateSeoSlug,
-  digestLead,
   rebuildBlogIndex,
   localDate,
 });
