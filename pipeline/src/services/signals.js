@@ -216,7 +216,9 @@ function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.
       accounts: new Set(curStories.map((s) => s.handle).filter(Boolean)).size,
       days: new Set(curStories.map((s) => s.date)).size,
       categories: [...counts.keys()].sort((a, b) => counts.get(b) - counts.get(a) || cmp(a, b)),
-      samples: sampled.slice(0, SAMPLES).map((s) => ({ headline: s.title, date: s.date, category: s.category, url: s.url, briefing: s.briefing })),
+      // Every story, in sample order. The published samples are picked in publish, once the
+      // list order is known, so a later entry can skip headlines an earlier one already shows.
+      samplePool: sampled.map((s) => ({ headline: s.title, date: s.date, category: s.category, url: s.url, briefing: s.briefing })),
     };
   };
 
@@ -237,7 +239,15 @@ function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.
     for (const c of [...list].sort(rank)) if (!kept.some((k) => sameSubject(c, k))) kept.push(c);
     return kept;
   };
-  const publish = (c) => ({ name: c.name, stage: c.stage, stories: c.stories, expected: c.expected, weeks: c.weeks.slice(-SHOWN_WEEKS), accounts: c.accounts, categories: c.categories, samples: c.samples });
+  // Samples in list order: skip a headline an earlier entry already shows, as long as this
+  // entry still has one of its own. A name left with none keeps its first sample.
+  const shown = new Set();
+  const publish = (c) => {
+    const fresh = c.samplePool.filter((s) => !shown.has(s.headline));
+    const samples = (fresh.length ? fresh : c.samplePool.slice(0, 1)).slice(0, SAMPLES);
+    for (const s of samples) shown.add(s.headline);
+    return { name: c.name, stage: c.stage, stories: c.stories, expected: c.expected, weeks: c.weeks.slice(-SHOWN_WEEKS), accounts: c.accounts, categories: c.categories, samples };
+  };
 
   const rising = distinct(
     candidates
