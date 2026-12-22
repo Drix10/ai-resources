@@ -471,6 +471,8 @@ const processAllFolders = async () => {
     // One report for the whole run: totals per stage, printed as one line and written beside the run at the end.
     const runReport = createRunReport();
     llmService.setRunReport?.(runReport);
+    // The reader drops thin posts before the writer sees them, so it counts those itself.
+    TwitterService.runReport = runReport;
     idsUnsaved = false;
     const successfulArticles = [];
     const folders = config.folders;
@@ -747,8 +749,8 @@ const processAllFolders = async () => {
     try {
       runReport.add("queued", "", pendingBatch.length);
       logger.info(runReport.summary());
-      // Beside the other machine-local run state (pipeline/data/ is not committed), so the report never lands in a commit.
-      runReport.write(path.join(REPO_ROOT, "pipeline", "data", "run-report.json"));
+      // REPO_ROOT is pipeline/: beside the other machine-local run state (pipeline/data/ is not committed).
+      runReport.write(path.join(REPO_ROOT, "data", "run-report.json"));
     } catch (reportErr) {
       logger.warn(`Cycle End: run report not written (non-fatal): ${reportErr?.message ?? reportErr}`);
     }

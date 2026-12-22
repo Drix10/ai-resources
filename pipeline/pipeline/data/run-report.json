@@ -1,0 +1,11 @@
+{
+  "read": 0,
+  "thin": 0,
+  "duplicate": 0,
+  "rejected": 0,
+  "written": 0,
+  "queued": 0,
+  "failed": 0,
+  "reasons": {},
+  "finishedAt": "2026-12-22T17:11:10.880Z"
+}

@@ -1362,24 +1362,31 @@ ${feedback.length ? `\nYour previous attempt was rejected. Fix this:\n${feedback
     // Every duplicate, with the key it duplicates. On the failure paths nothing ships, so all of them are
     // handed back: cron marks each one only if its original's file has committed by then.
     const duplicates = entries.flatMap((e, i) => (outcomes[i] === "duplicate" ? [{ raw: e.raw, duplicateOf: contexts[i]?.duplicateOf }] : []));
+    const count = (o) => outcomes.filter((x) => x === o).length;
+    // Before the throws below, so a folder that ships nothing still counts. A draft that passed but whose file does
+    // not ship (too few passed, or the writer failed) is not written: it counts as rejected, with that reason.
+    if (this._runReport) {
+      const shipped = !failure && articles.length >= MIN_ARTICLES_PER_FILE ? articles.length : 0;
+      const held = articles.length - shipped;
+      recordBatch(this._runReport, {
+        read: entries.length,
+        written: shipped,
+        rejected: count("rejected") + held,
+        duplicate: count("duplicate"),
+        failed: count("failed"),
+        reasons: [
+          ...contexts.map((c) => (c && c.outcome === "rejected" ? (c.feedback && c.feedback[0]) || "" : "")).filter(Boolean),
+          ...Array(held).fill("passed, but its file did not ship (too few passed, or the writer failed)"),
+        ],
+      });
+    }
     if (failure) {
       if (failure.providerDown) failure.code = "LLM_UNAVAILABLE"; // writer down: cron stops the X phase
       failure.usedTweets = judged; // nothing is published, but thin sources were judged
       failure.deferredTweets = duplicates;
       throw failure;
     }
-    const count = (o) => outcomes.filter((x) => x === o).length;
     logger.info(`LLMService: "${folderName}" wrote ${articles.length}/${entries.length} articles (${count("rejected")} thin or failed the quality checks, ${count("duplicate")} duplicates, ${count("failed")} transport failures, ${count(null)} not tried).`);
-    if (this._runReport) {
-      recordBatch(this._runReport, {
-        read: entries.length,
-        written: articles.length,
-        rejected: count("rejected"),
-        duplicate: count("duplicate"),
-        failed: count("failed"),
-        reasons: contexts.map((c) => (c && c.outcome === "rejected" ? (c.feedback && c.feedback[0]) || "" : "")).filter(Boolean),
-      });
-    }
     const retryTweets = entries.filter((e, i) => outcomes[i] === "failed").map((e) => e.raw);
     if (articles.length < MIN_ARTICLES_PER_FILE) {
       const error = new Error(`Only ${articles.length}/${entries.length} sources produced a publishable article (minimum ${MIN_ARTICLES_PER_FILE}).`);
