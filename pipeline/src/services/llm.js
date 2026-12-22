@@ -3,6 +3,7 @@ const path = require("path");
 const { spawn } = require("child_process");
 const { logger, sleep, redactSecrets } = require("../utils/helpers");
 const { fetchPage, resolveShortLink } = require("../utils/pageFetch");
+const { recordBatch } = require("../utils/runReport");
 const englishWords = require("wordlist-english");
 const claude = require("./claude");
 
@@ -67,7 +68,7 @@ const MAX_ARTICLES_PER_FILE = 8;
 const MAX_WRITER_TRANSPORT_FAILURES = 3;
 const ARTICLE_SLOP_RE = /\b(in this (?:article|post|thread)|we(?:'|’)ll explore|let(?:'|’)s (?:explore|dive)|(?:is|are) a (?:critical|crucial|key|vital|fundamental) (?:aspect|part|component|challenge)|game[- ]chang\w*|revolutioni[sz]\w*|brief description|best practices|tips for (?:improving|implementing)|the importance of|plays? a (?:crucial|key|vital) role|the author (?:argues|states|says|shares|notes)|(?:linked|link|thread|details|writeup|repo) (?:is )?below|below the post|(?:was|were) posted|posted on|the announcement was|the (?:post|page|article|blog(?: post)?|study|report|thread) (?:says|states|mentions|links|claims|observes|notes|announces|describes|argues|explains|discusses|reports|shows|finds))\b|\(\s*\)|\bn\/a\b/i;
 // Acronyms and generic capitalised words that need not appear in the post.
-const ENTITY_ALLOW = new Set("ai api apis cli llm llms sdk gpu gpus cpu ui ux mcp saas ml cto ceo cfo vc vcs us usa uk eu http https url json html css sql os ios arr mrr yoy qoq ipo roi kpi eps gmv ebitda q1 q2 q3 q4 h1 h2 x i a an the this that these those it its he she him her his hers they them their theirs we our ours you your yours me my mine in on at for to of and or but with from by as is are was were be been has have had will can may not no new now january february march april june july august september october november december monday tuesday wednesday thursday friday saturday sunday".split(" "));
+const ENTITY_ALLOW = new Set("ai api apis cli llm llms sdk gpu gpus cpu ui ux mcp saas ml cto ceo cfo vc vcs us usa uk eu http https url json html css sql os ios arr mrr yoy qoq ipo roi kpi eps gmv ebitda q1 q2 q3 q4 h1 h2 x i a an the this that these those it its he she him her his hers they them their theirs we our ours you your yours me my mine in on at for to of and or but with from by as is are was were be been has have had will can may not no new now january february march april june july august september october november december jan feb mar apr jun jul aug sep sept oct nov dec monday tuesday wednesday thursday friday saturday sunday".split(" "));
 const GROUNDING_STOPWORDS = new Set([
   "about", "after", "also", "article", "been", "between", "build", "content", "could", "data", "developers", "from", "have", "into", "model", "models", "more", "most", "only", "resource", "source", "system", "that", "their", "there", "these", "this", "those", "tool", "tools", "using", "with", "your",
 ]);
@@ -146,13 +147,21 @@ function articleQuantities(text, opts) {
   return out;
 }
 
+// Month names and comparison words before a number ("December 25", "vs 178") are dates or comparisons, not model versions.
+const VERSION_NAME_SKIP = new Set("jan january feb february mar march apr april may jun june jul july aug august sep sept september oct october nov november dec december vs versus".split(" "));
+// The day after a month ("December 25"): a date, so its number is not a count the noun check asks about.
+const DATE_DAY_RE = /\b(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\.?[ \t]+(?=\d)/gi;
 // Name+number pairs such as "GPT-4", "Llama 3.1", "Falcon 2", keyed without the separator and without a leading "v" ("React v19" is "React 19").
 function articleVersionedNames(text) {
   const re = /\b([A-Za-z][A-Za-z0-9]*?)[- ]?(v?\d+(?:\.\d+)*[a-z]?)\b/gi;
   return [...String(text || "").matchAll(re)]
     // A lone "v" is a release prefix ("vLLM v0.32"), not a model name: the number check covers its release line.
-    .filter((m) => m[1].length > 1 || (!ENGLISH_WORDS.has(m[1].toLowerCase()) && m[1].toLowerCase() !== "v"))
-    .map((m) => ({ name: m[1].toLowerCase(), key: `${m[1]}${m[2].replace(/^v/i, "")}`.toLowerCase(), shown: m[0] }));
+    .filter((m) => {
+      const lower = m[1].toLowerCase();
+      if (VERSION_NAME_SKIP.has(lower)) return false;
+      return m[1].length > 1 || (!ENGLISH_WORDS.has(lower) && lower !== "v");
+    })
+    .map((m) => ({ at: m.index, numberAt: m.index + m[0].length - m[2].length, name: m[1].toLowerCase(), key: `${m[1]}${m[2].replace(/^v/i, "")}`.toLowerCase(), shown: m[0] }));
 }
 
 // Time and size units after a number: "120 ms", "24GB". Each unit is kept in one form ("GiB" is "gb").
@@ -166,21 +175,33 @@ function articleUnits(text) {
 
 // Months: "in March", "May 3". A capitalised full or three-letter name; "May" only in a date ("in May", "May 3"), never the modal "may".
 const MONTH_RE = /\b(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\b|\b(?:[Ii]n|[Oo]n|[Ss]ince|[Bb]y|[Uu]ntil|[Tt]hrough|[Ff]rom|[Oo]f|[Ee]arly|[Ll]ate|[Mm]id|[Ll]ast|[Nn]ext|[Tt]his|[Dd]uring)\s+May\b|\bMay\s+\d/g;
-const articleMonths = (text) => [...String(text || "").matchAll(MONTH_RE)].map((m) => {
+// (an all-caps "MAR 3" or "MARCH 3" is read as "Mar 3")
+const articleMonths = (text) => [...String(text || "").replace(/\b[A-Z]{3,9}\b/g, (w) => w[0] + w.slice(1).toLowerCase()).matchAll(MONTH_RE)].map((m) => {
   const shown = m[0].match(/[A-Z][a-z]+/g).pop(); // the month, not a capitalised "In" before it
   return { key: shown.slice(0, 3).toLowerCase(), shown };
 });
+// The post is often written in lower case ("shipped in march"). A lower-case month counts only in a date context
+// ("in march", "early april", "march 3"), so "bugs mar the launch" is no month; and for may, "this" is no date
+// context, so "this may help" stays the verb while "in may" is the month.
+const POST_MONTH_RE = /\b(?:in|on|since|by|until|through|from|of|early|late|mid|last|next|this|during)\s+(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\b|\b(?:in|since|by|until|from|early|late|mid)\s+(may)\b|\b(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sept?(?:ember)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)\s+\d/gi;
+const postMonths = (text) => [
+  ...articleMonths(text),
+  ...[...String(text || "").matchAll(POST_MONTH_RE)].map((m) => {
+    const shown = m[1] || m[2] || m[3];
+    return { key: shown.slice(0, 3).toLowerCase(), shown };
+  }),
+];
 
 // A number and the words after it ("3 GPUs", "70 days"). Function words after a number ("20% of", "5 times") are not its noun.
-const NOUN_PAIR_SKIP = new Set("a an and as at be been but by can could for from has have in is it its of on or per percent than that the their then this times to was were while with within".split(" "));
+const NOUN_PAIR_SKIP = new Set("a am an and as at be been but by can could for from has have in is it its of on or per percent pm than that the their then this times to was were while with within".split(" "));
 // (a unit word keeps its canonical form, so "120 ms" and "120 milliseconds" are the same noun)
 const nounStem = (w) => { const l = w.toLowerCase(); return UNIT_CANON[l] ?? l.replace(/'s$/, "").replace(/s$/, "").slice(0, 5); };
 // (the words run up to the next number or punctuation, three at most: "22,000 customer support tickets")
-const NOUN_PAIR_RE = /(?<![\w.-])(\d+(?:\.\d+)?)((?:[ \t]+[A-Za-z][A-Za-z'-]*){1,3})/g;
+const NOUN_PAIR_RE = /(?<![\w.-])(\d+(?:\.\d+)?)(?::\d{2})?((?:[ \t]+[A-Za-z][A-Za-z'-]*){1,3})/g;
 function articleNounPairs(text) {
   return [...String(text || "").matchAll(NOUN_PAIR_RE)].map((m) => {
     const words = m[2].trim().split(/[ \t]+/);
-    return { num: m[1], next: words[0].toLowerCase(), stems: new Set(words.filter((w) => !NOUN_PAIR_SKIP.has(w.toLowerCase())).map(nounStem)), shown: `${m[1]} ${words[0]}` };
+    return { numberAt: m.index, num: m[1], next: words[0].toLowerCase(), stems: new Set(words.filter((w) => !NOUN_PAIR_SKIP.has(w.toLowerCase())).map(nounStem)), shown: `${m[1]} ${words[0]}` };
   });
 }
 
@@ -760,7 +781,7 @@ class LLMService {
     if ([title, summary, ...points.map((p) => `${p.label} ${p.text}`)].some((t) => /<[A-Za-z/!?]|`|\]\(|\[[^\]]*\]/.test(t))) {
       errors.push("Use plain text only: no HTML, backticks, brackets or links.");
     }
-    // GitHub, DEV.to and the blog autolink bare URLs, www. hosts and emails; the only links an
+    // GitHub and the blog autolink bare URLs, www. hosts and emails; the only links an
     // article carries are the resources built in code from the post itself.
     const link = body.match(ARTICLE_LINK_RE);
     if (link) errors.push(`Do not write web addresses, domains or emails ("${link[0]}"); the sources are linked separately.`);
@@ -781,7 +802,8 @@ class LLMService {
 
     const sourceNorm = String(sourceText || "").replace(/(\d),(?=\d)/g, "$1").replace(/[\u2019]/g, "'").toLowerCase();
     const sourceNumberNorm = articleNormalizeNumbers(sourceText).replace(/(\d),(?=\d)/g, "$1").replace(/[\u2019]/g, "'").toLowerCase();
-    const numbers = articleNormalizeNumbers(body, { body: true }).replace(/(\d),(?=\d)/g, "$1").match(/\d+(?:\.\d+)?/g) || [];
+    const bodyNumberNorm = articleNormalizeNumbers(body, { body: true }).replace(/(\d),(?=\d)/g, "$1");
+    const numbers = bodyNumberNorm.match(/\d+(?:\.\d+)?/g) || [];
     // (a release line is the post's own: "0.32" for its "v0.32.0"; a whole number never is: "2" is not its "2.5")
     const inSource = (n) => new RegExp(`(?<![\\d.])${n.replace(/\./g, "\\.")}(?!\\d|\\.\\d)`).test(sourceNumberNorm)
       || (n.includes(".") && new RegExp(`(?<![\\d.])${n.replace(/\./g, "\\.")}\\.\\d+(?!\\.?\\d)`).test(sourceNumberNorm));
@@ -809,13 +831,27 @@ class LLMService {
     // A number is only as true as its noun: "70 GPUs" is not the post's "3 GPUs for 70 days". A number the post gives no noun is not checked.
     const sourcePairs = articleNounPairs(sourceNumberNorm);
     const sourceStems = new Set((sourceNumberNorm.match(/[a-z][a-z'-]*/g) || []).map(nounStem));
-    const badPair = articleNounPairs(articleNormalizeNumbers(body, { body: true }).replace(/(\d),(?=\d)/g, "$1")).find((b) => !NOUN_PAIR_SKIP.has(b.next)
+    // Skip just the version in "Gemini 3 model", not a later count such as "in 3 regions".
+    // Match offsets in the same normalized string, since removing commas can shift them.
+    // A model name is a word that is not plain English, or a capitalised one that is not just starting a sentence
+    // ("Llama 3" yes; "used 3 regions" or a sentence-initial "Used 3" no). The post decides; when its only use is
+    // capitalised at a sentence start ("Llama 3 is out."), the article's own mid-sentence capital settles it.
+    const midCapital = (v, text) => /^[A-Z]/.test(v.shown) && !/(?:^|[.!?]\s+|\n\s*)$/.test(text.slice(0, v.at));
+    const sourceRaw = String(sourceText || "");
+    const sourceKeys = (keep) => new Set(sourceVersions.filter((s) => !NOUN_PAIR_SKIP.has(s.name) && keep(s)).map((s) => s.key));
+    const sourceModelKeys = sourceKeys((s) => !ENGLISH_WORDS.has(s.name) || midCapital(s, sourceRaw));
+    const sourceCapitalKeys = sourceKeys((s) => /^[A-Z]/.test(s.shown));
+    const versionNumbers = new Set(articleVersionedNames(bodyNumberNorm)
+      .filter((v) => sourceModelKeys.has(v.key) || (sourceCapitalKeys.has(v.key) && midCapital(v, bodyNumberNorm)))
+      .map((v) => v.numberAt));
+    for (const m of bodyNumberNorm.matchAll(DATE_DAY_RE)) versionNumbers.add(m.index + m[0].length);
+    const badPair = articleNounPairs(bodyNumberNorm).find((b) => !versionNumbers.has(b.numberAt) && !NOUN_PAIR_SKIP.has(b.next)
       && sourceStems.has(nounStem(b.next))
       && sourcePairs.some((s) => s.num === b.num)
       && !sourcePairs.some((s) => s.num === b.num && [...b.stems].some((st) => s.stems.has(st))));
     if (badPair) errors.push(`"${badPair.shown}" does not match the post: keep each number with the noun the post gives it.`);
     // A month must be one the post names, when the post names a month at all.
-    const sourceMonths = new Set(articleMonths(sourceText).map((m) => m.key));
+    const sourceMonths = new Set(postMonths(sourceText).map((m) => m.key));
     const badMonth = sourceMonths.size > 0 && articleMonths(body).find((m) => !sourceMonths.has(m.key));
     if (badMonth) errors.push(`"${badMonth.shown}" is not in the post. Use the month the post gives.`);
 
@@ -1110,6 +1146,13 @@ class LLMService {
     return this._articleRun;
   }
 
+  // The run report the caller keeps for this run, if any: each folder's counts are folded into it as they finish.
+  // Never required: without one the pipeline runs exactly as before.
+  setRunReport(report) {
+    this._runReport = report || null;
+    return this._runReport;
+  }
+
   // Reserves a post URL and page URL for one source. Another source about the same post or
   // page waits for that one's outcome, and is a duplicate if it was published. Returns
   // { release(published) }, or { duplicateOf } naming the key already written up.
@@ -1260,7 +1303,8 @@ ${feedback.length ? `\nYour previous attempt was rejected. Fix this:\n${feedback
       logger.warn(`LLMService: article for ${original} rejected (attempt ${attempt}): ${feedback.join(" | ")}`);
     }
     // Ended on a transport error: the source was never fairly judged, so it stays for the next run.
-    return report(transportFailed ? "failed" : "rejected");
+    // The gate's own words travel with the outcome, so a run report can say what rejected the draft.
+    return report(transportFailed ? "failed" : "rejected", null, { feedback });
   }
 
   // One article per source, six at a time (a 429 is retried with backoff), stopping once a file's worth has passed.
@@ -1301,7 +1345,7 @@ ${feedback.length ? `\nYour previous attempt was rejected. Fix this:\n${feedback
     };
     await Promise.all(Array.from({ length: Math.min(concurrency, entries.length) }, worker));
     // The most substantive item leads: its title and first sentence become the page's search title,
-    // meta description, URL slug and DEV.to title. Ties keep source order.
+    // meta description and URL slug. Ties keep source order.
     const articles = results.map((md, i) => ({ md, i, value: contexts[i]?.value || 0 }))
       .filter((a) => a.md)
       .sort((a, b) => b.value - a.value || a.i - b.i);
@@ -1318,13 +1362,30 @@ ${feedback.length ? `\nYour previous attempt was rejected. Fix this:\n${feedback
     // Every duplicate, with the key it duplicates. On the failure paths nothing ships, so all of them are
     // handed back: cron marks each one only if its original's file has committed by then.
     const duplicates = entries.flatMap((e, i) => (outcomes[i] === "duplicate" ? [{ raw: e.raw, duplicateOf: contexts[i]?.duplicateOf }] : []));
+    const count = (o) => outcomes.filter((x) => x === o).length;
+    // Before the throws below, so a folder that ships nothing still counts. A draft that passed but whose file does
+    // not ship (too few passed, or the writer failed) is not written: it counts as rejected, with that reason.
+    if (this._runReport) {
+      const shipped = !failure && articles.length >= MIN_ARTICLES_PER_FILE ? articles.length : 0;
+      const held = articles.length - shipped;
+      recordBatch(this._runReport, {
+        read: entries.length,
+        written: shipped,
+        rejected: count("rejected") + held,
+        duplicate: count("duplicate"),
+        failed: count("failed"),
+        reasons: [
+          ...contexts.map((c) => (c && c.outcome === "rejected" ? (c.feedback && c.feedback[0]) || "" : "")).filter(Boolean),
+          ...Array(held).fill("passed, but its file did not ship (too few passed, or the writer failed)"),
+        ],
+      });
+    }
     if (failure) {
       if (failure.providerDown) failure.code = "LLM_UNAVAILABLE"; // writer down: cron stops the X phase
       failure.usedTweets = judged; // nothing is published, but thin sources were judged
       failure.deferredTweets = duplicates;
       throw failure;
     }
-    const count = (o) => outcomes.filter((x) => x === o).length;
     logger.info(`LLMService: "${folderName}" wrote ${articles.length}/${entries.length} articles (${count("rejected")} thin or failed the quality checks, ${count("duplicate")} duplicates, ${count("failed")} transport failures, ${count(null)} not tried).`);
     const retryTweets = entries.filter((e, i) => outcomes[i] === "failed").map((e) => e.raw);
     if (articles.length < MIN_ARTICLES_PER_FILE) {

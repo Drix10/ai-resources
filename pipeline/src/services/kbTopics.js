@@ -99,33 +99,67 @@ const indexPage = (pages) => [
   "",
 ].join("\n");
 
-// Two release headlines within three days are one story when most of the shorter one's words are in the other,
-// and so is every number or version ("GPT-6.2" and "GPT-6.3" stay apart) and every capitalised word ("Claude Code"
-// and "Claude Cowork" stay apart).
+// Two release headlines within three days are one story when most of the shorter one's words are in the other.
+// Numbers and versions must match exactly ("GPT-6.2" and "GPT-6.3", "Fern 0.1" and "Fern 0.2" stay apart); a name
+// only one headline carries ("...announced by Google" against "...announced, available today") does not keep two
+// headlines about one launch apart.
+const RELEASE_FORMS = new Set(["release", "released", "releases", "releasing", "releas"]);
 const storyWords = (title) => {
   const all = new Set();
   const names = new Set();
-  for (const raw of String(title).split(/[^\p{L}\p{N}.-]+/u)) {
+  const versions = new Set();
+  const attributed = new Set();
+  const parts = String(title).split(/[^\p{L}\p{N}.-]+/u);
+  for (let i = 0; i < parts.length; i += 1) {
+    const raw = parts[i];
     let w = raw.replace(/^[.-]+|[.-]+$/g, "").toLowerCase();
     if (w.length < 3 && !/\d/.test(w)) continue;
-    if (w.length > 4 && !/\d/.test(w)) w = w.replace(/(ing|ed|es|s)$/, "");
+    // "release" and "released" are the same word: the generic stemmer leaves the first one alone.
+    if (RELEASE_FORMS.has(w)) w = "releas";
+    else if (w.length > 4 && !/\d/.test(w)) w = w.replace(/(ing|ed|es|s)$/, "");
     all.add(w);
     if (/^\p{Lu}/u.test(raw) || /\d/.test(w)) names.add(w);
+    // "...announced by Google": who it came from is attribution, not what the headline is about.
+    if (i > 0 && /^(by|via|from)$/i.test(parts[i - 1])) attributed.add(w);
   }
-  return { all, names };
+  // "Opus 5.6", "GPT-6.2 Sol", "Gemini 4 Carbon": a capitalised name, its version and any name after it. Two headlines that share
+  // one are the same launch however the rest of the words differ. Only the headline's subject counts (the names it
+  // opens with, up to the first lower-case word but "and"), so "...release with Mistral Large 4" is not that launch.
+  const subject = [];
+  for (const t of String(title).split(/\s+/)) {
+    if (/^\p{Ll}/u.test(t) && t !== "and") break;
+    subject.push(t);
+  }
+  for (const m of subject.join(" ").matchAll(/(\p{Lu}[\p{L}\p{N}]*)(?:\s+v?|-)(\d+(?:\.\d+)*)((?:\s+\p{Lu}[\p{L}\p{N}-]*)*)/gu)) {
+    versions.add(`${m[1]} ${m[2]}${m[3]}`.toLowerCase().replace(/\s+/g, " "));
+  }
+  // "Gemini Helium launch", "Gemini Helium model rolls out": a headline that opens with a name of two or more
+  // capitalised words and then the launch itself is that product's launch, version number or not.
+  const launch = String(title).match(/^((?:\p{Lu}[\p{L}\p{N}-]*\s+){1,4}\p{Lu}[\p{L}\p{N}-]*)\s+(?:(?:model|app)\s+)?(?:launch|launches|launched|release|released|releases|rolls out|is out|is live|goes live)\b/u);
+  if (launch) versions.add(launch[1].toLowerCase().replace(/\s+/g, " "));
+  return { all, names, versions, attributed };
 };
 const sameStory = (a, b) => {
   if (Math.abs(Date.parse(a.date) - Date.parse(b.date)) > 3 * 24 * 3600 * 1000) return false;
+  // The same versioned name within a few days is the same release.
+  if ([...a.words.versions].some((v) => b.words.versions.has(v))) return true;
   const [small, big] = [a.words, b.words].sort((x, y) => x.all.size - y.all.size);
   if (small.all.size < 3) return false;
   const shared = [...small.all].filter((w) => big.all.has(w));
-  return shared.length >= 0.6 * small.all.size && [...small.names].every((w) => big.all.has(w));
+  // Every name in the shorter headline must be in the other, except the one it credits ("by Google"): that is
+  // attribution, not a different product. A name it does not credit keeps them apart ("Claude Code"/"Claude Cowork").
+  // A credit only stands in when the other headline credits nobody else ("by OpenAI" against "by Google" stays apart).
+  const creditsOther = [...big.attributed].some((w) => !small.all.has(w));
+  return shared.length >= 0.6 * small.all.size && [...small.names].every((w) => big.all.has(w) || (small.attributed.has(w) && !creditsOther));
 };
 const oneLinePerStory = (rows, max) => {
   const kept = [];
   for (const r of rows) {
     const entry = { ...r, words: storyWords(r.title) };
-    if (!kept.some((k) => sameStory(entry, k))) kept.push(entry);
+    // Rows come newest first: an older row of a kept story replaces it, so a release is listed on the day it shipped.
+    const at = kept.findIndex((k) => sameStory(entry, k));
+    if (at === -1) kept.push(entry);
+    else if (entry.date < kept[at].date) kept[at] = entry;
     if (kept.length >= max) break;
   }
   return kept;
@@ -235,4 +269,4 @@ const runKbTopics = async ({ shouldStop = () => false, now = new Date() } = {}) 
   return { built: true, files: files.length, changed: changed.length };
 };
 
-module.exports = { runKbTopics, buildPages, isRelease, newestFirst, RELEASE_RE, _steps: steps };
+module.exports = { runKbTopics, buildPages, isRelease, newestFirst, RELEASE_RE, sameStory, storyWords, _steps: steps };

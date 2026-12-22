@@ -86,11 +86,11 @@ function nameRuns(title, { mid, common }) {
  * each { week (0 = oldest, WEEKS-1 = this week), date, title, category, handle, url, briefing, runs }.
  * `history`: the dated stories before them, as a count and the number naming each word.
  */
-function recentStories(rows, asOf, vocab) {
+function recentStories(dated, asOf, vocab) {
   const seen = new Map(); // story id -> its recent story (or null before the window)
   const out = [];
   const history = { stories: 0, names: new Map() };
-  const sorted = rows.filter((r) => r.date).sort((a, b) =>
+  const sorted = dated.sort((a, b) =>
     cmp(b.date, a.date) ||
     cmp(String(a.category || ""), String(b.category || "")) ||
     cmp(String(a.title || ""), String(b.title || "")) ||
@@ -98,7 +98,6 @@ function recentStories(rows, asOf, vocab) {
   );
   for (const r of sorted) {
     const age = daysBetween(asOf, r.date);
-    if (age < 0) continue;
     const post = (r.source_urls || []).map(statusOf).find(Boolean);
     const id = post ? `post:${post[2]}` : `title:${r.title.toLowerCase()}`;
     if (seen.has(id)) {
@@ -129,6 +128,26 @@ function recentStories(rows, asOf, vocab) {
   return { stories: out, history };
 }
 
+// The day each row was published by. A dated row has its post's day. An undated one (no X post link) takes the day
+// of the first dated digest at or after its own in its category (digests are numbered in order), so a later briefing
+// never reaches an earlier week; with no dated digest after it, the archive's newest day.
+function publishedDays(rows) {
+  const newest = rows.reduce((d, r) => (r.date && dayOf(r.date) > d ? dayOf(r.date) : d), "");
+  const digests = new Map(); // category -> Map(digest number -> newest dated day)
+  for (const r of rows) {
+    if (!r.date) continue;
+    const m = digests.get(r.category) || digests.set(r.category, new Map()).get(r.category);
+    const n = Number(r.digest_number) || 0;
+    if (!(m.get(n) >= dayOf(r.date))) m.set(n, dayOf(r.date));
+  }
+  const numbers = new Map([...digests].map(([c, m]) => [c, [...m.keys()].sort((a, b) => a - b)]));
+  return (r) => {
+    if (r.date) return dayOf(r.date);
+    const n = (numbers.get(r.category) || []).find((x) => x >= (Number(r.digest_number) || 0));
+    return n === undefined ? newest : digests.get(r.category).get(n);
+  };
+}
+
 /**
  * The signals as of `asOf` (default: the newest briefing's day, so an unchanged corpus gives the same output):
  * { asOf, stories, rising: [...], mostCovered: [...] }.
@@ -136,8 +155,11 @@ function recentStories(rows, asOf, vocab) {
  *                accounts, categories, samples: [{ headline, date, category, url, briefing }] }.
  */
 function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.date) > d ? dayOf(r.date) : d), "") } = {}) {
-  const vocab = vocabulary(rows);
-  const { stories, history } = recentStories(rows, asOf, vocab);
+  // Learn names only from rows published by that day.
+  const publishedBy = publishedDays(rows);
+  const known = rows.filter((r) => publishedBy(r) <= asOf);
+  const vocab = vocabulary(known);
+  const { stories, history } = recentStories(known.filter((r) => r.date), asOf, vocab);
   const perWeek = Array(WEEKS).fill(0);
   for (const s of stories) perWeek[s.week]++;
   const thisWeek = perWeek[WEEKS - 1];
@@ -194,7 +216,9 @@ function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.
       accounts: new Set(curStories.map((s) => s.handle).filter(Boolean)).size,
       days: new Set(curStories.map((s) => s.date)).size,
       categories: [...counts.keys()].sort((a, b) => counts.get(b) - counts.get(a) || cmp(a, b)),
-      samples: sampled.slice(0, SAMPLES).map((s) => ({ headline: s.title, date: s.date, category: s.category, url: s.url, briefing: s.briefing })),
+      // Every story, in sample order. The published samples are picked in publish, once the
+      // list order is known, so a later entry can skip headlines an earlier one already shows.
+      samplePool: sampled.map((s) => ({ headline: s.title, date: s.date, category: s.category, url: s.url, briefing: s.briefing })),
     };
   };
 
@@ -215,7 +239,15 @@ function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.
     for (const c of [...list].sort(rank)) if (!kept.some((k) => sameSubject(c, k))) kept.push(c);
     return kept;
   };
-  const publish = (c) => ({ name: c.name, stage: c.stage, stories: c.stories, expected: c.expected, weeks: c.weeks.slice(-SHOWN_WEEKS), accounts: c.accounts, categories: c.categories, samples: c.samples });
+  // Samples in list order: skip a headline an earlier entry already shows, as long as this
+  // entry still has one of its own. A name left with none keeps its first sample.
+  const shown = new Set();
+  const publish = (c) => {
+    const fresh = c.samplePool.filter((s) => !shown.has(s.headline));
+    const samples = (fresh.length ? fresh : c.samplePool.slice(0, 1)).slice(0, SAMPLES);
+    for (const s of samples) shown.add(s.headline);
+    return { name: c.name, stage: c.stage, stories: c.stories, expected: c.expected, weeks: c.weeks.slice(-SHOWN_WEEKS), accounts: c.accounts, categories: c.categories, samples };
+  };
 
   const rising = distinct(
     candidates

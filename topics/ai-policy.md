@@ -1,11 +1,12 @@
 # AI policy
 
-Laws, regulators and governments on AI. The 100 newest of 953 briefings that mention it, from every category, newest first.
+Laws, regulators and governments on AI. The 100 newest of 954 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-21 | [Economist/YouGov poll AI takeover concern 12% definite, 52% want regulation](https://github.com/Drix10/ai-resources/blob/main/World%20News%20and%20Updates/resources-253.md#-economistyougov-poll-ai-takeover-concern-12-definite-52-want-regulation) | World News and Updates |
 | 2026-12-20 | [Operation TrialBlazer regulatory revision and pilot selection](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-285.md#-operation-trialblazer-regulatory-revision-and-pilot-selection) | AR VR Professionals and Community |
 | 2026-12-14 | [Kenya AI law 2027 introduction, new regulation rules](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-280.md#-kenya-ai-law-2027-introduction-new-regulation-rules) | AI Policy and Ethical Considerations |
 | 2026-12-12 | [White House AI safety institute proposal, funding by tech companies](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-330.md#-white-house-ai-safety-institute-proposal-funding-by-tech-companies) | CS Academics |
@@ -105,4 +106,3 @@ Laws, regulators and governments on AI. The 100 newest of 953 briefings that men
 | 2026-09-18 | [AI Regulation - Massachusetts Gov. Maura Healey](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-248.md#-ai-regulation---massachusetts-gov-maura-healey) | AI Policy and Ethical Considerations |
 | 2026-09-18 | [AI and Security - AI Regulation](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-247.md#-ai-and-security---ai-regulation) | AI Policy and Ethical Considerations |
 | 2026-09-18 | [AI & Tech News - Bioweapons and AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-246.md#-ai--tech-news---bioweapons-and-ai) | AI Professionals and Community |
-| 2026-09-18 | [China Coast Guard and AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-244.md#-china-coast-guard-and-ai) | AI Driven Vehicles and Transportation |

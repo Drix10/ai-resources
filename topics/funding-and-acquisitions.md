@@ -1,11 +1,16 @@
 # Funding & acquisitions
 
-Rounds, raises and deals. The 100 newest of 1,267 briefings that mention it, from every category, newest first.
+Rounds, raises and deals. The 100 newest of 1,272 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-21 | [Loam acquisition by Self Labs and COO appointment](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-334.md#-loam-acquisition-by-self-labs-and-coo-appointment) | AI Developer Tools |
+| 2026-12-21 | [Brad Jacobs raises $1.5B to roll up new industry](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-287.md#-brad-jacobs-raises-15b-to-roll-up-new-industry) | Founders and Entrepreneurs |
+| 2026-12-21 | [Earendil raises funding round led by USV, adds Pi Durable and Pi Roam](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-287.md#-earendil-raises-funding-round-led-by-usv-adds-pi-durable-and-pi-roam) | Founders and Entrepreneurs |
+| 2026-12-21 | [Hugging Face acquisition, $13 billion announced by Nvidia](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-287.md#-hugging-face-acquisition-13-billion-announced-by-nvidia) | Founders and Entrepreneurs |
+| 2026-12-21 | [Pi Roam launch and $25 million seed round](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-266.md#-pi-roam-launch-and-25-million-seed-round) | PR and Communications |
 | 2026-12-19 | [Freckle raises $6.7M, first batch sells out in 48h](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-269.md#-freckle-raises-67m-first-batch-sells-out-in-48h) | Interesting Finds |
 | 2026-12-18 | [Marble raises $3.6M pre-seed funding for interactive learning world](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-263.md#-marble-raises-36m-pre-seed-funding-for-interactive-learning-world) | Quantum Computing |
 | 2026-12-16 | [Daimon Robotics raises hundreds of millions yuan, launches touch-feedback controller](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-322.md#-daimon-robotics-raises-hundreds-of-millions-yuan-launches-touch-feedback-controller) | VC Firms |
@@ -101,8 +106,3 @@ Rounds, raises and deals. The 100 newest of 1,267 briefings that mention it, fro
 | 2026-11-03 | [Recon Weather fundraiser exceeds daily goal, raises $2,150](https://github.com/Drix10/ai-resources/blob/main/Climate%20and%20Weather%20Technology/resources-263.md#-recon-weather-fundraiser-exceeds-daily-goal-raises-2150) | Climate and Weather Technology |
 | 2026-11-03 | [traversal_ai raises $120M at $1B valuation now](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-261.md#-traversal_ai-raises-120m-at-1b-valuation-now) | The Exponential Future |
 | 2026-11-03 | [Cresta acquisition $2.7B by Salesforce announced](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-258.md#-cresta-acquisition-27b-by-salesforce-announced) | Interesting Finds |
-| 2026-11-03 | [Salesforce Cresta acquisition reported for $2.7B](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-258.md#-salesforce-cresta-acquisition-reported-for-27b) | Interesting Finds |
-| 2026-11-03 | [Specific Biologics advances gene-editing ALS therapy, raises $35M](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-244.md#-specific-biologics-advances-gene-editing-als-therapy-raises-35m) | Quantum Computing |
-| 2026-11-03 | [TesterArmy brand identity and $8M seed round](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-239.md#-testerarmy-brand-identity-and-8m-seed-round) | Tech Journalists and VIPs |
-| 2026-11-02 | [Applied Compute crosses $100M ARR, raises $350M](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-297.md#-applied-compute-crosses-100m-arr-raises-350m) | VC Firms |
-| 2026-11-02 | [Marvell acquire Lumentum definitive agreement](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-297.md#-marvell-acquire-lumentum-definitive-agreement) | VC Firms |

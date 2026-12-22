@@ -9,11 +9,15 @@
 
 # %%
 import re
+import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import pandas as pd
 import requests
+
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
 
 COLUMNS = ["category", "digest", "headline", "summary", "key_points", "source_links"]
 API = "https://blogs.drix10.com/api/articles"

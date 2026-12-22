@@ -135,7 +135,6 @@ export default function RootLayout({
           'https://www.linkedin.com/in/drix10',
           'https://peerlist.io/drix10',
           'https://medium.com/@drix10',
-          'https://dev.to/drix10',
           'https://x.com/DrishtantGhosh',
         ],
         knowsAbout: [

@@ -59,3 +59,9 @@ export function getSourceIndex(): SourceIndexEntry[] {
   }
   return cachedIndex;
 }
+
+// The accounts a page lists: the index is already ordered by briefing count, so this only caps it. Kept here rather
+// than in the page so the cap and the order can be tested without rendering.
+export function topSources(index: SourceIndexEntry[], limit = 100): SourceIndexEntry[] {
+  return index.slice(0, Math.max(0, limit));
+}

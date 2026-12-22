@@ -19,7 +19,6 @@ export async function GET() {
 > - LinkedIn: https://www.linkedin.com/in/drix10
 > - Peerlist: https://peerlist.io/drix10
 > - Medium: https://medium.com/@drix10
-> - DEV.to: https://dev.to/drix10
 
 ## About the Author & Entity
 Drishtant Ghosh (alias Drix10) is a technical founder and engineer working across AI systems, developer infrastructure, and cybersecurity. He is the author of personal engineering essays and maintainer of Drix10 Blogs (${baseUrl}).
@@ -35,6 +34,10 @@ Drishtant Ghosh (alias Drix10) is a technical founder and engineer working acros
     text += `- [${cat.name}](${baseUrl}/categories/${cat.slug}): ${cat.count} verified engineering breakdowns\n`;
   }
 
+  text += `\n## Topics and the release timeline\n`;
+  text += `- [Topics](${baseUrl}/topics): every model, company and product the archive tracks, with its briefing count\n`;
+  text += `- [Release timeline](${baseUrl}/timeline): model and product releases, newest first (JSON: ${baseUrl}/api/timeline?month=<YYYY-MM>&limit=<1-200>)\n`;
+
   text += `\n## Latest Briefings per Category (llms.txt)\n`;
   for (const cat of categories) {
     text += `- [${cat.name}](${baseUrl}/llms/${cat.slug}.txt): the 50 newest briefings with sources\n`;
@@ -45,6 +48,7 @@ Drishtant Ghosh (alias Drix10) is a technical founder and engineer working acros
 - One briefing with full Markdown: ${baseUrl}/api/articles?slug=<category-slug>/<article-slug>
 - Categories: ${baseUrl}/api/categories
 - Rising this week: ${baseUrl}/api/signals?category=<slug>&limit=<n> (page: ${baseUrl}/signals)
+- The last 12 weeks of signals: ${baseUrl}/api/signals/history?weeks=<1-12> (page: ${baseUrl}/weekly, feed: ${baseUrl}/weekly/feed.xml)
 - MCP server: npx ai-resources-mcp (https://github.com/Drix10/ai-resources/tree/main/mcp)
 - Agent Skill: https://github.com/Drix10/ai-resources/tree/main/skills/ai-news
 - Setup guide: https://github.com/Drix10/ai-resources/blob/main/USE-WITH-AI.md

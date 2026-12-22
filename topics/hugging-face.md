@@ -1,11 +1,12 @@
 # Hugging Face
 
-Hugging Face: the Hub, its libraries and the models shared there. The 100 newest of 245 briefings that mention it, from every category, newest first.
+Hugging Face: the Hub, its libraries and the models shared there. The 100 newest of 246 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-21 | [Hugging Face acquisition, $13 billion announced by Nvidia](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-287.md#-hugging-face-acquisition-13-billion-announced-by-nvidia) | Founders and Entrepreneurs |
 | 2026-12-20 | [NostrFace archive of open-weight models and datasets released](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-333.md#-nostrface-archive-of-open-weight-models-and-datasets-released) | AI Developer Tools |
 | 2026-12-20 | [EcoHuman-1 release and benchmark result](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-294.md#-ecohuman-1-release-and-benchmark-result) | AI for Content Creation and Marketing |
 | 2026-12-18 | [Mistral 5 preview launches two open-weight MoE models](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-291.md#-mistral-5-preview-launches-two-open-weight-moe-models) | AI Consulting and Expertise |
@@ -105,4 +106,3 @@ Hugging Face: the Hub, its libraries and the models shared there. The 100 newest
 | 2026-04-24 | [AI Model Evaluation - DeepSeek-V4 Benchmarks](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-186.md#-ai-model-evaluation---deepseek-v4-benchmarks) | Tech VIPs |
 | 2026-04-24 | [AI Model Performance - DeepSeek-V4 Trending Status](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-186.md#-ai-model-performance---deepseek-v4-trending-status) | Tech VIPs |
 | 2026-04-22 | [AI Models - Qwen3.6-35B-A3B Trends](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-180.md#-ai-models---qwen36-35b-a3b-trends) | AI Developer Tools |
-| 2026-04-21 | [AI Agents - Defensive Cybersecurity & Openness](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-150.md#-ai-agents---defensive-cybersecurity--openness) | Cybersecurity and Tech |

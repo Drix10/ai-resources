@@ -1,7 +1,7 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
 
-export const VERSION = '1.3.0';
+export const VERSION = '1.4.0';
 export const DATA_LINE = 'Data: github.com/Drix10/ai-resources (CC BY 4.0)';
 export const DEFAULT_BASE = 'https://blogs.drix10.com';
 const REPO = 'Drix10/ai-resources';
@@ -46,12 +46,16 @@ function formatItem(a, i) {
 }
 
 function formatList(data, pageUrl, requested = 1, filtered = false) {
+  const page = data.page ?? requested;
   if (!data.items?.length) {
+    if (data.total > 0) {
+      const matches = `${data.total} ${data.total === 1 ? 'briefing' : 'briefings'}`;
+      const pages = data.totalPages ? ` in ${data.totalPages} ${data.totalPages === 1 ? 'page' : 'pages'}` : '';
+      return text(`Page ${page} is past the end: ${matches}${pages}.\nSource: ${pageUrl}\n${DATA_LINE}`);
+    }
     const hint = filtered ? ' Check the category name or slug with list_categories.' : '';
     return text(`No briefings found.${hint}\nSource: ${pageUrl}\n${DATA_LINE}`);
   }
-  // The API's own page and totalPages: a requested page past the end is not shown as if it were that page.
-  const page = data.page ?? requested;
   const total = data.totalPages ?? page;
   // Only for a caller who asked for a later page, so the first page's text is unchanged for everyone.
   const label = requested > 1 && total > 1 ? ` (page ${page} of ${total})` : '';
@@ -153,10 +157,15 @@ export function createServer({
   // A repository Markdown file fetched raw; only validated paths reach here.
   async function rawFile(path, link, noun) {
     const encoded = path.split('/').map(encodeURIComponent).join('/');
-    const res = await fetchImpl(RAW_BASE + encoded, { headers: { 'User-Agent': `ai-resources-mcp/${VERSION}` }, signal: timeout() });
+    const url = RAW_BASE + encoded;
+    const hit = cache.get(url);
+    if (hit && hit.expires > now()) return { body: hit.body, link };
+    cache.delete(url);
+    const { res, raw } = await fetchWithRetry(url, { headers: { 'User-Agent': `ai-resources-mcp/${VERSION}` } });
     if (res.status === 404) return { error: fail(`No ${noun} found at ${link}.`) };
     if (!res.ok) throw new Error(`HTTP ${res.status} from ${link}`);
-    return { body: await res.text(), link };
+    cacheSet(url, raw);
+    return { body: raw, link };
   }
 
   function rawText(file) {
@@ -216,7 +225,7 @@ export function createServer({
     'latest',
     {
       title: 'Latest AI briefings',
-      description: 'The newest AI news briefings, optionally for one category or a date range/source. Use for "what is new in AI" questions.',
+      description: 'The newest AI news briefings, optionally filtered by category, an inclusive end date (until) or a cited X handle (source). Use for "what is new in AI" questions.',
       inputSchema: { category, limit, page, until: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().describe('Only briefings on or before this date (YYYY-MM-DD)'), source: z.string().max(80).optional().describe('Only briefings citing an X post from this handle, e.g. "sama"') },
     },
     guard(async ({ category, limit = 10, page, until, source }) => {
@@ -290,6 +299,51 @@ export function createServer({
     }),
   );
 
+  function formatWeek(w) {
+    const rising = Array.isArray(w.rising) && w.rising.length
+      ? w.rising.map((r) => `${r.name} (${r.stories}, expected ${r.expected})`).join(', ')
+      : 'none';
+    const covered = Array.isArray(w.mostCovered) && w.mostCovered.length
+      ? w.mostCovered.map((m) => `${m.name} (${m.stories})`).join(', ')
+      : 'none';
+    return `Week to ${w.asOf}: ${w.stories} stories. Rising: ${rising}. Most covered: ${covered}.`;
+  }
+
+  server.registerTool(
+    'weekly',
+    {
+      title: 'Weekly AI signals history',
+      description: 'The last 1-12 weeks of AI signals (newest first): story counts, rising names with expected baselines, and most covered names, read from signals/history.json.',
+      inputSchema: {
+        weeks: z.number().int().min(1).max(12).optional().describe('How many weeks to return, newest first (1-12, default 4)'),
+      },
+    },
+    guard(async ({ weeks = 4 }) => {
+      const link = BLOB_BASE + 'signals/history.json';
+      const file = await rawFile('signals/history.json', link, 'weekly signals history');
+      if (file.error) return file.error;
+      let history;
+      try {
+        history = JSON.parse(file.body);
+      } catch {
+        return fail(`Invalid JSON in ${link}.`);
+      }
+      if (!Array.isArray(history)) return fail('unexpected signals/history.json shape');
+      if (!history.length) return text(`No weekly signals yet.\nSource: ${link}\n${DATA_LINE}`);
+      const slice = history.slice(0, weeks);
+      // Every field formatWeek prints must be there, or the answer would read "undefined".
+      const named = (list, extra) => Array.isArray(list)
+        && list.every((x) => x && typeof x.name === 'string' && typeof x.stories === 'number' && (!extra || typeof x[extra] === 'number'));
+      for (const w of slice) {
+        if (!w || typeof w.asOf !== 'string' || typeof w.stories !== 'number' || !named(w.rising, 'expected') || !named(w.mostCovered)) {
+          return fail('unexpected signals/history.json shape');
+        }
+      }
+      const body = slice.map(formatWeek).join('\n');
+      return rawText({ ...file, body });
+    }),
+  );
+
   server.registerTool(
     'topic',
     {
@@ -305,8 +359,9 @@ export function createServer({
       // A public name ("Mistral AI", "Amazon & AWS") is not its file name: look it up in the topics index.
       const index = await rawFile('topics/README.md', `${BLOB_BASE}topics/README.md`, 'topic index');
       const entries = index.error ? [] : [...index.body.matchAll(/\[([^\]]+)\]\(([a-z0-9-]+)\.md\)/g)].map((m) => ({ name: m[1], slug: m[2] }));
-      const want = name.trim().toLowerCase();
-      const hit = entries.find((e) => e.name.toLowerCase() === want && e.slug !== direct);
+      const normalize = (value) => value.trim().replace(/\s+/g, ' ').toLowerCase();
+      const want = normalize(name);
+      const hit = entries.find((e) => normalize(e.name) === want && e.slug !== direct);
       if (hit) {
         const file = await fetchTopic(hit.slug);
         if (!file.error) return rawText(file);

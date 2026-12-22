@@ -24,7 +24,13 @@ export async function GET(request: NextRequest) {
   const p = request.nextUrl.searchParams;
   const one = (p.get('slug') || p.get('url') || '').trim().slice(0, 300);
   if (one) {
-    const path = one.replace(/^https?:\/\/[^/]+/i, '').replace(/^\/?(articles\/)?/, '').replace(/[?#].*$/, '').replace(/\/+$/, '');
+    // findSummary decodes %20 itself.
+    const path = one
+      .replace(/^https?:\/\/(?:github\.com\/Drix10\/ai-resources\/blob\/main|raw\.githubusercontent\.com\/Drix10\/ai-resources\/main)\//i, '')
+      .replace(/^https?:\/\/[^/]+/i, '')
+      .replace(/^\/?(articles\/)?/, '')
+      .replace(/[?#].*$/, '')
+      .replace(/\/+$/, '');
     const summary = findSummary(path.split('/').filter(Boolean));
     if (!summary) return NextResponse.json({ error: 'Briefing not found', items: [] }, { status: 404, headers: NOT_FOUND_HEADERS });
     return NextResponse.json({ items: [toApiItem(summary, true)], total: 1, page: 1, limit: 1, totalPages: 1, license: LICENSE_NOTE }, { headers: API_HEADERS });
@@ -34,7 +40,8 @@ export async function GET(request: NextRequest) {
   const category = (p.get('category') || '').trim().slice(0, 80);
   if (category && !findCategory(category, getAllCategories())) {
     const categories = getAllCategories().map((c) => c.slug);
-    return NextResponse.json({ error: `Unknown category "${category}". Valid slugs: ${categories.join(', ')}`, categories }, { status: 400, headers: API_HEADERS });
+    // A category that does not exist today can exist tomorrow, so a CDN must not keep the 400.
+    return NextResponse.json({ error: `Unknown category "${category}". Valid slugs: ${categories.join(', ')}`, categories }, { status: 400, headers: NOT_FOUND_HEADERS });
   }
   const since = (p.get('since') || '').trim().slice(0, 40); // long enough that trailing junk is not cut off and accepted
   if (since && !isRealDate(since)) {
@@ -43,6 +50,9 @@ export async function GET(request: NextRequest) {
   const until = (p.get('until') || '').trim().slice(0, 40);
   if (until && !isRealDate(until)) {
     return NextResponse.json({ error: `until must be a real date in YYYY-MM-DD form, got "${until}"`, items: [] }, { status: 400, headers: API_HEADERS });
+  }
+  if (since && until && since > until) {
+    return NextResponse.json({ error: `since is after until (${since} > ${until})`, items: [] }, { status: 400, headers: NOT_FOUND_HEADERS });
   }
   const source = (p.get('source') || '').trim().slice(0, 80);
   const rawLimit = p.get('limit') || p.get('latest') || '';

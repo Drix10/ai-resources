@@ -1,11 +1,12 @@
 # Amazon & AWS
 
-Amazon, AWS, Bedrock and Alexa. The 100 newest of 429 briefings that mention it, from every category, newest first.
+Amazon, AWS, Bedrock and Alexa. The 100 newest of 430 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-21 | [Instinct Amazon integration adds sponsored product ads](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-287.md#-instinct-amazon-integration-adds-sponsored-product-ads) | Founders and Entrepreneurs |
 | 2026-12-18 | [Zipline and Amazon sign contract for autonomous delivery](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-322.md#-zipline-and-amazon-sign-contract-for-autonomous-delivery) | Tech VIPs |
 | 2026-12-18 | [Zipline partners with Amazon for same-day deliveries](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-286.md#-zipline-partners-with-amazon-for-same-day-deliveries) | Founders and Entrepreneurs |
 | 2026-12-16 | [MrBeast builds multi-billion-dollar media and CPG empire](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-322.md#-mrbeast-builds-multi-billion-dollar-media-and-cpg-empire) | VC Firms |
@@ -105,4 +106,3 @@ Amazon, AWS, Bedrock and Alexa. The 100 newest of 429 briefings that mention it,
 | 2026-09-14 | [Security - Serverless Framework](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-210.md#-security---serverless-framework) | Cybersecurity and Tech |
 | 2026-09-13 | [Seamless Scaling](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-263.md#-seamless-scaling) | AI Developer Tools |
 | 2026-09-13 | [Debian 13 Image Comparison](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-245.md#-debian-13-image-comparison) | AI Powered Film and Media |
-| 2026-09-08 | [Venture Capital - AWS Credits and Acceleration](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-257.md#-venture-capital---aws-credits-and-acceleration) | VC Firms |

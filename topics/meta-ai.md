@@ -1,11 +1,18 @@
 # Meta AI
 
-Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 681 briefings that mention it, from every category, newest first.
+Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 688 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-21 | [Llama Guard 3 8B guardrail test and WeightWatcher layer analysis](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-293.md#-llama-guard-3-8b-guardrail-test-and-weightwatcher-layer-analysis) | AI Consulting and Expertise |
+| 2026-12-21 | [Apple Vision Pro availability reduced, Muse on Meta glasses](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-291.md#-apple-vision-pro-availability-reduced-muse-on-meta-glasses) | AR VR Companies and Development |
+| 2026-12-21 | [Anthropic CEO concerned as Meta Muse Glimmer 1.5 30B matches GPT-6 Luna 77.9% on CyberGym](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-289.md#-anthropic-ceo-concerned-as-meta-muse-glimmer-15-30b-matches-gpt-6-luna-779-on-cybergym) | Computer Vision and AI Applications |
+| 2026-12-21 | [Claude Opus 5.6 launches Meta Ads integration with Higgsfield](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-285.md#-claude-opus-56-launches-meta-ads-integration-with-higgsfield) | AI Powered Film and Media |
+| 2026-12-21 | [Higgsfield MCP: Claude Opus 5.6 + Muse Video 2 Meta Ads](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-285.md#-higgsfield-mcp-claude-opus-56--muse-video-2-meta-ads) | AI Powered Film and Media |
+| 2026-12-21 | [Opus 5.6 launch – new model for long-running tasks and visuals](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-278.md#-opus-56-launch--new-model-for-long-running-tasks-and-visuals) | Investors and Venture Capital |
+| 2026-12-21 | [Spectator View integrates with MRDB and Even G2 apps](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-262.md#-spectator-view-integrates-with-mrdb-and-even-g2-apps) | Spatial Computing |
 | 2026-12-19 | [Meta Realistic Hologram Avatars Early Access on Ray-Ban Display](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-290.md#-meta-realistic-hologram-avatars-early-access-on-ray-ban-display) | AR VR Companies and Development |
 | 2026-12-19 | [New 3D Movies Land on Quest via Peacock, 20 titles launch](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-290.md#-new-3d-movies-land-on-quest-via-peacock-20-titles-launch) | AR VR Companies and Development |
 | 2026-12-18 | [Instagram Muse AI agent to organize saved posts, 3 billion MAU](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-323.md#-instagram-muse-ai-agent-to-organize-saved-posts-3-billion-mau) | VC Firms |
@@ -99,10 +106,3 @@ Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 681 brie
 | 2026-10-29 | [Microsoft layoffs 27,000 - workforce cut announced](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-235.md#-microsoft-layoffs-27000---workforce-cut-announced) | Tech Companies and News |
 | 2026-10-26 | [Anthropic S-1, Meta $95B raise, SpaceX debt, NEJM AI 3.2x](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-294.md#-anthropic-s-1-meta-95b-raise-spacex-debt-nejm-ai-32x) | Tech VIPs |
 | 2026-10-26 | [Meta VR Start Developer Competition awards $1M prizes](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-263.md#-meta-vr-start-developer-competition-awards-1m-prizes) | AR VR Companies and Development |
-| 2026-10-26 | [NordVPN Meta Quest usage up 10x lifetime users](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-263.md#-nordvpn-meta-quest-usage-up-10x-lifetime-users) | AR VR Companies and Development |
-| 2026-10-26 | [The RealReal updates bot defense to limit AI agents](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-240.md#-the-realreal-updates-bot-defense-to-limit-ai-agents) | PR and Communications |
-| 2026-10-26 | [Meta power battle trigger revealed in securities filing](https://github.com/Drix10/ai-resources/blob/main/World%20News%20and%20Updates/resources-230.md#-meta-power-battle-trigger-revealed-in-securities-filing) | World News and Updates |
-| 2026-10-25 | [Meta's Muse reaches 10M US downloads in 40 days](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-288.md#-metas-muse-reaches-10m-us-downloads-in-40-days) | AI Companies and Ventures |
-| 2026-10-24 | [LiDAR Scan to Virtual Studio with Quest Pinning Feature](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-259.md#-lidar-scan-to-virtual-studio-with-quest-pinning-feature) | AR VR Professionals and Community |
-| 2026-10-16 | [Meta open-weight AI model runs locally on Mac](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-283.md#-meta-open-weight-ai-model-runs-locally-on-mac) | AI Organizations and Media |
-| 2026-10-16 | [Muse Spark Open open-sourced, 816B params, 42B active MoE](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-270.md#-muse-spark-open-open-sourced-816b-params-42b-active-moe) | AI Education |

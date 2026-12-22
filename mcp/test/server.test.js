@@ -78,7 +78,7 @@ test('topic resolves a public name to its file: "Mistral AI" is mistral.md, "Ama
     '/Drix10/ai-resources/main/topics/mistral.md': [200, '# Mistral AI\n\nItems.'],
     '/Drix10/ai-resources/main/topics/amazon.md': [200, '# Amazon & AWS\n\nItems.'],
   };
-  const { call, calls } = await connect(routes);
+  const { call, calls } = await connect(routes, { cacheTtl: 0 }); // no cache, so the count below shows which calls look up the index
   const mistral = await call('topic', { name: 'Mistral AI' });
   assert.equal(mistral.isError, undefined);
   assert.match(mistral.text, /# Mistral AI/);
@@ -133,7 +133,7 @@ test('timeline reports an unknown month or missing file as a tool error', async 
 test('lists the tools', async () => {
   const { client } = await connect({});
   const { tools } = await client.listTools();
-  assert.deepEqual(tools.map((t) => t.name).sort(), ['get_briefing', 'latest', 'latest_by_company', 'list_categories', 'search_briefings', 'timeline', 'topic', 'trending']);
+  assert.deepEqual(tools.map((t) => t.name).sort(), ['get_briefing', 'latest', 'latest_by_company', 'list_categories', 'search_briefings', 'timeline', 'topic', 'trending', 'weekly']);
 });
 
 test('latest_by_company sends q, since (today minus days) and limit', async () => {
