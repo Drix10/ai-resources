@@ -22,7 +22,10 @@ export function generateMetadata({ params }: { params: { page: string } }): Meta
   return {
     title: `All digests, page ${n}`,
     description: `Page ${n} of the Drix10 blog archive: short, sourced digests on AI, developer tools and security, newest first.`,
-    alternates: { canonical: absolute(`/archive/${n}`) },
+    alternates: {
+      canonical: absolute(`/archive/${n}`),
+      types: { 'application/rss+xml': absolute('/rss.xml') },
+    },
   };
 }
 

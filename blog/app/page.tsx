@@ -8,7 +8,10 @@ import ArchiveView from '@/components/ArchiveView';
 export const revalidate = false;
 
 export const metadata: Metadata = {
-  alternates: { canonical: absolute('/') },
+  alternates: {
+    canonical: absolute('/'),
+    types: { 'application/rss+xml': absolute('/rss.xml') },
+  },
 };
 
 export default function HomePage() {
