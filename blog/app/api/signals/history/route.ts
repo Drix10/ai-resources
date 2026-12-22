@@ -16,7 +16,7 @@ export async function GET(request: NextRequest) {
   let count = 12;
   if (raw) {
     const parsed = Number(raw);
-    if (!Number.isInteger(parsed) || parsed < 1 || parsed > 12) {
+    if (!/^\d+$/.test(raw) || parsed < 1 || parsed > 12) {
       return NextResponse.json({ error: `weeks must be a whole number from 1 to 12, got "${raw}"` }, { status: 400, headers: API_HEADERS });
     }
     count = parsed;

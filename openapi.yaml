@@ -653,7 +653,7 @@ components:
               url:
                 type: string
                 format: uri
-                description: The briefing's page on this site, with the release's own anchor where there is one.
+                description: The briefing's page on this site, with the release's own anchor where there is one; the briefing's GitHub link when the site does not have it yet.
         total:
           type: integer
           description: How many releases the filter matched, before `limit`.

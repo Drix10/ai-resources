@@ -45,7 +45,7 @@ test('the endpoint answers with the documented shape', async () => {
 });
 
 test('a malformed month or limit is a 400', async () => {
-  for (const qs of ['?month=2026-13', '?month=2026-1', '?month=March', '?limit=abc', '?limit=0', '?limit=201']) {
+  for (const qs of ['?month=2026-13', '?month=2026-1', '?month=March', '?limit=abc', '?limit=0', '?limit=201', '?limit=0x10', '?limit=1e2']) {
     const res = await GET(req(qs, '/api/timeline'));
     assert.equal(res.status, 400, qs);
     assert.ok((await res.json()).error, qs);

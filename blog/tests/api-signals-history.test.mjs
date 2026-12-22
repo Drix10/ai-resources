@@ -27,7 +27,7 @@ test('weeks=2 returns two weeks', async () => {
 });
 
 test('a weeks value that cannot be applied is a 400', async () => {
-  for (const bad of ['0', 'abc', '13', '2.5']) {
+  for (const bad of ['0', 'abc', '13', '2.5', '0x2', '1e1']) {
     const res = await call(`?weeks=${bad}`);
     assert.equal(res.status, 400, bad);
     const body = await res.json();

@@ -23,7 +23,7 @@ export async function GET(request: NextRequest) {
   let limit = 50;
   if (rawLimit) {
     const parsed = Number(rawLimit);
-    if (!Number.isInteger(parsed) || parsed < 1 || parsed > 200) {
+    if (!/^\d+$/.test(rawLimit) || parsed < 1 || parsed > 200) {
       return NextResponse.json({ error: `limit must be a whole number from 1 to 200, got "${rawLimit}"` }, { status: 400, headers: API_HEADERS });
     }
     limit = parsed;
