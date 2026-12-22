@@ -26,3 +26,12 @@ test("a real model version mismatch like GPT 6 for GPT 5 is still rejected", () 
   const errors = llm.validateArticle(article("Acme released GPT 6 today."), post).join(" | ");
   assert.match(errors, /"GPT 6" is not in the post/);
 });
+
+test("the day in a date is not a count the noun check asks about", () => {
+  const post = "Acme plans to launch on December 25. The launch supports 25 teams with faster model responses.";
+  const errors = llm.validateArticle(article("Acme plans a December 25 launch. The launch supports 25 teams with faster model responses."), post).join(" | ");
+  assert.doesNotMatch(errors, /does not match the post/);
+  // a count is still checked: the post gives 25 with teams, not models
+  const counted = llm.validateArticle(article("Acme plans a December 25 launch for 25 models."), post).join(" | ");
+  assert.match(counted, /"25 models" does not match the post/);
+});
