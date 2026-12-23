@@ -1,11 +1,17 @@
 # Funding & acquisitions
 
-Rounds, raises and deals. The 100 newest of 1,272 briefings that mention it, from every category, newest first.
+Rounds, raises and deals. The 100 newest of 1,278 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-22 | [Pickle raises $73M and hits 1M MAU in two months](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-326.md#-pickle-raises-73m-and-hits-1m-mau-in-two-months) | VC Firms |
+| 2026-12-22 | [Eclipse shuts down chain after $65M raise, 0 DEX volume](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-325.md#-eclipse-shuts-down-chain-after-65m-raise-0-dex-volume) | Devs, Designers, DevRel |
+| 2026-12-22 | [Hugging Face acquisition announced by NVIDIA](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-325.md#-hugging-face-acquisition-announced-by-nvidia) | Devs, Designers, DevRel |
+| 2026-12-22 | [Sony Music Publishing spends $2-3B on Recognition's 45,000 songs](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-305.md#-sony-music-publishing-spends-2-3b-on-recognitions-45000-songs) | AI Generated Music and Audio |
+| 2026-12-22 | [Pigment acquisition by SAP for ~$3bn, $2b to investors](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-279.md#-pigment-acquisition-by-sap-for-3bn-2b-to-investors) | Investors and Venture Capital |
+| 2026-12-22 | [NVIDIA plans to acquire Hugging Face platform](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-259.md#-nvidia-plans-to-acquire-hugging-face-platform) | Tech Companies and News |
 | 2026-12-21 | [Loam acquisition by Self Labs and COO appointment](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-334.md#-loam-acquisition-by-self-labs-and-coo-appointment) | AI Developer Tools |
 | 2026-12-21 | [Brad Jacobs raises $1.5B to roll up new industry](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-287.md#-brad-jacobs-raises-15b-to-roll-up-new-industry) | Founders and Entrepreneurs |
 | 2026-12-21 | [Earendil raises funding round led by USV, adds Pi Durable and Pi Roam](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-287.md#-earendil-raises-funding-round-led-by-usv-adds-pi-durable-and-pi-roam) | Founders and Entrepreneurs |
@@ -100,9 +106,3 @@ Rounds, raises and deals. The 100 newest of 1,272 briefings that mention it, fro
 | 2026-11-03 | [Traversal Series B $120M funding and AI SRE rollout](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-295.md#-traversal-series-b-120m-funding-and-ai-sre-rollout) | AI Companies and Ventures |
 | 2026-11-03 | [Spendrule seed round raises $4M from Radical and ZealVC](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-284.md#-spendrule-seed-round-raises-4m-from-radical-and-zealvc) | AI in Healthcare and Science |
 | 2026-11-03 | [Legora raises $550M; Kleros puts AI agent on trial](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-277.md#-legora-raises-550m-kleros-puts-ai-agent-on-trial) | AI Education |
-| 2026-11-03 | [National Defence Drone Headquarters creates drone unit](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-274.md#-national-defence-drone-headquarters-creates-drone-unit) | AI Driven Vehicles and Transportation |
-| 2026-11-03 | [Fiddler AI acquisition by CrowdStrike announced](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-267.md#-fiddler-ai-acquisition-by-crowdstrike-announced) | Founders and Entrepreneurs |
-| 2026-11-03 | [e2e company rename and $8M seed round announced](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-264.md#-e2e-company-rename-and-8m-seed-round-announced) | AR VR Professionals and Community |
-| 2026-11-03 | [Recon Weather fundraiser exceeds daily goal, raises $2,150](https://github.com/Drix10/ai-resources/blob/main/Climate%20and%20Weather%20Technology/resources-263.md#-recon-weather-fundraiser-exceeds-daily-goal-raises-2150) | Climate and Weather Technology |
-| 2026-11-03 | [traversal_ai raises $120M at $1B valuation now](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-261.md#-traversal_ai-raises-120m-at-1b-valuation-now) | The Exponential Future |
-| 2026-11-03 | [Cresta acquisition $2.7B by Salesforce announced](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-258.md#-cresta-acquisition-27b-by-salesforce-announced) | Interesting Finds |

@@ -1,11 +1,17 @@
 # Hugging Face
 
-Hugging Face: the Hub, its libraries and the models shared there. The 100 newest of 246 briefings that mention it, from every category, newest first.
+Hugging Face: the Hub, its libraries and the models shared there. The 100 newest of 252 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-22 | [Hugging Face acquisition announced by NVIDIA](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-325.md#-hugging-face-acquisition-announced-by-nvidia) | Devs, Designers, DevRel |
+| 2026-12-22 | [Huggingface share agent traces on hub feature](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-295.md#-huggingface-share-agent-traces-on-hub-feature) | AI Consulting and Expertise |
+| 2026-12-22 | [REAX 1.5 ranks #1 on Hugging Face Decision Index](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-286.md#-reax-15-ranks-1-on-hugging-face-decision-index) | Decentralized AI |
+| 2026-12-22 | [NVIDIA plans to acquire Hugging Face platform](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-259.md#-nvidia-plans-to-acquire-hugging-face-platform) | Tech Companies and News |
+| 2026-12-21 | [RD11E dataset released with 1.11 million reactions](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-308.md#-rd11e-dataset-released-with-111-million-reactions) | AI in Healthcare and Science |
+| 2026-12-21 | [NVIDIA wants to buy Hugging Face, DOJ scrutiny requested](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-296.md#-nvidia-wants-to-buy-hugging-face-doj-scrutiny-requested) | AI Professionals and Community |
 | 2026-12-21 | [Hugging Face acquisition, $13 billion announced by Nvidia](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-287.md#-hugging-face-acquisition-13-billion-announced-by-nvidia) | Founders and Entrepreneurs |
 | 2026-12-20 | [NostrFace archive of open-weight models and datasets released](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-333.md#-nostrface-archive-of-open-weight-models-and-datasets-released) | AI Developer Tools |
 | 2026-12-20 | [EcoHuman-1 release and benchmark result](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-294.md#-ecohuman-1-release-and-benchmark-result) | AI for Content Creation and Marketing |
@@ -100,9 +106,3 @@ Hugging Face: the Hub, its libraries and the models shared there. The 100 newest
 | 2026-07-08 | [AI Infrastructure - Cloud Lock-in Mitigation](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-221.md#-ai-infrastructure---cloud-lock-in-mitigation) | AI Developer Tools |
 | 2026-07-02 | [AI Development Collaboration - Qualcomm and Hugging Face](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-220.md#-ai-development-collaboration---qualcomm-and-hugging-face) | Tech VIPs |
 | 2026-05-13 | [AI Development - Open Source vs. Restriction](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-194.md#-ai-development---open-source-vs-restriction) | AI Policy and Ethical Considerations |
-| 2026-05-07 | [AI Benchmarking - Leaderboards and Evaluation](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-197.md#-ai-benchmarking---leaderboards-and-evaluation) | Tech VIPs |
-| 2026-05-07 | [Multimodal AI - SenseNovaU1 Model](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-177.md#-multimodal-ai---sensenovau1-model) | Computer Vision and AI Applications |
-| 2026-05-05 | [AI/ML Platforms - Hugging Face Space Recognition](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-186.md#-aiml-platforms---hugging-face-space-recognition) | AI Powered Film and Media |
-| 2026-04-24 | [AI Model Evaluation - DeepSeek-V4 Benchmarks](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-186.md#-ai-model-evaluation---deepseek-v4-benchmarks) | Tech VIPs |
-| 2026-04-24 | [AI Model Performance - DeepSeek-V4 Trending Status](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-186.md#-ai-model-performance---deepseek-v4-trending-status) | Tech VIPs |
-| 2026-04-22 | [AI Models - Qwen3.6-35B-A3B Trends](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-180.md#-ai-models---qwen36-35b-a3b-trends) | AI Developer Tools |

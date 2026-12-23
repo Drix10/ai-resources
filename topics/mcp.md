@@ -1,11 +1,16 @@
 # MCP
 
-The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 486 briefings that mention it, from every category, newest first.
+The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 491 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-23 | [CapCut MCP now in Dola for chat video creation](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-307.md#-capcut-mcp-now-in-dola-for-chat-video-creation) | AI Holodeck and Virtual Worlds |
+| 2026-12-23 | [Microsoft Agent Resources – collection of tools announced](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-301.md#-microsoft-agent-resources--collection-of-tools-announced) | Tech Infrastructure |
+| 2026-12-22 | [Okara MCP Server for ChatGPT, Claude & Grok – connection now available](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-296.md#-okara-mcp-server-for-chatgpt-claude--grok--connection-now-available) | AI for Content Creation and Marketing |
+| 2026-12-22 | [SkyFi Satellite Intelligence now on Robinhood Agents, $10/mo subscription](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-289.md#-skyfi-satellite-intelligence-now-on-robinhood-agents-10mo-subscription) | AI in Enterprise Applications |
+| 2026-12-21 | [Dreamina AI Marketing Studio now available in Dola for Work via MCP](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-296.md#-dreamina-ai-marketing-studio-now-available-in-dola-for-work-via-mcp) | AI for Content Creation and Marketing |
 | 2026-12-21 | [MCP adds AI agent control for XWAVE VST plugins](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-292.md#-mcp-adds-ai-agent-control-for-xwave-vst-plugins) | AI Artists and Creators |
 | 2026-12-21 | [Higgsfield MCP: Claude Opus 5.6 + Muse Video 2 Meta Ads](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-285.md#-higgsfield-mcp-claude-opus-56--muse-video-2-meta-ads) | AI Powered Film and Media |
 | 2026-12-21 | [scenery_app adds MCP for AI agent editing in Apple Vision Pro](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-262.md#-scenery_app-adds-mcp-for-ai-agent-editing-in-apple-vision-pro) | Spatial Computing |
@@ -101,8 +106,3 @@ The Model Context Protocol: servers, clients and the tools built on it. The 100 
 | 2026-10-19 | [Audio Studio MCP Windows release adds unlimited AI music generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-271.md#-audio-studio-mcp-windows-release-adds-unlimited-ai-music-generation) | AI Powered Film and Media |
 | 2026-10-18 | [Mercury AI agent access to banking via MCP launch](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-271.md#-mercury-ai-agent-access-to-banking-via-mcp-launch) | AI Education |
 | 2026-10-16 | [HeyGen MCP new content workflow with HyperFrames Studio](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-285.md#-heygen-mcp-new-content-workflow-with-hyperframes-studio) | AI Companies and Ventures |
-| 2026-10-16 | [HeyGen Video 1 launch – now available via agent](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-262.md#-heygen-video-1-launch--now-available-via-agent) | AI for Content Creation and Marketing |
-| 2026-10-15 | [invideo Remote Agents – AI video editor integration](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-259.md#-invideo-remote-agents--ai-video-editor-integration) | Founders and Entrepreneurs |
-| 2026-10-09 | [Patient Journey Intelligence announced with multimodal data integration](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-283.md#-patient-journey-intelligence-announced-with-multimodal-data-integration) | AI Companies and Ventures |
-| 2026-10-08 | [paper MCP adds list_resources and rename features](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-270.md#-paper-mcp-adds-list_resources-and-rename-features) | AI Holodeck and Virtual Worlds |
-| 2026-10-07 | [Antigravity integrates StitchByGoogle MCP for native Android builds](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-301.md#-antigravity-integrates-stitchbygoogle-mcp-for-native-android-builds) | CS Academics |

@@ -1,11 +1,18 @@
 # Microsoft
 
-Microsoft, Copilot, Azure AI and the Phi models. The 100 newest of 633 briefings that mention it, from every category, newest first.
+Microsoft, Copilot, Azure AI and the Phi models. The 100 newest of 640 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-23 | [ChatGPT for Microsoft Office adds shared chat history](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-301.md#-chatgpt-for-microsoft-office-adds-shared-chat-history) | Tech Infrastructure |
+| 2026-12-23 | [Microsoft Agent Resources – collection of tools announced](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-301.md#-microsoft-agent-resources--collection-of-tools-announced) | Tech Infrastructure |
+| 2026-12-22 | [Claude Opus 5.6 and Claude Sonnet 5.6 now in GitHub Copilot](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-335.md#-claude-opus-56-and-claude-sonnet-56-now-in-github-copilot) | AI Developer Tools |
+| 2026-12-22 | [DuckDB query Azure Blob Storage files with Opus 5.5 HTML reports](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-295.md#-duckdb-query-azure-blob-storage-files-with-opus-55-html-reports) | AI Consulting and Expertise |
+| 2026-12-22 | [Microsoft 365 Copilot Excel data cleaning skill built](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-294.md#-microsoft-365-copilot-excel-data-cleaning-skill-built) | AI Consulting and Expertise |
+| 2026-12-22 | [Anthropic employees have given Congress $7,550,361 since 2025](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-284.md#-anthropic-employees-have-given-congress-7550361-since-2025) | The Exponential Future |
+| 2026-12-21 | [Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-267.md#-microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crisis-then-cashing-in-on-it) | PR and Communications |
 | 2026-12-21 | [Splitting the email atom: exploiting parsers video released](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-260.md#-splitting-the-email-atom-exploiting-parsers-video-released) | Cybersecurity and Tech |
 | 2026-12-18 | [Microsoft post-quantum target end of 2027 JP Morgan July 1 2027](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-280.md#-microsoft-post-quantum-target-end-of-2027-jp-morgan-july-1-2027) | The Exponential Future |
 | 2026-12-16 | [rusty teams native client for Teams released](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-296.md#-rusty-teams-native-client-for-teams-released) | Tech Infrastructure |
@@ -99,10 +106,3 @@ Microsoft, Copilot, Azure AI and the Phi models. The 100 newest of 633 briefings
 | 2026-10-13 | [InstructMesh tool enables editing and 3D printing of AI-generated models](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-283.md#-instructmesh-tool-enables-editing-and-3d-printing-of-ai-generated-models) | AI Organizations and Media |
 | 2026-10-09 | [.NET memory dumps, PostgreSQL‑SQL Server time data, AI agent isolation](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-266.md#-net-memory-dumps-postgresqlsql-server-time-data-ai-agent-isolation) | Tech Infrastructure |
 | 2026-10-08 | [Gururi Paint free downloadable version with animation features released](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-257.md#-gururi-paint-free-downloadable-version-with-animation-features-released) | AR VR Companies and Development |
-| 2026-10-07 | [GitHub Copilot adds local model support with MAI Code 1.1 Flash](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-301.md#-github-copilot-adds-local-model-support-with-mai-code11flash) | CS Academics |
-| 2026-10-07 | [GitHub Copilot adds local models and sandboxed tools to Windows](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-301.md#-github-copilot-adds-local-models-and-sandboxed-tools-to-windows) | CS Academics |
-| 2026-10-07 | [GitHub Copilot local sandboxing now generally available](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-301.md#-github-copilot-local-sandboxing-now-generally-available) | CS Academics |
-| 2026-10-07 | [GitHub Copilot to add intelligent local model routing](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-301.md#-github-copilot-to-add-intelligent-local-model-routing) | CS Academics |
-| 2026-10-07 | [Replit builds and runs apps locally on Windows with sandbox containers](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-290.md#-replit-builds-and-runs-apps-locally-on-windows-with-sandbox-containers) | AI Developer Tools |
-| 2026-10-07 | [Copilot on Windows gains Hybrid Intelligence features](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-288.md#-copilot-on-windows-gains-hybrid-intelligence-features) | Tech VIPs |
-| 2026-10-07 | [Replit builds on Windows using Microsoft Execution Containers and Nvidia OpenShell](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-281.md#-replit-builds-on-windows-using-microsoft-execution-containers-and-nvidia-openshell) | AI Companies and Ventures |

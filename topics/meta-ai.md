@@ -1,11 +1,19 @@
 # Meta AI
 
-Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 688 briefings that mention it, from every category, newest first.
+Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 696 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-23 | [Meta accused of keeping pirated books; Anthropic $1.5B](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-324.md#-meta-accused-of-keeping-pirated-books-anthropic-15b) | AI Leaders and Thinkers |
+| 2026-12-23 | [Meta Muse Video 2.0 on Freebeat: 4-30 s videos, six aspect ratios](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-306.md#-meta-muse-video-20-on-freebeat-4-30-s-videos-six-aspect-ratios) | AI Generated Music and Audio |
+| 2026-12-23 | [Meta seeding 82 TiB pirated books via Anna's Archive](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-293.md#-meta-seeding-82-tib-pirated-books-via-annas-archive) | AR VR Companies and Development |
+| 2026-12-22 | [Mobile App Startup Time – Google Maps cuts startup 30%](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-294.md#-mobile-app-startup-time--google-maps-cuts-startup-30) | AI Consulting and Expertise |
+| 2026-12-22 | [React Native Shared Animation Backend default in 0.89](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-294.md#-react-native-shared-animation-backend-default-in-089) | AI Consulting and Expertise |
+| 2026-12-22 | [Origami XR for Meta Quest announced mixed-reality Christmas ornament](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-293.md#-origami-xr-for-meta-quest-announced-mixed-reality-christmas-ornament) | AR VR Companies and Development |
+| 2026-12-22 | [Muse Network launch enables AI agent-to-agent collaboration](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-267.md#-muse-network-launch-enables-ai-agent-to-agent-collaboration) | PR and Communications |
+| 2026-12-22 | [Spectator View supports Meta Ray-Ban Display, Even G2](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-264.md#-spectator-view-supports-meta-ray-ban-display-even-g2) | Spatial Computing |
 | 2026-12-21 | [Llama Guard 3 8B guardrail test and WeightWatcher layer analysis](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-293.md#-llama-guard-3-8b-guardrail-test-and-weightwatcher-layer-analysis) | AI Consulting and Expertise |
 | 2026-12-21 | [Apple Vision Pro availability reduced, Muse on Meta glasses](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-291.md#-apple-vision-pro-availability-reduced-muse-on-meta-glasses) | AR VR Companies and Development |
 | 2026-12-21 | [Anthropic CEO concerned as Meta Muse Glimmer 1.5 30B matches GPT-6 Luna 77.9% on CyberGym](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-289.md#-anthropic-ceo-concerned-as-meta-muse-glimmer-15-30b-matches-gpt-6-luna-779-on-cybergym) | Computer Vision and AI Applications |
@@ -98,11 +106,3 @@ Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 688 brie
 | 2026-11-02 | [PAYDAY: Aces High launch on Meta Horizon+ November 5](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-267.md#-payday-aces-high-launch-on-meta-horizon-november-5) | AR VR Companies and Development |
 | 2026-11-02 | [Meta Quest 2 & Pro final OS v2.13 March 2027](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-263.md#-meta-quest-2--pro-final-os-v213-march-2027) | AR VR Professionals and Community |
 | 2026-11-02 | [Meta Quest 2 and Quest Pro final OS v2.13 by March 2027](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-263.md#-meta-quest-2-and-quest-pro-final-os-v213-by-march-2027) | AR VR Professionals and Community |
-| 2026-11-02 | [Meta Quest 2 & Quest Pro end dev, v2.13 OS March 2027](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-241.md#-meta-quest-2--quest-pro-end-dev-v213-os-march-2027) | Spatial Computing |
-| 2026-11-02 | [Meta Quest 2, Quest Pro end feature updates March 2027](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-241.md#-meta-quest-2-quest-pro-end-feature-updates-march-2027) | Spatial Computing |
-| 2026-11-01 | [Meta Max prototype built in three months](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-276.md#-meta-max-prototype-built-in-three-months) | AI and Robotics Applications |
-| 2026-10-31 | [Meta Max humanoid robot prototype built in 3 months](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-289.md#-meta-max-humanoid-robot-prototype-built-in-3-months) | AI Organizations and Media |
-| 2026-10-29 | [Nvidia invests $3B in Meta as Meta raises $95B for AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-278.md#-nvidia-invests-3b-in-meta-as-meta-raises-95b-for-ai) | AI Holodeck and Virtual Worlds |
-| 2026-10-29 | [Microsoft layoffs 27,000 - workforce cut announced](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-235.md#-microsoft-layoffs-27000---workforce-cut-announced) | Tech Companies and News |
-| 2026-10-26 | [Anthropic S-1, Meta $95B raise, SpaceX debt, NEJM AI 3.2x](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-294.md#-anthropic-s-1-meta-95b-raise-spacex-debt-nejm-ai-32x) | Tech VIPs |
-| 2026-10-26 | [Meta VR Start Developer Competition awards $1M prizes](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-263.md#-meta-vr-start-developer-competition-awards-1m-prizes) | AR VR Companies and Development |

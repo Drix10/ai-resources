@@ -1,12 +1,23 @@
 # Open-weight models
 
-Models whose weights anyone can download. The 100 newest of 364 briefings that mention it, from every category, newest first.
+Models whose weights anyone can download. The 100 newest of 375 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-23 | [TensorTonic Research Fellowships hire 2 for 6 months](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-336.md#-tensortonic-research-fellowships-hire-2-for-6-months) | AI Developer Tools |
+| 2026-12-23 | [Claude Fable 5 match timeline, laptop model mid-2027](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-284.md#-claude-fable-5-match-timeline-laptop-model-mid-2027) | The Exponential Future |
+| 2026-12-22 | [ZONOS3-Small launch 61B-parameter model, 3.9B active](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-333.md#-zonos3-small-launch-61b-parameter-model-39b-active) | CS Academics |
+| 2026-12-22 | [Hugging Face acquisition announced by NVIDIA](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-325.md#-hugging-face-acquisition-announced-by-nvidia) | Devs, Designers, DevRel |
+| 2026-12-22 | [Multi-Agent RL: Teaching LLMs to Coordinate – RL improves coordination and transfers](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-294.md#-multi-agent-rl-teaching-llms-to-coordinate--rl-improves-coordination-and-transfers) | AI Consulting and Expertise |
+| 2026-12-22 | [MiniMax M4 lowest cost per task in SII top 10](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-286.md#-minimax-m4-lowest-cost-per-task-in-sii-top-10) | AI Powered Film and Media |
+| 2026-12-22 | [MiniMax M4 reaches Tier 0, #1 cost-effective agent](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-286.md#-minimax-m4-reaches-tier-0-1-cost-effective-agent) | AI Powered Film and Media |
+| 2026-12-22 | [REAX 1.5 ranks #1 on Hugging Face Decision Index](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-286.md#-reax-15-ranks-1-on-hugging-face-decision-index) | Decentralized AI |
+| 2026-12-22 | [Claude Fable 5-level runs on laptop by mid-2027](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-267.md#-claude-fable-5-level-runs-on-laptop-by-mid-2027) | Quantum Computing |
+| 2026-12-22 | [NVIDIA plans to acquire Hugging Face platform](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-259.md#-nvidia-plans-to-acquire-hugging-face-platform) | Tech Companies and News |
 | 2026-12-21 | [Iris-360 Dev open weights release, runs on 16GB GPU](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-305.md#-iris-360-dev-open-weights-release-runs-on-16gb-gpu) | AI Holodeck and Virtual Worlds |
+| 2026-12-21 | [NVIDIA wants to buy Hugging Face, DOJ scrutiny requested](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-296.md#-nvidia-wants-to-buy-hugging-face-doj-scrutiny-requested) | AI Professionals and Community |
 | 2026-12-20 | [NostrFace archive of open-weight models and datasets released](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-333.md#-nostrface-archive-of-open-weight-models-and-datasets-released) | AI Developer Tools |
 | 2026-12-20 | [EcoHuman-1 release and benchmark result](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-294.md#-ecohuman-1-release-and-benchmark-result) | AI for Content Creation and Marketing |
 | 2026-12-18 | [Mistral 5 Nano new open-weight model 95B 6.7B active](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-305.md#-mistral-5-nano-new-open-weight-model-95b-67b-active) | AI in Healthcare and Science |
@@ -95,14 +106,3 @@ Models whose weights anyone can download. The 100 newest of 364 briefings that m
 | 2026-10-15 | [Muse Spark Open release with 816B parameters](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-285.md#-muse-spark-open-release-with-816b-parameters) | AI Companies and Ventures |
 | 2026-10-14 | [Ultramarine 1 Flash model released, 60x cheaper](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-231.md#-ultramarine-1-flash-model-released-60x-cheaper) | Tech Journalists and VIPs |
 | 2026-10-07 | [Liquid AI releases Open d1 decision models](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-290.md#-liquid-ai-releases-open-d1-decision-models) | AI Developer Tools |
-| 2026-10-07 | [Liquid AI launches Open d1 decision models](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-281.md#-liquid-ai-launches-open-d1-decision-models) | AI Companies and Ventures |
-| 2026-10-07 | [Mistral Large 4 model announced with 1T parameters and upcoming open weights](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-281.md#-mistral-large-4-model-announced-with-1t-parameters-and-upcoming-open-weights) | AI Companies and Ventures |
-| 2026-10-07 | [OpenDocRouter announced as unified API for document parsing](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-261.md#-opendocrouter-announced-as-unified-api-for-document-parsing) | AI Consulting and Expertise |
-| 2026-10-05 | [Model Training - Mini-SWE-Agent](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-260.md#-model-training---mini-swe-agent) | AI Driven Vehicles and Transportation |
-| 2026-09-30 | [Anthropic Files for IPO and Drops Blog Post Calling Competitor a Danger](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-264.md#-anthropic-files-for-ipo-and-drops-blog-post-calling-competitor-a-danger) | AI Artists and Creators |
-| 2026-09-28 | [AI Development - Member Spotlight: Together Compute](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-272.md#-ai-development---member-spotlight-together-compute) | AI Organizations and Media |
-| 2026-09-27 | [Julia-1: An open weight jev-like model](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-263.md#-julia-1-an-open-weight-jev-like-model) | AI Holodeck and Virtual Worlds |
-| 2026-09-27 | [Minimax H3, Open Weights, Generated Locally](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-261.md#-minimax-h3-open-weights-generated-locally) | AI Artists and Creators |
-| 2026-09-25 | [AI Metrics - 33ms Open-Weight Decision Models](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-223.md#-ai-metrics---33ms-open-weight-decision-models) | Tech Journalists and VIPs |
-| 2026-09-24 | [AI - AI's Jagged Frontier Captures Uneven Progress](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-280.md#-ai---ais-jagged-frontier-captures-uneven-progress) | AI Developer Tools |
-| 2026-09-24 | [Inference Cloud for Open Source LLMs: Prism](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-222.md#-inference-cloud-for-open-source-llms-prism) | Tech Journalists and VIPs |

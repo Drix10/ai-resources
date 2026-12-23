@@ -4,26 +4,26 @@ Briefings from every category, gathered by company and theme. Each page lists th
 
 | Topic | Briefings | Newest |
 | --- | ---: | --- |
-| [OpenAI](openai.md) | 2,484 | 2026-12-21 |
-| [Anthropic](anthropic.md) | 1,868 | 2026-12-21 |
-| [Google DeepMind](google-deepmind.md) | 1,058 | 2026-12-21 |
-| [Meta AI](meta-ai.md) | 688 | 2026-12-21 |
-| [xAI](xai.md) | 668 | 2026-12-21 |
-| [Mistral AI](mistral.md) | 60 | 2026-12-21 |
-| [NVIDIA](nvidia.md) | 887 | 2026-12-21 |
-| [Microsoft](microsoft.md) | 633 | 2026-12-21 |
-| [Apple](apple.md) | 715 | 2026-12-21 |
-| [Amazon & AWS](amazon.md) | 430 | 2026-12-21 |
-| [DeepSeek](deepseek.md) | 272 | 2026-12-18 |
-| [Qwen & Alibaba](qwen-alibaba.md) | 296 | 2026-12-20 |
-| [Hugging Face](hugging-face.md) | 246 | 2026-12-21 |
-| [Perplexity](perplexity.md) | 131 | 2026-12-08 |
+| [OpenAI](openai.md) | 2,508 | 2026-12-23 |
+| [Anthropic](anthropic.md) | 1,928 | 2026-12-23 |
+| [Google DeepMind](google-deepmind.md) | 1,066 | 2026-12-23 |
+| [Meta AI](meta-ai.md) | 696 | 2026-12-23 |
+| [xAI](xai.md) | 670 | 2026-12-23 |
+| [Mistral AI](mistral.md) | 62 | 2026-12-23 |
+| [NVIDIA](nvidia.md) | 893 | 2026-12-23 |
+| [Microsoft](microsoft.md) | 640 | 2026-12-23 |
+| [Apple](apple.md) | 720 | 2026-12-22 |
+| [Amazon & AWS](amazon.md) | 436 | 2026-12-23 |
+| [DeepSeek](deepseek.md) | 278 | 2026-12-23 |
+| [Qwen & Alibaba](qwen-alibaba.md) | 301 | 2026-12-23 |
+| [Hugging Face](hugging-face.md) | 252 | 2026-12-22 |
+| [Perplexity](perplexity.md) | 134 | 2026-12-22 |
 | [Cursor](cursor.md) | 228 | 2026-12-20 |
-| [AI agents](ai-agents.md) | 5,845 | 2026-12-21 |
-| [MCP](mcp.md) | 486 | 2026-12-21 |
-| [Open-weight models](open-weight-models.md) | 364 | 2026-12-21 |
-| [Funding & acquisitions](funding-and-acquisitions.md) | 1,272 | 2026-12-21 |
-| [Robotics](robotics.md) | 2,606 | 2026-12-21 |
-| [AI policy](ai-policy.md) | 954 | 2026-12-21 |
-| [Chips & compute](chips-and-compute.md) | 1,213 | 2026-12-21 |
-| [Video generation](video-generation.md) | 859 | 2026-12-21 |
+| [AI agents](ai-agents.md) | 5,903 | 2026-12-23 |
+| [MCP](mcp.md) | 491 | 2026-12-23 |
+| [Open-weight models](open-weight-models.md) | 375 | 2026-12-23 |
+| [Funding & acquisitions](funding-and-acquisitions.md) | 1,278 | 2026-12-22 |
+| [Robotics](robotics.md) | 2,624 | 2026-12-23 |
+| [AI policy](ai-policy.md) | 960 | 2026-12-23 |
+| [Chips & compute](chips-and-compute.md) | 1,226 | 2026-12-23 |
+| [Video generation](video-generation.md) | 862 | 2026-12-22 |
