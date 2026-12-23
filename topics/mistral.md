@@ -1,11 +1,13 @@
 # Mistral AI
 
-Mistral AI and its models. All 60 briefings that mention it, from every category, newest first.
+Mistral AI and its models. All 62 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-23 | [Mistral Vibe Max plan launch – 5× Pro usage, $74.99/mo](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-336.md#-mistral-vibe-max-plan-launch--5-pro-usage-7499mo) | AI Developer Tools |
+| 2026-12-22 | [Nemotron coalition with Mistral, Perplexity, Cognition](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-284.md#-nemotron-coalition-with-mistral-perplexity-cognition) | The Exponential Future |
 | 2026-12-21 | [Voxtral 3.1 on Mistral API – launch with Voice Agent SDK](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-321.md#-voxtral-31-on-mistral-api--launch-with-voice-agent-sdk) | AI Companies and Ventures |
 | 2026-12-18 | [Mistral 5 Nano new open-weight model 95B 6.7B active](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-305.md#-mistral-5-nano-new-open-weight-model-95b-67b-active) | AI in Healthcare and Science |
 | 2026-12-18 | [Mistral 5 preview launches two open-weight MoE models](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-291.md#-mistral-5-preview-launches-two-open-weight-moe-models) | AI Consulting and Expertise |

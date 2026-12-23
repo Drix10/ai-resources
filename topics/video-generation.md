@@ -1,12 +1,15 @@
 # Video generation
 
-Models and tools that make video. The 100 newest of 859 briefings that mention it, from every category, newest first.
+Models and tools that make video. The 100 newest of 862 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-22 | [Version 3.0 video generation cost and output](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-293.md#-version-30-video-generation-cost-and-output) | AI Artists and Creators |
+| 2026-12-22 | [Kling 4.5 Preview launches Anime Studio with 30+ styles](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-286.md#-kling-45-preview-launches-anime-studio-with-30-styles) | AI Powered Film and Media |
 | 2026-12-21 | [StereoGraft training-free text-to-stereo video generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-305.md#-stereograft-training-free-text-to-stereo-video-generation) | AI Holodeck and Virtual Worlds |
+| 2026-12-21 | [Muse Video 2 and Muse Image 2 launch on Dreamina with pricing details](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-286.md#-muse-video-2-and-muse-image-2-launch-on-dreamina-with-pricing-details) | AI Powered Film and Media |
 | 2026-12-21 | [Midjourney V6 release with realistic lighting and prompting](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-285.md#-midjourney-v6-release-with-realistic-lighting-and-prompting) | AI Powered Film and Media |
 | 2026-12-20 | [HeyGen plugin video generation in ChatGPT for Marketing](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-304.md#-heygen-plugin-video-generation-in-chatgpt-for-marketing) | AI Holodeck and Virtual Worlds |
 | 2026-12-16 | [Seedance 2.6 coming soon, video model test with 30-second script](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-302.md#-seedance-26-coming-soon-video-model-test-with-30-second-script) | AI Holodeck and Virtual Worlds |
@@ -103,6 +106,3 @@ Models and tools that make video. The 100 newest of 859 briefings that mention i
 | 2026-09-21 | [Ferry Building Hackathon - Real-time Video Generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-257.md#-ferry-building-hackathon---real-time-video-generation) | AI Holodeck and Virtual Worlds |
 | 2026-09-21 | [Music Video Generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-256.md#-music-video-generation) | AI Generated Music and Audio |
 | 2026-09-18 | [Music Production - AI Music Generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-251.md#-music-production---ai-music-generation) | AI Generated Music and Audio |
-| 2026-09-18 | [Engineering Reality - Lift vs Runway](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-232.md#-engineering-reality---lift-vs-runway) | Investors and Venture Capital |
-| 2026-09-17 | [P-Video-2-Pro by PrunaAI](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-267.md#p-video-2-pro-by-prunaai) | AI Developer Tools |
-| 2026-09-17 | [AI Video Generation](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-264.md#-ai-video-generation) | VC Firms |

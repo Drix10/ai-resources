@@ -1,12 +1,18 @@
 # NVIDIA
 
-NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 887 briefings that mention it, from every category, newest first.
+NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 893 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-23 | [LangDock builds data centre with Nvidia Vera Rubin](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-319.md#-langdock-builds-data-centre-with-nvidia-vera-rubin) | AI Organizations and Media |
+| 2026-12-22 | [Hugging Face acquisition announced by NVIDIA](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-325.md#-hugging-face-acquisition-announced-by-nvidia) | Devs, Designers, DevRel |
+| 2026-12-22 | [Nemotron coalition with Mistral, Perplexity, Cognition](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-284.md#-nemotron-coalition-with-mistral-perplexity-cognition) | The Exponential Future |
+| 2026-12-22 | [Intel AI chips win major purchase commitments](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-279.md#-intel-ai-chips-win-major-purchase-commitments) | Investors and Venture Capital |
+| 2026-12-22 | [NVIDIA plans to acquire Hugging Face platform](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-259.md#-nvidia-plans-to-acquire-hugging-face-platform) | Tech Companies and News |
 | 2026-12-21 | [Kimi K3.1 Pro on AA-AgentPerf shows benchmark results](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-334.md#-kimi-k31-pro-on-aa-agentperf-shows-benchmark-results) | AI Developer Tools |
+| 2026-12-21 | [NVIDIA wants to buy Hugging Face, DOJ scrutiny requested](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-296.md#-nvidia-wants-to-buy-hugging-face-doj-scrutiny-requested) | AI Professionals and Community |
 | 2026-12-21 | [NVIDIA DGX B300 offers 8 GPUs, 144 petaFLOPs inference](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-288.md#-nvidia-dgx-b300-offers-8-gpus-144-petaflops-inference) | AI in Enterprise Applications |
 | 2026-12-21 | [Hugging Face acquisition, $13 billion announced by Nvidia](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-287.md#-hugging-face-acquisition-13-billion-announced-by-nvidia) | Founders and Entrepreneurs |
 | 2026-12-21 | [pbr 667 PBR materials library released with WebGL viewer](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-286.md#-pbr-667-pbr-materials-library-released-with-webgl-viewer) | AI in Real Estate and Property Tech |
@@ -100,9 +106,3 @@ NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 887 briefin
 | 2026-11-09 | [Megaspeed office in Kuningan, plans $2B Nvidia chips](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-302.md#-megaspeed-office-in-kuningan-plans-2b-nvidia-chips) | AI Leaders and Thinkers |
 | 2026-11-09 | [Nasdaq down 5.5% in a day, chip index down 12% weekly](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-300.md#-nasdaq-down-55-in-a-day-chip-index-down-12-weekly) | AI Companies and Ventures |
 | 2026-11-09 | [WendyOS deploy vision AI app to Jetson Orin Nano](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-284.md#-wendyos-deploy-vision-ai-app-to-jetson-orin-nano) | AI and Robotics Applications |
-| 2026-11-09 | [RLWRLD investment to advance robotics models](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-283.md#-rlwrld-investment-to-advance-robotics-models) | AI and Robotics Applications |
-| 2026-11-09 | [Bolt 25,000 Lucid robotaxis using Nvidia Alpamayo](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-279.md#-bolt-25000-lucid-robotaxis-using-nvidia-alpamayo) | AI Driven Vehicles and Transportation |
-| 2026-11-09 | [Samsung advances semiconductor engineering with NVIDIA AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-279.md#-samsung-advances-semiconductor-engineering-with-nvidia-ai) | AI Driven Vehicles and Transportation |
-| 2026-11-09 | [NVIDIA AI Day Seoul Highlights Korea’s Advances in Sovereign, Agentic and Physical AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-279.md#-nvidia-ai-day-seoul-highlights-koreas-advances-in-sovereign-agentic-and-physical-ai) | AI Professionals and Community |
-| 2026-11-09 | [NVIDIA Dynamo recipes add Korean open models, 2x B200 speed](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-279.md#-nvidia-dynamo-recipes-add-korean-open-models-2x-b200-speed) | AI Professionals and Community |
-| 2026-11-09 | [NVIDIA NemoClaw, OpenShell, K-EXAONE-2.5 API access announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-279.md#-nvidia-nemoclaw-openshell-k-exaone-25-api-access-announced) | AI Professionals and Community |

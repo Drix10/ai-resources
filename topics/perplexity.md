@@ -1,11 +1,14 @@
 # Perplexity
 
-Perplexity and Comet. The 100 newest of 131 briefings that mention it, from every category, newest first.
+Perplexity and Comet. The 100 newest of 134 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-22 | [Nemotron coalition with Mistral, Perplexity, Cognition](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-284.md#-nemotron-coalition-with-mistral-perplexity-cognition) | The Exponential Future |
+| 2026-12-21 | [Claude Opus 5.6 and Sonnet 5.6 now on Perplexity, Opus 5.6 beats 5.5 by 67%](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-296.md#-claude-opus-56-and-sonnet-56-now-on-perplexity-opus-56-beats-55-by-67) | AI for Content Creation and Marketing |
+| 2026-12-20 | [Claude Code and Codex import into Perplexity announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-300.md#-claude-code-and-codex-import-into-perplexity-announced) | AI Education |
 | 2026-12-08 | [Perplexity Teammates work across security stack, read tools](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-292.md#-perplexity-teammates-work-across-security-stack-read-tools) | AI Education |
 | 2026-12-06 | [GPT-6.2 Astra and Sol launch with benchmark scores](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-281.md#-gpt-62-astra-and-sol-launch-with-benchmark-scores) | AR VR Professionals and Community |
 | 2026-12-06 | [Perplexity Teammates launch: 1M automations, 130K users](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-266.md#-perplexity-teammates-launch-1m-automations-130k-users) | Interesting Finds |
@@ -103,6 +106,3 @@ Perplexity and Comet. The 100 newest of 131 briefings that mention it, from ever
 |  | [AI Podcast Generator - Pathaka AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-067.md#-ai-podcast-generator---pathaka-ai) | AI Generated Music and Audio |
 |  | [AI and Robotics - Weekly Progress Summary](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-066.md#-ai-and-robotics---weekly-progress-summary) | AI Leaders and Thinkers |
 |  | [Tools - Perplexity AI Labs Mode](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-065.md#-tools---perplexity-ai-labs-mode) | AI Powered Film and Media |
-|  | [AI Reliability - Fact-Checking Perplexity](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-065.md#-ai-reliability---fact-checking-perplexity) | AI in Enterprise Applications |
-|  | [AI Chatbots - Comparison of ChatGPT and Perplexity AI](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-065.md#-ai-chatbots---comparison-of-chatgpt-and-perplexity-ai) | AR VR Professionals and Community |
-|  | [Artificial Intelligence - Darth Vader Analysis by Perplexity AI](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-057.md#-artificial-intelligence---darth-vader-analysis-by-perplexity-ai) | Tech VIPs |
