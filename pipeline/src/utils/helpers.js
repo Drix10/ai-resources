@@ -81,7 +81,7 @@ const handleError = (error, message = "An error occurred", additionalContext = {
 
 // Read from env at call time: requiring config here would make every script
 // that loads helpers fail without GitHub credentials, and helpers can load
-// before dotenv runs. Same values as config.syndication.canonicalBaseUrl and config.author.byline.
+// before dotenv runs. Same values as config.blog.canonicalBaseUrl and config.author.byline.
 const canonicalBaseUrl = () => String(process.env.CANONICAL_BASE_URL || "").trim().replace(/\/$/, "");
 const authorByline = () => {
   const name = String(process.env.AUTHOR_NAME || "").trim();
@@ -189,13 +189,19 @@ const generateSeoSlug = (rawTitle, content = "", filename = "", categoryName = "
 };
 
 const stripEmoji = (s) => String(s || "").replace(/^[\p{Extended_Pictographic}️‍\s]+/u, "").trim();
+/**
+ * Slicing a UTF-16 string can land between the two halves of an emoji and leave a
+ * lone surrogate. JSON.stringify then writes it as \ud83d, which is not valid
+ * UTF-8 and is rejected by Turbopack, so every cut goes through this helper.
+ */
+const wellFormed = (s) => (typeof s.toWellFormed === "function" ? s.toWellFormed() : s);
 const cutAtSentence = (text, max) => {
   const t = String(text || "").replace(/\s+/g, " ").trim();
   if (t.length <= max) return t;
-  const head = t.slice(0, max);
+  const head = wellFormed(t.slice(0, max));
   const stop = Math.max(head.lastIndexOf(". "), head.lastIndexOf("? "), head.lastIndexOf("! "));
-  if (stop > max * 0.5) return head.slice(0, stop + 1);
-  return head.replace(/\s+\S*$/, "") + "...";
+  if (stop > max * 0.5) return wellFormed(head.slice(0, stop + 1));
+  return wellFormed(head.replace(/\s+\S*$/, "")) + "...";
 };
 
 /**
@@ -228,17 +234,10 @@ const parseDigestItems = (content) => {
     if (!body) continue; // the blog drops empty items, so they must not be counted here either
     const para = body.split(/\n\s*\n/).map((p) => p.replace(/\*\*|__|`/g, "").replace(/\s+/g, " ").trim())
       .find((p) => p.length > 40 && !/^(key points|🔗|resources|-|\*|•|\d+\.)/i.test(p));
-    items.push({ title: title.slice(0, 120), summary: cutAtSentence(para || "", 170) });
+    items.push({ title: wellFormed(title.slice(0, 120)), summary: cutAtSentence(para || "", 170) });
   }
   const lead = items.find((i) => i.summary);
   return { items, summary: lead ? cutAtSentence(lead.summary, 200) : "" };
-};
-
-// A digest's first item: the headline its page and DEV.to copy lead with, and the
-// summary its page description and DEV.to description are taken from.
-const digestLead = (content) => {
-  const { items, summary } = parseDigestItems(content);
-  return { title: (items[0] || {}).title || "", summary };
 };
 
 const isPersonalEntry = (name) => String(name).toLowerCase() === "personal";
@@ -333,7 +332,8 @@ const rebuildBlogIndex = () => {
           for (let n = 2; seenSlugs.has(slug); n++) slug = categorySlug + "/" + articleSeoSlug + "-" + n;
           seenSlugs.add(slug);
 
-          const searchKeywords = (title + " " + description + " " + entry.name + " " + items.map((i) => i.title).join(" ") + " " + content.slice(0, 600)).toLowerCase().replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ");
+          // Kept with its punctuation and accents: the blog's search tokenizer reads "C++" and "Beyoncé" from it.
+          const searchKeywords = (title + " " + description + " " + entry.name + " " + items.map((i) => i.title).join(" ") + " " + wellFormed(content.slice(0, 600))).toLowerCase().replace(/\s+/g, " ");
 
           articles.push({
             slug,
@@ -403,7 +403,6 @@ module.exports = Object.freeze({
   sleep,
   redactSecrets,
   generateSeoSlug,
-  digestLead,
   rebuildBlogIndex,
   localDate,
 });
