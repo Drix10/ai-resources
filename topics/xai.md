@@ -1,11 +1,12 @@
 # xAI
 
-xAI and Grok. The 100 newest of 670 briefings that mention it, from every category, newest first.
+xAI and Grok. The 100 newest of 671 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-23 | [Coinbase now in Google AI Search – portfolio integration](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-282.md#-coinbase-now-in-google-ai-search--portfolio-integration) | Crypto and Web3 |
 | 2026-12-23 | [Grok Bot limit increase doubled weekly limits through Jan 4](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-260.md#-grok-bot-limit-increase-doubled-weekly-limits-through-jan-4) | Tech Companies and News |
 | 2026-12-22 | [Okara MCP Server for ChatGPT, Claude & Grok – connection now available](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-296.md#-okara-mcp-server-for-chatgpt-claude--grok--connection-now-available) | AI for Content Creation and Marketing |
 | 2026-12-21 | [Claude Opus 5.6 and Sonnet 5.6 available in Grok Build](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-321.md#-claude-opus-56-and-sonnet-56-available-in-grok-build) | AI Companies and Ventures |
@@ -105,4 +106,3 @@ xAI and Grok. The 100 newest of 670 briefings that mention it, from every catego
 | 2026-09-21 | [AI Agent Benchmarking](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-244.md#-ai-agent-benchmarking) | AI in Enterprise Applications |
 | 2026-09-21 | [AI Agents - Space Station Design](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-244.md#-ai-agents---space-station-design) | AI in Enterprise Applications |
 | 2026-09-21 | [AI - Comparison of Grok 4.7 and Kimi K3](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-238.md#-ai---comparison-of-grok-47-and-kimi-k3) | Crypto and Web3 |
-| 2026-09-21 | [AI - Grok 4.7: A Powerful AI Tool](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-238.md#-ai---grok-47-a-powerful-ai-tool) | Crypto and Web3 |

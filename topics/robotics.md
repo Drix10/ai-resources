@@ -1,11 +1,15 @@
 # Robotics
 
-Robots, humanoids and robot learning. The 100 newest of 2,624 briefings that mention it, from every category, newest first.
+Robots, humanoids and robot learning. The 100 newest of 2,628 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-24 | [Vertical robotics funding hits $25.2B in 2026](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-327.md#-vertical-robotics-funding-hits-252b-in-2026) | VC Firms |
+| 2026-12-24 | [Figure_robot The Loop launches with 400 robots](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-305.md#-figure_robot-the-loop-launches-with-400-robots) | AI and Robotics Applications |
+| 2026-12-24 | [free-game-assets-mega-starter-cc0 launches GLB starter pack with 76 assets](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-289.md#-free-game-assets-mega-starter-cc0-launches-glb-starter-pack-with-76-assets) | AI in Real Estate and Property Tech |
+| 2026-12-24 | [Origami real-to-sim pipeline announced for hand-object interactions](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-289.md#-origami-real-to-sim-pipeline-announced-for-hand-object-interactions) | Founders and Entrepreneurs |
 | 2026-12-23 | [Astra 6.3 humanoid knee actuator specs 140 Nm peak](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-304.md#-astra-63-humanoid-knee-actuator-specs-140-nm-peak) | AI and Robotics Applications |
 | 2026-12-23 | [Chinese actuator factories 7-day tour, CES Jan 6-9](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-304.md#-chinese-actuator-factories-7-day-tour-ces-jan-6-9) | AI and Robotics Applications |
 | 2026-12-23 | [SGLang supports Amazon-FAR Ora with 30 Hz robot control](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-304.md#-sglang-supports-amazon-far-ora-with-30-hz-robot-control) | AI and Robotics Applications |
@@ -102,7 +106,3 @@ Robots, humanoids and robot learning. The 100 newest of 2,624 briefings that men
 | 2026-11-22 | [Humble Robotics autonomous cabless truck announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-287.md#-humble-robotics-autonomous-cabless-truck-announced) | AI Driven Vehicles and Transportation |
 | 2026-11-21 | [GPT-6.2 Astra reaches #1 in RoboColosseum SO-101 rankings](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-322.md#-gpt-62-astra-reaches-1-in-robocolosseum-so-101-rankings) | CS Academics |
 | 2026-11-21 | [DEEP Robotics LYNX 24/7 inspections at cattle farm](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-309.md#-deep-robotics-lynx-247-inspections-at-cattle-farm) | AI Companies and Ventures |
-| 2026-11-21 | [mjlab_hand open-sourced with dexterous manipulation tasks](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-291.md#-mjlab_hand-open-sourced-with-dexterous-manipulation-tasks) | AI and Robotics Applications |
-| 2026-11-21 | [Heave-Ho decentralized multi-humanoid collaboration scales to 10 robots](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-290.md#-heave-ho-decentralized-multi-humanoid-collaboration-scales-to-10-robots) | AI and Robotics Applications |
-| 2026-11-21 | [Making Future-Predictive Representations Actionable - paper announced](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-290.md#-making-future-predictive-representations-actionable---paper-announced) | AI and Robotics Applications |
-| 2026-11-21 | [Opt2VLA force-aware vision-language-action system](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-290.md#-opt2vla-force-aware-vision-language-action-system) | AI and Robotics Applications |

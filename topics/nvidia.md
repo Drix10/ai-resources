@@ -1,12 +1,16 @@
 # NVIDIA
 
-NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 893 briefings that mention it, from every category, newest first.
+NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 897 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-24 | [GameAsset-Tex-4B texture baking adds 1536-pixel views to 2048×2048 atlas](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-289.md#-gameasset-tex-4b-texture-baking-adds-1536-pixel-views-to-20482048-atlas) | AI in Real Estate and Property Tech |
+| 2026-12-24 | [Megaspeed to be criminally charged in Singapore](https://github.com/Drix10/ai-resources/blob/main/World%20News%20and%20Updates/resources-256.md#-megaspeed-to-be-criminally-charged-in-singapore) | World News and Updates |
 | 2026-12-23 | [LangDock builds data centre with Nvidia Vera Rubin](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-319.md#-langdock-builds-data-centre-with-nvidia-vera-rubin) | AI Organizations and Media |
+| 2026-12-23 | [NVIDIA Vera Rubin AI Factory in Tasmania built on DSX platform](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-291.md#-nvidia-vera-rubin-ai-factory-in-tasmania-built-on-dsx-platform) | AI in Enterprise Applications |
+| 2026-12-23 | [NVIDIA-Nemotron-Labs-Dory2.0-4B released, competes up to 9× parameters](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-261.md#-nvidia-nemotron-labs-dory20-4b-released-competes-up-to-9-parameters) | Tech Companies and News |
 | 2026-12-22 | [Hugging Face acquisition announced by NVIDIA](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-325.md#-hugging-face-acquisition-announced-by-nvidia) | Devs, Designers, DevRel |
 | 2026-12-22 | [Nemotron coalition with Mistral, Perplexity, Cognition](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-284.md#-nemotron-coalition-with-mistral-perplexity-cognition) | The Exponential Future |
 | 2026-12-22 | [Intel AI chips win major purchase commitments](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-279.md#-intel-ai-chips-win-major-purchase-commitments) | Investors and Venture Capital |
@@ -102,7 +106,3 @@ NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 893 briefin
 | 2026-11-12 | [Nvidia – board prepares to oust Jensen Huang, stock down 8% after hours](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-243.md#-nvidia--board-prepares-to-oust-jensen-huang-stock-down-8-after-hours) | Tech Companies and News |
 | 2026-11-10 | [NVIDIA Auto Ontology launches ontology layer for agents](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-297.md#-nvidia-auto-ontology-launches-ontology-layer-for-agents) | AI Organizations and Media |
 | 2026-11-09 | [Nvidia tokenized stocks trade 24/7, Binance volume rank](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-305.md#-nvidia-tokenized-stocks-trade-247-binance-volume-rank) | Tech VIPs |
-| 2026-11-09 | [Hyundai Motor Group NVDA NemoClaw, OpenShell](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-303.md#-hyundai-motor-group-nvda-nemoclaw-openshell) | VC Firms |
-| 2026-11-09 | [Megaspeed office in Kuningan, plans $2B Nvidia chips](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-302.md#-megaspeed-office-in-kuningan-plans-2b-nvidia-chips) | AI Leaders and Thinkers |
-| 2026-11-09 | [Nasdaq down 5.5% in a day, chip index down 12% weekly](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-300.md#-nasdaq-down-55-in-a-day-chip-index-down-12-weekly) | AI Companies and Ventures |
-| 2026-11-09 | [WendyOS deploy vision AI app to Jetson Orin Nano](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-284.md#-wendyos-deploy-vision-ai-app-to-jetson-orin-nano) | AI and Robotics Applications |

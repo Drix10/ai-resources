@@ -1,12 +1,15 @@
 # DeepSeek
 
-DeepSeek and its open models. The 100 newest of 278 briefings that mention it, from every category, newest first.
+DeepSeek and its open models. The 100 newest of 281 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-24 | [DeepSeek V4.1 Flash beats GPT-6.3 Astra $0.16 per task](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-297.md#-deepseek-v41-flash-beats-gpt-63-astra-016-per-task) | AI Professionals and Community |
+| 2026-12-24 | [INTELLECT-5-mini automates pretraining, 5.5T tokens](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-285.md#-intellect-5-mini-automates-pretraining-55t-tokens) | The Exponential Future |
 | 2026-12-23 | [AMD MI355X throughput per MW on DeepSeek V4.1 up 2.6x](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-336.md#-amd-mi355x-throughput-per-mw-on-deepseek-v41-up-26x) | AI Developer Tools |
+| 2026-12-23 | [Muse Glimmer 1.5 release, black picture scan data](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-310.md#-muse-glimmer-15-release-black-picture-scan-data) | AI in Healthcare and Science |
 | 2026-12-23 | [Strix + DeepSeek V4 Pro AI-powered attack reconstructs &lt;5h NemesIIS breach](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-262.md#-strix--deepseek-v4-pro-ai-powered-attack-reconstructs-5h-nemesiis-breach) | Cybersecurity and Tech |
 | 2026-12-22 | [INTELLECT-5-mini trains 3B/87B MoE 5.5T in 5.5 days](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-299.md#-intellect-5-mini-trains-3b87b-moe-55t-in-55-days) | AI Driven Vehicles and Transportation |
 | 2026-12-22 | [Local LLM Leaderboard shows Pareto frontier models](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-295.md#-local-llm-leaderboard-shows-pareto-frontier-models) | AI Consulting and Expertise |
@@ -103,6 +106,3 @@ DeepSeek and its open models. The 100 newest of 278 briefings that mention it, f
 | 2026-04-24 | [DeepSeek-V4 - Hybrid Attention Mechanism](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-177.md#-deepseek-v4---hybrid-attention-mechanism) | AI Organizations and Media |
 | 2026-04-24 | [AI Models - DeepSeek V4 Pro](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-174.md#-ai-models---deepseek-v4-pro) | AI and Robotics Applications |
 | 2026-04-24 | [AI Models - DeepSeek V4 Release](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-174.md#-ai-models---deepseek-v4-release) | AI and Robotics Applications |
-| 2026-03-25 | [AI Models - DeepSeek Rumors & Translation](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-170.md#-ai-models---deepseek-rumors--translation) | AI Artists and Creators |
-| 2026-03-16 | [AI Models - DeepSeek One (v4) Release](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-163.md#-ai-models---deepseek-one-v4-release) | AI Consulting and Expertise |
-| 2026-02-17 | [AI Innovation - East vs. West Comparison](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-140.md#-ai-innovation---east-vs-west-comparison) | Investors and Venture Capital |

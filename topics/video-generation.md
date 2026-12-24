@@ -1,17 +1,20 @@
 # Video generation
 
-Models and tools that make video. The 100 newest of 862 briefings that mention it, from every category, newest first.
+Models and tools that make video. The 100 newest of 865 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-24 | [Kling 4.5 Preview tops Text & Image to Video, $14.76/min](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-324.md#-kling-45-preview-tops-text--image-to-video-1476min) | AI Companies and Ventures |
+| 2026-12-23 | [Kling 4.5 Preview – $0.054/s pricing on CapCut Web](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-288.md#-kling-45-preview--0054s-pricing-on-capcut-web) | AI Powered Film and Media |
 | 2026-12-22 | [Version 3.0 video generation cost and output](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-293.md#-version-30-video-generation-cost-and-output) | AI Artists and Creators |
 | 2026-12-22 | [Kling 4.5 Preview launches Anime Studio with 30+ styles](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-286.md#-kling-45-preview-launches-anime-studio-with-30-styles) | AI Powered Film and Media |
 | 2026-12-21 | [StereoGraft training-free text-to-stereo video generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-305.md#-stereograft-training-free-text-to-stereo-video-generation) | AI Holodeck and Virtual Worlds |
 | 2026-12-21 | [Muse Video 2 and Muse Image 2 launch on Dreamina with pricing details](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-286.md#-muse-video-2-and-muse-image-2-launch-on-dreamina-with-pricing-details) | AI Powered Film and Media |
 | 2026-12-21 | [Midjourney V6 release with realistic lighting and prompting](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-285.md#-midjourney-v6-release-with-realistic-lighting-and-prompting) | AI Powered Film and Media |
 | 2026-12-20 | [HeyGen plugin video generation in ChatGPT for Marketing](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-304.md#-heygen-plugin-video-generation-in-chatgpt-for-marketing) | AI Holodeck and Virtual Worlds |
+| 2026-12-19 | [Kling 4.5 Preview Action Film Challenge – $25,000 prize pool](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-288.md#-kling-45-preview-action-film-challenge--25000-prize-pool) | AI Powered Film and Media |
 | 2026-12-16 | [Seedance 2.6 coming soon, video model test with 30-second script](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-302.md#-seedance-26-coming-soon-video-model-test-with-30-second-script) | AI Holodeck and Virtual Worlds |
 | 2026-12-16 | [Kling 4.5 Preview – 45-second scene generation, 4-minute 480p draft, 1080p upscale](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-292.md#-kling-45-preview--45-second-scene-generation-4-minute-480p-draft-1080p-upscale) | AI for Content Creation and Marketing |
 | 2026-12-16 | [Kling 4.5 Preview – up to 45-second video generation on HIX AI](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-292.md#-kling-45-preview--up-to-45-second-video-generation-on-hix-ai) | AI for Content Creation and Marketing |
@@ -103,6 +106,3 @@ Models and tools that make video. The 100 newest of 862 briefings that mention i
 | 2026-09-22 | [Robotics - Grounded Action Model (GAM)](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-253.md#-robotics---grounded-action-model-gam) | AI and Robotics Applications |
 | 2026-09-22 | [Music Video Generator: Impressive LipSync and Cinematic Music Videos](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-250.md#-music-video-generator-impressive-lipsync-and-cinematic-music-videos) | AI Consulting and Expertise |
 | 2026-09-22 | [Real-Time Matters: The Future of Video Generation and Gaming](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-245.md#real-time-matters-the-future-of-video-generation-and-gaming) | Computer Vision and AI Applications |
-| 2026-09-21 | [Ferry Building Hackathon - Real-time Video Generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-257.md#-ferry-building-hackathon---real-time-video-generation) | AI Holodeck and Virtual Worlds |
-| 2026-09-21 | [Music Video Generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-256.md#-music-video-generation) | AI Generated Music and Audio |
-| 2026-09-18 | [Music Production - AI Music Generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-251.md#-music-production---ai-music-generation) | AI Generated Music and Audio |

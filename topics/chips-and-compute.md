@@ -1,15 +1,24 @@
 # Chips & compute
 
-GPUs, TPUs, accelerators and data centers. The 100 newest of 1,226 briefings that mention it, from every category, newest first.
+GPUs, TPUs, accelerators and data centers. The 100 newest of 1,235 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-24 | [Bitbucket Data Center support landed in T3 Code, self-hosted repos now supported](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-325.md#-bitbucket-data-center-support-landed-in-t3-code-self-hosted-repos-now-supported) | AI Leaders and Thinkers |
+| 2026-12-24 | [IISc exascale magnetic material simulation 80k electrons](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-320.md#-iisc-exascale-magnetic-material-simulation-80k-electrons) | AI Organizations and Media |
+| 2026-12-24 | [GameAsset-Tex-4B texture baking adds 1536-pixel views to 2048×2048 atlas](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-289.md#-gameasset-tex-4b-texture-baking-adds-1536-pixel-views-to-20482048-atlas) | AI in Real Estate and Property Tech |
+| 2026-12-24 | [INTELLECT-5-mini automates pretraining, 5.5T tokens](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-285.md#-intellect-5-mini-automates-pretraining-55t-tokens) | The Exponential Future |
+| 2026-12-24 | [OpenAI EIM-1 agents create art and wedding scenario](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-284.md#-openai-eim-1-agents-create-art-and-wedding-scenario) | AI Policy and Ethical Considerations |
+| 2026-12-24 | [SpaceX Starmind program approved for up to 1 million orbital data centers](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-269.md#-spacex-starmind-program-approved-for-up-to-1-million-orbital-data-centers) | PR and Communications |
+| 2026-12-24 | [China rare earth exports ban - weighing sweep](https://github.com/Drix10/ai-resources/blob/main/World%20News%20and%20Updates/resources-256.md#-china-rare-earth-exports-ban---weighing-sweep) | World News and Updates |
 | 2026-12-23 | [TensorTonic Research Fellowships hire 2 for 6 months](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-336.md#-tensortonic-research-fellowships-hire-2-for-6-months) | AI Developer Tools |
 | 2026-12-23 | [Samsung and AVGO partnership to challenge TSM in AI chip packaging](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-326.md#-samsung-and-avgo-partnership-to-challenge-tsm-in-ai-chip-packaging) | VC Firms |
 | 2026-12-23 | [GPT-Ada one-shot open-world action game 27GB released](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-323.md#-gpt-ada-one-shot-open-world-action-game-27gb-released) | AI Companies and Ventures |
 | 2026-12-23 | [LangDock builds data centre with Nvidia Vera Rubin](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-319.md#-langdock-builds-data-centre-with-nvidia-vera-rubin) | AI Organizations and Media |
+| 2026-12-23 | [Muse Glimmer 1.5 release, black picture scan data](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-310.md#-muse-glimmer-15-release-black-picture-scan-data) | AI in Healthcare and Science |
+| 2026-12-23 | [Narrow Kernels: FLUX runs up to 1.7× faster on B200](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-308.md#-narrow-kernels-flux-runs-up-to-17-faster-on-b200) | AI Holodeck and Virtual Worlds |
 | 2026-12-22 | [LARS cuts AI model memory use on GPUs and CPUs](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-333.md#-lars-cuts-ai-model-memory-use-on-gpus-and-cpus) | CS Academics |
 | 2026-12-22 | [CS336 Language Modeling from Scratch – Stanford course](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-318.md#-cs336-language-modeling-from-scratch--stanford-course) | AI Organizations and Media |
 | 2026-12-22 | [NOCA open-sourced; Strata 206 tps on $350 GPU](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-300.md#-noca-open-sourced-strata-206-tps-on-350-gpu) | AI Education |
@@ -97,12 +106,3 @@ GPUs, TPUs, accelerators and data centers. The 100 newest of 1,226 briefings tha
 | 2026-11-22 | [Open-source LLM GPU sandbox &lt;$3/hour with 200-500 tps](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-313.md#-open-source-llm-gpu-sandbox-3hour-with-200-500-tps) | VC Firms |
 | 2026-11-22 | [CUPID reconstructs 3D objects from a single image](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-274.md#-cupid-reconstructs-3d-objects-from-a-single-image) | AI in Real Estate and Property Tech |
 | 2026-11-22 | [LeonardoAi gets GPUs in days, then acquired by Canva](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-272.md#-leonardoai-gets-gpus-in-days-then-acquired-by-canva) | Decentralized AI |
-| 2026-11-21 | [DMAChannel and Quadratic Framing boost GPU graphics](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-313.md#-dmachannel-and-quadratic-framing-boost-gpu-graphics) | Devs, Designers, DevRel |
-| 2026-11-21 | [Gemini 4 Neon runs ONNX models locally without GPU](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-291.md#-gemini-4-neon-runs-onnx-models-locally-without-gpu) | AI and Robotics Applications |
-| 2026-11-21 | [Phison AI processor with 64GB memory inside SSD](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-288.md#-phison-ai-processor-with-64gb-memory-inside-ssd) | AI Education |
-| 2026-11-21 | [Samsung Medical Center AI on GPUs, Google Cloud scaling stats](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-288.md#-samsung-medical-center-ai-on-gpus-google-cloud-scaling-stats) | AI Education |
-| 2026-11-21 | [Hierarchy-GBP adds multigrid for pose graph optimisation on multicore CPUs](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-286.md#-hierarchy-gbp-adds-multigrid-for-pose-graph-optimisation-on-multicore-cpus) | AI Driven Vehicles and Transportation |
-| 2026-11-21 | [Anthropic IPO, Nvidia Q3 results, TSMC $500M AI fund](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-248.md#-anthropic-ipo-nvidia-q3-results-tsmc-500m-ai-fund) | Tech Companies and News |
-| 2026-11-20 | [Alibaba Qwen model training on T-Head chips, GPU roadmap](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-303.md#-alibaba-qwen-model-training-on-t-head-chips-gpu-roadmap) | AI Organizations and Media |
-| 2026-11-20 | [Hierarchy-GBP adds multigrid for faster long-range message passing on CPUs](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-287.md#-hierarchy-gbp-adds-multigrid-for-faster-long-range-message-passing-on-cpus) | AI Driven Vehicles and Transportation |
-| 2026-11-20 | [H100 ray tracing 3x RTX 5090 without RT cores](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-278.md#-h100-ray-tracing-3x-rtx-5090-without-rt-cores) | Computer Vision and AI Applications |

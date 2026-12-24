@@ -1,11 +1,14 @@
 # Apple
 
-Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 720 briefings that mention it, from every category, newest first.
+Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 723 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-24 | [Gentler Streak Apple Watch App 6.2 Update Released](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-327.md#-gentler-streak-apple-watch-app-62-update-released) | Devs, Designers, DevRel |
+| 2026-12-24 | [Apple Metal on reComputer RK3588 achieves 151.0 GFLOP/s FP16 GEMM](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-324.md#-apple-metal-on-recomputer-rk3588-achieves-1510-gflops-fp16-gemm) | AI Companies and Ventures |
+| 2026-12-23 | [visionOS pairs with iOS to film Vision Pro experience](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-265.md#-visionos-pairs-with-ios-to-film-vision-pro-experience) | Spatial Computing |
 | 2026-12-22 | [Muse Glimmer 1.5 30B Metal speedup on Apple M6 Mac mini](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-325.md#-muse-glimmer-15-30b-metal-speedup-on-apple-m6-mac-mini) | Devs, Designers, DevRel |
 | 2026-12-22 | [Valve Index Lighthouse controllers with Apple Vision Pro – upcoming iVRy VisionOS app](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-298.md#-valve-index-lighthouse-controllers-with-apple-vision-pro--upcoming-ivry-visionos-app) | AI Driven Vehicles and Transportation |
 | 2026-12-22 | [Mobile App Startup Time – Google Maps cuts startup 30%](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-294.md#-mobile-app-startup-time--google-maps-cuts-startup-30) | AI Consulting and Expertise |
@@ -103,6 +106,3 @@ Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 720 br
 | 2026-10-07 | [AI Tools - SynthID Detector](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-300.md#-ai-tools---synthid-detector) | CS Academics |
 | 2026-10-07 | [AI-generated Content - SynthID Detector](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-300.md#-ai-generated-content---synthid-detector) | CS Academics |
 | 2026-10-07 | [Angel investment exit rates by former big‑tech employees](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-228.md#-angel-investment-exit-rates-by-former-bigtech-employees) | Tech Companies and News |
-| 2026-10-06 | [RealityHD v5.0 released for native RealityKit Vision Pro apps](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-229.md#-realityhd-v50-released-for-native-realitykit-vision-pro-apps) | Spatial Computing |
-| 2026-10-05 | [AI Research - Russ Salakhutdinov on AI Models for Real-World Events](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-254.md#-ai-research---russ-salakhutdinov-on-ai-models-for-real-world-events) | Computer Vision and AI Applications |
-| 2026-10-01 | ["APT." by ROSÉ & Bruno Mars Breaks Guinness World Record](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-254.md#-apt-by-rosé--bruno-mars-breaks-guinness-world-record) | AR VR Companies and Development |

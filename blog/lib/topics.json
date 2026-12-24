@@ -4,9 +4,51 @@
       "slug": "openai",
       "name": "OpenAI",
       "about": "OpenAI, ChatGPT, GPT models, Sora and Codex.",
-      "count": 2508,
-      "newest": "2026-12-23",
+      "count": 2519,
+      "newest": "2026-12-24",
       "items": [
+        {
+          "date": "2026-12-24",
+          "title": "ChatGPT Sound Generation now on desktop and web for paid plans",
+          "category": "AI Developer Tools",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-337.md#-chatgpt-sound-generation-now-on-desktop-and-web-for-paid-plans"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "GPT-6.3 Astra sound generation model announced",
+          "category": "AI Developer Tools",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-337.md#-gpt-63-astra-sound-generation-model-announced"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "ChatGPT and Codex improve sound generation capabilities",
+          "category": "CS Academics",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-334.md#-chatgpt-and-codex-improve-sound-generation-capabilities"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "DeepSeek V4.1 Flash beats GPT-6.3 Astra $0.16 per task",
+          "category": "AI Professionals and Community",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-297.md#-deepseek-v41-flash-beats-gpt-63-astra-016-per-task"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Codex adds sound generation and syncing for games",
+          "category": "AR VR Companies and Development",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-294.md#-codex-adds-sound-generation-and-syncing-for-games"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "OpenAI EIM-1 agents create art and wedding scenario",
+          "category": "AI Policy and Ethical Considerations",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-284.md#-openai-eim-1-agents-create-art-and-wedding-scenario"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "OpenAI report – RL shaped attractor basin and CoT monitorability side effect",
+          "category": "AI Policy and Ethical Considerations",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-284.md#-openai-report--rl-shaped-attractor-basin-and-cot-monitorability-side-effect"
+        },
         {
           "date": "2026-12-23",
           "title": "Claude Opus 5.6 max ranks 2nd, 1.7x cheaper, 1.8x faster",
@@ -24,6 +66,24 @@
           "title": "ChatGPT for Microsoft Office adds shared chat history",
           "category": "Tech Infrastructure",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-301.md#-chatgpt-for-microsoft-office-adds-shared-chat-history"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "TaxCalcBench benchmark saturated, GPT-6.3 Astra finds bugs",
+          "category": "AI Driven Vehicles and Transportation",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-300.md#-taxcalcbench-benchmark-saturated-gpt-63-astra-finds-bugs"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "GLM-5.3-Flash reaches #1 on SalesBench, 1/29th cost",
+          "category": "AI in Enterprise Applications",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-291.md#-glm-53-flash-reaches-1-on-salesbench-129th-cost"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Coinbase now in Google AI Search – portfolio integration",
+          "category": "Crypto and Web3",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-282.md#-coinbase-now-in-google-ai-search--portfolio-integration"
         },
         {
           "date": "2026-12-23",
@@ -108,6 +168,12 @@
           "title": "Nemotron coalition with Mistral, Perplexity, Cognition",
           "category": "The Exponential Future",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-284.md#-nemotron-coalition-with-mistral-perplexity-cognition"
+        },
+        {
+          "date": "2026-12-22",
+          "title": "Exponential Time Hypothesis refuted by OpenAI",
+          "category": "Quantum Computing",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-268.md#-exponential-time-hypothesis-refuted-by-openai"
         },
         {
           "date": "2026-12-22",
@@ -540,72 +606,6 @@
           "title": "Oxylabs Web API supports Bing AI Mode",
           "category": "AI Companies and Ventures",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-318.md#-oxylabs-web-api-supports-bing-ai-mode"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "GPT-6.3 Astra now available on Pollo AI",
-          "category": "AI Holodeck and Virtual Worlds",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-301.md#-gpt-63-astra-now-available-on-pollo-ai"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "(4/3 - ε)-approximation for graphic TSP – better-than-4/3 algorithm announced",
-          "category": "AI Professionals and Community",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-292.md#-43---ε-approximation-for-graphic-tsp--better-than-43-algorithm-announced"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "GPT-6.3 Astra launch with 4x speed over GPT-6.2 Sol",
-          "category": "AI in Enterprise Applications",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-285.md#-gpt-63-astra-launch-with-4x-speed-over-gpt-62-sol"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "OpenAI bust odds 2027 vs IPO, 20bn round, 1.2tr valuation",
-          "category": "Founders and Entrepreneurs",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-284.md#-openai-bust-odds-2027-vs-ipo-20bn-round-12tr-valuation"
-        },
-        {
-          "date": "2026-12-14",
-          "title": "Australian PM urges AI firms to keep humans in control, cites A$180M loss",
-          "category": "PR and Communications",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-262.md#-australian-pm-urges-ai-firms-to-keep-humans-in-control-cites-a180m-loss"
-        },
-        {
-          "date": "2026-12-13",
-          "title": "GPT-6.3 Astra now available on OpenRead today",
-          "category": "AI Education",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-295.md#-gpt-63-astra-now-available-on-openread-today"
-        },
-        {
-          "date": "2026-12-13",
-          "title": "Huawei $140B revenue, 1M+ Ascend chips, 2.8T model",
-          "category": "AI Education",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-295.md#-huawei-140b-revenue-1m-ascend-chips-28t-model"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "Laminary layer free beta with model connectors",
-          "category": "AI Developer Tools",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-laminary-layer-free-beta-with-model-connectors"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "Telnyx agent-cli launched with npm install command",
-          "category": "AI Developer Tools",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-329.md#-telnyx-agent-cli-launched-with-npm-install-command"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "GPT-6.3 Astra launches underwater visuals, 3x usage boost",
-          "category": "AI Companies and Ventures",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-317.md#-gpt-63-astra-launches-underwater-visuals-3x-usage-boost"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "ExperienceReaderBench benchmark released with 384 pairs",
-          "category": "AI Organizations and Media",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-312.md#-experiencereaderbench-benchmark-released-with-384-pairs"
         }
       ]
     },
@@ -613,9 +613,27 @@
       "slug": "anthropic",
       "name": "Anthropic",
       "about": "Anthropic and the Claude models, apps and Claude Code.",
-      "count": 1928,
-      "newest": "2026-12-23",
+      "count": 1940,
+      "newest": "2026-12-24",
       "items": [
+        {
+          "date": "2026-12-24",
+          "title": "Hy4.1 Flash hits Pareto frontier of Agent Arena Index 1,106",
+          "category": "AI Companies and Ventures",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-324.md#-hy41-flash-hits-pareto-frontier-of-agent-arena-index-1106"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "METR 1,007 agent ensembles chart shows internal messaging",
+          "category": "Investors and Venture Capital",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-281.md#-metr-1007-agent-ensembles-chart-shows-internal-messaging"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Anthropic Dario Amodei named TIME Person of Year 2026",
+          "category": "World News and Updates",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/World%20News%20and%20Updates/resources-256.md#-anthropic-dario-amodei-named-time-person-of-year-2026"
+        },
         {
           "date": "2026-12-23",
           "title": "Claude Opus 5.6 max ranks 2nd, 1.7x cheaper, 1.8x faster",
@@ -627,6 +645,12 @@
           "title": "Claude Opus 5.6 vs Sonnet 5.6 effort guidance",
           "category": "AI Developer Tools",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-336.md#-claude-opus-56-vs-sonnet-56-effort-guidance"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Anthropic $ANT market cap $1.92T surpasses Broadcom",
+          "category": "VC Firms",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-327.md#-anthropic-ant-market-cap-192t-surpasses-broadcom"
         },
         {
           "date": "2026-12-23",
@@ -660,6 +684,18 @@
         },
         {
           "date": "2026-12-23",
+          "title": "Claude widgets on iPhone and Android beta",
+          "category": "AI Holodeck and Virtual Worlds",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-308.md#-claude-widgets-on-iphone-and-android-beta"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Claude Corps fellowship launch with $85,000 salary",
+          "category": "AI Education",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-302.md#-claude-corps-fellowship-launch-with-85000-salary"
+        },
+        {
+          "date": "2026-12-23",
           "title": "Anthropic AI research on cryptography upgrades for Bitcoin announced",
           "category": "AI for Content Creation and Marketing",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-297.md#-anthropic-ai-research-on-cryptography-upgrades-for-bitcoin-announced"
@@ -684,9 +720,21 @@
         },
         {
           "date": "2026-12-23",
+          "title": "code-animation skill adds frame-by-frame animation generation",
+          "category": "AI in Real Estate and Property Tech",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-289.md#-code-animation-skill-adds-frame-by-frame-animation-generation"
+        },
+        {
+          "date": "2026-12-23",
           "title": "Sonnet 5.6 and Opus 5.6 released – new Claude models",
           "category": "Founders and Entrepreneurs",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-288.md#-sonnet-56-and-opus-56-released--new-claude-models"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Anthropic How AI is changing AI research – median spend up 100x",
+          "category": "Decentralized AI",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-287.md#-anthropic-how-ai-is-changing-ai-research--median-spend-up-100x"
         },
         {
           "date": "2026-12-23",
@@ -726,9 +774,33 @@
         },
         {
           "date": "2026-12-23",
+          "title": "Anthropic turns cryptography on its head with 222 papers",
+          "category": "Neuroscience and AI",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Neuroscience%20and%20AI/resources-271.md#-anthropic-turns-cryptography-on-its-head-with-222-papers"
+        },
+        {
+          "date": "2026-12-23",
           "title": "Anthropic patents 8 of Claude's 270 biological conjectures",
           "category": "Interesting Finds",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-270.md#-anthropic-patents-8-of-claudes-270-biological-conjectures"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Anthropic AI agents run the show, tens of thousands active",
+          "category": "PR and Communications",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-269.md#-anthropic-ai-agents-run-the-show-tens-of-thousands-active"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Claude Opus 5.6 and Sonnet 5.6 launch with math safeguards",
+          "category": "PR and Communications",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-269.md#-claude-opus-56-and-sonnet-56-launch-with-math-safeguards"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Opus 5.6 tip to boost Claude Code productivity",
+          "category": "Tech Companies and News",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-261.md#-opus-56-tip-to-boost-claude-code-productivity"
         },
         {
           "date": "2026-12-22",
@@ -1143,78 +1215,6 @@
           "title": "Anthropic-linked money $4M across 9 people",
           "category": "Investors and Venture Capital",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-278.md#-anthropic-linked-money-4m-across-9-people"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "Mintlify agent reads grew 30x, Claude Code 40% of traffic",
-          "category": "Investors and Venture Capital",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-278.md#-mintlify-agent-reads-grew-30x-claude-code-40-of-traffic"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "Claude Pro Max Ultra 2x usage until January 3rd",
-          "category": "Spatial Computing",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-262.md#-claude-pro-max-ultra-2x-usage-until-january-3rd"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "Anthropic blocks Claude research, OpenAI agents drift, Senate tightens Nvidia chip exports",
-          "category": "Tech Companies and News",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-258.md#-anthropic-blocks-claude-research-openai-agents-drift-senate-tightens-nvidia-chip-exports"
-        },
-        {
-          "date": "2026-12-21",
-          "title": "Opus 5.6 and Sonnet 5.6 launch with dual-use safeguards",
-          "category": "Tech Journalists and VIPs",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-258.md#-opus-56-and-sonnet-56-launch-with-dual-use-safeguards"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "DBX lightweight database client supports 100+ databases",
-          "category": "AI Developer Tools",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-333.md#-dbx-lightweight-database-client-supports-100-databases"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "Claude Code and Codex import into Perplexity announced",
-          "category": "AI Education",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-300.md#-claude-code-and-codex-import-into-perplexity-announced"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "Claude Opus new rules block model-building work",
-          "category": "AR VR Companies and Development",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-292.md#-claude-opus-new-rules-block-model-building-work"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "Blender Skills pack adds 94 Blender skills for MCP workflow",
-          "category": "AI in Real Estate and Property Tech",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-286.md#-blender-skills-pack-adds-94-blender-skills-for-mcp-workflow"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "Anthropic Claude safeguard silently weakened responses",
-          "category": "The Exponential Future",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-281.md#-anthropic-claude-safeguard-silently-weakened-responses"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "Claude expands safeguards, blocks LLM pretraining on Opus model",
-          "category": "The Exponential Future",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-281.md#-claude-expands-safeguards-blocks-llm-pretraining-on-opus-model"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "Anthropic expands Claude guardrails, blocks pretraining research in next Opus",
-          "category": "AI Developer Tools",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-333.md#-anthropic-expands-claude-guardrails-blocks-pretraining-research-in-next-opus"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "Anthropic Claude Quick Write beta launch and live translation rollout",
-          "category": "VC Firms",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-323.md#-anthropic-claude-quick-write-beta-launch-and-live-translation-rollout"
         }
       ]
     },
@@ -1222,14 +1222,44 @@
       "slug": "google-deepmind",
       "name": "Google DeepMind",
       "about": "Google DeepMind, Gemini, Gemma, Veo and Google's AI products.",
-      "count": 1066,
-      "newest": "2026-12-23",
+      "count": 1071,
+      "newest": "2026-12-24",
       "items": [
+        {
+          "date": "2026-12-24",
+          "title": "Gemini Helium cheaper and faster than Gemini 4 Hydrogen",
+          "category": "AI Developer Tools",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-337.md#-gemini-helium-cheaper-and-faster-than-gemini-4-hydrogen"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Gemini 4 Neon 2 in production, quota listed Dec 24",
+          "category": "AI Professionals and Community",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-297.md#-gemini-4-neon-2-in-production-quota-listed-dec-24"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Gemini 4 Neon 2 release spotted in Google Cloud quotas",
+          "category": "The Exponential Future",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-285.md#-gemini-4-neon-2-release-spotted-in-google-cloud-quotas"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Gemini 4 neon-2-qcd appears in Vertex AI quotas",
+          "category": "The Exponential Future",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-285.md#-gemini-4-neon-2-qcd-appears-in-vertex-ai-quotas"
+        },
         {
           "date": "2026-12-23",
           "title": "Gemini Helium Cyber Permissive added to Cloud catalog",
           "category": "AI Organizations and Media",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-319.md#-gemini-helium-cyber-permissive-added-to-cloud-catalog"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Coinbase now in Google AI Search – portfolio integration",
+          "category": "Crypto and Web3",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-282.md#-coinbase-now-in-google-ai-search--portfolio-integration"
         },
         {
           "date": "2026-12-22",
@@ -1794,36 +1824,6 @@
           "title": "Carbon runs Gemma 3 270m in printer, 60s per token",
           "category": "Devs, Designers, DevRel",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-310.md#-carbon-runs-gemma-3-270m-in-printer-60s-per-token"
-        },
-        {
-          "date": "2026-11-16",
-          "title": "Gemini subscriptions coming to Hermes integration",
-          "category": "AI Organizations and Media",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-301.md#-gemini-subscriptions-coming-to-hermes-integration"
-        },
-        {
-          "date": "2026-11-16",
-          "title": "Gemini 4 Hydrogen price $1.50 per million input tokens",
-          "category": "Tech Infrastructure",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-284.md#-gemini-4-hydrogen-price-150-per-million-input-tokens"
-        },
-        {
-          "date": "2026-11-14",
-          "title": "Gemini builds agents from language, pairs with Skills",
-          "category": "Tech Infrastructure",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-283.md#-gemini-builds-agents-from-language-pairs-with-skills"
-        },
-        {
-          "date": "2026-11-14",
-          "title": "Gemini 4 Argon tops Video-Index at 80.4% as agent",
-          "category": "Computer Vision and AI Applications",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-276.md#-gemini-4-argon-tops-video-index-at-804-as-agent"
-        },
-        {
-          "date": "2026-11-14",
-          "title": "Gemma 4 12B scrapped encoder, study advises keep vision params skip pretraining",
-          "category": "Computer Vision and AI Applications",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-276.md#-gemma-4-12b-scrapped-encoder-study-advises-keep-vision-params-skip-pretraining"
         }
       ]
     },
@@ -1831,9 +1831,27 @@
       "slug": "meta-ai",
       "name": "Meta AI",
       "about": "Meta's AI work: Llama, Meta AI and its research labs.",
-      "count": 696,
-      "newest": "2026-12-23",
+      "count": 699,
+      "newest": "2026-12-24",
       "items": [
+        {
+          "date": "2026-12-24",
+          "title": "Meta photorealistic hologram avatars on Ray-Ban Display",
+          "category": "AR VR Companies and Development",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-294.md#-meta-photorealistic-hologram-avatars-on-ray-ban-display"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Meta smartglasses ban in Netherlands, €100K per day fine capped at €10M",
+          "category": "AR VR Professionals and Community",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-287.md#-meta-smartglasses-ban-in-netherlands-100k-per-day-fine-capped-at-10m"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Anthropic $ANT market cap $1.92T surpasses Broadcom",
+          "category": "VC Firms",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-327.md#-anthropic-ant-market-cap-192t-surpasses-broadcom"
+        },
         {
           "date": "2026-12-23",
           "title": "Meta accused of keeping pirated books; Anthropic $1.5B",
@@ -2415,24 +2433,6 @@
           "title": "PAYDAY: Aces High launch in Meta Horizon+ on November 5",
           "category": "AR VR Companies and Development",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-267.md#-payday-aces-high-launch-in-meta-horizon-on-november-5"
-        },
-        {
-          "date": "2026-11-02",
-          "title": "PAYDAY: Aces High launch on Meta Horizon+ November 5",
-          "category": "AR VR Companies and Development",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-267.md#-payday-aces-high-launch-on-meta-horizon-november-5"
-        },
-        {
-          "date": "2026-11-02",
-          "title": "Meta Quest 2 & Pro final OS v2.13 March 2027",
-          "category": "AR VR Professionals and Community",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-263.md#-meta-quest-2--pro-final-os-v213-march-2027"
-        },
-        {
-          "date": "2026-11-02",
-          "title": "Meta Quest 2 and Quest Pro final OS v2.13 by March 2027",
-          "category": "AR VR Professionals and Community",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-263.md#-meta-quest-2-and-quest-pro-final-os-v213-by-march-2027"
         }
       ]
     },
@@ -2440,9 +2440,15 @@
       "slug": "xai",
       "name": "xAI",
       "about": "xAI and Grok.",
-      "count": 670,
+      "count": 671,
       "newest": "2026-12-23",
       "items": [
+        {
+          "date": "2026-12-23",
+          "title": "Coinbase now in Google AI Search – portfolio integration",
+          "category": "Crypto and Web3",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-282.md#-coinbase-now-in-google-ai-search--portfolio-integration"
+        },
         {
           "date": "2026-12-23",
           "title": "Grok Bot limit increase doubled weekly limits through Jan 4",
@@ -3036,12 +3042,6 @@
           "title": "AI - Comparison of Grok 4.7 and Kimi K3",
           "category": "Crypto and Web3",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-238.md#-ai---comparison-of-grok-47-and-kimi-k3"
-        },
-        {
-          "date": "2026-09-21",
-          "title": "AI - Grok 4.7: A Powerful AI Tool",
-          "category": "Crypto and Web3",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-238.md#-ai---grok-47-a-powerful-ai-tool"
         }
       ]
     },
@@ -3430,14 +3430,38 @@
       "slug": "nvidia",
       "name": "NVIDIA",
       "about": "NVIDIA: GPUs, CUDA, Nemotron and its AI platforms.",
-      "count": 893,
-      "newest": "2026-12-23",
+      "count": 897,
+      "newest": "2026-12-24",
       "items": [
+        {
+          "date": "2026-12-24",
+          "title": "GameAsset-Tex-4B texture baking adds 1536-pixel views to 2048×2048 atlas",
+          "category": "AI in Real Estate and Property Tech",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-289.md#-gameasset-tex-4b-texture-baking-adds-1536-pixel-views-to-20482048-atlas"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Megaspeed to be criminally charged in Singapore",
+          "category": "World News and Updates",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/World%20News%20and%20Updates/resources-256.md#-megaspeed-to-be-criminally-charged-in-singapore"
+        },
         {
           "date": "2026-12-23",
           "title": "LangDock builds data centre with Nvidia Vera Rubin",
           "category": "AI Organizations and Media",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-319.md#-langdock-builds-data-centre-with-nvidia-vera-rubin"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "NVIDIA Vera Rubin AI Factory in Tasmania built on DSX platform",
+          "category": "AI in Enterprise Applications",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-291.md#-nvidia-vera-rubin-ai-factory-in-tasmania-built-on-dsx-platform"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "NVIDIA-Nemotron-Labs-Dory2.0-4B released, competes up to 9× parameters",
+          "category": "Tech Companies and News",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-261.md#-nvidia-nemotron-labs-dory20-4b-released-competes-up-to-9-parameters"
         },
         {
           "date": "2026-12-22",
@@ -4008,30 +4032,6 @@
           "title": "Nvidia tokenized stocks trade 24/7, Binance volume rank",
           "category": "Tech VIPs",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-305.md#-nvidia-tokenized-stocks-trade-247-binance-volume-rank"
-        },
-        {
-          "date": "2026-11-09",
-          "title": "Hyundai Motor Group NVDA NemoClaw, OpenShell",
-          "category": "VC Firms",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-303.md#-hyundai-motor-group-nvda-nemoclaw-openshell"
-        },
-        {
-          "date": "2026-11-09",
-          "title": "Megaspeed office in Kuningan, plans $2B Nvidia chips",
-          "category": "AI Leaders and Thinkers",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-302.md#-megaspeed-office-in-kuningan-plans-2b-nvidia-chips"
-        },
-        {
-          "date": "2026-11-09",
-          "title": "Nasdaq down 5.5% in a day, chip index down 12% weekly",
-          "category": "AI Companies and Ventures",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-300.md#-nasdaq-down-55-in-a-day-chip-index-down-12-weekly"
-        },
-        {
-          "date": "2026-11-09",
-          "title": "WendyOS deploy vision AI app to Jetson Orin Nano",
-          "category": "AI and Robotics Applications",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-284.md#-wendyos-deploy-vision-ai-app-to-jetson-orin-nano"
         }
       ]
     },
@@ -4648,9 +4648,27 @@
       "slug": "apple",
       "name": "Apple",
       "about": "Apple Intelligence, Apple silicon and Apple's AI moves.",
-      "count": 720,
-      "newest": "2026-12-22",
+      "count": 723,
+      "newest": "2026-12-24",
       "items": [
+        {
+          "date": "2026-12-24",
+          "title": "Gentler Streak Apple Watch App 6.2 Update Released",
+          "category": "Devs, Designers, DevRel",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-327.md#-gentler-streak-apple-watch-app-62-update-released"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Apple Metal on reComputer RK3588 achieves 151.0 GFLOP/s FP16 GEMM",
+          "category": "AI Companies and Ventures",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-324.md#-apple-metal-on-recomputer-rk3588-achieves-1510-gflops-fp16-gemm"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "visionOS pairs with iOS to film Vision Pro experience",
+          "category": "Spatial Computing",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-265.md#-visionos-pairs-with-ios-to-film-vision-pro-experience"
+        },
         {
           "date": "2026-12-22",
           "title": "Muse Glimmer 1.5 30B Metal speedup on Apple M6 Mac mini",
@@ -5232,24 +5250,6 @@
           "title": "Angel investment exit rates by former big‑tech employees",
           "category": "Tech Companies and News",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-228.md#-angel-investment-exit-rates-by-former-bigtech-employees"
-        },
-        {
-          "date": "2026-10-06",
-          "title": "RealityHD v5.0 released for native RealityKit Vision Pro apps",
-          "category": "Spatial Computing",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-229.md#-realityhd-v50-released-for-native-realitykit-vision-pro-apps"
-        },
-        {
-          "date": "2026-10-05",
-          "title": "AI Research - Russ Salakhutdinov on AI Models for Real-World Events",
-          "category": "Computer Vision and AI Applications",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-254.md#-ai-research---russ-salakhutdinov-on-ai-models-for-real-world-events"
-        },
-        {
-          "date": "2026-10-01",
-          "title": "\"APT.\" by ROSÉ & Bruno Mars Breaks Guinness World Record",
-          "category": "AR VR Companies and Development",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-254.md#-apt-by-rosé--bruno-mars-breaks-guinness-world-record"
         }
       ]
     },
@@ -5866,14 +5866,32 @@
       "slug": "deepseek",
       "name": "DeepSeek",
       "about": "DeepSeek and its open models.",
-      "count": 278,
-      "newest": "2026-12-23",
+      "count": 281,
+      "newest": "2026-12-24",
       "items": [
+        {
+          "date": "2026-12-24",
+          "title": "DeepSeek V4.1 Flash beats GPT-6.3 Astra $0.16 per task",
+          "category": "AI Professionals and Community",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-297.md#-deepseek-v41-flash-beats-gpt-63-astra-016-per-task"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "INTELLECT-5-mini automates pretraining, 5.5T tokens",
+          "category": "The Exponential Future",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-285.md#-intellect-5-mini-automates-pretraining-55t-tokens"
+        },
         {
           "date": "2026-12-23",
           "title": "AMD MI355X throughput per MW on DeepSeek V4.1 up 2.6x",
           "category": "AI Developer Tools",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-336.md#-amd-mi355x-throughput-per-mw-on-deepseek-v41-up-26x"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Muse Glimmer 1.5 release, black picture scan data",
+          "category": "AI in Healthcare and Science",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-310.md#-muse-glimmer-15-release-black-picture-scan-data"
         },
         {
           "date": "2026-12-23",
@@ -6450,24 +6468,6 @@
           "title": "AI Models - DeepSeek V4 Release",
           "category": "AI and Robotics Applications",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-174.md#-ai-models---deepseek-v4-release"
-        },
-        {
-          "date": "2026-03-25",
-          "title": "AI Models - DeepSeek Rumors & Translation",
-          "category": "AI Artists and Creators",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-170.md#-ai-models---deepseek-rumors--translation"
-        },
-        {
-          "date": "2026-03-16",
-          "title": "AI Models - DeepSeek One (v4) Release",
-          "category": "AI Consulting and Expertise",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-163.md#-ai-models---deepseek-one-v4-release"
-        },
-        {
-          "date": "2026-02-17",
-          "title": "AI Innovation - East vs. West Comparison",
-          "category": "Investors and Venture Capital",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-140.md#-ai-innovation---east-vs-west-comparison"
         }
       ]
     },
@@ -7084,9 +7084,21 @@
       "slug": "hugging-face",
       "name": "Hugging Face",
       "about": "Hugging Face: the Hub, its libraries and the models shared there.",
-      "count": 252,
-      "newest": "2026-12-22",
+      "count": 254,
+      "newest": "2026-12-24",
       "items": [
+        {
+          "date": "2026-12-24",
+          "title": "Agent-Venus released with 125B/6B and 35B/3B MoE agents",
+          "category": "AI Organizations and Media",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-320.md#-agent-venus-released-with-125b6b-and-35b3b-moe-agents"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "DeepSeek V4.1 Flash beats GPT-6.3 Astra $0.16 per task",
+          "category": "AI Professionals and Community",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-297.md#-deepseek-v41-flash-beats-gpt-63-astra-016-per-task"
+        },
         {
           "date": "2026-12-22",
           "title": "Hugging Face acquisition announced by NVIDIA",
@@ -7674,18 +7686,6 @@
           "title": "AI Infrastructure - Cloud Lock-in Mitigation",
           "category": "AI Developer Tools",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-221.md#-ai-infrastructure---cloud-lock-in-mitigation"
-        },
-        {
-          "date": "2026-07-02",
-          "title": "AI Development Collaboration - Qualcomm and Hugging Face",
-          "category": "Tech VIPs",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-220.md#-ai-development-collaboration---qualcomm-and-hugging-face"
-        },
-        {
-          "date": "2026-05-13",
-          "title": "AI Development - Open Source vs. Restriction",
-          "category": "AI Policy and Ethical Considerations",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-194.md#-ai-development---open-source-vs-restriction"
         }
       ]
     },
@@ -7693,9 +7693,15 @@
       "slug": "perplexity",
       "name": "Perplexity",
       "about": "Perplexity and Comet.",
-      "count": 134,
-      "newest": "2026-12-22",
+      "count": 135,
+      "newest": "2026-12-23",
       "items": [
+        {
+          "date": "2026-12-23",
+          "title": "Perplexity Teammates audit for post-quantum readiness",
+          "category": "AI for Content Creation and Marketing",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-298.md#-perplexity-teammates-audit-for-post-quantum-readiness"
+        },
         {
           "date": "2026-12-22",
           "title": "Nemotron coalition with Mistral, Perplexity, Cognition",
@@ -8289,12 +8295,6 @@
           "title": "AI and Robotics - Weekly Progress Summary",
           "category": "AI Leaders and Thinkers",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-066.md#-ai-and-robotics---weekly-progress-summary"
-        },
-        {
-          "date": "",
-          "title": "Tools - Perplexity AI Labs Mode",
-          "category": "AI Powered Film and Media",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-065.md#-tools---perplexity-ai-labs-mode"
         }
       ]
     },
@@ -8911,9 +8911,69 @@
       "slug": "ai-agents",
       "name": "AI agents",
       "about": "Agents that plan and act: coding agents, browser agents and the tools to build them.",
-      "count": 5903,
-      "newest": "2026-12-23",
+      "count": 5920,
+      "newest": "2026-12-24",
       "items": [
+        {
+          "date": "2026-12-24",
+          "title": "Gemini Helium cheaper and faster than Gemini 4 Hydrogen",
+          "category": "AI Developer Tools",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-337.md#-gemini-helium-cheaper-and-faster-than-gemini-4-hydrogen"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Hy4.1 Flash by TencentHunyuan ranks #6 in Agent Arena Coding Index",
+          "category": "AI Developer Tools",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-337.md#-hy41-flash-by-tencenthunyuan-ranks-6-in-agent-arena-coding-index"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Hy4.1 Flash hits Pareto frontier of Agent Arena Index 1,106",
+          "category": "AI Companies and Ventures",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-324.md#-hy41-flash-hits-pareto-frontier-of-agent-arena-index-1106"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Agent-Venus released with 125B/6B and 35B/3B MoE agents",
+          "category": "AI Organizations and Media",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-320.md#-agent-venus-released-with-125b6b-and-35b3b-moe-agents"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Judge.me AI agents submit store reviews for Shopify merchants",
+          "category": "AI Holodeck and Virtual Worlds",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-308.md#-judgeme-ai-agents-submit-store-reviews-for-shopify-merchants"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Prime Agent runs 7266 agents across 14 managers",
+          "category": "AI Driven Vehicles and Transportation",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-300.md#-prime-agent-runs-7266-agents-across-14-managers"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "OpenAI EIM-1 agents create art and wedding scenario",
+          "category": "AI Policy and Ethical Considerations",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-284.md#-openai-eim-1-agents-create-art-and-wedding-scenario"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "OpenAI report – RL shaped attractor basin and CoT monitorability side effect",
+          "category": "AI Policy and Ethical Considerations",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-284.md#-openai-report--rl-shaped-attractor-basin-and-cot-monitorability-side-effect"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "METR 1,007 agent ensembles chart shows internal messaging",
+          "category": "Investors and Venture Capital",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-281.md#-metr-1007-agent-ensembles-chart-shows-internal-messaging"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Replit Agent Habitat security features and agent usage stats",
+          "category": "Investors and Venture Capital",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-281.md#-replit-agent-habitat-security-features-and-agent-usage-stats"
+        },
         {
           "date": "2026-12-23",
           "title": "AMD MI355X throughput per MW on DeepSeek V4.1 up 2.6x",
@@ -8943,6 +9003,24 @@
           "title": "LangSmith Managed Agents free until Dec 31",
           "category": "AI Companies and Ventures",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-323.md#-langsmith-managed-agents-free-until-dec-31"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Skydive-Neo open-source native full-duplex voice CUA released",
+          "category": "AI Generated Music and Audio",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-307.md#-skydive-neo-open-source-native-full-duplex-voice-cua-released"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Elicit partners Sage, agents analyze journals Jan 2027",
+          "category": "AI Education",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-302.md#-elicit-partners-sage-agents-analyze-journals-jan-2027"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "AI Software Factories: Hands-On Look at Tools",
+          "category": "Tech Infrastructure",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-302.md#-ai-software-factories-hands-on-look-at-tools"
         },
         {
           "date": "2026-12-23",
@@ -8982,6 +9060,12 @@
         },
         {
           "date": "2026-12-23",
+          "title": "fal plugin for Devin adds generative media models",
+          "category": "AI Powered Film and Media",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-288.md#-fal-plugin-for-devin-adds-generative-media-models"
+        },
+        {
+          "date": "2026-12-23",
           "title": "Eye2Laser launches 3D gaze-to-laser HUD with AI agent",
           "category": "AI in Real Estate and Property Tech",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-288.md#-eye2laser-launches-3d-gaze-to-laser-hud-with-ai-agent"
@@ -8991,6 +9075,12 @@
           "title": "Inkloop storybook art kit for coding agents released",
           "category": "AI in Real Estate and Property Tech",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-288.md#-inkloop-storybook-art-kit-for-coding-agents-released"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Anthropic How AI is changing AI research – median spend up 100x",
+          "category": "Decentralized AI",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-287.md#-anthropic-how-ai-is-changing-ai-research--median-spend-up-100x"
         },
         {
           "date": "2026-12-23",
@@ -9006,9 +9096,21 @@
         },
         {
           "date": "2026-12-23",
+          "title": "Anthropic AI agents run the show, tens of thousands active",
+          "category": "PR and Communications",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-269.md#-anthropic-ai-agents-run-the-show-tens-of-thousands-active"
+        },
+        {
+          "date": "2026-12-23",
           "title": "Supervised agentic coding in Xcode – stepwise review workflow",
           "category": "Spatial Computing",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-264.md#-supervised-agentic-coding-in-xcode--stepwise-review-workflow"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Agentic attack forces direct log query, avoids 10 min",
+          "category": "Cybersecurity and Tech",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-263.md#-agentic-attack-forces-direct-log-query-avoids-10-min"
         },
         {
           "date": "2026-12-22",
@@ -9411,108 +9513,6 @@
           "title": "Walking Labs free AI agent harness course announced",
           "category": "AI Organizations and Media",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-316.md#-walking-labs-free-ai-agent-harness-course-announced"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "Live2D Layer Splitting Agent – 90.7% Re-stack Accuracy",
-          "category": "AI Holodeck and Virtual Worlds",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-304.md#-live2d-layer-splitting-agent--907-re-stack-accuracy"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "ANTLAB revenue and LLM projects with Samsung DS, KT",
-          "category": "AI and Robotics Applications",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-301.md#-antlab-revenue-and-llm-projects-with-samsung-ds-kt"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "SAPPER open source – AI pentesting tool verifies 1,000 bugs",
-          "category": "AI Education",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-298.md#-sapper-open-source--ai-pentesting-tool-verifies-1000-bugs"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "Biomelab desktop app adds Docker sandbox management",
-          "category": "Tech Infrastructure",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-298.md#-biomelab-desktop-app-adds-docker-sandbox-management"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "PrimeIntellect agentic RL infrastructure details announced",
-          "category": "Decentralized AI",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-283.md#-primeintellect-agentic-rl-infrastructure-details-announced"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "Model 7 beats 30 Mythos-5.2 and 100 Opus-5.5 agents",
-          "category": "Interesting Finds",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-269.md#-model-7-beats-30-mythos-52-and-100-opus-55-agents"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "NemesIIS code execution and Chisel evasion using PowerShell tunnel",
-          "category": "Cybersecurity and Tech",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-262.md#-nemesiis-code-execution-and-chisel-evasion-using-powershell-tunnel"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "DOJ emergency alert system breach by AI hackers",
-          "category": "AI Education",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-298.md#-doj-emergency-alert-system-breach-by-ai-hackers"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "ARTEX vs Mizan Chain Part 2 – attack chain transcript",
-          "category": "Cybersecurity and Tech",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-259.md#-artex-vs-mizan-chain-part-2--attack-chain-transcript"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "Hyperagentapp builds AI agents, targets $1B revenue with 30 people",
-          "category": "Tech Journalists and VIPs",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-257.md#-hyperagentapp-builds-ai-agents-targets-1b-revenue-with-30-people"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "Quant by LuxAlgo: AI coding agent now free in LuxAlgo MCP",
-          "category": "AI Developer Tools",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-332.md#-quant-by-luxalgo-ai-coding-agent-now-free-in-luxalgo-mcp"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "Silent agent failures – identified four types and tested detection",
-          "category": "AI Developer Tools",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-332.md#-silent-agent-failures--identified-four-types-and-tested-detection"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "Gemini Helium model launch delivers 2x faster coding turns",
-          "category": "CS Academics",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-331.md#-gemini-helium-model-launch-delivers-2x-faster-coding-turns"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "GeminiApp default model upgrade and rollout locations",
-          "category": "CS Academics",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-331.md#-geminiapp-default-model-upgrade-and-rollout-locations"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "Instagram Muse AI agent to organize saved posts, 3 billion MAU",
-          "category": "VC Firms",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-323.md#-instagram-muse-ai-agent-to-organize-saved-posts-3-billion-mau"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "River Pilot open-source release, free Kimi K3.1 Pro",
-          "category": "AI Companies and Ventures",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-320.md#-river-pilot-open-source-release-free-kimi-k31-pro"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "AgentMerge role merging reduces tokens 47.1%-56.1% while improving accuracy",
-          "category": "AI Organizations and Media",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-315.md#-agentmerge-role-merging-reduces-tokens-471-561-while-improving-accuracy"
         }
       ]
     },
@@ -9520,9 +9520,15 @@
       "slug": "mcp",
       "name": "MCP",
       "about": "The Model Context Protocol: servers, clients and the tools built on it.",
-      "count": 491,
-      "newest": "2026-12-23",
+      "count": 492,
+      "newest": "2026-12-24",
       "items": [
+        {
+          "date": "2026-12-24",
+          "title": "Pixel Smoke MCP launches sprite sheet generator for smoke and fire",
+          "category": "AI Powered Film and Media",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-288.md#-pixel-smoke-mcp-launches-sprite-sheet-generator-for-smoke-and-fire"
+        },
         {
           "date": "2026-12-23",
           "title": "CapCut MCP now in Dola for chat video creation",
@@ -10116,12 +10122,6 @@
           "title": "Mercury AI agent access to banking via MCP launch",
           "category": "AI Education",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-271.md#-mercury-ai-agent-access-to-banking-via-mcp-launch"
-        },
-        {
-          "date": "2026-10-16",
-          "title": "HeyGen MCP new content workflow with HyperFrames Studio",
-          "category": "AI Companies and Ventures",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-285.md#-heygen-mcp-new-content-workflow-with-hyperframes-studio"
         }
       ]
     },
@@ -10129,14 +10129,44 @@
       "slug": "open-weight-models",
       "name": "Open-weight models",
       "about": "Models whose weights anyone can download.",
-      "count": 375,
-      "newest": "2026-12-23",
+      "count": 380,
+      "newest": "2026-12-24",
       "items": [
+        {
+          "date": "2026-12-24",
+          "title": "Hy4.1 flash release with 220B parameters and 74.9% OSWorld success",
+          "category": "AI Developer Tools",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-337.md#-hy41-flash-release-with-220b-parameters-and-749-osworld-success"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Agent-Venus released with 125B/6B and 35B/3B MoE agents",
+          "category": "AI Organizations and Media",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-320.md#-agent-venus-released-with-125b6b-and-35b3b-moe-agents"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "inclusionAI Uni-merge releases 2B 4B 9B models with 256K context",
+          "category": "AI Organizations and Media",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-320.md#-inclusionai-uni-merge-releases-2b-4b-9b-models-with-256k-context"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Hy4.1-flash available on TrustedTokens, Day-0 open weights release",
+          "category": "AI Consulting and Expertise",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-296.md#-hy41-flash-available-on-trustedtokens-day-0-open-weights-release"
+        },
         {
           "date": "2026-12-23",
           "title": "TensorTonic Research Fellowships hire 2 for 6 months",
           "category": "AI Developer Tools",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-336.md#-tensortonic-research-fellowships-hire-2-for-6-months"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Muse Glimmer 1.5 release, black picture scan data",
+          "category": "AI in Healthcare and Science",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-310.md#-muse-glimmer-15-release-black-picture-scan-data"
         },
         {
           "date": "2026-12-23",
@@ -10701,36 +10731,6 @@
           "title": "pplx-decider-v1.2 and pplx-decider-flash-v1.2 release",
           "category": "AI and Robotics Applications",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-270.md#-pplx-decider-v12-and-pplx-decider-flash-v12-release"
-        },
-        {
-          "date": "2026-10-16",
-          "title": "Beam shipping with DFlash2 3× faster decode",
-          "category": "Computer Vision and AI Applications",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-259.md#-beam-shipping-with-dflash2-3-faster-decode"
-        },
-        {
-          "date": "2026-10-16",
-          "title": "GLM-5.3 beats GPT-5.4 with score 160 on Cyber ECI",
-          "category": "Spatial Computing",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-235.md#-glm-53-beats-gpt-54-with-score-160-on-cyber-eci"
-        },
-        {
-          "date": "2026-10-15",
-          "title": "Muse Spark Open release with 816B parameters",
-          "category": "AI Companies and Ventures",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-285.md#-muse-spark-open-release-with-816b-parameters"
-        },
-        {
-          "date": "2026-10-14",
-          "title": "Ultramarine 1 Flash model released, 60x cheaper",
-          "category": "Tech Journalists and VIPs",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-231.md#-ultramarine-1-flash-model-released-60x-cheaper"
-        },
-        {
-          "date": "2026-10-07",
-          "title": "Liquid AI releases Open d1 decision models",
-          "category": "AI Developer Tools",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-290.md#-liquid-ai-releases-open-d1-decision-models"
         }
       ]
     },
@@ -11347,9 +11347,33 @@
       "slug": "robotics",
       "name": "Robotics",
       "about": "Robots, humanoids and robot learning.",
-      "count": 2624,
-      "newest": "2026-12-23",
+      "count": 2628,
+      "newest": "2026-12-24",
       "items": [
+        {
+          "date": "2026-12-24",
+          "title": "Vertical robotics funding hits $25.2B in 2026",
+          "category": "VC Firms",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-327.md#-vertical-robotics-funding-hits-252b-in-2026"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Figure_robot The Loop launches with 400 robots",
+          "category": "AI and Robotics Applications",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-305.md#-figure_robot-the-loop-launches-with-400-robots"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "free-game-assets-mega-starter-cc0 launches GLB starter pack with 76 assets",
+          "category": "AI in Real Estate and Property Tech",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-289.md#-free-game-assets-mega-starter-cc0-launches-glb-starter-pack-with-76-assets"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "Origami real-to-sim pipeline announced for hand-object interactions",
+          "category": "Founders and Entrepreneurs",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-289.md#-origami-real-to-sim-pipeline-announced-for-hand-object-interactions"
+        },
         {
           "date": "2026-12-23",
           "title": "Astra 6.3 humanoid knee actuator specs 140 Nm peak",
@@ -11925,30 +11949,6 @@
           "title": "DEEP Robotics LYNX 24/7 inspections at cattle farm",
           "category": "AI Companies and Ventures",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-309.md#-deep-robotics-lynx-247-inspections-at-cattle-farm"
-        },
-        {
-          "date": "2026-11-21",
-          "title": "mjlab_hand open-sourced with dexterous manipulation tasks",
-          "category": "AI and Robotics Applications",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-291.md#-mjlab_hand-open-sourced-with-dexterous-manipulation-tasks"
-        },
-        {
-          "date": "2026-11-21",
-          "title": "Heave-Ho decentralized multi-humanoid collaboration scales to 10 robots",
-          "category": "AI and Robotics Applications",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-290.md#-heave-ho-decentralized-multi-humanoid-collaboration-scales-to-10-robots"
-        },
-        {
-          "date": "2026-11-21",
-          "title": "Making Future-Predictive Representations Actionable - paper announced",
-          "category": "AI and Robotics Applications",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-290.md#-making-future-predictive-representations-actionable---paper-announced"
-        },
-        {
-          "date": "2026-11-21",
-          "title": "Opt2VLA force-aware vision-language-action system",
-          "category": "AI and Robotics Applications",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-290.md#-opt2vla-force-aware-vision-language-action-system"
         }
       ]
     },
@@ -12565,9 +12565,51 @@
       "slug": "chips-and-compute",
       "name": "Chips & compute",
       "about": "GPUs, TPUs, accelerators and data centers.",
-      "count": 1226,
-      "newest": "2026-12-23",
+      "count": 1235,
+      "newest": "2026-12-24",
       "items": [
+        {
+          "date": "2026-12-24",
+          "title": "Bitbucket Data Center support landed in T3 Code, self-hosted repos now supported",
+          "category": "AI Leaders and Thinkers",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-325.md#-bitbucket-data-center-support-landed-in-t3-code-self-hosted-repos-now-supported"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "IISc exascale magnetic material simulation 80k electrons",
+          "category": "AI Organizations and Media",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-320.md#-iisc-exascale-magnetic-material-simulation-80k-electrons"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "GameAsset-Tex-4B texture baking adds 1536-pixel views to 2048×2048 atlas",
+          "category": "AI in Real Estate and Property Tech",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-289.md#-gameasset-tex-4b-texture-baking-adds-1536-pixel-views-to-20482048-atlas"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "INTELLECT-5-mini automates pretraining, 5.5T tokens",
+          "category": "The Exponential Future",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-285.md#-intellect-5-mini-automates-pretraining-55t-tokens"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "OpenAI EIM-1 agents create art and wedding scenario",
+          "category": "AI Policy and Ethical Considerations",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-284.md#-openai-eim-1-agents-create-art-and-wedding-scenario"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "SpaceX Starmind program approved for up to 1 million orbital data centers",
+          "category": "PR and Communications",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-269.md#-spacex-starmind-program-approved-for-up-to-1-million-orbital-data-centers"
+        },
+        {
+          "date": "2026-12-24",
+          "title": "China rare earth exports ban - weighing sweep",
+          "category": "World News and Updates",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/World%20News%20and%20Updates/resources-256.md#-china-rare-earth-exports-ban---weighing-sweep"
+        },
         {
           "date": "2026-12-23",
           "title": "TensorTonic Research Fellowships hire 2 for 6 months",
@@ -12591,6 +12633,18 @@
           "title": "LangDock builds data centre with Nvidia Vera Rubin",
           "category": "AI Organizations and Media",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-319.md#-langdock-builds-data-centre-with-nvidia-vera-rubin"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Muse Glimmer 1.5 release, black picture scan data",
+          "category": "AI in Healthcare and Science",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-310.md#-muse-glimmer-15-release-black-picture-scan-data"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Narrow Kernels: FLUX runs up to 1.7× faster on B200",
+          "category": "AI Holodeck and Virtual Worlds",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-308.md#-narrow-kernels-flux-runs-up-to-17-faster-on-b200"
         },
         {
           "date": "2026-12-22",
@@ -13113,60 +13167,6 @@
           "title": "LeonardoAi gets GPUs in days, then acquired by Canva",
           "category": "Decentralized AI",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-272.md#-leonardoai-gets-gpus-in-days-then-acquired-by-canva"
-        },
-        {
-          "date": "2026-11-21",
-          "title": "DMAChannel and Quadratic Framing boost GPU graphics",
-          "category": "Devs, Designers, DevRel",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-313.md#-dmachannel-and-quadratic-framing-boost-gpu-graphics"
-        },
-        {
-          "date": "2026-11-21",
-          "title": "Gemini 4 Neon runs ONNX models locally without GPU",
-          "category": "AI and Robotics Applications",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-291.md#-gemini-4-neon-runs-onnx-models-locally-without-gpu"
-        },
-        {
-          "date": "2026-11-21",
-          "title": "Phison AI processor with 64GB memory inside SSD",
-          "category": "AI Education",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-288.md#-phison-ai-processor-with-64gb-memory-inside-ssd"
-        },
-        {
-          "date": "2026-11-21",
-          "title": "Samsung Medical Center AI on GPUs, Google Cloud scaling stats",
-          "category": "AI Education",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-288.md#-samsung-medical-center-ai-on-gpus-google-cloud-scaling-stats"
-        },
-        {
-          "date": "2026-11-21",
-          "title": "Hierarchy-GBP adds multigrid for pose graph optimisation on multicore CPUs",
-          "category": "AI Driven Vehicles and Transportation",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-286.md#-hierarchy-gbp-adds-multigrid-for-pose-graph-optimisation-on-multicore-cpus"
-        },
-        {
-          "date": "2026-11-21",
-          "title": "Anthropic IPO, Nvidia Q3 results, TSMC $500M AI fund",
-          "category": "Tech Companies and News",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-248.md#-anthropic-ipo-nvidia-q3-results-tsmc-500m-ai-fund"
-        },
-        {
-          "date": "2026-11-20",
-          "title": "Alibaba Qwen model training on T-Head chips, GPU roadmap",
-          "category": "AI Organizations and Media",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-303.md#-alibaba-qwen-model-training-on-t-head-chips-gpu-roadmap"
-        },
-        {
-          "date": "2026-11-20",
-          "title": "Hierarchy-GBP adds multigrid for faster long-range message passing on CPUs",
-          "category": "AI Driven Vehicles and Transportation",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-287.md#-hierarchy-gbp-adds-multigrid-for-faster-long-range-message-passing-on-cpus"
-        },
-        {
-          "date": "2026-11-20",
-          "title": "H100 ray tracing 3x RTX 5090 without RT cores",
-          "category": "Computer Vision and AI Applications",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-278.md#-h100-ray-tracing-3x-rtx-5090-without-rt-cores"
         }
       ]
     },
@@ -13174,9 +13174,21 @@
       "slug": "video-generation",
       "name": "Video generation",
       "about": "Models and tools that make video.",
-      "count": 862,
-      "newest": "2026-12-22",
+      "count": 865,
+      "newest": "2026-12-24",
       "items": [
+        {
+          "date": "2026-12-24",
+          "title": "Kling 4.5 Preview tops Text & Image to Video, $14.76/min",
+          "category": "AI Companies and Ventures",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-324.md#-kling-45-preview-tops-text--image-to-video-1476min"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "Kling 4.5 Preview – $0.054/s pricing on CapCut Web",
+          "category": "AI Powered Film and Media",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-288.md#-kling-45-preview--0054s-pricing-on-capcut-web"
+        },
         {
           "date": "2026-12-22",
           "title": "Version 3.0 video generation cost and output",
@@ -13212,6 +13224,12 @@
           "title": "HeyGen plugin video generation in ChatGPT for Marketing",
           "category": "AI Holodeck and Virtual Worlds",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-304.md#-heygen-plugin-video-generation-in-chatgpt-for-marketing"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "Kling 4.5 Preview Action Film Challenge – $25,000 prize pool",
+          "category": "AI Powered Film and Media",
+          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-288.md#-kling-45-preview-action-film-challenge--25000-prize-pool"
         },
         {
           "date": "2026-12-16",
@@ -13758,34 +13776,34 @@
           "title": "Real-Time Matters: The Future of Video Generation and Gaming",
           "category": "Computer Vision and AI Applications",
           "briefing": "https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-245.md#real-time-matters-the-future-of-video-generation-and-gaming"
-        },
-        {
-          "date": "2026-09-21",
-          "title": "Ferry Building Hackathon - Real-time Video Generation",
-          "category": "AI Holodeck and Virtual Worlds",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-257.md#-ferry-building-hackathon---real-time-video-generation"
-        },
-        {
-          "date": "2026-09-21",
-          "title": "Music Video Generation",
-          "category": "AI Generated Music and Audio",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-256.md#-music-video-generation"
-        },
-        {
-          "date": "2026-09-18",
-          "title": "Music Production - AI Music Generation",
-          "category": "AI Generated Music and Audio",
-          "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-251.md#-music-production---ai-music-generation"
         }
       ]
     }
   ],
   "timeline": [
     {
+      "date": "2026-12-24",
+      "title": "Gentler Streak Apple Watch App 6.2 Update Released",
+      "category": "Devs, Designers, DevRel",
+      "briefing": "https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-327.md#-gentler-streak-apple-watch-app-62-update-released"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "Gemini 4 Neon 2 release spotted in Google Cloud quotas",
+      "category": "The Exponential Future",
+      "briefing": "https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-285.md#-gemini-4-neon-2-release-spotted-in-google-cloud-quotas"
+    },
+    {
       "date": "2026-12-23",
       "title": "Mistral Vibe Max plan launch – 5× Pro usage, $74.99/mo",
       "category": "AI Developer Tools",
       "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-336.md#-mistral-vibe-max-plan-launch--5-pro-usage-7499mo"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Muse Glimmer 1.5 release, black picture scan data",
+      "category": "AI in Healthcare and Science",
+      "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-310.md#-muse-glimmer-15-release-black-picture-scan-data"
     },
     {
       "date": "2026-12-23",
@@ -13801,9 +13819,33 @@
     },
     {
       "date": "2026-12-23",
+      "title": "Claude Corps fellowship launch with $85,000 salary",
+      "category": "AI Education",
+      "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-302.md#-claude-corps-fellowship-launch-with-85000-salary"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Pangram 4.2 release and StealthGPT benchmark 94% bypass",
+      "category": "AI for Content Creation and Marketing",
+      "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-298.md#-pangram-42-release-and-stealthgpt-benchmark-94-bypass"
+    },
+    {
+      "date": "2026-12-23",
       "title": "Claude 3D Builds beta launch – describe, simulate, print objects",
       "category": "AI Consulting and Expertise",
       "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-295.md#-claude-3d-builds-beta-launch--describe-simulate-print-objects"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "LichtFeld Studio v0.5.5 release adds OpenXR and 46% lower VRAM",
+      "category": "AR VR Companies and Development",
+      "briefing": "https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-294.md#-lichtfeld-studio-v055-release-adds-openxr-and-46-lower-vram"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Google GNM in Lens Studio releases Pulse v0.2.0 and Adaptive v0.1.1",
+      "category": "AI in Real Estate and Property Tech",
+      "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-289.md#-google-gnm-in-lens-studio-releases-pulse-v020-and-adaptive-v011"
     },
     {
       "date": "2026-12-21",
@@ -13816,6 +13858,12 @@
       "title": "METR alignment assessment of Anthropic models released – control report bleaker",
       "category": "AI Policy and Ethical Considerations",
       "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-283.md#-metr-alignment-assessment-of-anthropic-models-released--control-report-bleaker"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "NVIDIA-Nemotron-Labs-Dory2.0-4B released, competes up to 9× parameters",
+      "category": "Tech Companies and News",
+      "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-261.md#-nvidia-nemotron-labs-dory20-4b-released-competes-up-to-9-parameters"
     },
     {
       "date": "2026-12-22",
@@ -14922,64 +14970,16 @@
       "briefing": "https://github.com/Drix10/ai-resources/blob/main/Climate%20and%20Weather%20Technology/resources-258.md#-microsoft-aurora-15-weather-model-release-and-public-access-query"
     },
     {
-      "date": "2026-10-18",
-      "title": "Anthropic Public Benefit Fund launches with 5% of shares",
-      "category": "AI Professionals and Community",
-      "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-268.md#-anthropic-public-benefit-fund-launches-with-5-of-shares"
+      "date": "2026-10-19",
+      "title": "Anthropic Public Benefit Fund launches with 5% share allocation",
+      "category": "Decentralized AI",
+      "briefing": "https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-253.md#-anthropic-public-benefit-fund-launches-with-5-share-allocation"
     },
     {
       "date": "2026-10-18",
       "title": "DeepSeek-V4.1-Flash-1017 launch with stronger benchmarks",
       "category": "VC Firms",
       "briefing": "https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-290.md#-deepseek-v41-flash-1017-launch-with-stronger-benchmarks"
-    },
-    {
-      "date": "2026-10-18",
-      "title": "DeepSeek v4.1 Flash 1017 is top open-source model",
-      "category": "AI Holodeck and Virtual Worlds",
-      "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-274.md#-deepseek-v41-flash-1017-is-top-open-source-model"
-    },
-    {
-      "date": "2026-10-18",
-      "title": "Perplexity open-sourced SPACE AI agent security sandbox with test results",
-      "category": "AI Education",
-      "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-271.md#-perplexity-open-sourced-space-ai-agent-security-sandbox-with-test-results"
-    },
-    {
-      "date": "2026-10-18",
-      "title": "Pika X ChatGPT plugin extension launch announced",
-      "category": "AI Consulting and Expertise",
-      "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-266.md#-pika-x-chatgpt-plugin-extension-launch-announced"
-    },
-    {
-      "date": "2026-10-16",
-      "title": "Nemotron 3.5 Super VL 120B parameters launch",
-      "category": "AI Organizations and Media",
-      "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-283.md#-nemotron-35-super-vl-120b-parameters-launch"
-    },
-    {
-      "date": "2026-10-16",
-      "title": "Nvidia and ChipAgents launch evaluation for AI chip design",
-      "category": "Founders and Entrepreneurs",
-      "briefing": "https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-261.md#-nvidia-and-chipagents-launch-evaluation-for-ai-chip-design"
-    },
-    {
-      "date": "2026-10-16",
-      "title": "Beam 1.0 release announced by Reflection AI",
-      "category": "Tech Companies and News",
-      "briefing": "https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-232.md#-beam-10-release-announced-by-reflection-ai"
-    },
-    {
-      "date": "2026-10-15",
-      "title": "Huihui-Qwen3.8-Flash-Next-abliterated-v2-GGUF new release announced",
-      "category": "AI Developer Tools",
-      "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-295.md#-huihui-qwen38-flash-next-abliterated-v2-gguf-new-release-announced"
-    },
-    {
-      "date": "2026-10-15",
-      "title": "Codex definitive history released, 8k word draft",
-      "category": "AI Leaders and Thinkers",
-      "briefing": "https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-284.md#-codex-definitive-history-released-8k-word-draft"
     }
   ]
 }
