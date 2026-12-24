@@ -189,10 +189,18 @@ const generateSeoSlug = (rawTitle, content = "", filename = "", categoryName = "
 };
 
 const stripEmoji = (s) => String(s || "").replace(/^[\p{Extended_Pictographic}️‍\s]+/u, "").trim();
+/**
+ * Slicing a UTF-16 string can land between the two halves of an emoji and leave a
+ * lone surrogate. JSON.stringify then writes it as \ud83d, which is not valid
+ * UTF-8 and is rejected by Turbopack, so every cut goes through this helper. A cut
+ * from the start can only strand a high surrogate at the end, so that half is dropped
+ * (toWellFormed would put a visible U+FFFD in titles instead).
+ */
+const wellFormed = (s) => s.replace(/[\uD800-\uDBFF]$/, "");
 const cutAtSentence = (text, max) => {
   const t = String(text || "").replace(/\s+/g, " ").trim();
   if (t.length <= max) return t;
-  const head = t.slice(0, max);
+  const head = wellFormed(t.slice(0, max)); // later cuts of head end at ". " or a space, never mid-emoji
   const stop = Math.max(head.lastIndexOf(". "), head.lastIndexOf("? "), head.lastIndexOf("! "));
   if (stop > max * 0.5) return head.slice(0, stop + 1);
   return head.replace(/\s+\S*$/, "") + "...";
@@ -228,7 +236,7 @@ const parseDigestItems = (content) => {
     if (!body) continue; // the blog drops empty items, so they must not be counted here either
     const para = body.split(/\n\s*\n/).map((p) => p.replace(/\*\*|__|`/g, "").replace(/\s+/g, " ").trim())
       .find((p) => p.length > 40 && !/^(key points|🔗|resources|-|\*|•|\d+\.)/i.test(p));
-    items.push({ title: title.slice(0, 120), summary: cutAtSentence(para || "", 170) });
+    items.push({ title: wellFormed(title.slice(0, 120)), summary: cutAtSentence(para || "", 170) });
   }
   const lead = items.find((i) => i.summary);
   return { items, summary: lead ? cutAtSentence(lead.summary, 200) : "" };
@@ -327,7 +335,7 @@ const rebuildBlogIndex = () => {
           seenSlugs.add(slug);
 
           // Kept with its punctuation and accents: the blog's search tokenizer reads "C++" and "Beyoncé" from it.
-          const searchKeywords = (title + " " + description + " " + entry.name + " " + items.map((i) => i.title).join(" ") + " " + content.slice(0, 600)).toLowerCase().replace(/\s+/g, " ");
+          const searchKeywords = (title + " " + description + " " + entry.name + " " + items.map((i) => i.title).join(" ") + " " + wellFormed(content.slice(0, 600))).toLowerCase().replace(/\s+/g, " ");
 
           articles.push({
             slug,
