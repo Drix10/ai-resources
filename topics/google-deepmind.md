@@ -1,12 +1,17 @@
 # Google DeepMind
 
-Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 1,066 briefings that mention it, from every category, newest first.
+Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 1,071 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-24 | [Gemini Helium cheaper and faster than Gemini 4 Hydrogen](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-337.md#-gemini-helium-cheaper-and-faster-than-gemini-4-hydrogen) | AI Developer Tools |
+| 2026-12-24 | [Gemini 4 Neon 2 in production, quota listed Dec 24](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-297.md#-gemini-4-neon-2-in-production-quota-listed-dec-24) | AI Professionals and Community |
+| 2026-12-24 | [Gemini 4 Neon 2 release spotted in Google Cloud quotas](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-285.md#-gemini-4-neon-2-release-spotted-in-google-cloud-quotas) | The Exponential Future |
+| 2026-12-24 | [Gemini 4 neon-2-qcd appears in Vertex AI quotas](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-285.md#-gemini-4-neon-2-qcd-appears-in-vertex-ai-quotas) | The Exponential Future |
 | 2026-12-23 | [Gemini Helium Cyber Permissive added to Cloud catalog](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-319.md#-gemini-helium-cyber-permissive-added-to-cloud-catalog) | AI Organizations and Media |
+| 2026-12-23 | [Coinbase now in Google AI Search – portfolio integration](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-282.md#-coinbase-now-in-google-ai-search--portfolio-integration) | Crypto and Web3 |
 | 2026-12-22 | [VIALS-AA v2 adds 50 private tasks; Gemini 4 Neon 71%](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-323.md#-vials-aa-v2-adds-50-private-tasks-gemini-4-neon-71) | AI Companies and Ventures |
 | 2026-12-22 | [Trelis Voice Agent launches sub-$1/hr service with 0.72s latency](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-318.md#-trelis-voice-agent-launches-sub-1hr-service-with-072s-latency) | AI Organizations and Media |
 | 2026-12-22 | [Gemini Helium, Claude Opus 5.6, Claude Sonnet 5.6 live on OpenRead](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-300.md#-gemini-helium-claude-opus-56-claude-sonnet-56-live-on-openread) | AI Education |
@@ -101,8 +106,3 @@ Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 
 | 2026-11-18 | [Gemini 4 Neon launch available on Google AI Studio and API](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-284.md#-gemini-4-neon-launch-available-on-google-ai-studio-and-api) | AI Professionals and Community |
 | 2026-11-17 | [Code2Video Arena launch with benchmark and leaderboard](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-319.md#-code2video-arena-launch-with-benchmark-and-leaderboard) | CS Academics |
 | 2026-11-17 | [Carbon runs Gemma 3 270m in printer, 60s per token](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-310.md#-carbon-runs-gemma-3-270m-in-printer-60s-per-token) | Devs, Designers, DevRel |
-| 2026-11-16 | [Gemini subscriptions coming to Hermes integration](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-301.md#-gemini-subscriptions-coming-to-hermes-integration) | AI Organizations and Media |
-| 2026-11-16 | [Gemini 4 Hydrogen price $1.50 per million input tokens](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-284.md#-gemini-4-hydrogen-price-150-per-million-input-tokens) | Tech Infrastructure |
-| 2026-11-14 | [Gemini builds agents from language, pairs with Skills](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-283.md#-gemini-builds-agents-from-language-pairs-with-skills) | Tech Infrastructure |
-| 2026-11-14 | [Gemini 4 Argon tops Video-Index at 80.4% as agent](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-276.md#-gemini-4-argon-tops-video-index-at-804-as-agent) | Computer Vision and AI Applications |
-| 2026-11-14 | [Gemma 4 12B scrapped encoder, study advises keep vision params skip pretraining](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-276.md#-gemma-4-12b-scrapped-encoder-study-advises-keep-vision-params-skip-pretraining) | Computer Vision and AI Applications |

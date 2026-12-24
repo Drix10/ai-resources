@@ -1,11 +1,14 @@
 # Meta AI
 
-Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 696 briefings that mention it, from every category, newest first.
+Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 699 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-24 | [Meta photorealistic hologram avatars on Ray-Ban Display](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-294.md#-meta-photorealistic-hologram-avatars-on-ray-ban-display) | AR VR Companies and Development |
+| 2026-12-24 | [Meta smartglasses ban in Netherlands, €100K per day fine capped at €10M](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-287.md#-meta-smartglasses-ban-in-netherlands-100k-per-day-fine-capped-at-10m) | AR VR Professionals and Community |
+| 2026-12-23 | [Anthropic $ANT market cap $1.92T surpasses Broadcom](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-327.md#-anthropic-ant-market-cap-192t-surpasses-broadcom) | VC Firms |
 | 2026-12-23 | [Meta accused of keeping pirated books; Anthropic $1.5B](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-324.md#-meta-accused-of-keeping-pirated-books-anthropic-15b) | AI Leaders and Thinkers |
 | 2026-12-23 | [Meta Muse Video 2.0 on Freebeat: 4-30 s videos, six aspect ratios](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-306.md#-meta-muse-video-20-on-freebeat-4-30-s-videos-six-aspect-ratios) | AI Generated Music and Audio |
 | 2026-12-23 | [Meta seeding 82 TiB pirated books via Anna's Archive](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-293.md#-meta-seeding-82-tib-pirated-books-via-annas-archive) | AR VR Companies and Development |
@@ -103,6 +106,3 @@ Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 696 brie
 | 2026-11-02 | [KAT Walk C3 Ultra launch – larger platform, backward walking](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-267.md#-kat-walk-c3-ultra-launch--larger-platform-backward-walking) | AR VR Companies and Development |
 | 2026-11-02 | [Meta Quest 2 & Pro final OS v2.13 by March 2027](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-267.md#-meta-quest-2--pro-final-os-v213-by-march-2027) | AR VR Companies and Development |
 | 2026-11-02 | [PAYDAY: Aces High launch in Meta Horizon+ on November 5](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-267.md#-payday-aces-high-launch-in-meta-horizon-on-november-5) | AR VR Companies and Development |
-| 2026-11-02 | [PAYDAY: Aces High launch on Meta Horizon+ November 5](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-267.md#-payday-aces-high-launch-on-meta-horizon-november-5) | AR VR Companies and Development |
-| 2026-11-02 | [Meta Quest 2 & Pro final OS v2.13 March 2027](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-263.md#-meta-quest-2--pro-final-os-v213-march-2027) | AR VR Professionals and Community |
-| 2026-11-02 | [Meta Quest 2 and Quest Pro final OS v2.13 by March 2027](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-263.md#-meta-quest-2-and-quest-pro-final-os-v213-by-march-2027) | AR VR Professionals and Community |

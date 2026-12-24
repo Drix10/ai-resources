@@ -1,12 +1,17 @@
 # Open-weight models
 
-Models whose weights anyone can download. The 100 newest of 375 briefings that mention it, from every category, newest first.
+Models whose weights anyone can download. The 100 newest of 380 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-24 | [Hy4.1 flash release with 220B parameters and 74.9% OSWorld success](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-337.md#-hy41-flash-release-with-220b-parameters-and-749-osworld-success) | AI Developer Tools |
+| 2026-12-24 | [Agent-Venus released with 125B/6B and 35B/3B MoE agents](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-320.md#-agent-venus-released-with-125b6b-and-35b3b-moe-agents) | AI Organizations and Media |
+| 2026-12-24 | [inclusionAI Uni-merge releases 2B 4B 9B models with 256K context](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-320.md#-inclusionai-uni-merge-releases-2b-4b-9b-models-with-256k-context) | AI Organizations and Media |
+| 2026-12-24 | [Hy4.1-flash available on TrustedTokens, Day-0 open weights release](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-296.md#-hy41-flash-available-on-trustedtokens-day-0-open-weights-release) | AI Consulting and Expertise |
 | 2026-12-23 | [TensorTonic Research Fellowships hire 2 for 6 months](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-336.md#-tensortonic-research-fellowships-hire-2-for-6-months) | AI Developer Tools |
+| 2026-12-23 | [Muse Glimmer 1.5 release, black picture scan data](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-310.md#-muse-glimmer-15-release-black-picture-scan-data) | AI in Healthcare and Science |
 | 2026-12-23 | [Claude Fable 5 match timeline, laptop model mid-2027](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-284.md#-claude-fable-5-match-timeline-laptop-model-mid-2027) | The Exponential Future |
 | 2026-12-22 | [ZONOS3-Small launch 61B-parameter model, 3.9B active](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-333.md#-zonos3-small-launch-61b-parameter-model-39b-active) | CS Academics |
 | 2026-12-22 | [Hugging Face acquisition announced by NVIDIA](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-325.md#-hugging-face-acquisition-announced-by-nvidia) | Devs, Designers, DevRel |
@@ -101,8 +106,3 @@ Models whose weights anyone can download. The 100 newest of 375 briefings that m
 | 2026-10-16 | [Meta open-weight AI model runs locally on Mac](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-283.md#-meta-open-weight-ai-model-runs-locally-on-mac) | AI Organizations and Media |
 | 2026-10-16 | [Beam model launch with open weights and partner ecosystem](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-273.md#-beam-model-launch-with-open-weights-and-partner-ecosystem) | AI Holodeck and Virtual Worlds |
 | 2026-10-16 | [pplx-decider-v1.2 and pplx-decider-flash-v1.2 release](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-270.md#-pplx-decider-v12-and-pplx-decider-flash-v12-release) | AI and Robotics Applications |
-| 2026-10-16 | [Beam shipping with DFlash2 3× faster decode](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-259.md#-beam-shipping-with-dflash2-3-faster-decode) | Computer Vision and AI Applications |
-| 2026-10-16 | [GLM-5.3 beats GPT-5.4 with score 160 on Cyber ECI](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-235.md#-glm-53-beats-gpt-54-with-score-160-on-cyber-eci) | Spatial Computing |
-| 2026-10-15 | [Muse Spark Open release with 816B parameters](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-285.md#-muse-spark-open-release-with-816b-parameters) | AI Companies and Ventures |
-| 2026-10-14 | [Ultramarine 1 Flash model released, 60x cheaper](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-231.md#-ultramarine-1-flash-model-released-60x-cheaper) | Tech Journalists and VIPs |
-| 2026-10-07 | [Liquid AI releases Open d1 decision models](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-290.md#-liquid-ai-releases-open-d1-decision-models) | AI Developer Tools |

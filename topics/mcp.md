@@ -1,11 +1,12 @@
 # MCP
 
-The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 491 briefings that mention it, from every category, newest first.
+The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 492 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-24 | [Pixel Smoke MCP launches sprite sheet generator for smoke and fire](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-288.md#-pixel-smoke-mcp-launches-sprite-sheet-generator-for-smoke-and-fire) | AI Powered Film and Media |
 | 2026-12-23 | [CapCut MCP now in Dola for chat video creation](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-307.md#-capcut-mcp-now-in-dola-for-chat-video-creation) | AI Holodeck and Virtual Worlds |
 | 2026-12-23 | [Microsoft Agent Resources – collection of tools announced](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-301.md#-microsoft-agent-resources--collection-of-tools-announced) | Tech Infrastructure |
 | 2026-12-22 | [Okara MCP Server for ChatGPT, Claude & Grok – connection now available](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-296.md#-okara-mcp-server-for-chatgpt-claude--grok--connection-now-available) | AI for Content Creation and Marketing |
@@ -105,4 +106,3 @@ The Model Context Protocol: servers, clients and the tools built on it. The 100 
 | 2026-10-24 | [Home Assistant MCP (Vome) in HOL Guard – 57 tool entries, 56 marked for review](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-288.md#-home-assistant-mcp-vome-in-hol-guard--57-tool-entries-56-marked-for-review) | AI Companies and Ventures |
 | 2026-10-19 | [Audio Studio MCP Windows release adds unlimited AI music generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-271.md#-audio-studio-mcp-windows-release-adds-unlimited-ai-music-generation) | AI Powered Film and Media |
 | 2026-10-18 | [Mercury AI agent access to banking via MCP launch](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-271.md#-mercury-ai-agent-access-to-banking-via-mcp-launch) | AI Education |
-| 2026-10-16 | [HeyGen MCP new content workflow with HyperFrames Studio](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-285.md#-heygen-mcp-new-content-workflow-with-hyperframes-studio) | AI Companies and Ventures |

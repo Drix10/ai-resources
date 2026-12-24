@@ -1,11 +1,13 @@
 # Hugging Face
 
-Hugging Face: the Hub, its libraries and the models shared there. The 100 newest of 252 briefings that mention it, from every category, newest first.
+Hugging Face: the Hub, its libraries and the models shared there. The 100 newest of 254 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-24 | [Agent-Venus released with 125B/6B and 35B/3B MoE agents](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-320.md#-agent-venus-released-with-125b6b-and-35b3b-moe-agents) | AI Organizations and Media |
+| 2026-12-24 | [DeepSeek V4.1 Flash beats GPT-6.3 Astra $0.16 per task](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-297.md#-deepseek-v41-flash-beats-gpt-63-astra-016-per-task) | AI Professionals and Community |
 | 2026-12-22 | [Hugging Face acquisition announced by NVIDIA](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-325.md#-hugging-face-acquisition-announced-by-nvidia) | Devs, Designers, DevRel |
 | 2026-12-22 | [Huggingface share agent traces on hub feature](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-295.md#-huggingface-share-agent-traces-on-hub-feature) | AI Consulting and Expertise |
 | 2026-12-22 | [REAX 1.5 ranks #1 on Hugging Face Decision Index](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-286.md#-reax-15-ranks-1-on-hugging-face-decision-index) | Decentralized AI |
@@ -104,5 +106,3 @@ Hugging Face: the Hub, its libraries and the models shared there. The 100 newest
 | 2026-08-27 | [Tech Field Day News - Industry Updates](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-228.md#-tech-field-day-news---industry-updates) | Tech Infrastructure |
 | 2026-08-27 | [AI Trends - Agent Hacking](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-200.md#-ai-trends---agent-hacking) | Tech Companies and News |
 | 2026-07-08 | [AI Infrastructure - Cloud Lock-in Mitigation](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-221.md#-ai-infrastructure---cloud-lock-in-mitigation) | AI Developer Tools |
-| 2026-07-02 | [AI Development Collaboration - Qualcomm and Hugging Face](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-220.md#-ai-development-collaboration---qualcomm-and-hugging-face) | Tech VIPs |
-| 2026-05-13 | [AI Development - Open Source vs. Restriction](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-194.md#-ai-development---open-source-vs-restriction) | AI Policy and Ethical Considerations |
