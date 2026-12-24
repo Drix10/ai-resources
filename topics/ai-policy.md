@@ -1,11 +1,18 @@
 # AI policy
 
-Laws, regulators and governments on AI. The 100 newest of 953 briefings that mention it, from every category, newest first.
+Laws, regulators and governments on AI. The 100 newest of 960 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-23 | [Replit Agentic Finance Summit Washington DC event announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-336.md#-replit-agentic-finance-summit-washington-dc-event-announced) | AI Developer Tools |
+| 2026-12-22 | [Hong Kong tells crypto brokers to tighten security](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-325.md#-hong-kong-tells-crypto-brokers-to-tighten-security) | VC Firms |
+| 2026-12-22 | [SEC Gov scraps two decades-old stock trading rules](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-325.md#-sec-gov-scraps-two-decades-old-stock-trading-rules) | VC Firms |
+| 2026-12-22 | [Kosmos GxP compliance announced for drug development](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-285.md#-kosmos-gxp-compliance-announced-for-drug-development) | Decentralized AI |
+| 2026-12-22 | [Deep cervical lymphatic-venous anastomosis surgery enters trials](https://github.com/Drix10/ai-resources/blob/main/Neuroscience%20and%20AI/resources-269.md#-deep-cervical-lymphatic-venous-anastomosis-surgery-enters-trials) | Neuroscience and AI |
+| 2026-12-22 | [SciencePolicyForum presents new privacy risk framework](https://github.com/Drix10/ai-resources/blob/main/Neuroscience%20and%20AI/resources-269.md#-sciencepolicyforum-presents-new-privacy-risk-framework) | Neuroscience and AI |
+| 2026-12-21 | [Economist/YouGov poll AI takeover concern 12% definite, 52% want regulation](https://github.com/Drix10/ai-resources/blob/main/World%20News%20and%20Updates/resources-253.md#-economistyougov-poll-ai-takeover-concern-12-definite-52-want-regulation) | World News and Updates |
 | 2026-12-20 | [Operation TrialBlazer regulatory revision and pilot selection](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-285.md#-operation-trialblazer-regulatory-revision-and-pilot-selection) | AR VR Professionals and Community |
 | 2026-12-14 | [Kenya AI law 2027 introduction, new regulation rules](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-280.md#-kenya-ai-law-2027-introduction-new-regulation-rules) | AI Policy and Ethical Considerations |
 | 2026-12-12 | [White House AI safety institute proposal, funding by tech companies](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-330.md#-white-house-ai-safety-institute-proposal-funding-by-tech-companies) | CS Academics |
@@ -99,10 +106,3 @@ Laws, regulators and governments on AI. The 100 newest of 953 briefings that men
 | 2026-09-19 | [AI Ethics - Longtermism and AI Safety](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-251.md#-ai-ethics---longtermism-and-ai-safety) | AI Policy and Ethical Considerations |
 | 2026-09-19 | [AI Safety - AI Policy and Longtermism](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-251.md#-ai-safety---ai-policy-and-longtermism) | AI Policy and Ethical Considerations |
 | 2026-09-19 | [Twitter Thread 9: Fentanyl and Regulation](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-245.md#-twitter-thread-9-fentanyl-and-regulation) | Founders and Entrepreneurs |
-| 2026-09-19 | [Social Media - Exceptional Individual](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-244.md#-social-media---exceptional-individual) | Founders and Entrepreneurs |
-| 2026-09-18 | [Motif Neurotech Job Openings](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-252.md#-motif-neurotech-job-openings) | AI in Healthcare and Science |
-| 2026-09-18 | [Warning: AI Safety Risks and Regulatory Action](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-249.md#-warning-ai-safety-risks-and-regulatory-action) | AI Policy and Ethical Considerations |
-| 2026-09-18 | [AI Regulation - Massachusetts Gov. Maura Healey](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-248.md#-ai-regulation---massachusetts-gov-maura-healey) | AI Policy and Ethical Considerations |
-| 2026-09-18 | [AI and Security - AI Regulation](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-247.md#-ai-and-security---ai-regulation) | AI Policy and Ethical Considerations |
-| 2026-09-18 | [AI & Tech News - Bioweapons and AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-246.md#-ai--tech-news---bioweapons-and-ai) | AI Professionals and Community |
-| 2026-09-18 | [China Coast Guard and AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-244.md#-china-coast-guard-and-ai) | AI Driven Vehicles and Transportation |

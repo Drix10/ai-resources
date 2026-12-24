@@ -1,350 +1,94 @@
 [
   {
-    "asOf": "2026-12-20",
-    "stories": 547,
+    "asOf": "2026-12-23",
+    "stories": 935,
     "rising": [
       {
-        "name": "GPT-6.3 Astra",
+        "name": "Opus",
         "stage": "rising",
-        "stories": 11,
-        "expected": 0.5
+        "stories": 66,
+        "expected": 6.8
       },
       {
         "name": "Gemini Helium",
         "stage": "rising",
-        "stories": 21,
-        "expected": 5.4
+        "stories": 18,
+        "expected": 0.2
+      },
+      {
+        "name": "GPT-Ada",
+        "stage": "new",
+        "stories": 11,
+        "expected": 0
+      },
+      {
+        "name": "OpenAI Voyager",
+        "stage": "rising",
+        "stories": 12,
+        "expected": 0.5
+      },
+      {
+        "name": "Kimi K3.2 Flash",
+        "stage": "new",
+        "stories": 8,
+        "expected": 0
       },
       {
         "name": "Muse",
         "stage": "rising",
-        "stories": 9,
-        "expected": 1.3
+        "stories": 16,
+        "expected": 2.9
       },
       {
-        "name": "Live2D",
+        "name": "Christmas",
         "stage": "rising",
-        "stories": 4,
+        "stories": 7,
         "expected": 0.2
-      }
-    ],
-    "mostCovered": [
-      {
-        "name": "Claude",
-        "stories": 14
-      },
-      {
-        "name": "Google",
-        "stories": 12
-      },
-      {
-        "name": "Anthropic",
-        "stories": 10
       },
       {
         "name": "ChatGPT",
-        "stories": 8
-      },
-      {
-        "name": "OpenAI",
-        "stories": 8
-      }
-    ]
-  },
-  {
-    "asOf": "2026-12-13",
-    "stories": 496,
-    "rising": [
-      {
-        "name": "Nano Banana",
         "stage": "rising",
-        "stories": 17,
-        "expected": 0.2
+        "stories": 16,
+        "expected": 5.6
       },
       {
-        "name": "HappyWan",
-        "stage": "new",
-        "stories": 11,
-        "expected": 0
-      },
-      {
-        "name": "GPT-6.3 Astra",
-        "stage": "new",
-        "stories": 5,
-        "expected": 0
-      },
-      {
-        "name": "NemesIIS",
-        "stage": "new",
-        "stories": 5,
-        "expected": 0
-      },
-      {
-        "name": "Atlas",
-        "stage": "rising",
-        "stories": 6,
-        "expected": 0.7
-      }
-    ],
-    "mostCovered": [
-      {
-        "name": "Claude",
-        "stories": 13
-      },
-      {
-        "name": "Google",
-        "stories": 9
-      },
-      {
-        "name": "Gemini",
-        "stories": 5
-      }
-    ]
-  },
-  {
-    "asOf": "2026-12-06",
-    "stories": 197,
-    "rising": [
-      {
-        "name": "Google DeepMind",
-        "stage": "rising",
-        "stories": 4,
-        "expected": 0.2
-      }
-    ],
-    "mostCovered": [
-      {
-        "name": "Claude",
-        "stories": 8
-      }
-    ]
-  },
-  {
-    "asOf": "2026-11-29",
-    "stories": 575,
-    "rising": [
-      {
-        "name": "GPT-6.2 Astra",
-        "stage": "rising",
-        "stories": 10,
-        "expected": 0.4
-      },
-      {
-        "name": "Shopify Black",
-        "stage": "rising",
-        "stories": 7,
-        "expected": 0.4
-      },
-      {
-        "name": "Godot",
-        "stage": "rising",
-        "stories": 6,
-        "expected": 0.4
-      },
-      {
-        "name": "MAGI-2",
-        "stage": "new",
-        "stories": 4,
-        "expected": 0
-      },
-      {
-        "name": "ReadyNeuro",
-        "stage": "new",
-        "stories": 4,
-        "expected": 0
-      },
-      {
-        "name": "H100",
-        "stage": "rising",
-        "stories": 4,
-        "expected": 0.4
-      },
-      {
-        "name": "OpenAI",
-        "stage": "rising",
-        "stories": 10,
-        "expected": 3.8
-      },
-      {
-        "name": "BITTENSOR",
-        "stage": "rising",
-        "stories": 4,
-        "expected": 0.5
-      },
-      {
-        "name": "Amazon",
-        "stage": "rising",
-        "stories": 4,
-        "expected": 0.7
-      }
-    ],
-    "mostCovered": [
-      {
-        "name": "Claude",
-        "stories": 18
-      },
-      {
-        "name": "Anthropic",
-        "stories": 10
-      },
-      {
-        "name": "Google",
-        "stories": 8
-      },
-      {
-        "name": "Nvidia",
-        "stories": 8
-      },
-      {
-        "name": "Linux",
-        "stories": 6
-      },
-      {
-        "name": "SpaceX",
-        "stories": 6
-      },
-      {
-        "name": "Tesla",
-        "stories": 6
-      },
-      {
-        "name": "Fable",
-        "stories": 6
-      },
-      {
-        "name": "MCP",
-        "stories": 6
-      },
-      {
-        "name": "Lean",
-        "stories": 5
-      }
-    ]
-  },
-  {
-    "asOf": "2026-11-22",
-    "stories": 892,
-    "rising": [
-      {
-        "name": "Inkling",
-        "stage": "rising",
-        "stories": 18,
-        "expected": 0.8
-      },
-      {
-        "name": "Neon",
-        "stage": "rising",
-        "stories": 15,
-        "expected": 0.4
-      },
-      {
-        "name": "Riemann",
-        "stage": "new",
-        "stories": 11,
-        "expected": 0.1
-      },
-      {
-        "name": "Anthropic",
-        "stage": "rising",
-        "stories": 33,
-        "expected": 9.2
-      },
-      {
-        "name": "Sarvam Token Factory",
+        "name": "Blender",
         "stage": "rising",
         "stories": 8,
-        "expected": 0.5
+        "expected": 2.2
       },
       {
-        "name": "GPT-6.2 Astra",
-        "stage": "new",
-        "stories": 5,
-        "expected": 0
-      },
-      {
-        "name": "GTA",
-        "stage": "rising",
-        "stories": 6,
-        "expected": 0.7
-      },
-      {
-        "name": "Genie",
-        "stage": "rising",
-        "stories": 5,
-        "expected": 0.3
-      },
-      {
-        "name": "RTX",
-        "stage": "rising",
-        "stories": 7,
-        "expected": 1.3
-      },
-      {
-        "name": "Dreamina",
-        "stage": "new",
-        "stories": 4,
-        "expected": 0.1
-      },
-      {
-        "name": "Tesla",
-        "stage": "rising",
-        "stories": 11,
-        "expected": 3.4
-      },
-      {
-        "name": "MCP",
-        "stage": "rising",
-        "stories": 12,
-        "expected": 4.5
-      },
-      {
-        "name": "Kling Image",
+        "name": "Mistral",
         "stage": "rising",
         "stories": 5,
         "expected": 0.8
       },
       {
-        "name": "Chrome",
-        "stage": "rising",
-        "stories": 4,
-        "expected": 0.4
-      },
-      {
-        "name": "FSD v15",
+        "name": "Hugging Face",
         "stage": "rising",
         "stories": 5,
-        "expected": 1.1
-      },
-      {
-        "name": "AA Index",
-        "stage": "rising",
-        "stories": 6,
-        "expected": 1.7
+        "expected": 1
       }
     ],
     "mostCovered": [
       {
-        "name": "Claude",
+        "name": "Anthropic",
+        "stories": 26
+      },
+      {
+        "name": "Google",
         "stories": 20
       },
       {
-        "name": "Nvidia",
-        "stories": 15
-      },
-      {
-        "name": "Google",
-        "stories": 11
-      },
-      {
-        "name": "ChatGPT",
-        "stories": 9
-      },
-      {
-        "name": "Studio",
-        "stories": 8
+        "name": "Astra",
+        "stories": 16
       },
       {
         "name": "Meta",
+        "stories": 10
+      },
+      {
+        "name": "MCP",
         "stories": 8
       },
       {
@@ -352,107 +96,277 @@
         "stories": 7
       },
       {
-        "name": "Search",
+        "name": "Claude Code",
+        "stories": 7
+      },
+      {
+        "name": "iOS",
         "stories": 6
       },
       {
-        "name": "China",
+        "name": "Grok",
         "stories": 6
       },
       {
-        "name": "Opus",
+        "name": "SpaceX",
         "stories": 6
       }
     ]
   },
   {
-    "asOf": "2026-11-15",
-    "stories": 867,
+    "asOf": "2026-12-16",
+    "stories": 554,
     "rising": [
       {
-        "name": "Claude Fable",
-        "stage": "rising",
-        "stories": 27,
-        "expected": 0.7
-      },
-      {
-        "name": "Nvidia",
-        "stage": "rising",
-        "stories": 30,
-        "expected": 4.4
-      },
-      {
-        "name": "Starship",
-        "stage": "rising",
-        "stories": 7,
-        "expected": 0.6
-      },
-      {
-        "name": "Flash",
-        "stage": "rising",
-        "stories": 11,
-        "expected": 2.4
-      },
-      {
-        "name": "MiniMax",
-        "stage": "rising",
-        "stories": 8,
-        "expected": 1.4
-      },
-      {
-        "name": "SpaceX",
-        "stage": "rising",
-        "stories": 8,
-        "expected": 1.7
-      },
-      {
-        "name": "Pixazo",
+        "name": "GPT-6.3 Astra",
         "stage": "new",
-        "stories": 4,
-        "expected": 0.1
+        "stories": 13,
+        "expected": 0
       },
       {
-        "name": "CoRL",
+        "name": "Google",
+        "stage": "rising",
+        "stories": 15,
+        "expected": 5.6
+      },
+      {
+        "name": "45-second",
         "stage": "rising",
         "stories": 4,
         "expected": 0.2
-      },
-      {
-        "name": "TPU",
-        "stage": "rising",
-        "stories": 4,
-        "expected": 0.2
-      },
-      {
-        "name": "Gemini",
-        "stage": "rising",
-        "stories": 10,
-        "expected": 3.4
       }
     ],
     "mostCovered": [
       {
-        "name": "Anthropic",
-        "stories": 14
+        "name": "Claude",
+        "stories": 12
       },
       {
-        "name": "Microsoft",
-        "stories": 10
-      },
-      {
-        "name": "Google",
-        "stories": 10
-      },
-      {
-        "name": "Code",
-        "stories": 9
-      },
-      {
-        "name": "Tesla",
+        "name": "Gemini",
         "stories": 8
       },
       {
-        "name": "Series",
+        "name": "Meta",
+        "stories": 7
+      },
+      {
+        "name": "Anthropic",
+        "stories": 7
+      },
+      {
+        "name": "Nano Banana",
+        "stories": 6
+      },
+      {
+        "name": "OpenAI",
+        "stories": 6
+      }
+    ]
+  },
+  {
+    "asOf": "2026-12-09",
+    "stories": 412,
+    "rising": [
+      {
+        "name": "Nano Banana",
+        "stage": "rising",
+        "stories": 11,
+        "expected": 0.3
+      },
+      {
+        "name": "HappyWan",
+        "stage": "new",
+        "stories": 8,
+        "expected": 0
+      },
+      {
+        "name": "Google DeepMind",
+        "stage": "rising",
+        "stories": 4,
+        "expected": 0.4
+      },
+      {
+        "name": "Notion",
+        "stage": "rising",
+        "stories": 4,
+        "expected": 0.4
+      }
+    ],
+    "mostCovered": [
+      {
+        "name": "Claude",
+        "stories": 14
+      },
+      {
+        "name": "Tesla",
+        "stories": 5
+      }
+    ]
+  },
+  {
+    "asOf": "2026-12-02",
+    "stories": 245,
+    "rising": [
+      {
+        "name": "Shopify Black",
+        "stage": "rising",
+        "stories": 7,
+        "expected": 0.1
+      },
+      {
+        "name": "India",
+        "stage": "rising",
+        "stories": 4,
+        "expected": 0.7
+      }
+    ],
+    "mostCovered": [
+      {
+        "name": "Claude",
+        "stories": 11
+      },
+      {
+        "name": "Anthropic",
+        "stories": 6
+      },
+      {
+        "name": "Google",
+        "stories": 5
+      }
+    ]
+  },
+  {
+    "asOf": "2026-11-25",
+    "stories": 1073,
+    "rising": [
+      {
+        "name": "Neon",
+        "stage": "rising",
+        "stories": 18,
+        "expected": 0.8
+      },
+      {
+        "name": "Riemann",
+        "stage": "new",
+        "stories": 14,
+        "expected": 0.2
+      },
+      {
+        "name": "Inkling",
+        "stage": "rising",
+        "stories": 20,
+        "expected": 1.2
+      },
+      {
+        "name": "GPT-6.2 Astra",
+        "stage": "new",
+        "stories": 10,
+        "expected": 0.2
+      },
+      {
+        "name": "Anthropic",
+        "stage": "rising",
+        "stories": 35,
+        "expected": 12.5
+      },
+      {
+        "name": "Genie",
+        "stage": "rising",
+        "stories": 6,
+        "expected": 0.4
+      },
+      {
+        "name": "GTA",
+        "stage": "rising",
+        "stories": 7,
+        "expected": 0.9
+      },
+      {
+        "name": "RTX",
+        "stage": "rising",
+        "stories": 9,
+        "expected": 1.9
+      },
+      {
+        "name": "Tesla",
+        "stage": "rising",
+        "stories": 13,
+        "expected": 4
+      },
+      {
+        "name": "FSD v15",
+        "stage": "new",
+        "stories": 4,
+        "expected": 0
+      },
+      {
+        "name": "Devin",
+        "stage": "rising",
+        "stories": 4,
+        "expected": 0.2
+      },
+      {
+        "name": "Kling Image",
+        "stage": "rising",
+        "stories": 6,
+        "expected": 1.1
+      },
+      {
+        "name": "Index",
+        "stage": "rising",
+        "stories": 8,
+        "expected": 2.2
+      },
+      {
+        "name": "MCP",
+        "stage": "rising",
+        "stories": 14,
+        "expected": 6
+      },
+      {
+        "name": "H100",
+        "stage": "rising",
+        "stories": 4,
+        "expected": 0.5
+      },
+      {
+        "name": "AWS",
+        "stage": "rising",
+        "stories": 5,
+        "expected": 1.2
+      }
+    ],
+    "mostCovered": [
+      {
+        "name": "Claude",
+        "stories": 26
+      },
+      {
+        "name": "Nvidia",
+        "stories": 15
+      },
+      {
+        "name": "ChatGPT",
+        "stories": 12
+      },
+      {
+        "name": "Google",
+        "stories": 12
+      },
+      {
+        "name": "OpenAI",
+        "stories": 11
+      },
+      {
+        "name": "Fable",
+        "stories": 9
+      },
+      {
+        "name": "Studio",
+        "stories": 9
+      },
+      {
+        "name": "Apple",
         "stories": 8
       },
       {
@@ -460,40 +374,286 @@
         "stories": 8
       },
       {
-        "name": "Cloud",
+        "name": "Linux",
+        "stories": 7
+      }
+    ]
+  },
+  {
+    "asOf": "2026-11-18",
+    "stories": 592,
+    "rising": [
+      {
+        "name": "Jensen Huang",
+        "stage": "rising",
+        "stories": 9,
+        "expected": 0.3
+      },
+      {
+        "name": "Hydrogen",
+        "stage": "rising",
+        "stories": 7,
+        "expected": 0.1
+      },
+      {
+        "name": "Flash",
+        "stage": "rising",
+        "stories": 10,
+        "expected": 1.8
+      },
+      {
+        "name": "Sarvam Token Factory",
+        "stage": "rising",
+        "stories": 7,
+        "expected": 1.4
+      },
+      {
+        "name": "Labs",
+        "stage": "rising",
+        "stories": 6,
+        "expected": 1.2
+      },
+      {
+        "name": "Tesla",
+        "stage": "rising",
+        "stories": 8,
+        "expected": 2.3
+      }
+    ],
+    "mostCovered": [
+      {
+        "name": "Claude",
+        "stories": 16
+      },
+      {
+        "name": "Microsoft",
+        "stories": 9
+      },
+      {
+        "name": "Google",
+        "stories": 8
+      },
+      {
+        "name": "Anthropic",
         "stories": 7
       },
       {
-        "name": "Quantum",
+        "name": "MCP",
+        "stories": 6
+      },
+      {
+        "name": "Bitcoin",
+        "stories": 5
+      }
+    ]
+  },
+  {
+    "asOf": "2026-11-11",
+    "stories": 1075,
+    "rising": [
+      {
+        "name": "Claude Fable",
+        "stage": "rising",
+        "stories": 24,
+        "expected": 0.9
+      },
+      {
+        "name": "NVIDIA",
+        "stage": "rising",
+        "stories": 22,
+        "expected": 4.8
+      },
+      {
+        "name": "Inkling",
+        "stage": "new",
+        "stories": 6,
+        "expected": 0
+      },
+      {
+        "name": "IBM",
+        "stage": "rising",
+        "stories": 7,
+        "expected": 0.4
+      },
+      {
+        "name": "MiniMax",
+        "stage": "rising",
+        "stories": 9,
+        "expected": 1.7
+      },
+      {
+        "name": "SpaceX",
+        "stage": "rising",
+        "stories": 9,
+        "expected": 1.8
+      },
+      {
+        "name": "FDA",
+        "stage": "rising",
+        "stories": 6,
+        "expected": 0.6
+      },
+      {
+        "name": "Austin",
+        "stage": "rising",
+        "stories": 5,
+        "expected": 0.4
+      },
+      {
+        "name": "Unreal",
+        "stage": "rising",
+        "stories": 5,
+        "expected": 0.5
+      },
+      {
+        "name": "CoRL2026",
+        "stage": "new",
+        "stories": 4,
+        "expected": 0.1
+      },
+      {
+        "name": "RL",
+        "stage": "rising",
+        "stories": 7,
+        "expected": 1.5
+      },
+      {
+        "name": "GPT Image",
+        "stage": "rising",
+        "stories": 7,
+        "expected": 1.5
+      },
+      {
+        "name": "Soniox STT v6",
+        "stage": "rising",
+        "stories": 4,
+        "expected": 0.2
+      },
+      {
+        "name": "Store",
+        "stage": "rising",
+        "stories": 6,
+        "expected": 1.1
+      },
+      {
+        "name": "Meta",
+        "stage": "rising",
+        "stories": 16,
+        "expected": 6.7
+      },
+      {
+        "name": "Opus",
+        "stage": "rising",
+        "stories": 12,
+        "expected": 4.3
+      },
+      {
+        "name": "GLP-1",
+        "stage": "rising",
+        "stories": 4,
+        "expected": 0.3
+      },
+      {
+        "name": "Linux",
+        "stage": "rising",
+        "stories": 6,
+        "expected": 1.2
+      },
+      {
+        "name": "Qwen3.8-27B",
+        "stage": "rising",
+        "stories": 4,
+        "expected": 0.3
+      },
+      {
+        "name": "Flash",
+        "stage": "rising",
+        "stories": 8,
+        "expected": 2.4
+      }
+    ],
+    "mostCovered": [
+      {
+        "name": "Anthropic",
+        "stories": 19
+      },
+      {
+        "name": "Google",
+        "stories": 10
+      },
+      {
+        "name": "Quest",
+        "stories": 8
+      },
+      {
+        "name": "OpenAI",
+        "stories": 8
+      },
+      {
+        "name": "Gaussian",
         "stories": 7
       },
       {
-        "name": "Outlook",
+        "name": "Apple",
+        "stories": 7
+      },
+      {
+        "name": "Code",
+        "stories": 7
+      },
+      {
+        "name": "v9 Custom",
+        "stories": 6
+      },
+      {
+        "name": "Humanoid",
+        "stories": 6
+      },
+      {
+        "name": "Summit",
         "stories": 6
       }
     ]
   },
   {
-    "asOf": "2026-11-08",
-    "stories": 1261,
+    "asOf": "2026-11-04",
+    "stories": 1171,
     "rising": [
+      {
+        "name": "Binance",
+        "stage": "rising",
+        "stories": 37,
+        "expected": 0.2
+      },
       {
         "name": "Qwen3.5-0.8B",
         "stage": "new",
-        "stories": 22,
+        "stories": 21,
         "expected": 0
       },
       {
         "name": "Quest",
         "stage": "rising",
-        "stories": 16,
-        "expected": 2.8
+        "stories": 12,
+        "expected": 2
       },
       {
-        "name": "Zipline",
+        "name": "Pika H3 Flex",
         "stage": "new",
-        "stories": 5,
-        "expected": 0
+        "stories": 6,
+        "expected": 0.1
+      },
+      {
+        "name": "OS",
+        "stage": "rising",
+        "stories": 9,
+        "expected": 1.3
+      },
+      {
+        "name": "Claude",
+        "stage": "rising",
+        "stories": 28,
+        "expected": 11.3
       },
       {
         "name": "CrowdStrike",
@@ -502,16 +662,10 @@
         "expected": 0.1
       },
       {
-        "name": "Soniox STT v6",
+        "name": "Mistral Large",
         "stage": "rising",
         "stories": 5,
-        "expected": 0.4
-      },
-      {
-        "name": "Inkling",
-        "stage": "new",
-        "stories": 4,
-        "expected": 0
+        "expected": 0.3
       },
       {
         "name": "PAYDAY Aces High",
@@ -520,22 +674,28 @@
         "expected": 0
       },
       {
-        "name": "Linux",
+        "name": "Meta",
         "stage": "rising",
-        "stories": 7,
-        "expected": 1.2
+        "stories": 15,
+        "expected": 5.4
       },
       {
-        "name": "Phonon",
-        "stage": "rising",
+        "name": "Canva",
+        "stage": "new",
         "stories": 4,
         "expected": 0.1
       },
       {
-        "name": "Apple",
+        "name": "Gaussian",
         "stage": "rising",
-        "stories": 13,
-        "expected": 4.8
+        "stories": 7,
+        "expected": 1.4
+      },
+      {
+        "name": "ARR",
+        "stage": "rising",
+        "stories": 5,
+        "expected": 0.5
       },
       {
         "name": "Revolut",
@@ -544,238 +704,150 @@
         "expected": 0.2
       },
       {
-        "name": "Mac",
-        "stage": "rising",
-        "stories": 7,
-        "expected": 1.6
-      },
-      {
-        "name": "DGX",
+        "name": "Zapier",
         "stage": "rising",
         "stories": 4,
-        "expected": 0.4
-      },
-      {
-        "name": "Opus",
-        "stage": "rising",
-        "stories": 12,
-        "expected": 4.7
-      },
-      {
-        "name": "Runway",
-        "stage": "rising",
-        "stories": 4,
-        "expected": 0.4
-      },
-      {
-        "name": "Zcash",
-        "stage": "rising",
-        "stories": 4,
-        "expected": 0.4
-      },
-      {
-        "name": "Gaussian",
-        "stage": "rising",
-        "stories": 7,
-        "expected": 2
-      },
-      {
-        "name": "Store",
-        "stage": "rising",
-        "stories": 6,
-        "expected": 1.5
-      },
-      {
-        "name": "Kimi K3.1",
-        "stage": "rising",
-        "stories": 4,
-        "expected": 0.5
-      },
-      {
-        "name": "IBM",
-        "stage": "rising",
-        "stories": 4,
-        "expected": 0.5
-      }
-    ],
-    "mostCovered": [
-      {
-        "name": "Claude",
-        "stories": 21
-      },
-      {
-        "name": "Anthropic",
-        "stories": 18
-      },
-      {
-        "name": "GPT-6 Astra",
-        "stories": 14
-      },
-      {
-        "name": "NVIDIA",
-        "stories": 11
-      },
-      {
-        "name": "Quantum",
-        "stories": 11
-      },
-      {
-        "name": "Google",
-        "stories": 10
-      },
-      {
-        "name": "MCP",
-        "stories": 9
-      },
-      {
-        "name": "OpenAI",
-        "stories": 9
-      },
-      {
-        "name": "GPT Image",
-        "stories": 8
-      },
-      {
-        "name": "Microsoft",
-        "stories": 7
-      }
-    ]
-  },
-  {
-    "asOf": "2026-11-01",
-    "stories": 802,
-    "rising": [
-      {
-        "name": "Binance",
-        "stage": "rising",
-        "stories": 33,
         "expected": 0.2
-      },
-      {
-        "name": "Anthropic",
-        "stage": "rising",
-        "stories": 25,
-        "expected": 4.1
-      },
-      {
-        "name": "Series",
-        "stage": "rising",
-        "stories": 15,
-        "expected": 2.6
-      },
-      {
-        "name": "Microsoft",
-        "stage": "rising",
-        "stories": 11,
-        "expected": 1.6
-      },
-      {
-        "name": "Pika H3 Flex",
-        "stage": "new",
-        "stories": 5,
-        "expected": 0.1
-      },
-      {
-        "name": "ARR",
-        "stage": "rising",
-        "stories": 5,
-        "expected": 0.3
-      },
-      {
-        "name": "Canva",
-        "stage": "new",
-        "stories": 4,
-        "expected": 0
-      },
-      {
-        "name": "SKY-001",
-        "stage": "new",
-        "stories": 4,
-        "expected": 0
-      },
-      {
-        "name": "Kino",
-        "stage": "new",
-        "stories": 4,
-        "expected": 0
-      },
-      {
-        "name": "NVIDIA",
-        "stage": "rising",
-        "stories": 10,
-        "expected": 2.9
       },
       {
         "name": "Carbon",
         "stage": "rising",
         "stories": 4,
-        "expected": 0.2
+        "expected": 0.3
       },
       {
-        "name": "SpaceX",
+        "name": "ChatGPT",
         "stage": "rising",
-        "stories": 6,
-        "expected": 1.1
+        "stories": 11,
+        "expected": 4.2
       },
       {
-        "name": "Mac",
+        "name": "Vercel",
+        "stage": "rising",
+        "stories": 5,
+        "expected": 0.9
+      },
+      {
+        "name": "Nvidia",
+        "stage": "rising",
+        "stories": 11,
+        "expected": 4.4
+      },
+      {
+        "name": "GLM",
         "stage": "rising",
         "stories": 4,
+        "expected": 0.5
+      }
+    ],
+    "mostCovered": [
+      {
+        "name": "Anthropic",
+        "stories": 13
+      },
+      {
+        "name": "Series",
+        "stories": 10
+      },
+      {
+        "name": "Robotics",
+        "stories": 10
+      },
+      {
+        "name": "Apple",
+        "stories": 9
+      },
+      {
+        "name": "Grok",
+        "stories": 9
+      },
+      {
+        "name": "Google",
+        "stories": 9
+      },
+      {
+        "name": "Microsoft",
+        "stories": 8
+      },
+      {
+        "name": "Opus",
+        "stories": 8
+      },
+      {
+        "name": "MCP",
+        "stories": 7
+      },
+      {
+        "name": "Hackathon",
+        "stories": 6
+      }
+    ]
+  },
+  {
+    "asOf": "2026-10-28",
+    "stories": 401,
+    "rising": [
+      {
+        "name": "Anthropic",
+        "stage": "rising",
+        "stories": 21,
+        "expected": 1.9
+      },
+      {
+        "name": "Microsoft",
+        "stage": "rising",
+        "stories": 10,
         "expected": 0.7
+      },
+      {
+        "name": "Qwen3.8-Flash-Next",
+        "stage": "new",
+        "stories": 7,
+        "expected": 0
+      },
+      {
+        "name": "EMNLP2026",
+        "stage": "new",
+        "stories": 5,
+        "expected": 0
+      },
+      {
+        "name": "iPhone",
+        "stage": "rising",
+        "stories": 8,
+        "expected": 1.2
+      },
+      {
+        "name": "III",
+        "stage": "rising",
+        "stories": 4,
+        "expected": 0.1
+      },
+      {
+        "name": "World",
+        "stage": "rising",
+        "stories": 8,
+        "expected": 1.9
       }
     ],
     "mostCovered": [
       {
         "name": "Robotics",
-        "stories": 12
+        "stories": 8
       },
       {
-        "name": "ChatGPT",
-        "stories": 11
-      },
-      {
-        "name": "Meta",
+        "name": "NVIDIA",
         "stories": 7
       },
       {
-        "name": "Claude Opus",
+        "name": "Claude",
         "stories": 6
-      },
-      {
-        "name": "Grok Bot",
-        "stories": 6
-      },
-      {
-        "name": "Quest",
-        "stories": 5
-      },
-      {
-        "name": "Mistral Large",
-        "stories": 5
       }
     ]
   },
   {
-    "asOf": "2026-10-25",
-    "stories": 235,
-    "rising": [
-      {
-        "name": "Anthropic Public Benefit Fund",
-        "stage": "rising",
-        "stories": 7,
-        "expected": 1
-      }
-    ],
-    "mostCovered": [
-      {
-        "name": "NVIDIA",
-        "stories": 5
-      }
-    ]
-  },
-  {
-    "asOf": "2026-10-18",
-    "stories": 435,
+    "asOf": "2026-10-21",
+    "stories": 394,
     "rising": [
       {
         "name": "Argon",
@@ -784,213 +856,123 @@
         "expected": 0.1
       },
       {
-        "name": "Quest",
-        "stage": "rising",
-        "stories": 5,
-        "expected": 0.5
-      },
-      {
-        "name": "Spark",
-        "stage": "rising",
-        "stories": 4,
-        "expected": 0.6
-      },
-      {
         "name": "Anthropic",
         "stage": "rising",
-        "stories": 6,
-        "expected": 1.7
+        "stories": 12,
+        "expected": 1.6
       },
       {
-        "name": "Microsoft",
-        "stage": "rising",
-        "stories": 4,
-        "expected": 0.7
-      }
-    ],
-    "mostCovered": [
-      {
-        "name": "Claude",
-        "stories": 6
-      },
-      {
-        "name": "GitHub",
-        "stories": 5
-      },
-      {
-        "name": "Grok Bot",
-        "stories": 5
-      }
-    ]
-  },
-  {
-    "asOf": "2026-10-11",
-    "stories": 763,
-    "rising": [
-      {
-        "name": "Claude",
-        "stage": "rising",
-        "stories": 28,
-        "expected": 5
-      },
-      {
-        "name": "Intelligent",
-        "stage": "rising",
-        "stories": 6,
-        "expected": 0.3
-      },
-      {
-        "name": "Nobel",
-        "stage": "rising",
-        "stories": 5,
-        "expected": 0.1
-      },
-      {
-        "name": "AI-generated Content SynthID Detector",
-        "stage": "rising",
-        "stories": 5,
-        "expected": 0.3
-      },
-      {
-        "name": "Odyssey-3",
-        "stage": "new",
-        "stories": 4,
-        "expected": 0
-      },
-      {
-        "name": "NVIDIA",
-        "stage": "rising",
-        "stories": 8,
-        "expected": 2.5
-      }
-    ],
-    "mostCovered": [
-      {
-        "name": "Tech",
-        "stories": 29
-      },
-      {
-        "name": "Google",
-        "stories": 17
-      },
-      {
-        "name": "Engineering",
-        "stories": 12
-      },
-      {
-        "name": "Series",
-        "stories": 9
-      },
-      {
-        "name": "Code",
-        "stories": 9
-      },
-      {
-        "name": "Security",
-        "stories": 9
-      },
-      {
-        "name": "Summit",
-        "stories": 8
-      },
-      {
-        "name": "OpenAI",
-        "stories": 8
-      },
-      {
-        "name": "Game",
-        "stories": 8
-      },
-      {
-        "name": "Design",
-        "stories": 8
-      }
-    ]
-  },
-  {
-    "asOf": "2026-10-04",
-    "stories": 1135,
-    "rising": [
-      {
-        "name": "DevOps",
-        "stage": "rising",
-        "stories": 7,
-        "expected": 0.5
-      },
-      {
-        "name": "Sonnet",
-        "stage": "rising",
-        "stories": 7,
-        "expected": 0.6
-      },
-      {
-        "name": "One",
-        "stage": "rising",
-        "stories": 8,
-        "expected": 1.1
-      },
-      {
-        "name": "Most",
-        "stage": "rising",
-        "stories": 8,
-        "expected": 1.2
-      },
-      {
-        "name": "Entertainment",
-        "stage": "rising",
-        "stories": 11,
-        "expected": 2.8
-      },
-      {
-        "name": "Revenue Run-Rate",
-        "stage": "new",
-        "stories": 4,
-        "expected": 0
-      },
-      {
-        "name": "Breaking",
+        "name": "Studio",
         "stage": "rising",
         "stories": 6,
         "expected": 0.9
       },
       {
-        "name": "Domain",
-        "stage": "rising",
-        "stories": 11,
-        "expected": 3.5
-      },
-      {
-        "name": "Army",
+        "name": "RTX",
         "stage": "rising",
         "stories": 4,
-        "expected": 0.3
+        "expected": 0.2
       },
       {
-        "name": "TIER",
+        "name": "Microsoft",
         "stage": "rising",
+        "stories": 5,
+        "expected": 0.6
+      },
+      {
+        "name": "GitHub",
+        "stage": "rising",
+        "stories": 5,
+        "expected": 0.9
+      },
+      {
+        "name": "Grok Bot",
+        "stage": "rising",
+        "stories": 6,
+        "expected": 1.5
+      }
+    ],
+    "mostCovered": [
+      {
+        "name": "Claude",
+        "stories": 7
+      },
+      {
+        "name": "Quest",
+        "stories": 5
+      }
+    ]
+  },
+  {
+    "asOf": "2026-10-14",
+    "stories": 404,
+    "rising": [
+      {
+        "name": "Odyssey-3",
+        "stage": "new",
         "stories": 4,
-        "expected": 0.3
+        "expected": 0
+      }
+    ],
+    "mostCovered": [
+      {
+        "name": "Claude",
+        "stories": 16
       },
       {
-        "name": "Cautionary Tale",
+        "name": "Google",
+        "stories": 13
+      },
+      {
+        "name": "ChatGPT",
+        "stories": 6
+      },
+      {
+        "name": "OpenAI",
+        "stories": 5
+      },
+      {
+        "name": "Astra",
+        "stories": 5
+      }
+    ]
+  },
+  {
+    "asOf": "2026-10-07",
+    "stories": 779,
+    "rising": [
+      {
+        "name": "Detector",
         "stage": "rising",
-        "stories": 4,
-        "expected": 0.3
+        "stories": 6,
+        "expected": 0.2
       },
       {
-        "name": "Labs",
+        "name": "Deployment",
         "stage": "rising",
-        "stories": 7,
-        "expected": 1.9
+        "stories": 12,
+        "expected": 2.5
       },
       {
-        "name": "Super",
+        "name": "Nvidia",
+        "stage": "rising",
+        "stories": 9,
+        "expected": 2.5
+      },
+      {
+        "name": "Windows",
+        "stage": "rising",
+        "stories": 5,
+        "expected": 0.7
+      },
+      {
+        "name": "Sale",
         "stage": "rising",
         "stories": 4,
         "expected": 0.5
       },
       {
-        "name": "Cloudflare",
+        "name": "Ad",
         "stage": "rising",
         "stories": 4,
         "expected": 0.6
@@ -999,43 +981,43 @@
     "mostCovered": [
       {
         "name": "Tech",
-        "stories": 123
+        "stories": 79
       },
       {
         "name": "Robotics",
-        "stories": 40
-      },
-      {
-        "name": "Weather",
-        "stories": 29
-      },
-      {
-        "name": "Security",
-        "stories": 24
+        "stories": 20
       },
       {
         "name": "Development",
-        "stories": 18
+        "stories": 19
       },
       {
-        "name": "Healthcare",
+        "name": "Claude",
+        "stories": 15
+      },
+      {
+        "name": "Weather",
+        "stories": 15
+      },
+      {
+        "name": "Engineering",
         "stories": 14
       },
       {
-        "name": "Space",
-        "stories": 14
-      },
-      {
-        "name": "World",
+        "name": "Performance",
         "stories": 13
       },
       {
-        "name": "Infrastructure",
-        "stories": 13
+        "name": "Design",
+        "stories": 11
       },
       {
-        "name": "Systems",
-        "stories": 13
+        "name": "Market",
+        "stories": 11
+      },
+      {
+        "name": "Crypto",
+        "stories": 10
       }
     ]
   }

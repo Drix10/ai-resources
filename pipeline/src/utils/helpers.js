@@ -192,16 +192,18 @@ const stripEmoji = (s) => String(s || "").replace(/^[\p{Extended_Pictographic}ï¸
 /**
  * Slicing a UTF-16 string can land between the two halves of an emoji and leave a
  * lone surrogate. JSON.stringify then writes it as \ud83d, which is not valid
- * UTF-8 and is rejected by Turbopack, so every cut goes through this helper.
+ * UTF-8 and is rejected by Turbopack, so every cut goes through this helper. A cut
+ * from the start can only strand a high surrogate at the end, so that half is dropped
+ * (toWellFormed would put a visible U+FFFD in titles instead).
  */
-const wellFormed = (s) => (typeof s.toWellFormed === "function" ? s.toWellFormed() : s);
+const wellFormed = (s) => s.replace(/[\uD800-\uDBFF]$/, "");
 const cutAtSentence = (text, max) => {
   const t = String(text || "").replace(/\s+/g, " ").trim();
   if (t.length <= max) return t;
-  const head = wellFormed(t.slice(0, max));
+  const head = wellFormed(t.slice(0, max)); // later cuts of head end at ". " or a space, never mid-emoji
   const stop = Math.max(head.lastIndexOf(". "), head.lastIndexOf("? "), head.lastIndexOf("! "));
-  if (stop > max * 0.5) return wellFormed(head.slice(0, stop + 1));
-  return wellFormed(head.replace(/\s+\S*$/, "")) + "...";
+  if (stop > max * 0.5) return head.slice(0, stop + 1);
+  return head.replace(/\s+\S*$/, "") + "...";
 };
 
 /**

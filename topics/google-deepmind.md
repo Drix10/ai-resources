@@ -1,11 +1,22 @@
 # Google DeepMind
 
-Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 1,055 briefings that mention it, from every category, newest first.
+Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 1,066 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-23 | [Gemini Helium Cyber Permissive added to Cloud catalog](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-319.md#-gemini-helium-cyber-permissive-added-to-cloud-catalog) | AI Organizations and Media |
+| 2026-12-22 | [VIALS-AA v2 adds 50 private tasks; Gemini 4 Neon 71%](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-323.md#-vials-aa-v2-adds-50-private-tasks-gemini-4-neon-71) | AI Companies and Ventures |
+| 2026-12-22 | [Trelis Voice Agent launches sub-$1/hr service with 0.72s latency](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-318.md#-trelis-voice-agent-launches-sub-1hr-service-with-072s-latency) | AI Organizations and Media |
+| 2026-12-22 | [Gemini Helium, Claude Opus 5.6, Claude Sonnet 5.6 live on OpenRead](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-300.md#-gemini-helium-claude-opus-56-claude-sonnet-56-live-on-openread) | AI Education |
+| 2026-12-22 | [Gemini Neon creates notofont, transcribes and deciphers ancient slabs](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-294.md#-gemini-neon-creates-notofont-transcribes-and-deciphers-ancient-slabs) | AI Consulting and Expertise |
+| 2026-12-22 | [GPT-Ada hand-built 100M-parameter model in 73 hours](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-290.md#-gpt-ada-hand-built-100m-parameter-model-in-73-hours) | Computer Vision and AI Applications |
+| 2026-12-22 | [Google Danny Sullivan on local visibility in AI search](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-267.md#-google-danny-sullivan-on-local-visibility-in-ai-search) | PR and Communications |
+| 2026-12-21 | [GPT-6.2 Cyber launch with 82.7% ACE benchmark](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-334.md#-gpt-62-cyber-launch-with-827-ace-benchmark) | AI Developer Tools |
+| 2026-12-21 | [Gemini, Genie, and Google Gemini models launched – new model releases](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-332.md#-gemini-genie-and-google-gemini-models-launched--new-model-releases) | CS Academics |
+| 2026-12-21 | [Gemini Live continues tasks after call, free on Android/iOS](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-292.md#-gemini-live-continues-tasks-after-call-free-on-androidios) | AI Artists and Creators |
+| 2026-12-21 | [Google 2026 year in review: research breakthroughs](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-288.md#-google-2026-year-in-review-research-breakthroughs) | AI in Enterprise Applications |
 | 2026-12-18 | [Gemini Helium matches Hydrogen with 40% fewer tokens](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-332.md#-gemini-helium-matches-hydrogen-with-40-fewer-tokens) | AI Developer Tools |
 | 2026-12-18 | [Gemini Helium launch announced, available today](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-331.md#-gemini-helium-launch-announced-available-today) | CS Academics |
 | 2026-12-18 | [Gemini Helium model launch delivers 2x faster coding turns](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-331.md#-gemini-helium-model-launch-delivers-2x-faster-coding-turns) | CS Academics |
@@ -95,14 +106,3 @@ Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 
 | 2026-11-14 | [Gemini builds agents from language, pairs with Skills](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-283.md#-gemini-builds-agents-from-language-pairs-with-skills) | Tech Infrastructure |
 | 2026-11-14 | [Gemini 4 Argon tops Video-Index at 80.4% as agent](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-276.md#-gemini-4-argon-tops-video-index-at-804-as-agent) | Computer Vision and AI Applications |
 | 2026-11-14 | [Gemma 4 12B scrapped encoder, study advises keep vision params skip pretraining](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-276.md#-gemma-4-12b-scrapped-encoder-study-advises-keep-vision-params-skip-pretraining) | Computer Vision and AI Applications |
-| 2026-11-14 | [Google AI Studio adds cloud credit claim for Pro/Ultra](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-250.md#-google-ai-studio-adds-cloud-credit-claim-for-proultra) | Spatial Computing |
-| 2026-11-13 | [Gemini 4 Hydrogen performance demo, faster than Gemini 3.8 Flash](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-278.md#-gemini-4-hydrogen-performance-demo-faster-than-gemini-38-flash) | AI for Content Creation and Marketing |
-| 2026-11-13 | [Belief Protocol – belief files for AI platforms](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-267.md#-belief-protocol--belief-files-for-ai-platforms) | Decentralized AI |
-| 2026-11-12 | [Gemini 4 Hydrogen - Search gets faster, smarter, visual](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-316.md#-gemini-4-hydrogen---search-gets-faster-smarter-visual) | CS Academics |
-| 2026-11-12 | [Gemini 4 Carbon builds 95% of stack in 2 days](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-304.md#-gemini-4-carbon-builds-95-of-stack-in-2-days) | AI Leaders and Thinkers |
-| 2026-11-12 | [Gemini 4 Hydrogen pricing: $1.50 per 1M tokens](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-298.md#-gemini-4-hydrogen-pricing-150-per-1m-tokens) | AI Organizations and Media |
-| 2026-11-12 | [Gemini 4 Hydrogen launch with pricing and benchmark results](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-291.md#-gemini-4-hydrogen-launch-with-pricing-and-benchmark-results) | AI in Healthcare and Science |
-| 2026-11-12 | [Gemini Hydrogen – successor to Gemini Flash announced](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-269.md#-gemini-hydrogen--successor-to-gemini-flash-announced) | AI in Real Estate and Property Tech |
-| 2026-11-12 | [Google AI Overviews move source icons to bottom](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-243.md#-google-ai-overviews-move-source-icons-to-bottom) | Tech Companies and News |
-| 2026-11-11 | [Gemini Decision 1 pricing and capabilities announced](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-315.md#-gemini-decision-1-pricing-and-capabilities-announced) | CS Academics |
-| 2026-11-11 | [Ploid — The Search Engine, Built for People launches digital footprint tool](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-307.md#-ploid--the-search-engine-built-for-people-launches-digital-footprint-tool) | Tech VIPs |

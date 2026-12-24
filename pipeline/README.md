@@ -26,12 +26,13 @@ flowchart TD
     C --> D["Batched commits to a run branch (1-8 digests each), merged by a pull request; the README category list refreshed"]
     D --> E["Topic pages, TIMELINE.md, signals and the weekly Hugging Face dataset"]
     D --> F["Blog: search index rebuilt, site built, pushed only if the build passes; the blog server picks it up"]
-    D --> G["Optional: DEV.to copies with the blog as canonical"]
 ```
 
 One `npm start` is one full run, start to finish. There is no scheduler: run it again, or schedule it with your OS, for the next batch. One run at a time (`.pipeline.lock`); Ctrl+C stops at the next step.
 
-**Search-first titles.** Titles open with the name a reader searches for; each digest's lead item becomes the page title, slug and DEV.to title.
+**Search-first titles.** Titles open with the name a reader searches for; each digest's lead item becomes the page title and slug.
+
+**Run report.** Every run counts what happened to each source: posts read, dropped as thin, duplicates, rejected with the gate's own reason text, written, queued, failed. The totals go out as one line at the end of the log, and the same numbers (plus the reasons, most frequent first) are written to `pipeline/data/run-report.json`, which is not committed. Compare that file between runs to see whether a change to the gates rejected more than before. `pipeline/src/utils/runReport.js` holds the counting; `generateMarkdownBatched` folds each folder's counts in as it finishes, and the run writes the file at the end.
 
 ## Requirements
 
@@ -71,10 +72,9 @@ Every setting is in [`.env.example`](.env.example) with a comment and a working 
 | `GITHUB_PAT`, `GITHUB_USERNAME`, `GITHUB_REPONAME` | The repository the briefings are committed to |
 | `KB_TOPICS` | On by default: at the end of a run, at most once a day, `topics/<slug>.md` (the newest 100 briefings per company or theme in `config/topics.js`, with an index at `topics/README.md`) and `TIMELINE.md` (model and product releases by month), committed on the run branch only when a page changed |
 | `HF_TOKEN`, `HF_DATASET`, `HF_DATASET_REPO` | On once `HF_TOKEN` (a Hugging Face write token) is set: when the last upload is 7+ days old, the repository is published as a dataset (one Parquet file and a card linking back to GitHub) |
-| `DEVTO_API_KEY`, `DEVTO_AUTO_PUBLISH` | DEV.to syndication |
 | `NVIDIA_API_KEY` | NVIDIA NIM (provider `nvidia`, and the fallback for `openrouter` and `claude`) |
 | `AUTHOR_NAME`, `AUTHOR_HANDLE`, `AUTHOR_EMAIL`, `AUTHOR_WEBSITE_URL` (and `AUTHOR_*_URL` links) | Your identity: commit author, article bylines and footers |
-| `CANONICAL_BASE_URL` | The blog's public address (articles link to it; DEV.to syndication needs it) |
+| `CANONICAL_BASE_URL` | The blog's public address (articles link to it) |
 
 ## Add-ons
 
@@ -98,7 +98,7 @@ where the add-on has any of:
 index.js, start-app.js   entry points: one run; the Chrome check before it (launch({ addon }) for wrappers)
 config/                  settings (config/index.js) and the topic pages' list (config/topics.js)
 src/services/            cron.js (the run), twitter.js (X lists), llm.js (writer + fact gates), github.js,
-                         kbTopics.js, signals.js, hfDataset.js, syndication.js, claude.js
+                         kbTopics.js, signals.js, hfDataset.js, claude.js
 src/utils/               helpers (logging, blog index), pageFetch, chromeLauncher
 scripts/                 pipeline-lock.js, seo-audit.mjs
 tests/                   node:test suites (offline; tests/_env.js isolates state)

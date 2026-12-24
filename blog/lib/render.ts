@@ -14,6 +14,17 @@ export const escapeHtml = (s: string) =>
 // marked has already entity-escaped alt/title text; only make sure it cannot leave the attribute.
 const attrSafe = (s: string | null | undefined) => String(s ?? '').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
+// marked escapes an autolink's href but not a [text](url) one: decode once so every link is escaped once below.
+const NAMED_ENTITIES = new Map([['amp', '&'], ['lt', '<'], ['gt', '>'], ['quot', '"'], ['apos', "'"]]);
+const decodeHtmlEntitiesOnce = (s: string | null | undefined): string =>
+  String(s ?? '').replace(/&(?:#(\d+)|#x([0-9a-f]+)|([a-z]+));/gi, (match, dec, hex, name) => {
+    if (dec || hex) {
+      const cp = parseInt(dec || hex, dec ? 10 : 16);
+      return Number.isFinite(cp) && cp >= 0 && cp <= 0x10ffff ? String.fromCodePoint(cp) : match;
+    }
+    return NAMED_ENTITIES.get(name.toLowerCase()) ?? match;
+  });
+
 // Digests are synthesized from scraped posts, so nothing in them is trusted: raw HTML is shown as
 // text, and links and images may only point at http(s), mailto, same-site paths or anchors.
 const SAFE_URL = /^(https?:\/\/|mailto:|\/(?!\/)|#)/i;
@@ -31,7 +42,7 @@ renderer.image = ({ href, title, text }) => {
 };
 renderer.link = function (this: InstanceType<typeof marked.Renderer>, { href, title, tokens }: Tokens.Link) {
   const inner = this.parser.parseInline(tokens);
-  const target = safeHref(href);
+  const target = safeHref(decodeHtmlEntitiesOnce(href));
   if (!target) return inner; // javascript:, data: and friends keep their text but lose the link
   const external = /^https?:\/\//i.test(target) && !target.startsWith('https://blogs.drix10.com');
   return `<a href="${escapeHtml(target)}"${external ? ' target="_blank" rel="noopener noreferrer" class="ext"' : ''}${title ? ` title="${attrSafe(title)}"` : ''}>${inner}</a>`;

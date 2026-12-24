@@ -14,7 +14,11 @@ export const metadata: Metadata = {
   },
 };
 
-export const revalidate = false;
+// Rebuilt at most once a day. isStale() reads the clock, so with a page built once and never revalidated the
+// "no newer briefings since then" note could only ever change on a deploy, while /api/signals works it out per
+// request and says stale: true. A daily rebuild keeps the page and the API agreeing without shipping the file data
+// to the browser.
+export const revalidate = 86400;
 
 // Four weekly counts as bars, oldest first; the text beside them carries the numbers.
 function WeekBars({ weeks }: { weeks: number[] }) {
@@ -136,7 +140,8 @@ export default function SignalsPage() {
           </li>
           <li>Shares, not raw counts, so a quiet week with fewer runs does not read as a fall.</li>
           <li>
-            The same data as JSON: <a href="/api/signals" className="link">/api/signals</a>.
+            The same data as JSON: <a href="/api/signals" className="link">/api/signals</a>, and each week&rsquo;s own
+            page, the last 12 weeks: <a href="/weekly" className="link">/weekly</a>.
           </li>
         </ul>
       </section>

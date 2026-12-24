@@ -40,7 +40,8 @@ test('a known topic serves RSS with the archive cache policy and its own channel
   assert.equal(res.headers.get('content-type'), 'application/xml');
   assert.equal(res.headers.get('cache-control'), 's-maxage=3600, stale-while-revalidate');
   const xml = await res.text();
-  assert.ok(xml.includes(`<link>https://github.com/Drix10/ai-resources/blob/main/topics/${topic.slug}.md</link>`));
+  assert.ok(xml.includes(`<link>${absolute(page)}</link>`), 'the channel link is the topic page, not the Markdown source');
+  assert.ok(!xml.includes('github.com/Drix10/ai-resources/blob/main/topics/'), 'no GitHub link is left in the channel');
   assert.ok(xml.includes('<atom:link href="' + absolute(page) + '/feed.xml"'));
   assert.ok(xml.includes('<item>'));
 });

@@ -52,6 +52,28 @@ export function getTopics(): TopicsFile | null {
   }
 }
 
+export interface TopicReference {
+  slug: string;
+  name: string;
+}
+
+// Index each exact GitHub briefing URL once so article pages can find their topics cheaply.
+const topicsByBriefing = new Map<string, TopicReference[]>();
+for (const topic of getTopics()?.topics ?? []) {
+  for (const item of topic.items) {
+    const matches = topicsByBriefing.get(item.briefing);
+    if (matches) {
+      if (!matches.some((match) => match.slug === topic.slug)) matches.push({ slug: topic.slug, name: topic.name });
+    } else {
+      topicsByBriefing.set(item.briefing, [{ slug: topic.slug, name: topic.name }]);
+    }
+  }
+}
+
+export function topicsFor(briefing: string): TopicReference[] {
+  return topicsByBriefing.get(briefing) ?? [];
+}
+
 // The count sentence the Markdown topic pages use: "All 23 briefings", "The 100 newest of 2,421 briefings", "The one briefing".
 export function topicSummary(shown: number, count: number): string {
   const which = shown >= count ? (count === 1 ? 'The one briefing' : `All ${count.toLocaleString('en-US')} briefings`) : `The ${shown.toLocaleString('en-US')} newest of ${count.toLocaleString('en-US')} briefings`;

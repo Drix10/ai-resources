@@ -163,7 +163,7 @@ const datasetCard = (rows, { now = new Date() } = {}) => {
   const newest = dates.length ? ` The newest dated briefing is from ${dates[dates.length - 1]}.` : "";
   const author = config.author.name || config.author.handle || config.github.owner;
   const repo = `${config.github.owner}/${config.github.repo}`;
-  const blog = config.syndication?.canonicalBaseUrl;
+  const blog = config.blog.canonicalBaseUrl;
   return `---
 license: cc-by-4.0
 language:

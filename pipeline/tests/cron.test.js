@@ -51,7 +51,6 @@ stub("src/services/llm.js", { beginRun: () => calls.push("llm-beginRun"), genera
 const hfRuns = [];
 stub("src/services/hfDataset.js", { runHfDataset: async (opts) => { calls.push("hf-dataset"); hfRuns.push(opts); if (state.hfFails) throw new Error("HF down"); return { skipped: "not due" }; } });
 stub("src/services/kbTopics.js", { runKbTopics: async () => { calls.push("kb-topics"); if (state.topicsFail) throw new Error("topics down"); return { skipped: "not due" }; } });
-stub("src/services/syndication.js", { processQueue: async () => { calls.push("syndication"); return null; } });
 const config = require("../config");
 config.folders = [{ name: "A" }, { name: "B" }, { name: "C" }, { name: "D" }];
 
@@ -100,8 +99,8 @@ test("a run commits, marks only the sources used, engages beside the articles an
   assert.equal(calls.filter((c) => c === "likes").length, 4, "likes after every article");
   assert.deepEqual(overlaps, [], "never two browser jobs on one site at once");
   assert.ok(xPasses.every((c) => c.twitter instanceof FakeTwitter && typeof c.halted === "function"), "passes get cron's own X session");
-  assert.ok(calls.includes("readme") && calls.includes("syndication"));
-  assert.ok(calls.indexOf("merge-run") < calls.indexOf("hf-dataset") && calls.indexOf("hf-dataset") < calls.indexOf("syndication"), "the weekly dataset step follows the run-branch merge");
+  assert.ok(calls.includes("readme"));
+  assert.ok(calls.indexOf("merge-run") < calls.indexOf("hf-dataset"), "the weekly dataset step follows the run-branch merge");
   assert.equal(calls.filter((c) => c === "hf-dataset").length, 1, "once per run");
   assert.ok(calls.indexOf("readme") < calls.indexOf("kb-topics") && calls.indexOf("kb-topics") < calls.lastIndexOf("merge-run"), "topic pages land on the run branch before its merge");
   assert.ok(calls.indexOf("merge-run") < calls.indexOf("init"), "an earlier run's leftover branch is merged before this run commits");
@@ -184,7 +183,7 @@ test("a failing Hugging Face upload or topic build never fails the run", { timeo
     const r = await cron.processAllFolders();
     assert.equal(r.ran, true);
     assert.ok(calls.includes("kb-topics") && calls.includes("merge-run"), "the run branch is still merged");
-    assert.ok(calls.includes("hf-dataset") && calls.includes("syndication"), "the rest of the run still happens");
+    assert.ok(calls.includes("hf-dataset"), "the rest of the run still happens");
   } finally {
     state.hfFails = false;
     state.topicsFail = false;
@@ -399,7 +398,7 @@ test("a failing add-on pass or cleanup never fails the run; without an add-on th
     const r = await cron.processAllFolders();
     assert.equal(r.ran, true);
     assert.equal(r.articles, 4);
-    assert.ok(calls.includes("hn") && calls.includes("syndication"), "the run goes on past the failed pass");
+    assert.ok(calls.includes("hn"), "the run goes on past the failed pass");
     assert.ok(!fs.existsSync(LOCK), "lock released after a failed cleanup");
   } finally {
     state.hnFails = false;

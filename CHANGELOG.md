@@ -11,16 +11,18 @@ What changed for people who use the data: the API, the MCP server, the digests a
 - Per-category RSS feeds at `/categories/<slug>/feed.xml`; `/sitemap.xml` is a single cached route; unknown `/og/<slug>` pages are a 404.
 - Search matches the start of words (`agent` finds `agents`).
 
-### MCP server (not yet released; npm has 1.3.0)
+### MCP server 1.4.0
+- New tool `weekly(weeks?)` reading the last 1-12 weeks (default 4) from `signals/history.json`.
 - New tools `topic(name)` and `timeline(month?)`. A topic can be named as on the site ("Mistral AI") or by slug.
-- `latest`, `search_briefings` and `latest_by_company` pass through `page`, `until` and `source`; `trending` takes a category.
-- A stalled response body is retried, and the request timeout is configurable.
+- `latest`, `search_briefings` and `latest_by_company` accept `page`. Only `latest` and `search_briefings` accept `until` and `source`. `trending` takes a category.
+- `topic`, `timeline`, `weekly` and `get_briefing` for a digest retry a busy GitHub (429, 5xx, timeouts) and reuse the cache, like the API tools.
+- A stalled response body is retried. When embedding the server, use `createServer({ timeoutMs })` to change the request timeout. The CLI uses the 10-second default.
 
 ### Pipeline
 - The fact gate accepts number words, multipliers, `v`-prefixed versions and unit spellings, and checks months named in a briefing against its source.
 - Briefing numbers continue past every run branch, and the branch list is fetched once per batch.
 - A page declared windows-1252 is decoded correctly on Node 20.
-- The DEV.to key is checked once per pass.
+- DEV.to cross-posting is removed: the pipeline no longer queues or posts copies (`DEVTO_API_KEY`, `DEVTO_AUTO_PUBLISH` and `SYNDICATION_QUEUE_PATH` are gone; `config.syndication` is now `config.blog`).
 - Each X list is read back to its last finished read (36 hours the first time), not just its newest 40 posts, and the best posts of that whole window are picked. A folder with too few good posts keeps them for the next run instead of skipping them.
 - A list read that stops early because X stopped loading no longer moves the read window past the posts it missed, and sources the writer lost to a network error are read and tried again next run.
 - Topic pages and the timeline come out the same whatever order the archive is read in.

@@ -19,15 +19,18 @@ const post = (id) => ({
   links: [], images: [], truncated: false, isAd: false, isReply: false,
 });
 
-// A list that loads `perScroll` more posts each time it is scrolled, like X's timeline; counts the reads.
-function scrollingDriver(posts, perScroll = 8) {
+// A list that loads `perScroll` more posts every `stepsPerLoad` scrolls, like X's timeline (tall posts take
+// several steps); counts the reads. The end check is true once every post is on screen.
+function scrollingDriver(posts, perScroll = 8, stepsPerLoad = 1) {
   let shown = perScroll;
+  let steps = 0;
   const driver = {
     reads: 0,
     wait: async () => true,
     executeScript: async (script) => {
       if (typeof script === "function") { driver.reads++; return posts.slice(Math.max(0, shown - perScroll * 2), shown); }
-      shown += perScroll; // the scroll
+      if (String(script).includes("scrollHeight")) return shown >= posts.length;
+      if (++steps % stepsPerLoad === 0) shown += perScroll; // the scroll
       return undefined;
     },
   };
@@ -140,7 +143,7 @@ test("a list that stops loading before the last read is reported as an incomplet
     // 90 posts since the last read, but X never shows more than the first 24 (it stalls).
     const since = Array.from({ length: 90 }, (_, i) => post(idAt(now - (i + 1) * 13 * 60000)));
     const shown = since.slice(0, 24);
-    service.driver = { wait: async () => true, executeScript: async (s) => (typeof s === "function" ? shown : undefined) };
+    service.driver = { wait: async () => true, executeScript: async (s) => (typeof s === "function" ? shown : String(s).includes("scrollHeight") ? true : undefined) };
     await service.findContent("AI Developer Tools", { lastRead: new Date(now - 20 * HOUR).toISOString() });
     assert.equal(service.lastReadComplete, false);
 
@@ -178,6 +181,24 @@ test("fetchTweets reads a list back to its saved read and keeps the read pending
     assert.equal(pending.complete, true);
     assert.equal(pending.backTo, readBackTo("2026-12-19T06:00:00.000Z"));
     assert.deepEqual(loadListReads(service.listReadsPath), { 555: "2026-12-19T06:00:00.000Z" }, "nothing saved before cron settles it");
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true });
+  }
+});
+
+test("tall posts that take several steps each do not end the read before the end of the timeline", async () => {
+  const dir = tmpDir();
+  try {
+    const service = new TwitterService({ storePath: path.join(dir, "ids.json") });
+    const now = Date.now();
+    // Four more posts on screen every 10th step: nine steps in a row with nothing new, mid-page.
+    const since = Array.from({ length: 4 }, (_, i) => post(idAt(now - (i + 1) * 13 * 60000)));
+    const before = Array.from({ length: 12 }, (_, i) => post(idAt(now - 21 * HOUR - i * 60000)));
+    const driver = scrollingDriver([...since, ...before], 4, 10);
+    service.driver = driver;
+    await service.findContent("AI Developer Tools", { lastRead: new Date(now - 20 * HOUR).toISOString() });
+    assert.equal(service.lastReadComplete, true, "read back to the last read");
+    assert.ok(driver.reads < 60, "by reaching it, not by the scroll cap");
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });
   }

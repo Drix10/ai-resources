@@ -102,7 +102,7 @@ test('search matches the start of words, not the inside of them', async () => {
   assert.ok(robots.total > substring * 0.9, `robot finds ${robots.total} of ${substring} briefings that contain it`);
 });
 
-test('until is inclusive, a reversed range is empty, and an invalid until is a 400', async () => {
+test('until is inclusive, a reversed range is a 400, and an invalid until is a 400', async () => {
   const sample = index.articles[0];
   const sameDay = await GET(req(`?since=${sample.date}&until=${sample.date}&limit=100`));
   assert.equal(sameDay.status, 200);
@@ -113,9 +113,9 @@ test('until is inclusive, a reversed range is empty, and an invalid until is a 4
   const maxDate = index.articles.reduce((max, a) => (a.date > max ? a.date : max), '');
   const minDate = index.articles.reduce((min, a) => (a.date < min ? a.date : min), '9999-99-99');
   const reversed = await GET(req(`?since=${maxDate}&until=${minDate}&limit=100`));
-  assert.equal(reversed.status, 200);
+  assert.equal(reversed.status, 400);
   const reversedBody = await reversed.json();
-  assert.equal(reversedBody.total, 0);
+  assert.match(reversedBody.error, /since is after until/);
   assert.deepEqual(reversedBody.items, []);
 
   for (const until of ['2026-02-30', '2026-1-5', 'not-a-date']) {

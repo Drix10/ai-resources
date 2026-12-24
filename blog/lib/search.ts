@@ -1,5 +1,5 @@
 import { getAllArticles, getAllCategories, type ArticleSummary } from './markdown';
-import { searchTerms } from './terms';
+import { searchTerms, termTokens } from './terms';
 import { paginate } from './paging';
 import { findCategory, isRealDate, normalizeSourceHandle } from './filters';
 import { sourceHandlesOf } from './api';
@@ -50,9 +50,11 @@ export function searchArticles({ q = '', category = '', sort = 'newest', page = 
   }
   if (terms?.length) {
     list = list.filter((a) => {
-      const hay = (a.searchKeywords || `${a.title} ${a.category} ${a.description}`).toLowerCase();
+      // The generated keywords are already stripped to letters and digits, so the fields that keep their
+      // punctuation are added back: that is what lets a symbol name survive as a token ("C++" is "cplusplus").
+      const hay = `${a.searchKeywords || `${a.title} ${a.category} ${a.description}`} ${a.title} ${a.description} ${(a.items || []).join(' ')}`;
       // A term matches the start of a word ("robot" finds robots and robotics, "arm" does not find pharmacology).
-      const tokens = hay.split(/[^a-z0-9]+/).filter(Boolean);
+      const tokens = termTokens(hay);
       return terms.every((t) => tokens.some((k) => k.startsWith(t)));
     });
   }

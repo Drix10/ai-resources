@@ -47,7 +47,49 @@ const writeState = (state) => {
 const lead = (row) => `${row.title}\n${String(row.text || "").split(/\n\s*\n/)[0]}`;
 const matches = (topic, text) => topic.match.test(text);
 
-const isRelease = (row, topics = TOPICS) => RELEASE_RE.test(row.title) && (VERSIONED_RE.test(row.title) || topics.some((t) => t.lab && matches(t, row.title)));
+// A release word can appear in a headline that is not a release: "Release Q&A", "release notes" and
+// "release schedule" talk about one, "December 14 release" and "2026 release" date one that already
+// happened, and "in 2026 releases" counts them.
+const RELEASE_WORD = new RegExp(RELEASE_RE.source, "gi");
+const NOTE_AFTER = /^\s*(?:notes?|q&a|qa|livestream|live stream|webinar|schedule|date|calendar|plan|roadmap|window|candidate|party)\b/i;
+const MONTH_NAME = "(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)";
+const DATED_BEFORE = new RegExp(`(?:\\b${MONTH_NAME}\\.?\\s+\\d{1,2}\\b|\\b(?:19|20)\\d{2}\\b|\\b\\d{1,2}\\s+${MONTH_NAME})[^\\p{L}\\p{N}]*$`, "iu");
+const COUNTED_BEFORE = /(?:#\s?\d[\d,]*|(?<![\d.])\b\d[\d,]*)\s*$/;
+const NAMED_NUMBER_BEFORE = /\p{Lu}[\p{L}\p{N}-]*\s+\d[\d,]*\s*$/u;
+// A named thing with a version, integer or not: what came out, ahead of the release word.
+const VERSIONED_NAME_RE = /\b[A-Z][\w-]*[ -]v?\d+(?:\.\d+)?\b/;
+
+// Where the headline states a release, or -1 when every release word is a note, a date or a count.
+const releaseIndex = (title) => {
+  RELEASE_WORD.lastIndex = 0;
+  let match;
+  while ((match = RELEASE_WORD.exec(title))) {
+    const after = title.slice(match.index + match[0].length);
+    const before = title.slice(0, match.index);
+    // Only the nouns take a note after them ("Release Notes", "launch date"); "introduces Notes" is a product.
+    if (/^(?:release|launch)$/i.test(match[0]) && NOTE_AFTER.test(after)) continue;
+    if (DATED_BEFORE.test(before)) continue;
+    // "12 releases" is a count; "Llama 4 releases" is a model and its version.
+    if (/^releases$/i.test(match[0]) && COUNTED_BEFORE.test(before) && !NAMED_NUMBER_BEFORE.test(before)) continue;
+    return match.index;
+  }
+  return -1;
+};
+
+// A lab named only after the release word is usually the object of the release, not its subject
+// ("Polymarket launches pricing for Nvidia H100 to 2028"). A passive agent still counts as the subject
+// ("GR00T 2 released by NVIDIA"), and so does anything named before the release word.
+const OBJECT_AFTER = /\b(?:for)\s+([^,;]{0,40})/i;
+
+const isRelease = (row, topics = TOPICS) => {
+  const index = releaseIndex(row.title);
+  if (index < 0) return false;
+  if (!VERSIONED_RE.test(row.title) && !topics.some((t) => t.lab && matches(t, row.title))) return false;
+  const before = row.title.slice(0, index);
+  if (VERSIONED_NAME_RE.test(before) || topics.some((t) => t.lab && matches(t, before))) return true;
+  const object = OBJECT_AFTER.exec(row.title.slice(index));
+  return !(object && topics.some((t) => t.lab && matches(t, object[1])));
+};
 
 // Dated rows newest first, then undated ones by digest number (newer within a category), one row per headline.
 // The order is total (ties end on the row's own link), so the pages do not change with the order rows are read in.
@@ -99,33 +141,67 @@ const indexPage = (pages) => [
   "",
 ].join("\n");
 
-// Two release headlines within three days are one story when most of the shorter one's words are in the other,
-// and so is every number or version ("GPT-6.2" and "GPT-6.3" stay apart) and every capitalised word ("Claude Code"
-// and "Claude Cowork" stay apart).
+// Two release headlines within three days are one story when most of the shorter one's words are in the other.
+// Numbers and versions must match exactly ("GPT-6.2" and "GPT-6.3", "Fern 0.1" and "Fern 0.2" stay apart); a name
+// only one headline carries ("...announced by Google" against "...announced, available today") does not keep two
+// headlines about one launch apart.
+const RELEASE_FORMS = new Set(["release", "released", "releases", "releasing", "releas"]);
 const storyWords = (title) => {
   const all = new Set();
   const names = new Set();
-  for (const raw of String(title).split(/[^\p{L}\p{N}.-]+/u)) {
+  const versions = new Set();
+  const attributed = new Set();
+  const parts = String(title).split(/[^\p{L}\p{N}.-]+/u);
+  for (let i = 0; i < parts.length; i += 1) {
+    const raw = parts[i];
     let w = raw.replace(/^[.-]+|[.-]+$/g, "").toLowerCase();
     if (w.length < 3 && !/\d/.test(w)) continue;
-    if (w.length > 4 && !/\d/.test(w)) w = w.replace(/(ing|ed|es|s)$/, "");
+    // "release" and "released" are the same word: the generic stemmer leaves the first one alone.
+    if (RELEASE_FORMS.has(w)) w = "releas";
+    else if (w.length > 4 && !/\d/.test(w)) w = w.replace(/(ing|ed|es|s)$/, "");
     all.add(w);
     if (/^\p{Lu}/u.test(raw) || /\d/.test(w)) names.add(w);
+    // "...announced by Google": who it came from is attribution, not what the headline is about.
+    if (i > 0 && /^(by|via|from)$/i.test(parts[i - 1])) attributed.add(w);
   }
-  return { all, names };
+  // "Opus 5.6", "GPT-6.2 Sol", "Gemini 4 Carbon": a capitalised name, its version and any name after it. Two headlines that share
+  // one are the same launch however the rest of the words differ. Only the headline's subject counts (the names it
+  // opens with, up to the first lower-case word but "and"), so "...release with Mistral Large 4" is not that launch.
+  const subject = [];
+  for (const t of String(title).split(/\s+/)) {
+    if (/^\p{Ll}/u.test(t) && t !== "and") break;
+    subject.push(t);
+  }
+  for (const m of subject.join(" ").matchAll(/(\p{Lu}[\p{L}\p{N}]*)(?:\s+v?|-)(\d+(?:\.\d+)*)((?:\s+\p{Lu}[\p{L}\p{N}-]*)*)/gu)) {
+    versions.add(`${m[1]} ${m[2]}${m[3]}`.toLowerCase().replace(/\s+/g, " "));
+  }
+  // "Gemini Helium launch", "Gemini Helium model rolls out": a headline that opens with a name of two or more
+  // capitalised words and then the launch itself is that product's launch, version number or not.
+  const launch = String(title).match(/^((?:\p{Lu}[\p{L}\p{N}-]*\s+){1,4}\p{Lu}[\p{L}\p{N}-]*)\s+(?:(?:model|app)\s+)?(?:launch|launches|launched|release|released|releases|rolls out|is out|is live|goes live)\b/u);
+  if (launch) versions.add(launch[1].toLowerCase().replace(/\s+/g, " "));
+  return { all, names, versions, attributed };
 };
 const sameStory = (a, b) => {
   if (Math.abs(Date.parse(a.date) - Date.parse(b.date)) > 3 * 24 * 3600 * 1000) return false;
+  // The same versioned name within a few days is the same release.
+  if ([...a.words.versions].some((v) => b.words.versions.has(v))) return true;
   const [small, big] = [a.words, b.words].sort((x, y) => x.all.size - y.all.size);
   if (small.all.size < 3) return false;
   const shared = [...small.all].filter((w) => big.all.has(w));
-  return shared.length >= 0.6 * small.all.size && [...small.names].every((w) => big.all.has(w));
+  // Every name in the shorter headline must be in the other, except the one it credits ("by Google"): that is
+  // attribution, not a different product. A name it does not credit keeps them apart ("Claude Code"/"Claude Cowork").
+  // A credit only stands in when the other headline credits nobody else ("by OpenAI" against "by Google" stays apart).
+  const creditsOther = [...big.attributed].some((w) => !small.all.has(w));
+  return shared.length >= 0.6 * small.all.size && [...small.names].every((w) => big.all.has(w) || (small.attributed.has(w) && !creditsOther));
 };
 const oneLinePerStory = (rows, max) => {
   const kept = [];
   for (const r of rows) {
     const entry = { ...r, words: storyWords(r.title) };
-    if (!kept.some((k) => sameStory(entry, k))) kept.push(entry);
+    // Rows come newest first: an older row of a kept story replaces it, so a release is listed on the day it shipped.
+    const at = kept.findIndex((k) => sameStory(entry, k));
+    if (at === -1) kept.push(entry);
+    else if (entry.date < kept[at].date) kept[at] = entry;
     if (kept.length >= max) break;
   }
   return kept;
@@ -235,4 +311,4 @@ const runKbTopics = async ({ shouldStop = () => false, now = new Date() } = {}) 
   return { built: true, files: files.length, changed: changed.length };
 };
 
-module.exports = { runKbTopics, buildPages, isRelease, newestFirst, RELEASE_RE, _steps: steps };
+module.exports = { runKbTopics, buildPages, isRelease, newestFirst, RELEASE_RE, sameStory, storyWords, _steps: steps };

@@ -1,11 +1,18 @@
 # Amazon & AWS
 
-Amazon, AWS, Bedrock and Alexa. The 100 newest of 429 briefings that mention it, from every category, newest first.
+Amazon, AWS, Bedrock and Alexa. The 100 newest of 436 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-23 | [Jetson Orin and Jetson Thor found in Iranian drones](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-324.md#-jetson-orin-and-jetson-thor-found-in-iranian-drones) | Tech VIPs |
+| 2026-12-23 | [SGLang supports Amazon-FAR Ora with 30 Hz robot control](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-304.md#-sglang-supports-amazon-far-ora-with-30-hz-robot-control) | AI and Robotics Applications |
+| 2026-12-23 | [Meta seeding 82 TiB pirated books via Anna's Archive](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-293.md#-meta-seeding-82-tib-pirated-books-via-annas-archive) | AR VR Companies and Development |
+| 2026-12-23 | [Coinbase says cracking one Bitcoin key needs AWS 35 years](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-281.md#-coinbase-says-cracking-one-bitcoin-key-needs-aws-35-years) | Crypto and Web3 |
+| 2026-12-22 | [Treg in /last30days adds live Amazon & LinkedIn data, 4,400 points](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-335.md#-treg-in-last30days-adds-live-amazon--linkedin-data-4400-points) | AI Developer Tools |
+| 2026-12-22 | [Anthropic employees have given Congress $7,550,361 since 2025](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-284.md#-anthropic-employees-have-given-congress-7550361-since-2025) | The Exponential Future |
+| 2026-12-21 | [Instinct Amazon integration adds sponsored product ads](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-287.md#-instinct-amazon-integration-adds-sponsored-product-ads) | Founders and Entrepreneurs |
 | 2026-12-18 | [Zipline and Amazon sign contract for autonomous delivery](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-322.md#-zipline-and-amazon-sign-contract-for-autonomous-delivery) | Tech VIPs |
 | 2026-12-18 | [Zipline partners with Amazon for same-day deliveries](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-286.md#-zipline-partners-with-amazon-for-same-day-deliveries) | Founders and Entrepreneurs |
 | 2026-12-16 | [MrBeast builds multi-billion-dollar media and CPG empire](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-322.md#-mrbeast-builds-multi-billion-dollar-media-and-cpg-empire) | VC Firms |
@@ -99,10 +106,3 @@ Amazon, AWS, Bedrock and Alexa. The 100 newest of 429 briefings that mention it,
 | 2026-09-18 | [Autonomous Excavators and AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-244.md#-autonomous-excavators-and-ai) | AI Driven Vehicles and Transportation |
 | 2026-09-18 | [Tech History - Amazon's Infrastructure Strategy](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-234.md#-tech-history---amazons-infrastructure-strategy) | Crypto and Web3 |
 | 2026-09-18 | [Quantum Security](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-217.md#-quantum-security) | Quantum Computing |
-| 2026-09-18 | [300 MW Data Center in Greece](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-216.md#-300-mw-data-center-in-greece) | Quantum Computing |
-| 2026-09-17 | [Procurement - PunchOut Integration](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-242.md#-procurement---punchout-integration) | AI in Real Estate and Property Tech |
-| 2026-09-16 | [Tech News - Amazon Leo and Arianespace Ariane 6](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-280.md#-tech-news---amazon-leo-and-arianespace-ariane-6) | CS Academics |
-| 2026-09-14 | [Security - Serverless Framework](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-210.md#-security---serverless-framework) | Cybersecurity and Tech |
-| 2026-09-13 | [Seamless Scaling](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-263.md#-seamless-scaling) | AI Developer Tools |
-| 2026-09-13 | [Debian 13 Image Comparison](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-245.md#-debian-13-image-comparison) | AI Powered Film and Media |
-| 2026-09-08 | [Venture Capital - AWS Credits and Acceleration](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-257.md#-venture-capital---aws-credits-and-acceleration) | VC Firms |

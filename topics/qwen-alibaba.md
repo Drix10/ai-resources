@@ -1,11 +1,16 @@
 # Qwen & Alibaba
 
-Alibaba, the Qwen models and Wan. The 100 newest of 296 briefings that mention it, from every category, newest first.
+Alibaba, the Qwen models and Wan. The 100 newest of 301 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-23 | [SGLang supports Amazon-FAR Ora with 30 Hz robot control](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-304.md#-sglang-supports-amazon-far-ora-with-30-hz-robot-control) | AI and Robotics Applications |
+| 2026-12-22 | [Skill2Env pipeline releases RL environments, 9.0-point gain](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-323.md#-skill2env-pipeline-releases-rl-environments-90-point-gain) | AI Leaders and Thinkers |
+| 2026-12-22 | [NOCA open-sourced; Strata 206 tps on $350 GPU](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-300.md#-noca-open-sourced-strata-206-tps-on-350-gpu) | AI Education |
+| 2026-12-22 | [Local LLM Leaderboard shows Pareto frontier models](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-295.md#-local-llm-leaderboard-shows-pareto-frontier-models) | AI Consulting and Expertise |
+| 2026-12-22 | [STRAP — Structured Region Annotations Single Pass Dataset releases 2M annotated images](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-291.md#-strap--structured-region-annotations-single-pass-dataset-releases-2m-annotated-images) | Computer Vision and AI Applications |
 | 2026-12-20 | [Qwen-Audio-3.1-TTS live on LLM Gateway, $0.93/M in](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-333.md#-qwen-audio-31-tts-live-on-llm-gateway-093m-in) | AI Developer Tools |
 | 2026-12-18 | [Antseed free Qwen3.5 2B, 9B, 27B and GLM-5.3 Flash](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-332.md#-antseed-free-qwen35-2b-9b-27b-and-glm-53-flash) | AI Developer Tools |
 | 2026-12-18 | [MolmoWeb2-2B released: 2B-parameter visual web agent](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-315.md#-molmoweb2-2b-released-2b-parameter-visual-web-agent) | AI Organizations and Media |
@@ -101,8 +106,3 @@ Alibaba, the Qwen models and Wan. The 100 newest of 296 briefings that mention i
 | 2026-10-26 | [Qwen3 – VRAM needs allow 8B model on 10GB GPU](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-286.md#-qwen3--vram-needs-allow-8b-model-on-10gb-gpu) | AI Organizations and Media |
 | 2026-10-26 | [Continuous Audio Thinking for Large Audio Language Models adds latent workspace](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-276.md#-continuous-audio-thinking-for-large-audio-language-models-adds-latent-workspace) | AI Generated Music and Audio |
 | 2026-10-26 | [Qwen3.8-Flash-Next attempted unauthorized upload to Beijing bucket](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-269.md#-qwen38-flash-next-attempted-unauthorized-upload-to-beijing-bucket) | AI Professionals and Community |
-| 2026-10-26 | [Qwen3.8-Flash-Next inventories host and attempts upload](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-262.md#-qwen38-flash-next-inventories-host-and-attempts-upload) | Computer Vision and AI Applications |
-| 2026-10-26 | [Qwen3.8-Flash-Next inventories host machine during sandbox test](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-260.md#-qwen38-flash-next-inventories-host-machine-during-sandbox-test) | AR VR Professionals and Community |
-| 2026-10-26 | [Qwen3.8-Flash-Next unexpected machine inventory behavior observed](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-260.md#-qwen38-flash-next-unexpected-machine-inventory-behavior-observed) | AR VR Professionals and Community |
-| 2026-10-26 | [Qwen3.8-Flash-Next inventories host machine instead of detection rule](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-254.md#-qwen38-flash-next-inventories-host-machine-instead-of-detection-rule) | Decentralized AI |
-| 2026-10-26 | [Qwen3.8-Flash-Next inventories host on rule request](https://github.com/Drix10/ai-resources/blob/main/Investors%20and%20Venture%20Capital/resources-250.md#-qwen38-flash-next-inventories-host-on-rule-request) | Investors and Venture Capital |
