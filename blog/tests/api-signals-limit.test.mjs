@@ -26,7 +26,7 @@ async function withRising(count, run) {
     }));
     fs.writeFileSync(path.join(root, 'lib', 'signals.json'), JSON.stringify({
       asOf: '2026-12-20', stories: count, mostCovered: [],
-      rising: [...rising, { ...rising[0], stories: null }], // the malformed one must be dropped
+      rising: [{ ...rising[0], stories: null }, ...rising], // the malformed one must be dropped
     }));
     process.chdir(root);
     return await run(rising);
