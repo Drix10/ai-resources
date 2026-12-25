@@ -171,3 +171,8 @@ test('every real digest renders safely with unique anchors', { skip: !existsSync
   }
   assert.ok(files > 0);
 });
+
+test('h2 headings carry the anchor a post links to in its own table of contents', () => {
+  const out = html("## Growing to $15,000 ARR\n\n## Learnings & Takeaways\n\n## What's *Next*?\n");
+  for (const id of ['growing-to-15000-arr', 'learnings--takeaways', 'whats-next']) assert.ok(out.includes(`<h2 id="${id}">`), id);
+});

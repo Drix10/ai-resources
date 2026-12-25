@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import BriefingList from '@/components/BriefingList';
+import Page from '@/components/Page';
 import { briefingHref } from '@/lib/signals';
 import { SITE_URL, PERSON_ID, absolute } from '@/lib/site';
 import { groupByMonth } from '@/lib/timeline';
@@ -15,8 +17,6 @@ export const metadata: Metadata = {
 };
 
 export const revalidate = false;
-
-const day = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
 
 // A release links to its own briefing page when the blog has it, and to GitHub when it does not.
 const itemUrl = (item: { date: string; title: string; category: string; briefing: string }) => {
@@ -55,32 +55,31 @@ export default function TimelinePage() {
   };
 
   return (
-    <div className="max-w-[54rem]">
+    <Page
+      title="AI release timeline"
+      lead={
+        groups.length ? (
+          <>
+            Model and product releases, newest first. Pick one to read its briefing, or follow them all by{' '}
+            <a href="/timeline/feed.xml" className="link">
+              RSS
+            </a>
+            .
+          </>
+        ) : (
+          'No releases available yet.'
+        )
+      }
+    >
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(pageSchema) }} />
-      <h1 className="display text-[clamp(2.4rem,7vw,4.5rem)] font-bold leading-[1.02] text-ink">AI release timeline</h1>
-      <p className="mt-5 font-serif text-[1.25rem] leading-[1.6] text-body">
-        {groups.length ? 'Model and product releases, newest first. Select a release to read its briefing.' : 'No releases available yet.'}
-      </p>
-
       {groups.map(({ label, items }) => (
-        <section key={label} className="mt-10">
-          <h2 className="display border-b border-rule pb-3 text-2xl font-semibold text-ink">{label}</h2>
-          <ul>
-            {items.map(({ date, title, category, briefing }) => (
-              <li key={briefing} className="break-words border-b border-rule/80 py-4">
-                <time dateTime={date} className="whitespace-nowrap text-sm tabular-nums text-faint">{day.format(new Date(date))}</time>
-                {' · '}
-                <a className="font-medium text-ink hover:text-accent hover:underline"
-                  href={briefingHref({ briefing, category, headline: title, date, url: briefing })}>
-                  {title}
-                </a>
-                {' · '}
-                <span className="text-sm text-faint">{category}</span>
-              </li>
-            ))}
-          </ul>
+        <section key={label} className="mt-16 grid gap-x-14 gap-y-5 first-of-type:mt-0 lg:grid-cols-[13rem_minmax(0,1fr)]">
+          <div>
+            <h2 className="text-[1.5rem] leading-tight tracking-[-0.025em] lg:sticky lg:top-28">{label}</h2>
+          </div>
+          <BriefingList items={items} />
         </section>
       ))}
-    </div>
+    </Page>
   );
 }

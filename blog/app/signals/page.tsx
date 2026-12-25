@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { briefingHref, getSignals, isStale, type RisingSignal } from '@/lib/signals';
+import Page from '@/components/Page';
+import SignalPanel from '@/components/SignalPanel';
+import { getSignals, isStale } from '@/lib/signals';
 import { absolute } from '@/lib/site';
-import { formatDate } from '@/lib/markdown';
 import { searchUrl } from '@/lib/url';
 
 export const metadata: Metadata = {
@@ -20,15 +21,15 @@ export const metadata: Metadata = {
 // to the browser.
 export const revalidate = 86400;
 
-// Four weekly counts as bars, oldest first; the text beside them carries the numbers.
+// Four weekly counts as bars, oldest first; the text beside them carries the number.
 function WeekBars({ weeks }: { weeks: number[] }) {
   const max = Math.max(1, ...weeks);
   return (
-    <span className="inline-flex h-5 items-end gap-[3px] align-middle" aria-hidden="true">
+    <span className="inline-flex h-5 items-end gap-[3px]" aria-hidden="true">
       {weeks.map((w, i) => (
         <span
           key={i}
-          className={`w-[6px] rounded-[1px] ${i === weeks.length - 1 ? 'bg-ink' : 'bg-faint'}`}
+          className={`w-1.5 ${i === weeks.length - 1 ? 'bg-accent' : 'bg-faint/50'}`}
           style={{ height: `${Math.max(2, Math.round((w / max) * 20))}px` }}
         />
       ))}
@@ -36,115 +37,84 @@ function WeekBars({ weeks }: { weeks: number[] }) {
   );
 }
 
-function SignalCard({ s }: { s: RisingSignal }) {
-  return (
-    <article className="mt-8 border-t border-rule pt-6">
-      <h3 className="display text-[1.5rem] font-semibold leading-tight text-ink">
-        <Link href={searchUrl({ q: s.name })} className="link">{s.name}</Link>
-        {s.stage === 'new' && (
-          <span className="ml-3 align-middle text-[0.75rem] font-semibold uppercase tracking-wide text-faint">new</span>
-        )}
-      </h3>
-      <p className="mt-2 flex flex-wrap items-center gap-x-3 gap-y-1 text-[0.9375rem] text-faint">
-        <WeekBars weeks={s.weeks} />
-        <span>
-          {s.stories} stories this week · usually {s.expected} · {s.accounts} accounts · weeks {s.weeks.join(' → ')}
-        </span>
-      </p>
-      <ul className="mt-3 space-y-2">
-        {s.samples.map((x, i) => (
-          <li key={i} className="font-serif text-[1.0625rem] leading-[1.55] text-body">
-            <span className="text-faint">{formatDate(x.date)} · </span>
-            <Link href={briefingHref(x)} className="link">
-              {x.headline}
-            </Link>
-            {x.url && (
-              <>
-                {' '}
-                <a href={x.url} target="_blank" rel="noopener noreferrer" className="text-[0.875rem] text-faint hover:text-ink">
-                  post ↗
-                </a>
-              </>
-            )}
-          </li>
-        ))}
-      </ul>
-    </article>
-  );
-}
-
 export default function SignalsPage() {
   const file = getSignals();
 
   return (
-    <div>
-      <header className="max-w-[44rem]">
-        <h1 className="display text-[clamp(2.4rem,7vw,4.5rem)] font-bold leading-[1.02] text-ink">Signals</h1>
-        <p className="mt-5 max-w-[54ch] font-serif text-[1.25rem] leading-[1.6] text-body">
-          What is accelerating in AI: the names covered well above their usual level this week, counted from the
-          briefing archive and updated every day. Counts, not predictions, and nothing here is written by a model.
-        </p>
-        {file && (
-          <p className="mt-2 text-[0.9375rem] text-faint">
-            Week to {formatDate(file.asOf)} · {file.stories.toLocaleString('en-US')} stories
-            {isStale(file.asOf) && ' · no newer briefings since then, so these are that week’s signals'}
-          </p>
-        )}
-      </header>
-
-      {!file ? (
-        <p className="mt-12 max-w-[54ch] font-serif text-[1.1875rem] leading-[1.6] text-body">
-          The first signals appear after the next daily build.
-        </p>
-      ) : (
+    <Page
+      title="Signals"
+      lead={
         <>
-          <section className="mt-12">
-            <h2 className="display text-[1.125rem] font-semibold uppercase tracking-wide text-ink">Rising</h2>
-            {file.rising.length ? (
-              file.rising.map((s) => <SignalCard key={s.name} s={s} />)
-            ) : (
-              <p className="mt-4 max-w-[54ch] font-serif text-[1.0625rem] leading-[1.6] text-body">
-                Nothing is covered well above its usual level this week.
-              </p>
-            )}
-          </section>
-
-          {file.mostCovered.length > 0 && (
-            <section className="mt-12 border-t border-rule pt-8">
-              <h2 className="display text-[1.125rem] font-semibold uppercase tracking-wide text-ink">Most covered this week</h2>
-              <ul className="mt-4 max-w-[40rem] divide-y divide-rule">
-                {file.mostCovered.map((m) => (
-                  <li key={m.name} className="flex items-center justify-between gap-4 py-2 text-[1rem] text-body">
-                    <Link href={searchUrl({ q: m.name })} className="link font-medium text-ink">{m.name}</Link>
-                    <span className="flex items-center gap-3 text-[0.9375rem] text-faint">
-                      <WeekBars weeks={m.weeks} />
-                      {m.stories} stories
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
+          The names covered well above their usual level this week, counted from the briefing archive every day. Counts, not predictions, and nothing here is written by a model.
+          {!file && ' The first signals appear after the next daily build.'}
+          {file && !file.rising.length && ' Nothing is covered well above its usual level this week.'}
+          {file && isStale(file.asOf) && ' There are no newer briefings since then, so these are that week’s signals.'}
         </>
-      )}
-
-      <section className="mt-12 border-t border-rule pt-8">
-        <h2 className="display text-[1.125rem] font-semibold uppercase tracking-wide text-ink">Method</h2>
-        <ul className="mt-3 max-w-[54ch] list-disc space-y-2 pl-5 font-serif text-[1.0625rem] leading-[1.6] text-body">
-          <li>A story is one source post: the same post briefed in several categories counts once.</li>
-          <li>A name is a capitalised or versioned word in a headline (DeepMind, GPT-6.2), shown as the fullest name it appears in.</li>
-          <li>
-            Rising: at least twice the stories its usual share predicts (the higher of the eight weeks before and all earlier
-            history), more than in any of the last three weeks, from two or more accounts on two or more days. New: barely seen
-            before. A lone ordinary word that headlines also write in lower case needs six stories.
-          </li>
-          <li>Shares, not raw counts, so a quiet week with fewer runs does not read as a fall.</li>
-          <li>
-            The same data as JSON: <a href="/api/signals" className="link">/api/signals</a>, and each week&rsquo;s own
-            page, the last 12 weeks: <a href="/weekly" className="link">/weekly</a>.
-          </li>
-        </ul>
+      }
+      field={
+        file &&
+        file.rising.length + file.mostCovered.length > 0 && (
+          <SignalPanel file={file} names={file.rising.length} headlines={5}>
+            <h2 className="label mt-10 border-b pb-3 text-ice lg:mt-6">Most covered, rising or not</h2>
+            <ul>
+              {file.mostCovered.map((m) => (
+                <li key={m.name} className="flex items-center gap-5 border-b py-2.5">
+                  <Link href={searchUrl({ q: m.name })} className="text-[1.0625rem] text-ink transition-colors hover:text-ice">
+                    {m.name}
+                  </Link>
+                  <span className="ml-auto">
+                    <WeekBars weeks={m.weeks} />
+                  </span>
+                  <span className="label w-[5.5rem] shrink-0 text-right text-faint">{m.stories} stories</span>
+                </li>
+              ))}
+            </ul>
+          </SignalPanel>
+        )
+      }
+    >
+      <section aria-labelledby="method" className="grid gap-x-14 gap-y-6 lg:grid-cols-[0.55fr_1.45fr]">
+        <div>
+          <h2 id="method" className="h2">
+            Method
+          </h2>
+          <p className="mt-5 max-w-[34ch]">
+            See each of the last 12 weeks on the{' '}
+            <Link href="/weekly" className="link">
+              weekly page
+            </Link>
+            , or get this data{' '}
+            <a href="/api/signals" className="link">
+              as JSON
+            </a>
+            .
+          </p>
+        </div>
+        <dl className="border-t [&>div]:grid [&>div]:gap-x-8 [&>div]:gap-y-1 [&>div]:border-b [&>div]:py-5 sm:[&>div]:grid-cols-[8rem_1fr] [&_dt]:font-medium [&_dt]:text-ink">
+          <div>
+            <dt>Story</dt>
+            <dd>One source post. The same post briefed in several categories counts once.</dd>
+          </div>
+          <div>
+            <dt>Name</dt>
+            <dd>A capitalised or versioned word in a headline, such as DeepMind or GPT-6.2, shown as the fullest name it appears in.</dd>
+          </div>
+          <div>
+            <dt>Rising</dt>
+            <dd>
+              At least twice the stories its usual share predicts, taking the higher of the eight weeks before and all earlier history. It also needs more than in any of the last three weeks, from two or more accounts on two or more days. A lone ordinary word that headlines also write in lower case needs six stories.
+            </dd>
+          </div>
+          <div>
+            <dt>New</dt>
+            <dd>Rising, and barely seen before.</dd>
+          </div>
+          <div>
+            <dt>Usual level</dt>
+            <dd>A share, not a raw count, so a quiet week with fewer runs does not read as a fall.</dd>
+          </div>
+        </dl>
       </section>
-    </div>
+    </Page>
   );
 }

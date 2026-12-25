@@ -17,12 +17,12 @@ export default function Pagination({ page, totalPages, href }: Props) {
     else if (pages[pages.length - 1] !== 'gap') pages.push('gap');
   }
 
-  const item = 'grid h-10 min-w-10 place-items-center rounded-md px-3 text-[0.9375rem] tabular-nums';
+  const item = 'label grid h-11 min-w-11 place-items-center border px-3.5';
 
   return (
-    <nav aria-label="Pages" className="mt-10 flex flex-wrap items-center gap-1">
+    <nav aria-label="Pages" className="mt-10 flex flex-wrap items-center gap-1.5">
       {page > 1 ? (
-        <Link href={href(page - 1)} rel="prev" className={`${item} text-ink hover:bg-sunk`}>
+        <Link href={href(page - 1)} rel="prev" className={`${item} text-ink transition-colors hover:border-ice hover:text-ice`}>
           Previous
         </Link>
       ) : (
@@ -36,17 +36,17 @@ export default function Pagination({ page, totalPages, href }: Props) {
             &hellip;
           </span>
         ) : p === page ? (
-          <span key={p} aria-current="page" className={`${item} bg-ink font-semibold text-paper`}>
+          <span key={p} aria-current="page" className={`${item} border-ink bg-ink text-paper`}>
             {p}
           </span>
         ) : (
-          <Link key={p} href={href(p)} className={`${item} text-body hover:bg-sunk hover:text-ink`}>
+          <Link key={p} href={href(p)} className={`${item} transition-colors hover:border-ice hover:text-ice`}>
             {p}
           </Link>
         ),
       )}
       {page < totalPages ? (
-        <Link href={href(page + 1)} rel="next" className={`${item} text-ink hover:bg-sunk`}>
+        <Link href={href(page + 1)} rel="next" className={`${item} text-ink transition-colors hover:border-ice hover:text-ice`}>
           Next
         </Link>
       ) : (

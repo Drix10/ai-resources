@@ -168,6 +168,13 @@ export function buildSections(markdown: string): DigestSection[] {
 }
 
 
+// The anchor GitHub gives a heading, which is what a post's own table of contents links to.
+export const headingId = (text: string) =>
+  text.toLowerCase().replace(/[^\p{L}\p{N} _-]/gu, '').replace(/ /g, '-');
+
 export function renderMarkdown(markdown: string): string {
-  return marked.parse(markdown) as string;
+  return (marked.parse(markdown) as string).replace(
+    /<h2>([\s\S]*?)<\/h2>/g,
+    (_, inner) => `<h2 id="${headingId(decodeHtmlEntitiesOnce(inner.replace(/<[^>]+>/g, '')))}">${inner}</h2>`,
+  );
 }

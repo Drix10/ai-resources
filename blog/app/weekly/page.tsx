@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import Page from '@/components/Page';
 import { formatDate } from '@/lib/markdown';
 import { absolute } from '@/lib/site';
 import { searchUrl } from '@/lib/url';
@@ -17,52 +18,60 @@ function storyCount(count: number) {
   return `${count.toLocaleString('en-US')} ${count === 1 ? 'story' : 'stories'}`;
 }
 
+const row = 'flex items-baseline justify-between gap-4 border-b py-2.5';
+const name = 'text-ink transition-colors hover:text-ice';
+const count = 'shrink-0 text-[0.875rem] tabular-nums text-faint';
+
 export default function WeeklyPage() {
   const weeks = getWeeks();
 
   return (
-    <div>
-      <header className="max-w-[44rem]">
-        <h1 className="display text-[clamp(2.4rem,7vw,4.5rem)] font-bold leading-[1.02] text-ink">Weekly signals</h1>
-        <p className="mt-5 max-w-[54ch] font-serif text-[1.25rem] leading-[1.6] text-body">
-          These are counts from the briefing archive. No model generates the weekly summaries.
-        </p>
-        <p className="mt-4 text-sm text-faint">
-          <a href="/weekly/feed.xml" className="hover:text-accent hover:underline">RSS</a>
-        </p>
-      </header>
-
-      {!weeks.length && <p className="mt-10 text-body">No history yet.</p>}
+    <Page
+      above={<Link href="/signals">Signals</Link>}
+      title="Weekly signals"
+      lead={
+        <>
+          What rose and what was covered most in each of the last 12 weeks, counted from the briefing archive. Follow it by{' '}
+          <a href="/weekly/feed.xml" className="link">RSS</a>.
+        </>
+      }
+    >
+      {!weeks.length && <p>No history yet.</p>}
       {weeks.map((week) => (
-        <section key={week.asOf} id={`week-${week.asOf}`} className="mt-12 scroll-mt-20 border-t border-rule pt-6">
-          <div className="flex flex-wrap items-baseline justify-between gap-2">
-            <h2 className="display text-[1.75rem] font-semibold text-ink">Week to {formatDate(week.asOf)}</h2>
-            <p className="tabular-nums text-faint">{storyCount(week.stories)} counted</p>
+        <section
+          key={week.asOf}
+          id={`week-${week.asOf}`}
+          className="grid gap-x-14 gap-y-6 border-t border-edge py-10 first:border-t-0 first:pt-0 lg:grid-cols-[15rem_minmax(0,1fr)]"
+        >
+          <div>
+            <div className="lg:sticky lg:top-28">
+              <h2 className="text-[1.5rem] leading-tight tracking-[-0.025em]">Week to {formatDate(week.asOf)}</h2>
+              <p className="label mt-3 text-faint">{storyCount(week.stories)} counted</p>
+            </div>
           </div>
-          <div className="mt-5 grid gap-x-12 gap-y-6 md:grid-cols-2">
+          <div className="grid gap-x-12 gap-y-8 md:grid-cols-2">
             <div>
-              <h3 className="font-semibold text-ink">Rising</h3>
+              <h3 className="label border-b pb-3 text-ice">Rising</h3>
+              {!week.rising.length && <p className="py-2.5 text-faint">Nothing well above its usual level.</p>}
               <ul>
                 {week.rising.map((item) => (
-                  <li key={item.name} className="flex flex-wrap items-baseline justify-between gap-x-3 border-b border-rule/80 py-2">
+                  <li key={item.name} className={row}>
                     <span>
-                      <Link className="link" href={searchUrl({ q: item.name })}>{item.name}</Link>
-                      {item.stage === 'new' && (
-                        <span className="ml-2 rounded border border-rule px-1.5 text-xs font-semibold uppercase text-accent">new</span>
-                      )}
+                      <Link className={name} href={searchUrl({ q: item.name })}>{item.name}</Link>
+                      {item.stage === 'new' && <span className="label ml-2.5 border border-edge px-1.5 py-1 !text-[0.625rem] text-ice">new</span>}
                     </span>
-                    <span className="text-sm tabular-nums text-faint">{storyCount(item.stories)} · {item.expected} expected</span>
+                    <span className={count}>{storyCount(item.stories)} · {item.expected} expected</span>
                   </li>
                 ))}
               </ul>
             </div>
             <div>
-              <h3 className="font-semibold text-ink">Most covered</h3>
+              <h3 className="label border-b pb-3 text-ice">Most covered</h3>
               <ul>
                 {week.mostCovered.map((item) => (
-                  <li key={item.name} className="flex flex-wrap items-baseline justify-between gap-x-3 border-b border-rule/80 py-2">
-                    <Link className="link" href={searchUrl({ q: item.name })}>{item.name}</Link>
-                    <span className="text-sm tabular-nums text-faint">{storyCount(item.stories)}</span>
+                  <li key={item.name} className={row}>
+                    <Link className={name} href={searchUrl({ q: item.name })}>{item.name}</Link>
+                    <span className={count}>{storyCount(item.stories)}</span>
                   </li>
                 ))}
               </ul>
@@ -70,6 +79,6 @@ export default function WeeklyPage() {
           </div>
         </section>
       ))}
-    </div>
+    </Page>
   );
 }

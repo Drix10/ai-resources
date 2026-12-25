@@ -2,65 +2,66 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Same palette as drix10.com so the two sites read as one. RGB triplets let Tailwind
-   apply opacity (bg-accent/10). The OS preference or the toggle (data-theme) picks the theme. */
+/* The same look as drix10.com and aegis.drix10.com: a blue pixel field on top, ink bands below.
+   RGB triplets, so Tailwind can apply opacity (bg-accent/10). Amber marks what is happening now, nothing else. */
 :root {
-  --paper: 241 243 240;
-  --sunk: 232 236 231;
-  --ink: 15 27 45;
-  --body: 52 66 85;
-  --faint: 88 101 116;
-  --rule: 203 210 204;
-  --accent: 23 54 245;
-  --mark: 220 227 255;
-  color-scheme: light;
-}
-
-:root[data-theme='dark'] {
-  --paper: 12 19 32;
-  --sunk: 19 28 45;
-  --ink: 233 238 245;
-  --body: 190 201 216;
-  --faint: 140 153 171;
-  --rule: 36 48 70;
-  --accent: 124 147 255;
-  --mark: 27 40 80;
+  --paper: 5 7 13;
+  --sunk: 12 18 34;
+  --ink: 248 250 252;
+  --body: 226 232 240;
+  --faint: 170 182 204;
+  --accent: 96 165 250;
+  --ice: 191 219 254;
+  --cobalt: 30 64 175;
+  --amber: 251 191 36;
+  --hair: rgba(191, 219, 254, 0.14);
+  --edge: rgba(191, 219, 254, 0.22);
+  --line: rgba(191, 219, 254, 0.55);
+  --cut: 10px;
   color-scheme: dark;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) {
-    --paper: 12 19 32;
-    --sunk: 19 28 45;
-    --ink: 233 238 245;
-    --body: 190 201 216;
-    --faint: 140 153 171;
-    --rule: 36 48 70;
-    --accent: 124 147 255;
-    --mark: 27 40 80;
-    color-scheme: dark;
-  }
+/* The light reading mode, picked with the toggle: ink bands turn to paper. The field, the header and the
+   panels keep their colours. */
+:root[data-theme='light'] :is(.band, .step-edge) {
+  --paper: 248 250 252;
+  --sunk: 232 239 250;
+  --ink: 10 18 38;
+  --body: 43 56 82;
+  --faint: 82 96 124;
+  --accent: 29 78 216;
+  --ice: 30 64 175;
+  --hair: rgba(15, 23, 42, 0.14);
+  --edge: rgba(15, 23, 42, 0.26);
+  --line: rgba(15, 23, 42, 0.5);
+  color: rgb(var(--body));
+  color-scheme: light;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
-    scroll-padding-top: 5.5rem;
+    scroll-padding-top: 6rem;
   }
   body {
-    @apply bg-paper font-sans text-body antialiased;
+    @apply bg-cobalt font-sans text-body antialiased;
     font-size: 1.0625rem;
     line-height: 1.6;
-    text-rendering: optimizeLegibility;
+    overflow-x: clip;
   }
   ::selection {
-    background: rgb(var(--mark));
-    color: rgb(var(--ink));
+    background: rgb(var(--ice));
+    color: rgb(var(--paper));
   }
   :focus-visible {
-    outline: 2px solid rgb(var(--accent));
+    outline: 2px solid rgb(var(--ice));
     outline-offset: 3px;
-    border-radius: 4px;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-medium text-ink;
+    text-wrap: balance;
   }
   @media (prefers-reduced-motion: reduce) {
     html {
@@ -70,6 +71,7 @@
     *::before,
     *::after {
       animation-duration: 0.01ms !important;
+      animation-delay: 0s !important;
       animation-iteration-count: 1 !important;
       transition-duration: 0.01ms !important;
     }
@@ -77,22 +79,252 @@
 }
 
 @layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-[1200px] px-4 sm:px-10;
+  }
+  .label {
+    font: 500 0.71875rem/1.2 var(--font-mono), ui-monospace, monospace;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
   .link {
-    @apply text-ink underline decoration-rule decoration-[1.5px] underline-offset-[5px] transition-colors;
+    @apply text-ink underline decoration-1 underline-offset-[4px] transition-colors;
+    text-decoration-color: var(--line);
   }
   .link:hover {
-    @apply text-accent decoration-accent;
+    @apply text-ice;
+    text-decoration-color: currentColor;
   }
-  .display {
-    font-variation-settings: 'wdth' 92;
-    letter-spacing: -0.02em;
+
+  /* The field: one blue mesh plus grain, fixed behind the page. Ink bands scroll over it. */
+  .ground {
+    position: fixed;
+    inset: 0;
+    z-index: -3;
+    background: radial-gradient(at 80% 20%, #2f6fe6 0, transparent 46%), radial-gradient(at 15% 10%, #0b1e5b 0, transparent 52%),
+      radial-gradient(at 6% 92%, rgba(191, 219, 254, 0.8) 0, transparent 36%), radial-gradient(at 85% 90%, #020617 0, transparent 55%), #1e40af;
   }
-  .scroll-x-hidden::-webkit-scrollbar {
+  .ground::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E");
+  }
+  .guides {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    max-width: 1200px;
+    margin: 0 auto;
+    pointer-events: none;
+    border: solid var(--hair);
+    border-width: 0 1px;
+  }
+  .field-pixels {
+    position: absolute;
+    inset: 0 0 auto;
+    width: 100%;
+    height: min(1100px, 100%);
+    z-index: -2;
+    pointer-events: none;
+    -webkit-mask-image: radial-gradient(ellipse 52% 40% at 50% 34%, transparent 55%, #000 100%), linear-gradient(#000 70%, transparent);
+    mask-image: radial-gradient(ellipse 52% 40% at 50% 34%, transparent 55%, #000 100%), linear-gradient(#000 70%, transparent);
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
+  }
+
+  /* Header: open over the field, with a ruler along its edge; solid once the page scrolls. */
+  .site-head {
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    transition: background 0.25s;
+  }
+  .scrolled .site-head {
+    background: rgba(5, 7, 13, 0.86);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+  }
+  .site-head > div {
+    @apply relative flex h-16 items-center gap-4 sm:h-[72px] sm:gap-7;
+  }
+  .site-head > div::after {
+    content: '';
+    position: absolute;
+    inset: auto 0 0;
+    height: 7px;
+    pointer-events: none;
+    background: linear-gradient(var(--edge), var(--edge)) 0 100% / 100% 1px no-repeat,
+      repeating-linear-gradient(90deg, rgba(191, 219, 254, 0.35) 0 1px, transparent 1px 12px) 0 100% / 100% 4px no-repeat,
+      repeating-linear-gradient(90deg, rgba(191, 219, 254, 0.6) 0 1px, transparent 1px 120px) 0 100% / 100% 7px no-repeat;
+  }
+  .nav-link {
+    @apply relative px-2 py-2.5 text-ink sm:px-3;
+  }
+  .nav-link::before {
+    content: '';
+    position: absolute;
+    inset: auto 0.5rem 0.25rem;
+    height: 1px;
+    background: rgb(var(--ice));
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.2s;
+  }
+  .nav-link:hover::before {
+    transform: scaleX(1);
+  }
+
+  /* Buttons: chamfered plates with a pixel arrow and a stepped fill on hover. */
+  .btn {
+    --bg: rgb(var(--ink));
+    --fg: rgb(var(--paper));
+    --hov: #3b82f6;
+    --hfg: rgb(var(--ink));
+    position: relative;
+    isolation: isolate;
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    gap: 14px;
+    height: 50px;
+    padding: 0 20px 0 22px;
+    font: 600 0.75rem/1 var(--font-mono), ui-monospace, monospace;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--fg);
+    background: var(--bg);
+    clip-path: polygon(0 0, calc(100% - var(--cut)) 0, 100% var(--cut), 100% 100%, var(--cut) 100%, 0 calc(100% - var(--cut)));
+    transition: color 0.2s;
+  }
+  .btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: var(--hov);
+    clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+    transition: clip-path 0.35s steps(6);
+  }
+  .btn:hover {
+    color: var(--hfg);
+  }
+  .btn:hover::before {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+  /* The clip would cut an outline off, so focus is drawn inside the plate. */
+  .btn:focus-visible {
+    outline: 2px solid #3b82f6;
+    outline-offset: -5px;
+  }
+  .btn-dark {
+    --bg: rgb(var(--paper) / 0.72);
+    --fg: rgb(var(--ink));
+    --hov: rgb(var(--ice));
+    --hfg: rgb(var(--paper));
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  /* The inset line follows the box, so the two cut corners get their own diagonals. */
+  .btn-dark::after {
+    --cuts: linear-gradient(45deg, transparent calc(50% - 0.6px), var(--line) 0 calc(50% + 0.6px), transparent 0);
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: var(--cuts) 100% 0 / var(--cut) var(--cut) no-repeat, var(--cuts) 0 100% / var(--cut) var(--cut) no-repeat;
+  }
+  .btn-dark:focus-visible {
+    outline-color: rgb(var(--ice));
+  }
+  .btn-small {
+    --cut: 8px;
+    height: 40px;
+    padding: 0 14px 0 16px;
+    gap: 10px;
+    font-size: 0.6875rem;
+  }
+  .px-arrow {
+    width: 14px;
+    height: 14px;
+    flex: none;
+    fill: currentColor;
+    shape-rendering: crispEdges;
+    transition: transform 0.2s steps(2);
+  }
+  a:hover > .px-arrow,
+  button:hover > .px-arrow {
+    transform: translateX(3px);
+  }
+
+  /* A dark instrument panel lying on the field, wider than the text column. */
+  .panel {
+    @apply bg-paper text-left;
+    --w: min(1360px, 100vw - 32px);
+    width: var(--w);
+    margin-left: calc(50% - var(--w) / 2);
+    box-shadow: 0 0 0 1px var(--edge), 0 60px 140px rgba(2, 6, 23, 0.55);
+  }
+  .panel-bar {
+    @apply flex items-center justify-between gap-4 border-b px-4 py-4 text-faint sm:px-5;
+  }
+
+  .band {
+    @apply bg-paper;
+  }
+  .band-in {
+    @apply pb-16 pt-14 sm:pb-24 sm:pt-20;
+  }
+  .h2 {
+    @apply text-[clamp(2rem,3.8vw,3.125rem)] leading-[1.08] tracking-[-0.035em];
+  }
+  .h2 span {
+    display: block;
+    color: rgb(var(--faint) / 0.85);
+  }
+  .split {
+    @apply grid gap-x-12 gap-y-5 lg:grid-cols-[1.45fr_0.8fr] lg:items-end;
+  }
+  .split > p {
+    max-width: 46ch;
+  }
+
+  /* Cells divided by hairlines: the grid's own background shows through the 1px gaps. It reaches past the
+     column by the cells' padding, so their text lines up with everything above. */
+  .cells {
+    @apply grid gap-px border-y sm:-mx-7;
+    background: linear-gradient(var(--hair), var(--hair));
+  }
+  .cells > li {
+    @apply bg-paper transition-colors hover:bg-sunk;
+  }
+
+  /* Rows that open: native <details> sharing a name, so one is open at a time and no script is needed. */
+  .acc details {
+    @apply border-b;
+  }
+  .acc summary {
+    @apply flex cursor-pointer list-none items-baseline gap-4 py-5 text-[1.3125rem] font-medium leading-tight tracking-[-0.02em] transition-colors;
+    color: rgb(var(--body) / 0.85);
+  }
+  .acc summary::-webkit-details-marker {
     display: none;
   }
-  .scroll-x-hidden {
-    -ms-overflow-style: none;
-    scrollbar-width: none;
+  .acc summary:hover,
+  .acc [open] > summary {
+    @apply text-ink;
+  }
+  .acc [open] {
+    border-bottom-color: rgb(var(--accent));
+  }
+
+  /* The signals drawing (components/SignalPanel.tsx): the row and the flag of the open name light up. */
+  .lit {
+    opacity: var(--on, 0);
+    transition: opacity 0.3s;
+  }
+  .scroll-thin {
+    scrollbar-width: thin;
+    scrollbar-color: var(--edge) transparent;
   }
 }
 
@@ -100,30 +332,21 @@
    Everything inside .digest is generated markdown, so it is styled by element. */
 .digest p,
 .digest li {
-  font-family: var(--font-text), Georgia, serif;
-  font-size: 1.1875rem;
+  font-size: 1.125rem;
   line-height: 1.7;
-  color: rgb(var(--body));
 }
 .digest p {
   margin: 0 0 1.1rem;
-  max-width: 66ch;
-}
-.digest h3.label {
-  margin: 1.8rem 0 0.6rem;
-  font-size: 1rem;
-  font-weight: 600;
-  color: rgb(var(--ink));
-  font-variation-settings: 'wdth' 92;
+  max-width: 68ch;
 }
 .digest ul,
 .digest ol {
-  margin: 0 0 1.2rem;
+  margin: 0 0 1.3rem;
   padding-left: 1.25rem;
-  max-width: 66ch;
+  max-width: 68ch;
 }
 .digest ul {
-  list-style: disc;
+  list-style: square;
 }
 .digest ol {
   list-style: decimal;
@@ -133,25 +356,24 @@
   padding-left: 0.2rem;
 }
 .digest li::marker {
-  color: rgb(var(--faint));
+  color: rgb(var(--accent));
 }
-.digest li strong,
-.digest p strong {
+.digest strong {
   color: rgb(var(--ink));
   font-weight: 600;
 }
 .digest a {
   color: rgb(var(--ink));
   text-decoration: underline;
-  text-decoration-color: rgb(var(--rule));
-  text-decoration-thickness: 1.5px;
+  text-decoration-color: var(--line);
+  text-decoration-thickness: 1px;
   text-underline-offset: 4px;
   transition: color 0.15s, text-decoration-color 0.15s;
   overflow-wrap: anywhere;
 }
 .digest a:hover {
-  color: rgb(var(--accent));
-  text-decoration-color: rgb(var(--accent));
+  color: rgb(var(--ice));
+  text-decoration-color: currentColor;
 }
 .digest a.ext::after {
   content: '\2197';
@@ -159,12 +381,32 @@
   font-size: 0.8em;
   color: rgb(var(--faint));
 }
-/* The source list is reference material: smaller, in the interface face. */
-.digest h3.label.sources {
-  margin-top: 1.6rem;
-  font-size: 0.9375rem;
+.digest h1,
+.digest h2,
+.digest h3 {
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+}
+.digest h1 {
+  font-size: 2.125rem;
+  margin: 2.5rem 0 1rem;
+}
+.digest h2 {
+  font-size: 1.75rem;
+  margin: 2.6rem 0 0.9rem;
+}
+.digest h3 {
+  font-size: 1.375rem;
+  margin: 2rem 0 0.7rem;
+}
+/* "Key points", "Implementation" and "Sources" come out of lib/render.ts as h3.label. */
+.digest h3.label {
+  margin: 2rem 0 0.9rem;
+  font: 500 0.75rem/1.2 var(--font-mono), ui-monospace, monospace;
+  letter-spacing: 0.1em;
   color: rgb(var(--faint));
 }
+/* The source list is reference material, so it is smaller. */
 .digest h3.label.sources + ul {
   list-style: none;
   padding-left: 0;
@@ -173,19 +415,14 @@
 .digest h3.label.sources + ul li {
   margin: 0.3rem 0;
   padding: 0;
-}
-.digest h3.sources + ul li,
-.digest h3.sources + ul li a {
-  font-family: var(--font-display), system-ui, sans-serif;
-  font-size: 0.9375rem;
+  font-size: 1rem;
   line-height: 1.5;
 }
 .digest code {
-  font-family: var(--font-code), ui-monospace, monospace;
+  font-family: var(--font-mono), ui-monospace, monospace;
   font-size: 0.86em;
   background: rgb(var(--sunk));
   padding: 0.12em 0.35em;
-  border-radius: 4px;
   color: rgb(var(--ink));
   overflow-wrap: anywhere;
 }
@@ -193,8 +430,7 @@
   margin: 1.2rem 0 1.6rem;
   padding: 1rem 1.1rem;
   background: rgb(var(--sunk));
-  border: 1px solid rgb(var(--rule));
-  border-radius: 8px;
+  border: 1px solid var(--hair);
   overflow-x: auto;
   line-height: 1.55;
 }
@@ -206,38 +442,14 @@
 }
 .digest blockquote {
   margin: 1.2rem 0;
-  padding-left: 1rem;
-  border-left: 3px solid rgb(var(--rule));
-  max-width: 66ch;
-}
-.digest blockquote p {
-  color: rgb(var(--faint));
+  padding-left: 1.1rem;
+  border-left: 2px solid rgb(var(--accent));
+  max-width: 68ch;
 }
 .digest hr {
   border: 0;
-  border-top: 1px solid rgb(var(--rule));
+  border-top: 1px solid var(--hair);
   margin: 2rem 0;
-}
-.digest h1,
-.digest h2,
-.digest h3 {
-  color: rgb(var(--ink));
-  font-weight: 600;
-  letter-spacing: -0.015em;
-  line-height: 1.2;
-  font-variation-settings: 'wdth' 92;
-}
-.digest h1 {
-  font-size: 2rem;
-  margin: 2.5rem 0 1rem;
-}
-.digest h2 {
-  font-size: 1.6rem;
-  margin: 2.4rem 0 0.9rem;
-}
-.digest h3 {
-  font-size: 1.3rem;
-  margin: 2rem 0 0.7rem;
 }
 .digest-figure {
   margin: 1.4rem 0;
@@ -246,14 +458,12 @@
   max-width: 100%;
   max-height: 28rem;
   height: auto;
-  border-radius: 8px;
-  border: 1px solid rgb(var(--rule));
+  border: 1px solid var(--hair);
 }
 .digest-table {
   margin: 1.4rem 0;
   overflow-x: auto;
-  border: 1px solid rgb(var(--rule));
-  border-radius: 8px;
+  border: 1px solid var(--hair);
 }
 .digest-table table {
   width: 100%;
@@ -269,6 +479,5 @@
 }
 .digest-table td {
   padding: 0.6rem 0.8rem;
-  border-top: 1px solid rgb(var(--rule));
-  color: rgb(var(--body));
+  border-top: 1px solid var(--hair);
 }

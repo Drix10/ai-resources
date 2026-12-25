@@ -68,10 +68,10 @@ export default function TopicPage({ params }: { params: { category: string } }) 
   };
 
   return (
-    <div>
+    <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(hubSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbSchema) }} />
       <TopicView slug={topic.slug} page={1} />
-    </div>
+    </>
   );
 }

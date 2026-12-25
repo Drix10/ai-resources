@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import BriefingList from '@/components/BriefingList';
+import Page from '@/components/Page';
 import { briefingHref } from '@/lib/signals';
 import { SITE_URL, PERSON_ID, absolute } from '@/lib/site';
 import { getTopics, topicSummary } from '@/lib/topics';
@@ -70,34 +72,22 @@ export default function TopicPage({ params }: { params: { slug: string } }) {
   };
 
   return (
-    <div className="max-w-[54rem]">
+    <Page
+      above={<Link href="/topics">Companies and models</Link>}
+      title={topic.name}
+      lead={
+        <>
+          {topic.about} {topicSummary(topic.items.length, topic.count)} Follow it by{' '}
+          <a href={`/topics/${topic.slug}/feed.xml`} className="link">
+            RSS
+          </a>
+          .
+        </>
+      }
+    >
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(hubSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbSchema) }} />
-      <p className="text-sm text-faint">
-        <Link href="/topics" className="hover:text-accent hover:underline">All topics</Link>
-        {' · '}
-        <Link href="/timeline" className="hover:text-accent hover:underline">Release timeline</Link>
-        {' · '}
-        <a href={`/topics/${topic.slug}/feed.xml`} className="hover:text-accent hover:underline">RSS</a>
-      </p>
-      <h1 className="display mt-4 text-[clamp(2.4rem,7vw,4.5rem)] font-bold leading-[1.02] text-ink">{topic.name}</h1>
-      <p className="mt-5 font-serif text-[1.25rem] leading-[1.6] text-body">
-        {topic.about} {topicSummary(topic.items.length, topic.count)}
-      </p>
-
-      <ul className="mt-10 border-t border-rule">
-        {topic.items.map(({ date, title, category, briefing }) => (
-          <li key={briefing} className="break-words border-b border-rule/80 py-4">
-            {date ? <time dateTime={date} className="whitespace-nowrap text-sm tabular-nums text-faint">{date}</time> : null}
-            {date ? ' · ' : null}
-            <Link className="font-medium text-ink hover:text-accent hover:underline" href={briefingHref({ briefing, category, headline: title, date, url: briefing })}>
-              {title}
-            </Link>
-            {' · '}
-            <span className="text-sm text-faint">{category}</span>
-          </li>
-        ))}
-      </ul>
-    </div>
+      <BriefingList items={topic.items} />
+    </Page>
   );
 }

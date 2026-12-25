@@ -3,12 +3,13 @@
 import { useEffect, useState } from 'react';
 
 interface Props {
+  label: string;
   items: { id: string; title: string }[];
 }
 
 // The index of a digest. On wide screens it sticks beside the text and follows the
 // section you are reading; on narrow screens it folds into a disclosure at the top.
-export default function DigestToc({ items }: Props) {
+export default function DigestToc({ label, items }: Props) {
   const [active, setActive] = useState(items[0]?.id ?? '');
 
   useEffect(() => {
@@ -42,7 +43,7 @@ export default function DigestToc({ items }: Props) {
   }, [items]);
 
   const list = (
-    <ol className="space-y-1" onClick={(e) => {
+    <ol onClick={(e) => {
       // Picking an item in the folded mobile list closes it.
       const details = (e.target as HTMLElement).closest('details');
       if (details) details.open = false;
@@ -52,11 +53,11 @@ export default function DigestToc({ items }: Props) {
           <a
             href={`#${item.id}`}
             aria-current={active === item.id ? 'location' : undefined}
-            className={`flex gap-3 rounded-md px-2 py-1.5 text-[0.9375rem] leading-snug transition-colors ${
-              active === item.id ? 'bg-sunk font-semibold text-ink' : 'text-body hover:bg-sunk hover:text-ink'
+            className={`flex gap-3 border-l px-3 py-2 text-[0.9375rem] leading-snug transition-colors ${
+              active === item.id ? 'border-l-accent bg-sunk text-ink' : 'hover:border-l-accent hover:text-ink'
             }`}
           >
-            <span className="w-5 shrink-0 text-right tabular-nums text-faint">{i + 1}</span>
+            <span className="w-4 shrink-0 text-right tabular-nums text-faint">{i + 1}</span>
             <span>{item.title}</span>
           </a>
         </li>
@@ -66,18 +67,18 @@ export default function DigestToc({ items }: Props) {
 
   return (
     <>
-      <nav aria-label="Items in this digest" className="hidden lg:block">
-        <div className="sticky top-24 max-h-[calc(100vh-8rem)] overflow-y-auto pr-2">
-          <h2 className="mb-3 font-semibold text-ink">In this digest</h2>
+      <nav aria-label={label} className="hidden lg:block">
+        <div className="scroll-thin sticky top-28 max-h-[calc(100vh-9rem)] overflow-y-auto pr-2">
+          <h2 className="label mb-4 text-faint">{label}</h2>
           {list}
         </div>
       </nav>
 
-      <details className="rounded-lg border border-rule lg:hidden">
-        <summary className="cursor-pointer list-none px-4 py-3 font-semibold text-ink [&::-webkit-details-marker]:hidden">
-          In this digest ({items.length} items)
+      <details className="border border-edge lg:hidden">
+        <summary className="label cursor-pointer list-none px-4 py-4 text-ink [&::-webkit-details-marker]:hidden">
+          {label} ({items.length})
         </summary>
-        <div className="border-t border-rule p-2">{list}</div>
+        <div className="border-t p-3">{list}</div>
       </details>
     </>
   );
