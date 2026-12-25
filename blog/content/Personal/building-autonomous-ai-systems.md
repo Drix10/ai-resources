@@ -1,7 +1,7 @@
 # Building Autonomous AI Systems & Real-Time Product Architectures
-By **Drishtant Ghosh (Drix10)** • *Co-Founder @ PartPilot, 1x Acquired Founder, AI Systems Engineer*
+By **Drishtant Ghosh (Drix10)** • *1x Acquired Founder, AI Systems Engineer*
 
-Over the last few years—from scaling ReeF to 5M+ user interactions and an acquisition, to architecting multi-agent crypto futures pipelines at Founders, Inc., building CosLynx, and now co-founding PartPilot—one core principle has remained constant:
+Over the last few years—from scaling ReeF to 5M+ user interactions and an acquisition, to architecting multi-agent crypto futures pipelines at Founders, Inc., and building CosLynx—one core principle has remained constant:
 
 **The real challenge in AI engineering isn't just generating tokens; it's building deterministic, reliable state machines and orchestration around probabilistic models.**
 

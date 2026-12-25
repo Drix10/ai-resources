@@ -201,7 +201,7 @@ This was always going to happen to age verification systems. It wasn't even so m
 ### 🌐 Read on the AI Knowledge Hub & Connect
 > **Interactive Article & Live Reader View**: [Read "Tech Journalists and VIPs #205" on blogs.drix10.com](https://blogs.drix10.com/articles/tech-journalists-and-vips/ai-tech-insights-205)
 
-Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — Co-Founder @ PartPilot, 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
+Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
 
 - **Interactive Article Breakdown**: [blogs.drix10.com/articles/tech-journalists-and-vips/ai-tech-insights-205](https://blogs.drix10.com/articles/tech-journalists-and-vips/ai-tech-insights-205)
 - **GitHub Source File**: [Tech Journalists and VIPs/resources-205.md](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-205.md)

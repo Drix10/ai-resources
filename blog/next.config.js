@@ -24,6 +24,12 @@ const nextConfig = {
       // Page 1 of every list is the list itself.
       { source: '/archive/1', destination: '/', permanent: true },
       { source: '/categories/:category/page/1', destination: '/categories/:category', permanent: true },
+      // A digest whose first item was taken out, which changed its address.
+      {
+        source: '/articles/ai-in-enterprise-applications/ai-systems-llm-architect-:rest',
+        destination: '/articles/ai-in-enterprise-applications/new-in-autohive-228',
+        permanent: true,
+      },
     ];
   },
 };

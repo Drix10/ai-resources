@@ -189,7 +189,7 @@ Key Points:
 ### 🌐 Read on the AI Knowledge Hub & Connect
 > **Interactive Article & Live Reader View**: [Read "AI Leaders and Thinkers #249" on blogs.drix10.com](https://blogs.drix10.com/articles/ai-leaders-and-thinkers/ai-engineering-249)
 
-Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — Co-Founder @ PartPilot, 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
+Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
 
 - **Interactive Article Breakdown**: [blogs.drix10.com/articles/ai-leaders-and-thinkers/ai-engineering-249](https://blogs.drix10.com/articles/ai-leaders-and-thinkers/ai-engineering-249)
 - **GitHub Source File**: [AI Leaders and Thinkers/resources-249.md](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-249.md)

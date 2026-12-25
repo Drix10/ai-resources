@@ -1,6 +1,6 @@
 # How I Built, Scaled, and Sold a Startup: Journey from Intern to Competitor
 
-*By **Drishtant Ghosh (Drix10)** • Co-Founder @ PartPilot, 1x Acquired Founder, AI Systems Engineer*  
+*By **Drishtant Ghosh (Drix10)** • 1x Acquired Founder, AI Systems Engineer*  
 *Connect on X: [@DrishtantGhosh](https://x.com/DrishtantGhosh)*
 
 ---
@@ -120,7 +120,6 @@ Here are my genuine, hard-won insights from building, scaling, and selling a sta
 Building and selling ReeF gave me the conviction to step off the traditional path and focus on building high-impact technology.
 
 Today, I am:
-- **Co-Founding [PartPilot](https://drix10.com)**: Solving critical hardware supply chain risk intelligence before it impacts manufacturing.
 - **Researching Cybersecurity @ Dayananda Sagar University (DSU)**: Deepening expertise in application security, reverse engineering, and threat modeling.
 - **Publishing at [Drix10 Blogs](https://blogs.drix10.com)**: Documenting autonomous AI pipelines, agent orchestration, and engineering postmortems.
 

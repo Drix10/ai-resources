@@ -237,7 +237,7 @@ If you liked reading this report, please star ⭐️ this repository and follow 
 ### 🌐 Read on the AI Knowledge Hub & Connect
 > **Interactive Article & Live Reader View**: [Read "AI Education #155" on blogs.drix10.com](https://blogs.drix10.com/articles/ai-education/vocabulary-understanding-issue-155)
 
-Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — Co-Founder @ PartPilot, 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
+Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
 
 - **Interactive Article Breakdown**: [blogs.drix10.com/articles/ai-education/vocabulary-understanding-issue-155](https://blogs.drix10.com/articles/ai-education/vocabulary-understanding-issue-155)
 - **GitHub Source File**: [AI Education/resources-155.md](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-155.md)

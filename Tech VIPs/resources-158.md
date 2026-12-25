@@ -205,7 +205,7 @@ If you liked reading this report, please star ⭐️ this repository and follow 
 ### 🌐 Read on the AI Knowledge Hub & Connect
 > **Interactive Article & Live Reader View**: [Read "Tech VIPs #158" on blogs.drix10.com](https://blogs.drix10.com/articles/tech-vips/event-anticipation-garyvee-158)
 
-Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — Co-Founder @ PartPilot, 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
+Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
 
 - **Interactive Article Breakdown**: [blogs.drix10.com/articles/tech-vips/event-anticipation-garyvee-158](https://blogs.drix10.com/articles/tech-vips/event-anticipation-garyvee-158)
 - **GitHub Source File**: [Tech VIPs/resources-158.md](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-158.md)

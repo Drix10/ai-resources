@@ -127,7 +127,7 @@ Key Points:
 ### 🌐 Read on the AI Knowledge Hub & Connect
 > **Interactive Article & Live Reader View**: [Read "AI Developer Tools #258" on blogs.drix10.com](https://blogs.drix10.com/articles/ai-developer-tools/ai-systems-llm-architect-technical-markdown-articles-258)
 
-Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — Co-Founder @ PartPilot, 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
+Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
 
 - **Interactive Article Breakdown**: [blogs.drix10.com/articles/ai-developer-tools/ai-systems-llm-architect-technical-markdown-articles-258](https://blogs.drix10.com/articles/ai-developer-tools/ai-systems-llm-architect-technical-markdown-articles-258)
 - **GitHub Source File**: [AI Developer Tools/resources-258.md](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-258.md)
