@@ -3,22 +3,15 @@
 import { useEffect, useState } from 'react';
 import { Moon, Sun } from 'lucide-react';
 
-type Theme = 'light' | 'dark';
-
-const systemTheme = (): Theme =>
-  window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
-
+// The site is dark; the toggle turns the reading bands to paper, and the choice is remembered.
 export default function ThemeToggle() {
-  const [theme, setTheme] = useState<Theme | null>(null);
+  const [light, setLight] = useState(false);
 
-  useEffect(() => {
-    const saved = document.documentElement.getAttribute('data-theme');
-    setTheme(saved === 'light' || saved === 'dark' ? saved : systemTheme());
-  }, []);
+  useEffect(() => setLight(document.documentElement.getAttribute('data-theme') === 'light'), []);
 
   const toggle = () => {
-    const next: Theme = (theme ?? systemTheme()) === 'dark' ? 'light' : 'dark';
-    setTheme(next);
+    const next = light ? 'dark' : 'light';
+    setLight(!light);
     document.documentElement.setAttribute('data-theme', next);
     try {
       localStorage.setItem('theme', next);
@@ -31,10 +24,10 @@ export default function ThemeToggle() {
     <button
       type="button"
       onClick={toggle}
-      aria-label={theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme'}
-      className="grid h-9 w-9 place-items-center rounded-md text-body transition-colors hover:bg-sunk hover:text-ink"
+      aria-label={light ? 'Read on a dark background' : 'Read on a light background'}
+      className="grid h-10 w-10 place-items-center text-body transition-colors hover:text-ice"
     >
-      {theme === 'dark' ? <Sun className="h-[18px] w-[18px]" /> : <Moon className="h-[18px] w-[18px]" />}
+      {light ? <Moon className="h-[18px] w-[18px]" aria-hidden /> : <Sun className="h-[18px] w-[18px]" aria-hidden />}
     </button>
   );
 }

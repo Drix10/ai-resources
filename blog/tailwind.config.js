@@ -7,7 +7,6 @@ module.exports = {
     './components/**/*.{js,ts,jsx,tsx,mdx}',
     './lib/**/*.{js,ts,jsx,tsx,mdx}',
   ],
-  darkMode: ['class', '[data-theme="dark"]'],
   theme: {
     extend: {
       colors: {
@@ -16,14 +15,15 @@ module.exports = {
         ink: token('ink'),
         body: token('body'),
         faint: token('faint'),
-        rule: token('rule'),
         accent: token('accent'),
-        mark: token('mark'),
+        ice: token('ice'),
+        cobalt: token('cobalt'),
+        amber: token('amber'),
       },
+      borderColor: { DEFAULT: 'var(--hair)', edge: 'var(--edge)' },
       fontFamily: {
-        sans: ['var(--font-display)', 'system-ui', 'sans-serif'],
-        serif: ['var(--font-text)', 'Georgia', 'serif'],
-        mono: ['var(--font-code)', 'ui-monospace', 'monospace'],
+        sans: ['var(--font-sans)', 'system-ui', 'sans-serif'],
+        mono: ['var(--font-mono)', 'ui-monospace', 'monospace'],
       },
     },
   },

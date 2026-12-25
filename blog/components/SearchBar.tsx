@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, useTransition } from 'react';
 import { useRouter } from 'next/navigation';
 import { Search, X } from 'lucide-react';
+import { Arrow } from '@/components/Marks';
 import { searchUrl } from '@/lib/url';
 
 interface Props {
@@ -99,11 +100,11 @@ export default function SearchBar({ q = '', topic = '', sort = 'newest', topics 
             composing.current = false;
             onChange((e.target as HTMLInputElement).value);
           }}
-          placeholder="Search tools, models, companies, techniques"
+          placeholder="A tool, model or company"
           autoComplete="off"
           autoFocus={!entry && Boolean(q)}
           enterKeyHint="search"
-          className="h-14 w-full rounded-lg border border-rule bg-paper pl-12 pr-24 text-[1.0625rem] text-ink placeholder:text-faint focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/25"
+          className={`h-16 w-full border border-edge bg-paper/80 pl-12 ${value ? 'pr-36' : 'pr-28'} text-base text-ink placeholder:text-faint focus:border-ice focus:outline-none sm:pr-52 sm:text-[1.0625rem] [&::-webkit-search-cancel-button]:hidden`}
         />
         <div className="absolute right-3 top-1/2 flex -translate-y-1/2 items-center gap-2">
           {value && (
@@ -115,23 +116,26 @@ export default function SearchBar({ q = '', topic = '', sort = 'newest', topics 
                 input.current?.focus();
               }}
               aria-label="Clear search"
-              className="grid h-8 w-8 place-items-center rounded-md text-faint hover:bg-sunk hover:text-ink"
+              className="grid h-8 w-8 place-items-center text-faint hover:text-ink"
             >
               <X className="h-4 w-4" />
             </button>
           )}
-          <kbd className="hidden rounded border border-rule px-1.5 font-sans text-[0.75rem] text-faint sm:inline">/</kbd>
+          <kbd className="label hidden border border-edge px-2 py-1.5 text-faint sm:inline">/</kbd>
+          <button type="submit" className="btn btn-small">
+            Search <Arrow className="max-sm:hidden" />
+          </button>
         </div>
       </div>
 
       {!entry && (
       <div className="flex flex-wrap items-center gap-x-6 gap-y-3 text-[0.9375rem]">
-        <label className="flex items-center gap-2 text-faint lg:hidden">
+        <label className="flex items-center gap-2">
           Topic
           <select
             value={topic}
             onChange={(e) => go({ topic: e.target.value })}
-            className="max-w-[12rem] rounded-md border border-rule bg-paper px-2 py-1.5 text-ink focus:border-accent focus:outline-none"
+            className="max-w-[12rem] border border-edge bg-paper px-2 py-1.5 text-ink"
           >
             <option value="">All topics</option>
             {topics.map((t) => (
@@ -141,12 +145,12 @@ export default function SearchBar({ q = '', topic = '', sort = 'newest', topics 
             ))}
           </select>
         </label>
-        <label className="flex items-center gap-2 text-faint">
+        <label className="flex items-center gap-2">
           Order
           <select
             value={sort}
             onChange={(e) => go({ sort: e.target.value })}
-            className="rounded-md border border-rule bg-paper px-2 py-1.5 text-ink focus:border-accent focus:outline-none"
+            className="border border-edge bg-paper px-2 py-1.5 text-ink"
           >
             {SORTS.map((s) => (
               <option key={s.value} value={s.value}>
@@ -155,7 +159,7 @@ export default function SearchBar({ q = '', topic = '', sort = 'newest', topics 
             ))}
           </select>
         </label>
-        <span role="status" aria-live="polite" className="text-faint">
+        <span role="status" aria-live="polite">
           {pending ? 'Searching' : ''}
         </span>
       </div>

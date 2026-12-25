@@ -14,13 +14,13 @@ export default function DigestList({
 }) {
   let lastDate = '';
   return (
-    <div className="mt-2">
+    <div className={groupByDate ? '' : 'border-t'}>
       {articles.map((a) => {
         const showDate = groupByDate && a.date !== lastDate;
         if (groupByDate) lastDate = a.date;
         return (
           <Fragment key={a.slug}>
-            {showDate && <h3 className="mt-8 border-b border-rule pb-2 text-[0.9375rem] font-semibold text-ink first:mt-0">{formatDate(a.date)}</h3>}
+            {showDate && <h3 className="label mt-14 border-b border-edge pb-3.5 text-ice first:mt-0">{formatDate(a.date)}</h3>}
             <DigestRow article={a} showTopic={showTopic} showDate={!groupByDate} />
           </Fragment>
         );

@@ -12,12 +12,12 @@ export default function TopicRail({
   active?: string;
 }) {
   const row = (current: boolean) =>
-    `flex justify-between gap-3 rounded-md px-2 py-1.5 ${current ? 'bg-sunk font-semibold text-ink' : 'text-body hover:bg-sunk hover:text-ink'}`;
+    `flex justify-between gap-3 border-l px-3 py-1.5 transition-colors ${current ? 'border-l-accent bg-sunk text-ink' : 'hover:border-l-accent hover:text-ink'}`;
   return (
     <aside className="hidden lg:block">
-      <nav aria-label="Topics" className="sticky top-24 max-h-[calc(100vh-8rem)] overflow-y-auto pr-2 text-[0.9375rem]">
-        <h2 className="mb-3 font-semibold text-ink">Topics</h2>
-        <ul className="space-y-0.5">
+      <nav aria-label="Topics" className="scroll-thin sticky top-24 max-h-[calc(100vh-8rem)] overflow-y-auto pr-2 text-[0.9375rem] leading-snug">
+        <h2 className="label mb-4 text-faint">Topics</h2>
+        <ul>
           <li>
             <Link href="/" className={row(!active)} aria-current={!active ? 'page' : undefined}>
               <span>All topics</span>
@@ -27,7 +27,7 @@ export default function TopicRail({
           {topics.map((t) => (
             <li key={t.slug}>
               <Link href={topicHref(t.slug)} className={row(active === t.slug)} aria-current={active === t.slug ? 'page' : undefined}>
-                <span className="truncate">{t.name}</span>
+                <span>{t.name}</span>
                 <span className="tabular-nums text-faint">{t.count}</span>
               </Link>
             </li>

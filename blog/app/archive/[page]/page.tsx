@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import ArchiveView, { archivePageCount } from '@/components/ArchiveView';
+import Page from '@/components/Page';
+import SearchBar from '@/components/SearchBar';
 import { absolute } from '@/lib/site';
 
 export const revalidate = false;
@@ -33,11 +35,18 @@ export default function ArchivePage({ params }: { params: { page: string } }) {
   const n = parse(params.page);
   if (!n) notFound();
   return (
-    <div>
-      <header className="max-w-[44rem]">
-        <h1 className="display text-[clamp(2.2rem,6vw,3.75rem)] font-bold leading-[1.04] text-ink">All digests, page {n}</h1>
-      </header>
+    <Page
+      title={`All digests, page ${n}`}
+      field={
+        <div className="mt-8 max-w-[44rem]">
+          <SearchBar entry />
+        </div>
+      }
+    >
+      <h2 id="results" className="sr-only">
+        Digests, newest first
+      </h2>
       <ArchiveView page={n} />
-    </div>
+    </Page>
   );
 }

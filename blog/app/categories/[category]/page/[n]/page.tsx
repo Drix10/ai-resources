@@ -45,9 +45,9 @@ export default function TopicPageN({ params }: { params: { category: string; n: 
     ],
   };
   return (
-    <div>
+    <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd(breadcrumbSchema) }} />
       <TopicView slug={params.category} page={page.n} />
-    </div>
+    </>
   );
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Page from '@/components/Page';
 import { absolute } from '@/lib/site';
 import { getSourceIndex, topSources } from '@/lib/sources';
 
@@ -16,37 +17,32 @@ export default function SourcesPage() {
   const sources = topSources(getSourceIndex(), SOURCES_SHOWN);
 
   return (
-    <div>
-      <header className="max-w-[44rem]">
-        <h1 className="display text-[clamp(2.4rem,7vw,4.5rem)] font-bold leading-[1.02] text-ink">Sources</h1>
-        <p className="mt-5 max-w-[54ch] font-serif text-[1.25rem] leading-[1.6] text-body">
-          The accounts this archive draws from, most cited first. A source is counted once per briefing that cites a
-          post from it, so the number says how often that account appeared, not how much it posts.
-        </p>
-      </header>
-
+    <Page
+      title="Sources"
+      lead="The accounts this archive draws from, most cited first. A source counts once per briefing that cites a post from it, so the number says how often that account appeared, not how much it posts."
+    >
       {sources.length === 0 ? (
-        <p className="mt-8 text-body">No sources yet.</p>
+        <p>No sources yet.</p>
       ) : (
-        <ul className="mt-10 border-t border-rule">
+        <ul className="columns-1 gap-14 sm:columns-2">
           {sources.map((source) => (
-            <li key={source.handle} className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 border-b border-rule py-3">
+            <li key={source.handle} className="flex break-inside-avoid items-baseline justify-between gap-6 border-b py-3">
               <a
                 href={`https://x.com/${source.handle}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="link font-medium text-ink"
+                className="min-w-0 truncate text-ink transition-colors hover:text-ice"
               >
                 @{source.handle}
               </a>
-              <span className="text-sm tabular-nums text-faint">
+              <span className="shrink-0 text-[0.875rem] tabular-nums text-faint">
                 {source.count.toLocaleString('en-US')} {source.count === 1 ? 'briefing' : 'briefings'}
-                {source.newestDate && <> · newest <time dateTime={source.newestDate}>{source.newestDate}</time></>}
+                {source.newestDate && <>, last <time dateTime={source.newestDate}>{source.newestDate}</time></>}
               </span>
             </li>
           ))}
         </ul>
       )}
-    </div>
+    </Page>
   );
 }
