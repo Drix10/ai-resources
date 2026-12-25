@@ -199,7 +199,7 @@ DRY_RUN=1 python rss_to_email.py
 
 ### Cost
 
-A run takes a few seconds. GitHub Actions is free for public repositories, and private repositories get 2,000 minutes a month on the free plan, so a daily run costs nothing.
+A run takes a few seconds. GitHub Actions is free for public repositories, and on a private repository a daily run of a few seconds fits well inside the minutes the free plan includes.
 
 ## Which one to pick
 
