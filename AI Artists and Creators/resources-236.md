@@ -110,7 +110,7 @@ Key Points:
 ### 🌐 Read on the AI Knowledge Hub & Connect
 > **Interactive Article & Live Reader View**: [Read "AI Artists and Creators #236" on blogs.drix10.com](https://blogs.drix10.com/articles/ai-artists-and-creators/ai-art-digital-practice-evolution-236)
 
-Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — Co-Founder @ PartPilot, 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
+Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
 
 - **Interactive Article Breakdown**: [blogs.drix10.com/articles/ai-artists-and-creators/ai-art-digital-practice-evolution-236](https://blogs.drix10.com/articles/ai-artists-and-creators/ai-art-digital-practice-evolution-236)
 - **GitHub Source File**: [AI Artists and Creators/resources-236.md](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-236.md)

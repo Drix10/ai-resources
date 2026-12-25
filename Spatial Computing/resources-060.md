@@ -221,7 +221,7 @@ If you liked reading this report, please star ⭐️ this repository and follow 
 ### 🌐 Read on the AI Knowledge Hub & Connect
 > **Interactive Article & Live Reader View**: [Read "Spatial Computing #60" on blogs.drix10.com](https://blogs.drix10.com/articles/spatial-computing/apple-software-year-based-versioning-060)
 
-Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — Co-Founder @ PartPilot, 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
+Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
 
 - **Interactive Article Breakdown**: [blogs.drix10.com/articles/spatial-computing/apple-software-year-based-versioning-060](https://blogs.drix10.com/articles/spatial-computing/apple-software-year-based-versioning-060)
 - **GitHub Source File**: [Spatial Computing/resources-060.md](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-060.md)

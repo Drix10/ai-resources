@@ -97,7 +97,7 @@ If you liked reading this report, please star ⭐️ this repository and follow 
 ### 🌐 Read on the AI Knowledge Hub & Connect
 > **Interactive Article & Live Reader View**: [Read "CS Academics #172" on blogs.drix10.com](https://blogs.drix10.com/articles/cs-academics/entertainment-yo-yos-role-in-martin-172)
 
-Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — Co-Founder @ PartPilot, 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
+Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
 
 - **Interactive Article Breakdown**: [blogs.drix10.com/articles/cs-academics/entertainment-yo-yos-role-in-martin-172](https://blogs.drix10.com/articles/cs-academics/entertainment-yo-yos-role-in-martin-172)
 - **GitHub Source File**: [CS Academics/resources-172.md](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-172.md)

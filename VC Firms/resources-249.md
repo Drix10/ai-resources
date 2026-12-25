@@ -182,7 +182,7 @@ Key Points:
 ### 🌐 Read on the AI Knowledge Hub & Connect
 > **Interactive Article & Live Reader View**: [Read "VC Firms #249" on blogs.drix10.com](https://blogs.drix10.com/articles/vc-firms/tech-news-ai-and-finance-249)
 
-Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — Co-Founder @ PartPilot, 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
+Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
 
 - **Interactive Article Breakdown**: [blogs.drix10.com/articles/vc-firms/tech-news-ai-and-finance-249](https://blogs.drix10.com/articles/vc-firms/tech-news-ai-and-finance-249)
 - **GitHub Source File**: [VC Firms/resources-249.md](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-249.md)

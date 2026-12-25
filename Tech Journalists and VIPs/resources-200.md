@@ -136,7 +136,7 @@ Key Points:
 ### 🌐 Read on the AI Knowledge Hub & Connect
 > **Interactive Article & Live Reader View**: [Read "Tech Journalists and VIPs #200" on blogs.drix10.com](https://blogs.drix10.com/articles/tech-journalists-and-vips/agent-development-200)
 
-Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — Co-Founder @ PartPilot, 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
+Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
 
 - **Interactive Article Breakdown**: [blogs.drix10.com/articles/tech-journalists-and-vips/agent-development-200](https://blogs.drix10.com/articles/tech-journalists-and-vips/agent-development-200)
 - **GitHub Source File**: [Tech Journalists and VIPs/resources-200.md](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-200.md)

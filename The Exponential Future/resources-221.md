@@ -151,7 +151,7 @@ Key Points:
 ### 🌐 Read on the AI Knowledge Hub & Connect
 > **Interactive Article & Live Reader View**: [Read "The Exponential Future #221" on blogs.drix10.com](https://blogs.drix10.com/articles/the-exponential-future/global-conflict-updates-221)
 
-Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — Co-Founder @ PartPilot, 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
+Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
 
 - **Interactive Article Breakdown**: [blogs.drix10.com/articles/the-exponential-future/global-conflict-updates-221](https://blogs.drix10.com/articles/the-exponential-future/global-conflict-updates-221)
 - **GitHub Source File**: [The Exponential Future/resources-221.md](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-221.md)

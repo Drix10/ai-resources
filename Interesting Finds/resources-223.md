@@ -186,7 +186,7 @@ I think there’s a case to be made that James Alexander Gordon’s voice is one
 ### 🌐 Read on the AI Knowledge Hub & Connect
 > **Interactive Article & Live Reader View**: [Read "Interesting Finds #223" on blogs.drix10.com](https://blogs.drix10.com/articles/interesting-finds/technology-twitter-x-threads-223)
 
-Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — Co-Founder @ PartPilot, 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
+Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
 
 - **Interactive Article Breakdown**: [blogs.drix10.com/articles/interesting-finds/technology-twitter-x-threads-223](https://blogs.drix10.com/articles/interesting-finds/technology-twitter-x-threads-223)
 - **GitHub Source File**: [Interesting Finds/resources-223.md](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-223.md)

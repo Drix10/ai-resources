@@ -1,16 +1,3 @@
-### 🤖 AI Systems & LLM Architect - PartPilot Co-Founder
-
-### AI Systems & LLM Architect - PartPilot Co-Founder
-
-As a seasoned AI systems and LLM architect, I've worked on various projects, including PartPilot, a company I co-founded. In this article, I'll share some insights on AI systems and LLMs.
-
-Key Points:
-• AI systems are designed to perform specific tasks, such as natural language processing or computer vision.
-• LLMs are a type of AI model that can process and generate human-like language.
-• PartPilot is a company that specializes in AI systems and LLMs.
-
----
-
 ### 🚀 New in Autohive
 
 Autohive has introduced several new features, including the ability to connect multiple email accounts in one workspace, preview PDF, Word, PowerPoint, and Excel files, and browse integrations available on the plan.
@@ -101,7 +88,7 @@ Key Points:
 
 ### Read More & Connect
 
-**Interactive version:** [blogs.drix10.com](https://blogs.drix10.com/articles/ai-in-enterprise-applications/ai-systems-llm-architect-partpilot-co-founder-228)
+**Interactive version:** [blogs.drix10.com](https://blogs.drix10.com/articles/ai-in-enterprise-applications/new-in-autohive-228)
 
 Written by **[Drishtant Ghosh (Drix10)](https://drix10.com)**, a technical founder and engineer working across AI systems, developer infrastructure, and cybersecurity.
 

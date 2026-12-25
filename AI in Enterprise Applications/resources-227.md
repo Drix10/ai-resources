@@ -162,7 +162,7 @@ Key Points:
 ### 🌐 Read on the AI Knowledge Hub & Connect
 > **Interactive Article & Live Reader View**: [Read "AI in Enterprise Applications #227" on blogs.drix10.com](https://blogs.drix10.com/articles/ai-in-enterprise-applications/textql-integration-227)
 
-Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — Co-Founder @ PartPilot, 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
+Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
 
 - **Interactive Article Breakdown**: [blogs.drix10.com/articles/ai-in-enterprise-applications/textql-integration-227](https://blogs.drix10.com/articles/ai-in-enterprise-applications/textql-integration-227)
 - **GitHub Source File**: [AI in Enterprise Applications/resources-227.md](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-227.md)

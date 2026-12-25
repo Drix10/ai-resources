@@ -224,7 +224,7 @@ If you liked reading this report, please star ⭐️ this repository and follow 
 ### 🌐 Read on the AI Knowledge Hub & Connect
 > **Interactive Article & Live Reader View**: [Read "Devs, Designers, DevRel #72" on blogs.drix10.com](https://blogs.drix10.com/articles/devs-designers-devrel/research-methodology-problem-driven-vs-method-driven-072)
 
-Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — Co-Founder @ PartPilot, 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
+Curated and maintained by **[Drishtant Ghosh (Drix10)](https://drix10.com)** — 1x Acquired Serial Founder (ReeF), Canopy @ Founders, Inc., & Cybersecurity Researcher.
 
 - **Interactive Article Breakdown**: [blogs.drix10.com/articles/devs-designers-devrel/research-methodology-problem-driven-vs-method-driven-072](https://blogs.drix10.com/articles/devs-designers-devrel/research-methodology-problem-driven-vs-method-driven-072)
 - **GitHub Source File**: [Devs, Designers, DevRel/resources-072.md](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-072.md)
