@@ -111,6 +111,7 @@ export default function SearchBar({ q = '', topic = '', sort = 'newest', topics 
             <button
               type="button"
               onClick={() => {
+                clearTimeout(timer.current); // a query still waiting to be sent would undo this
                 setValue('');
                 go({ q: '' });
                 input.current?.focus();
