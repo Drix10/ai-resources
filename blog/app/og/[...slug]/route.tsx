@@ -21,9 +21,11 @@ export async function GET(_request: Request, { params }: { params: { slug: strin
       headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' },
     });
   }
-  const title = cleanTitle(summary?.items?.[0] || summary?.title || 'Drix10 Blog');
-  const category = summary?.category || 'Notes';
-  const meta = summary ? `${formatDate(summary.date)}${summary.itemCount && summary.itemCount > 1 ? `  |  ${summary.itemCount} items` : ''}` : '';
+  // A digest is named for its lead item; an essay has a title of its own, and its items are only headings.
+  const items = summary.isPersonal ? [] : summary.items ?? [];
+  const title = cleanTitle(items[0] || summary.title);
+  const category = summary.isPersonal ? 'Founder notes' : summary.category;
+  const meta = `${formatDate(summary.date)}${items.length > 1 ? `  |  ${summary.itemCount} items` : ''}`;
   const fontSize = title.length > 90 ? 52 : title.length > 55 ? 64 : 78;
 
   try {
