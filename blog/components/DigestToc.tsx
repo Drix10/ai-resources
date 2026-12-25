@@ -15,31 +15,16 @@ export default function DigestToc({ label, items }: Props) {
   useEffect(() => {
     const targets = items.map((i) => document.getElementById(i.id)).filter((el): el is HTMLElement => Boolean(el));
     if (!targets.length) return;
-    const visible = new Set<string>();
     const pick = () => {
-      // The first item (in reading order) that is inside the band is the one being read; at the very
-      // bottom of the page the last item wins, since short final sections never reach the band.
+      // The last section that has reached the header is the one being read; at the very bottom of the page the
+      // last item wins, since a short final section never gets that far up.
       const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
-      if (atBottom) return setActive(items[items.length - 1].id);
-      const first = items.find((i) => visible.has(i.id));
-      if (first) setActive(first.id);
+      const current = atBottom ? targets[targets.length - 1] : [...targets].reverse().find((t) => t.getBoundingClientRect().top < 140);
+      setActive((current ?? targets[0]).id);
     };
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const e of entries) {
-          if (e.isIntersecting) visible.add(e.target.id);
-          else visible.delete(e.target.id);
-        }
-        pick();
-      },
-      { rootMargin: '-80px 0px -60% 0px', threshold: 0 },
-    );
+    pick();
     window.addEventListener('scroll', pick, { passive: true });
-    targets.forEach((t) => observer.observe(t));
-    return () => {
-      observer.disconnect();
-      window.removeEventListener('scroll', pick);
-    };
+    return () => window.removeEventListener('scroll', pick);
   }, [items]);
 
   const list = (

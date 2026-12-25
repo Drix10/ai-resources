@@ -1,5 +1,5 @@
 import { cleanTitle, formatDate, getAllArticles, getArticleBySlug } from '@/lib/markdown';
-import { headingId } from '@/lib/render';
+import { headingId, plainText } from '@/lib/render';
 import { jsonLd } from '@/lib/url';
 import { topicsFor } from '@/lib/topics';
 import { PERSON_ID, PORTFOLIO_URL, SITE_NAME, SITE_URL, absolute, topicHref } from '@/lib/site';
@@ -166,10 +166,7 @@ export default function ArticlePage({ params }: { params: { slug: string[] } }) 
     .replace(/<h2 id="table-of-contents">[\s\S]*?(?=<h2)/, '');
   const toc = isDigest
     ? digestSections.map((s) => ({ id: s.id, title: s.title }))
-    : [...essayHtml.matchAll(/<h2 id="([^"]+)">([^<]+)<\/h2>/g)].map(([, id, title]) => ({
-        id,
-        title: title.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&'),
-      }));
+    : [...essayHtml.matchAll(/<h2 id="([^"]+)">([\s\S]*?)<\/h2>/g)].map(([, id, title]) => ({ id, title: plainText(title) }));
 
   return (
     <Page

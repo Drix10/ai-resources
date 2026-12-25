@@ -104,7 +104,7 @@ export default function SearchBar({ q = '', topic = '', sort = 'newest', topics 
           autoComplete="off"
           autoFocus={!entry && Boolean(q)}
           enterKeyHint="search"
-          className="h-16 w-full border border-edge bg-paper/80 pl-12 pr-28 text-base text-ink placeholder:text-faint focus:border-ice focus:outline-none sm:pr-52 sm:text-[1.0625rem] [&::-webkit-search-cancel-button]:hidden"
+          className={`h-16 w-full border border-edge bg-paper/80 pl-12 ${value ? 'pr-36' : 'pr-28'} text-base text-ink placeholder:text-faint focus:border-ice focus:outline-none sm:pr-52 sm:text-[1.0625rem] [&::-webkit-search-cancel-button]:hidden`}
         />
         <div className="absolute right-3 top-1/2 flex -translate-y-1/2 items-center gap-2">
           {value && (
@@ -116,7 +116,7 @@ export default function SearchBar({ q = '', topic = '', sort = 'newest', topics 
                 input.current?.focus();
               }}
               aria-label="Clear search"
-              className="grid h-8 w-8 place-items-center text-faint hover:text-ink max-sm:hidden"
+              className="grid h-8 w-8 place-items-center text-faint hover:text-ink"
             >
               <X className="h-4 w-4" />
             </button>

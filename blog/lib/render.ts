@@ -168,13 +168,19 @@ export function buildSections(markdown: string): DigestSection[] {
 }
 
 
+// What a piece of HTML says, without its markup.
+export const plainText = (html: string) => decodeHtmlEntitiesOnce(html.replace(/<[^>]+>/g, ''));
+
 // The anchor GitHub gives a heading, which is what a post's own table of contents links to.
 export const headingId = (text: string) =>
   text.toLowerCase().replace(/[^\p{L}\p{N} _-]/gu, '').replace(/ /g, '-');
 
 export function renderMarkdown(markdown: string): string {
-  return (marked.parse(markdown) as string).replace(
-    /<h2>([\s\S]*?)<\/h2>/g,
-    (_, inner) => `<h2 id="${headingId(decodeHtmlEntitiesOnce(inner.replace(/<[^>]+>/g, '')))}">${inner}</h2>`,
-  );
+  const seen = new Map<string, number>();
+  return (marked.parse(markdown) as string).replace(/<h2>([\s\S]*?)<\/h2>/g, (_, inner) => {
+    const id = headingId(plainText(inner));
+    const n = seen.get(id) ?? 0;
+    seen.set(id, n + 1);
+    return `<h2 id="${n ? `${id}-${n}` : id}">${inner}</h2>`;
+  });
 }

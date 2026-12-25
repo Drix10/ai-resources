@@ -49,14 +49,14 @@ export function getSignals(): SignalsFile | null {
     const parsed = JSON.parse(fs.readFileSync(path.join(process.cwd(), 'lib', 'signals.json'), 'utf8'));
     if (!parsed || typeof parsed.asOf !== 'string' || !Array.isArray(parsed.rising) || !Array.isArray(parsed.mostCovered)) return null;
     const rising = (parsed.rising as RisingSignal[]).filter(
-      (s) => s && isText(s.name) && isCounts(s.weeks) && Array.isArray(s.categories) && s.categories.every(isText) && Array.isArray(s.samples),
+      (s) => s && isText(s.name) && Number.isFinite(s.stories) && isCounts(s.weeks) && Array.isArray(s.categories) && s.categories.every(isText) && Array.isArray(s.samples),
     );
     return {
       asOf: parsed.asOf,
       stories: Number(parsed.stories) || 0,
       rising: rising.map((s) => ({ ...s, samples: s.samples.filter(isSample) })),
       mostCovered: (parsed.mostCovered as CoveredName[])
-        .filter((m) => m && isText(m.name) && isCounts(m.weeks))
+        .filter((m) => m && isText(m.name) && Number.isFinite(m.stories) && isCounts(m.weeks))
         .map((m) => ({ ...m, categories: Array.isArray(m.categories) ? m.categories.filter(isText) : [] })),
     };
   } catch {
