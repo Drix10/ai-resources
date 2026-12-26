@@ -35,7 +35,7 @@ test('an item with a malformed date is skipped, never published as "Invalid Date
 test('a known topic serves RSS with the archive cache policy and its own channel links', async () => {
   const topic = getTopics().topics.find((t) => t.items.some((item) => item.date));
   const page = '/topics/' + topic.slug;
-  const res = await GET(req(page + '/feed.xml'), { params: { slug: topic.slug } });
+  const res = await GET(req(page + '/feed.xml'), { params: Promise.resolve({ slug: topic.slug }) });
   assert.equal(res.status, 200);
   assert.equal(res.headers.get('content-type'), 'application/xml');
   assert.equal(res.headers.get('cache-control'), 's-maxage=3600, stale-while-revalidate');
@@ -47,6 +47,6 @@ test('a known topic serves RSS with the archive cache policy and its own channel
 });
 
 test('an unknown topic returns 404', async () => {
-  const res = await GET(req('/topics/unknown/feed.xml'), { params: { slug: 'unknown' } });
+  const res = await GET(req('/topics/unknown/feed.xml'), { params: Promise.resolve({ slug: 'unknown' }) });
   assert.equal(res.status, 404);
 });

@@ -28,29 +28,29 @@ register(`data:text/javascript,${encodeURIComponent(searchStub)}`);
 
 const { default: SearchPage } = await loadRoute('app/search/page.tsx');
 
-test('repeated q parameter uses the first value without throwing', () => {
-  const html = renderToStaticMarkup(SearchPage({ searchParams: { q: ['claude', 'openai'] } }));
+test('repeated q parameter uses the first value without throwing', async () => {
+  const html = renderToStaticMarkup(await SearchPage({ searchParams: Promise.resolve({ q: ['claude', 'openai'] }) }));
   assert.match(html, /data-q="claude"/);
   assert.match(html, /matching &quot;claude&quot;/);
   assert.doesNotMatch(html, /matching &quot;openai&quot;/);
 });
 
-test('repeated search parameter uses the first value without throwing', () => {
-  const html = renderToStaticMarkup(SearchPage({ searchParams: { search: ['openai', 'claude'] } }));
+test('repeated search parameter uses the first value without throwing', async () => {
+  const html = renderToStaticMarkup(await SearchPage({ searchParams: Promise.resolve({ search: ['openai', 'claude'] }) }));
   assert.match(html, /data-q="openai"/);
   assert.match(html, /matching &quot;openai&quot;/);
   assert.doesNotMatch(html, /matching &quot;claude&quot;/);
 });
 
-test('repeated topic, sort, and page parameters use their first values without throwing', () => {
+test('repeated topic, sort, and page parameters use their first values without throwing', async () => {
   const html = renderToStaticMarkup(
-    SearchPage({
-      searchParams: {
+    await SearchPage({
+      searchParams: Promise.resolve({
         q: ['ai', 'other'],
         topic: ['ai-developer-tools', 'robotics'],
         sort: ['quick', 'alphabetical'],
         page: ['2', '3'],
-      },
+      }),
     }),
   );
   assert.match(html, /data-q="ai"/);
