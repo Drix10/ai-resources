@@ -1,6 +1,6 @@
 # AI Resources Blog
 
-The public site of the AI Resources pipeline ([`../pipeline`](../pipeline)): [blogs.drix10.com](https://blogs.drix10.com). A statically generated Next.js 15 (App Router) site with Tailwind CSS, serving the guides the pipeline writes: about 2,000 articles across 43 domains.
+The public site of the AI Resources pipeline ([`../pipeline`](../pipeline)): [blogs.drix10.com](https://blogs.drix10.com). A statically generated Next.js 16 (App Router) site with Tailwind CSS, serving the guides the pipeline writes: about 2,000 articles across 43 domains.
 
 ## How it works
 
