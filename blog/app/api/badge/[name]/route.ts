@@ -63,7 +63,7 @@ function renderShieldSvg(label: string, value: string, color: string): string {
 
 export async function GET(
   request: NextRequest,
-  context: { params: Promise<{ name: string }> | { name: string } },
+  context: { params: Promise<{ name: string }> },
 ) {
   const rate = checkRateLimit(`badge:${getClientIp(request)}`, 180, 60000);
   if (!rate.allowed) {
@@ -73,7 +73,7 @@ export async function GET(
     );
   }
 
-  const resolvedParams = await Promise.resolve(context.params);
+  const resolvedParams = await context.params;
   // Next.js has already percent-decoded the segment: decoding again fails on a literal "%" ("100%25" -> "100%")
   // and turns "%2541" into "A". A malformed escape never reaches this handler (Next answers it itself).
   const name = (resolvedParams?.name ?? '').trim();

@@ -13,8 +13,9 @@ const SIZE = { width: 1200, height: 630 };
 // The stepped edge into the ink band, as on the site: column heights in 40px columns.
 const STEPS = [0, 24, 0, 24, 48, 24, 24, 48, 24, 0, 24, 24, 48, 24, 0, 24, 24, 48, 48, 24, 0, 24, 48, 24, 24, 0, 48, 24, 24, 0];
 
-export async function GET(_request: Request, { params }: { params: { slug: string[] } }) {
-  const summary = findSummary(params.slug);
+export async function GET(_request: Request, { params }: { params: Promise<{ slug: string[] }> }) {
+  const { slug } = await params;
+  const summary = findSummary(slug);
   if (!summary) {
     return new Response('Briefing not found', {
       status: 404,

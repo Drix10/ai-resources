@@ -3,8 +3,9 @@ import { absolute, SITE_URL } from '@/lib/site';
 import { topicFeedItems } from '@/lib/topic-feed';
 import { getTopics } from '@/lib/topics';
 
-export function GET(_request: Request, { params }: { params: { slug: string } }) {
-  const topic = getTopics()?.topics.find((t) => t.slug === params.slug);
+export async function GET(_request: Request, { params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const topic = getTopics()?.topics.find((t) => t.slug === slug);
   if (!topic) return new Response('Topic not found', { status: 404 });
 
   const channel = {

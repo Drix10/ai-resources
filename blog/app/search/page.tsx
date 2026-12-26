@@ -13,7 +13,7 @@ import Pagination from '@/components/Pagination';
 type ParamValue = string | string[] | undefined;
 
 interface PageProps {
-  searchParams: { q?: ParamValue; search?: ParamValue; topic?: ParamValue; sort?: ParamValue; page?: ParamValue };
+  searchParams: Promise<{ q?: ParamValue; search?: ParamValue; topic?: ParamValue; sort?: ParamValue; page?: ParamValue }>;
 }
 
 const firstParam = (value: ParamValue): string => (Array.isArray(value) ? (value[0] ?? '') : (value ?? ''));
@@ -25,12 +25,13 @@ export const metadata: Metadata = {
   alternates: { canonical: absolute('/') },
 };
 
-export default function SearchPage({ searchParams }: PageProps) {
-  const q = (firstParam(searchParams.q) || firstParam(searchParams.search)).slice(0, 100);
-  const topic = firstParam(searchParams.topic);
-  const sortParam = firstParam(searchParams.sort);
+export default async function SearchPage({ searchParams }: PageProps) {
+  const query = await searchParams;
+  const q = (firstParam(query.q) || firstParam(query.search)).slice(0, 100);
+  const topic = firstParam(query.topic);
+  const sortParam = firstParam(query.sort);
   const sort = ['newest', 'quick', 'alphabetical'].includes(sortParam) ? sortParam : 'newest';
-  const rawPage = parseInt(firstParam(searchParams.page) || '1', 10);
+  const rawPage = parseInt(firstParam(query.page) || '1', 10);
 
   const topics = getAllCategories();
   let result = searchArticles({ q, category: topic, sort, page: Number.isInteger(rawPage) ? rawPage : 1, limit: 20 });
