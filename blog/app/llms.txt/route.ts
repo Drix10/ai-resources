@@ -2,6 +2,9 @@ import { NextResponse } from 'next/server';
 import indexData from '@/lib/articles-index.json';
 import { PORTFOLIO_URL, SITE_URL } from '@/lib/site';
 
+// Built once per deploy, like the content it reads. Next 15 no longer does this for GET handlers by default.
+export const dynamic = 'force-static';
+
 export async function GET() {
   const baseUrl = SITE_URL;
   const articles = indexData.articles.slice(0, 100);

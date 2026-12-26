@@ -19,8 +19,9 @@ function resolve(param: string) {
   return topic ?? null;
 }
 
-export function generateMetadata({ params }: { params: { category: string } }): Metadata {
-  const topic = resolve(params.category);
+export async function generateMetadata({ params }: { params: Promise<{ category: string }> }): Promise<Metadata> {
+  const { category } = await params;
+  const topic = resolve(category);
   if (!topic) return { title: 'Topic not found', robots: { index: false } };
   const items = topicArticles(topic.slug);
   const latest = items[0] ? formatDate(items[0].date) : '';
@@ -34,10 +35,11 @@ export function generateMetadata({ params }: { params: { category: string } }): 
   };
 }
 
-export default function TopicPage({ params }: { params: { category: string } }) {
-  const topic = resolve(params.category);
+export default async function TopicPage({ params }: { params: Promise<{ category: string }> }) {
+  const { category } = await params;
+  const topic = resolve(category);
   if (!topic) notFound();
-  if (params.category !== topic.slug) permanentRedirect(topicHref(topic.slug));
+  if (category !== topic.slug) permanentRedirect(topicHref(topic.slug));
 
   const items = topicArticles(topic.slug);
   const url = absolute(topicHref(topic.slug));
