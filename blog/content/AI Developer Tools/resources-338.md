@@ -1,12 +1,12 @@
 ### 🚀 River-1-Base launch 2.66T-parameter model
 
-River-1-Base is a 2.66 trillion-parameter open-weight model with 52.8 billion active parameters and a 1 million token context window. It was pretrained from scratch on NVIDIA GB300 GPUs within a limited budget of 2,304.
+River-1-Base is a 2.66 trillion-parameter open-weight model with 52.8 billion active parameters and a 1 million token context window. It was pretrained from scratch on a limited budget of 2,304 NVIDIA GB300 GPUs.
 
 Key Points:
 
 - 2.66T-parameter open-weight model (52.8B active, 1M context)
 
-- Pretrained from scratch on NVIDIA GB300 GPUs with a budget of 2,304
+- Pretrained from scratch with a budget of 2,304 NVIDIA GB300 GPUs
 
 🔗 Resources:
 
