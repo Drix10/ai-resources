@@ -22,7 +22,17 @@ test("a later name cannot change the signals published at an earlier cutoff", ()
   assert.equal(snapshot.stories, 4);
   assert.deepEqual(snapshot.rising, []);
   assert.deepEqual(computeSignals(archive, { asOf: snapshot.asOf }), snapshot);
-  assert.deepEqual(signalsHistory(archive, 2)[1], signalsHistory(first, 1)[0]);
+});
+
+test("the history is full weeks to a Sunday, so a new day never moves or rewrites a published week", () => {
+  const upTo = (date) => signalsHistory([...archive, row(99, date, "Notes on something else")], 2);
+  // 2026-11-08 is a Sunday. It counts as a full week only once there is something after it.
+  assert.deepEqual(signalsHistory(archive, 2).map((w) => [w.asOf, w.stories]), [["2026-11-01", 4], ["2026-10-25", 0]]);
+  const monday = upTo("2026-11-09");
+  assert.deepEqual(monday.map((w) => [w.asOf, w.stories]), [["2026-11-08", 5], ["2026-11-01", 4]]);
+  for (const day of ["2026-11-10", "2026-11-14T23:59:00Z", "2026-11-15"]) assert.deepEqual(upTo(day), monday, day);
+  assert.deepEqual(upTo("2026-11-16")[1], monday[0], "a week later it is the same entry, one place down");
+  assert.deepEqual(monday[1], signalsHistory(archive, 1)[0], "the later name does not change the earlier week");
 });
 
 test("an undated headline counts from its digest's date, so a later one never reaches an earlier week", () => {
