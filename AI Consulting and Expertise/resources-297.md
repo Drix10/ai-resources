@@ -8,7 +8,7 @@ Key Points:
 
 - **Context length**: 1M tokens
 
-- **Training budget**: limited to 2,304
+- **Training budget**: limited to 2,304 NVIDIA GB300 GPUs
 
 - Pretrained from scratch at River AI
 
