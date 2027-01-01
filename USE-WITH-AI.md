@@ -112,7 +112,7 @@ For a ready-to-use GitHub Action that posts newly rising names from `/api/signal
 
 ## RSS
 
-[`https://blogs.drix10.com/rss.xml`](https://blogs.drix10.com/rss.xml), for feed readers, Slack/Discord feed bots or email-digest services.
+[`https://blogs.drix10.com/rss.xml`](https://blogs.drix10.com/rss.xml), for feed readers, Slack/Discord feed bots or email-digest services. To get it by email, see [Get new briefings by email](docs/guides/rss-to-email.md).
 
 ## Raw Markdown
 

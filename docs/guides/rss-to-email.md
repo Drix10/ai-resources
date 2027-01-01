@@ -11,7 +11,9 @@ Both work with the same feeds:
 | One topic | `https://blogs.drix10.com/topics/<slug>/feed.xml`, e.g. `openai` |
 | One summary a week | `https://blogs.drix10.com/weekly/feed.xml` |
 
-The main feed carries every briefing and goes back a long way (150 entries when this was written), so it is a lot for an inbox. Following one or two categories, or the weekly summary, is usually the better daily email.
+Category slugs are listed at <https://blogs.drix10.com/api/categories>, topic slugs at <https://blogs.drix10.com/api/topics>.
+
+The main feed carries every new digest, often 40 or more in a day (150 entries when this was written), so it is a lot for an inbox. Following one or two categories, or the weekly summary, is usually the better daily email.
 
 ## Option 1: a hosted RSS-to-email service
 
@@ -45,7 +47,7 @@ All three see which feeds you follow and hold your address. If that matters, use
 
 ## Option 2: a scheduled script you own
 
-This runs in your own GitHub repository on a schedule, keeps track of what it has already sent, and mails only the new briefings through your own mail account. Nothing but GitHub and your mail provider sees the list of feeds.
+This runs in your own GitHub repository on a schedule, keeps track of what it has already sent, and mails only the new briefings through your own mail account. In a private repository, only GitHub and your mail provider see the list of feeds; in a public one, anyone can read it.
 
 ### 1. Make the repository
 
@@ -60,6 +62,7 @@ import json
 import os
 import pathlib
 import smtplib
+import ssl
 from email.message import EmailMessage
 
 import feedparser
@@ -79,19 +82,24 @@ def entry_key(entry):
     return entry.get("id") or entry.get("link")
 
 
-def collect(limit=25):
-    """Return (new items, updated state). The first run only fills the state, so it emails nothing."""
+def collect():
+    """Return (new items, updated state). A feed's first read only fills its state, so it emails nothing."""
     state = json.loads(STATE.read_text()) if STATE.exists() else {}
-    first_run = not state
-    fresh = []
+    fresh = {}
     for name, url in FEEDS.items():
-        seen = set(state.get(name, []))
-        entries = feedparser.parse(url).entries[:limit]
+        entries = feedparser.parse(url).entries
+        if not entries:  # unreachable or broken: keep what we know, or everything would look new next time
+            print(f"skipped {name}: no entries at {url}")
+            continue
         for entry in entries:
-            if entry_key(entry) not in seen:
-                fresh.append((name, entry))
+            if name in state and entry_key(entry) not in state[name]:
+                fresh.setdefault(entry_key(entry), (name, entry))  # once, even when two feeds carry it
         state[name] = [entry_key(entry) for entry in entries]
-    return ([] if first_run else fresh), state
+    return list(fresh.values()), state
+
+
+def save(state):
+    STATE.write_text(json.dumps(state, indent=2) + "\n")
 
 
 def render(items):
@@ -115,15 +123,15 @@ def send(body):
     host = os.environ.get("SMTP_HOST", "smtp.gmail.com")
     port = int(os.environ.get("SMTP_PORT", "587"))
     with smtplib.SMTP(host, port) as smtp:
-        smtp.starttls()
+        smtp.starttls(context=ssl.create_default_context())
         smtp.login(os.environ["MAIL_FROM"], os.environ["SMTP_PASSWORD"])
         smtp.send_message(message)
 
 
 def main():
     items, state = collect()
-    STATE.write_text(json.dumps(state, indent=2) + "\n")
     if not items:
+        save(state)
         print("nothing new")
         return
     body = render(items)
@@ -131,6 +139,7 @@ def main():
         print(body)
         return
     send(body)
+    save(state)  # only after the mail went out, so a failed send is retried
     print(f"sent {len(items)} items")
 
 
@@ -138,7 +147,7 @@ if __name__ == "__main__":
     main()
 ```
 
-The first run writes `seen.json` and sends nothing, so a fresh install never mails the whole archive.
+The first run writes `seen.json` and sends nothing, so a fresh install never mails the whole archive. The same goes for a feed you add later.
 
 ### 3. `.github/workflows/rss-to-email.yml`
 
@@ -153,11 +162,16 @@ on:
 permissions:
   contents: write
 
+# One run at a time, each starting from the latest seen.json: two at once would send the same mail twice.
+concurrency: rss-to-email
+
 jobs:
   mail:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -190,7 +204,7 @@ To use another provider, also set `SMTP_HOST` and `SMTP_PORT` in the workflow's 
 
 ### 5. Try it before you trust it
 
-Run the script by hand with `DRY_RUN=1` set. It prints the email it would send instead of sending it, and still records what it has seen:
+Run the script by hand with `DRY_RUN=1` set. It prints the email it would send instead of sending it, and leaves `seen.json` alone so the real run still sends it. The very first run has nothing to compare with, so it only fills `seen.json`; to see a sample, delete one line from that file (and the comma before it, if it was the last) and run again:
 
 ```
 pip install feedparser
