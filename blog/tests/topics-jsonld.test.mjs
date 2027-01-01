@@ -22,9 +22,9 @@ const blocks = (html) =>
 // The name a page shows for an entry: the title without a leading emoji or bullet.
 const nameOf = (title) => title.replace(/^[^\p{L}\p{N}]+/u, '');
 
-test('a topic page emits a CollectionPage with the first 20 briefings and a BreadcrumbList', () => {
+test('a topic page emits a CollectionPage with the first 20 briefings and a BreadcrumbList', async () => {
   const topic = getTopics().topics.find((t) => t.items.length > 1);
-  const html = renderToStaticMarkup(TopicPage({ params: { slug: topic.slug } }));
+  const html = renderToStaticMarkup(await TopicPage({ params: Promise.resolve({ slug: topic.slug }) }));
   const schemas = blocks(html);
   const collection = schemas.find((s) => s['@type'] === 'CollectionPage');
   const breadcrumbs = schemas.find((s) => s['@type'] === 'BreadcrumbList');

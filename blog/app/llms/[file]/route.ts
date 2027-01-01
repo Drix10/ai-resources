@@ -12,8 +12,9 @@ export function generateStaticParams() {
   return getAllCategories().map((c) => ({ file: `${c.slug}.txt` }));
 }
 
-export function GET(_req: Request, { params }: { params: { file: string } }) {
-  const slug = params.file.replace(/\.txt$/, '');
+export async function GET(_req: Request, { params }: { params: Promise<{ file: string }> }) {
+  const { file } = await params;
+  const slug = file.replace(/\.txt$/, '');
   const cat = getAllCategories().find((c) => c.slug === slug);
   if (!cat) return new Response('Not found', { status: 404 });
 

@@ -17,8 +17,9 @@ export function generateStaticParams() {
   return (getTopics()?.topics ?? []).map((t) => ({ slug: t.slug }));
 }
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const topic = findTopic(params.slug);
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const topic = findTopic(slug);
   if (!topic) return { title: 'Topic not found', robots: { index: false } };
   const url = absolute(`/topics/${topic.slug}`);
   return {
@@ -34,8 +35,9 @@ const itemUrl = (item: { date: string; title: string; category: string; briefing
   return href.startsWith('/') ? absolute(href) : href;
 };
 
-export default function TopicPage({ params }: { params: { slug: string } }) {
-  const topic = findTopic(params.slug);
+export default async function TopicPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const topic = findTopic(slug);
   if (!topic) notFound();
 
   const url = absolute(`/topics/${topic.slug}`);

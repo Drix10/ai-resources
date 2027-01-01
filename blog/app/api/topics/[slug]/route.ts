@@ -14,7 +14,7 @@ import { getTopics } from '@/lib/topics';
 // Response: { slug, name, about, count, newest, items: [{ date, title, category, briefing, url }], license }
 export async function GET(
   request: NextRequest,
-  context: { params: Promise<{ slug: string }> | { slug: string } },
+  context: { params: Promise<{ slug: string }> },
 ) {
   const rate = checkRateLimit(`topics:${getClientIp(request)}`, 180, 60000);
   if (!rate.allowed) {
@@ -25,7 +25,7 @@ export async function GET(
   if (limit === null) {
     return NextResponse.json({ error: `limit must be a whole number of at least 1 (values above 100 are capped at 100), got "${rawLimit}"` }, { status: 400, headers: API_HEADERS });
   }
-  const { slug } = await Promise.resolve(context.params);
+  const { slug } = await context.params;
   const needle = slug.toLowerCase();
   const topics = getTopics()?.topics ?? [];
   const topic = topics.find((t) => t.slug === needle);

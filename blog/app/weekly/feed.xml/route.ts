@@ -3,6 +3,9 @@ import { absolute, SITE_URL } from '@/lib/site';
 import { getWeeks } from '@/lib/weekly';
 import { weeklyFeedItems } from '@/lib/weekly-feed';
 
+// Built once per deploy, like the content it reads. Next 15 no longer does this for GET handlers by default.
+export const dynamic = 'force-static';
+
 export function GET() {
   const pageUrl = absolute('/weekly');
   const channel = {

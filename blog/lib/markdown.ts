@@ -77,7 +77,8 @@ export function getArticleSource(summary: ArticleSummary): string {
     return fs.readFileSync(path.join(contentDir, summary.category, summary.filename), 'utf8');
   } catch (err) {
     try {
-      return fs.readFileSync(path.join(process.cwd(), summary.filePath), 'utf8');
+      // Ignored by the bundler: it cannot tell which files this reads, so it would ship the whole project.
+      return fs.readFileSync(path.join(/* turbopackIgnore: true */ process.cwd(), summary.filePath), 'utf8');
     } catch (e) {
       return '# ' + summary.title + '\n\n' + summary.description;
     }

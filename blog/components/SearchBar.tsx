@@ -26,7 +26,7 @@ export default function SearchBar({ q = '', topic = '', sort = 'newest', topics 
   const [value, setValue] = useState(q);
   const [pending, startTransition] = useTransition();
   const input = useRef<HTMLInputElement>(null);
-  const timer = useRef<ReturnType<typeof setTimeout>>();
+  const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
   const composing = useRef(false);
   const lastSent = useRef(q);
 

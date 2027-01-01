@@ -18,7 +18,7 @@ const channelOf = (xml) => {
 
 test('a topic feed links to its topic page and describes the topic', async () => {
   const topic = getTopics().topics.find((t) => t.items.some((item) => item.date));
-  const res = await GET(req(`/topics/${topic.slug}/feed.xml`), { params: { slug: topic.slug } });
+  const res = await GET(req(`/topics/${topic.slug}/feed.xml`), { params: Promise.resolve({ slug: topic.slug }) });
   assert.equal(res.status, 200);
   const channel = channelOf(await res.text());
   assert.equal(channel.link, absolute(`/topics/${topic.slug}`));

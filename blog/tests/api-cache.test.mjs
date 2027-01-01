@@ -61,10 +61,10 @@ test('an invalid sort or page is a 400, and accepted values still answer 200', a
 });
 
 test('an OG card for an unknown briefing is a 404, and a real briefing still has an image', async () => {
-  const missing = await GET_OG(new Request('https://blog.test/og/no-such-briefing-zzz'), { params: { slug: ['no-such-briefing-zzz'] } });
+  const missing = await GET_OG(new Request('https://blog.test/og/no-such-briefing-zzz'), { params: Promise.resolve({ slug: ['no-such-briefing-zzz'] }) });
   assert.equal(missing.status, 404);
   const slug = index.articles[0].slug.split('/');
-  const real = await GET_OG(new Request(`https://blog.test/og/${index.articles[0].slug}`), { params: { slug } });
+  const real = await GET_OG(new Request(`https://blog.test/og/${index.articles[0].slug}`), { params: Promise.resolve({ slug }) });
   assert.equal(real.status, 200);
   assert.equal(real.headers.get('content-type'), 'image/png');
 });

@@ -18,8 +18,9 @@ const parse = (raw: string) => {
   return Number.isInteger(n) && n >= 2 && n <= archivePageCount() ? n : null;
 };
 
-export function generateMetadata({ params }: { params: { page: string } }): Metadata {
-  const n = parse(params.page);
+export async function generateMetadata({ params }: { params: Promise<{ page: string }> }): Promise<Metadata> {
+  const { page } = await params;
+  const n = parse(page);
   if (!n) return { title: 'Not found' };
   return {
     title: `All digests, page ${n}`,
@@ -31,8 +32,9 @@ export function generateMetadata({ params }: { params: { page: string } }): Meta
   };
 }
 
-export default function ArchivePage({ params }: { params: { page: string } }) {
-  const n = parse(params.page);
+export default async function ArchivePage({ params }: { params: Promise<{ page: string }> }) {
+  const { page } = await params;
+  const n = parse(page);
   if (!n) notFound();
   return (
     <Page
