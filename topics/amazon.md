@@ -1,11 +1,14 @@
 # Amazon & AWS
 
-Amazon, AWS, Bedrock and Alexa. The 100 newest of 436 briefings that mention it, from every category, newest first.
+Amazon, AWS, Bedrock and Alexa. The 100 newest of 439 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-31 | [Anthropic computing deals commit $278.5bn, used or not](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-270.md#-anthropic-computing-deals-commit-2785bn-used-or-not) | PR and Communications |
+| 2026-12-27 | [DeepSeek V4.1 Flash and Amazon Ergo 1.0 free until Jan 31](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-303.md#-deepseek-v41-flash-and-amazon-ergo-10-free-until-jan-31) | AI Education |
+| 2026-12-27 | [Open-weight models run with Claude, GPT, Gemini, Grok](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-303.md#-open-weight-models-run-with-claude-gpt-gemini-grok) | AI Education |
 | 2026-12-23 | [Jetson Orin and Jetson Thor found in Iranian drones](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-324.md#-jetson-orin-and-jetson-thor-found-in-iranian-drones) | Tech VIPs |
 | 2026-12-23 | [SGLang supports Amazon-FAR Ora with 30 Hz robot control](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-304.md#-sglang-supports-amazon-far-ora-with-30-hz-robot-control) | AI and Robotics Applications |
 | 2026-12-23 | [Meta seeding 82 TiB pirated books via Anna's Archive](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-293.md#-meta-seeding-82-tib-pirated-books-via-annas-archive) | AR VR Companies and Development |
@@ -103,6 +106,3 @@ Amazon, AWS, Bedrock and Alexa. The 100 newest of 436 briefings that mention it,
 | 2026-09-20 | [Business - E-commerce](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-219.md#-business---e-commerce) | PR and Communications |
 | 2026-09-18 | [AI at an Inflection Point: Democratizing AI with AWS](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-283.md#-ai-at-an-inflection-point-democratizing-ai-with-aws) | CS Academics |
 | 2026-09-18 | [Career Development - Senior Developer Advocate at AWS](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-271.md#-career-development---senior-developer-advocate-at-aws) | Devs, Designers, DevRel |
-| 2026-09-18 | [Autonomous Excavators and AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-244.md#-autonomous-excavators-and-ai) | AI Driven Vehicles and Transportation |
-| 2026-09-18 | [Tech History - Amazon's Infrastructure Strategy](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-234.md#-tech-history---amazons-infrastructure-strategy) | Crypto and Web3 |
-| 2026-09-18 | [Quantum Security](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-217.md#-quantum-security) | Quantum Computing |

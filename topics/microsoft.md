@@ -1,11 +1,14 @@
 # Microsoft
 
-Microsoft, Copilot, Azure AI and the Phi models. The 100 newest of 640 briefings that mention it, from every category, newest first.
+Microsoft, Copilot, Azure AI and the Phi models. The 100 newest of 643 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2027-01-01 | [Fedica Social Media Browser Extension launch announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-325.md#-fedica-social-media-browser-extension-launch-announced) | AI Companies and Ventures |
+| 2027-01-01 | [Copilot Studio agents added to Power Apps feed](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-303.md#-copilot-studio-agents-added-to-power-apps-feed) | Tech Infrastructure |
+| 2026-12-31 | [Anthropic computing deals commit $278.5bn, used or not](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-270.md#-anthropic-computing-deals-commit-2785bn-used-or-not) | PR and Communications |
 | 2026-12-23 | [ChatGPT for Microsoft Office adds shared chat history](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-301.md#-chatgpt-for-microsoft-office-adds-shared-chat-history) | Tech Infrastructure |
 | 2026-12-23 | [Microsoft Agent Resources – collection of tools announced](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-301.md#-microsoft-agent-resources--collection-of-tools-announced) | Tech Infrastructure |
 | 2026-12-22 | [Claude Opus 5.6 and Claude Sonnet 5.6 now in GitHub Copilot](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-335.md#-claude-opus-56-and-claude-sonnet-56-now-in-github-copilot) | AI Developer Tools |
@@ -103,6 +106,3 @@ Microsoft, Copilot, Azure AI and the Phi models. The 100 newest of 640 briefings
 | 2026-10-15 | [Microsoft single-cell resource releases 572 checkpoints](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-282.md#-microsoft-single-cell-resource-releases-572-checkpoints) | AI Organizations and Media |
 | 2026-10-14 | [GridCraft, DeckCraft, WordCraft released on GitHub](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-272.md#-gridcraft-deckcraft-wordcraft-released-on-github) | AI Holodeck and Virtual Worlds |
 | 2026-10-14 | [Circleboom AI search visits and revenue 1.6%](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-261.md#-circleboom-ai-search-visits-and-revenue-16) | AI for Content Creation and Marketing |
-| 2026-10-13 | [InstructMesh tool enables editing and 3D printing of AI-generated models](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-283.md#-instructmesh-tool-enables-editing-and-3d-printing-of-ai-generated-models) | AI Organizations and Media |
-| 2026-10-09 | [.NET memory dumps, PostgreSQL‑SQL Server time data, AI agent isolation](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-266.md#-net-memory-dumps-postgresqlsql-server-time-data-ai-agent-isolation) | Tech Infrastructure |
-| 2026-10-08 | [Gururi Paint free downloadable version with animation features released](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-257.md#-gururi-paint-free-downloadable-version-with-animation-features-released) | AR VR Companies and Development |

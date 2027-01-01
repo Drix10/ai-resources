@@ -1,11 +1,17 @@
 # Open-weight models
 
-Models whose weights anyone can download. The 100 newest of 380 briefings that mention it, from every category, newest first.
+Models whose weights anyone can download. The 100 newest of 386 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2027-01-01 | [ChatGPT Desktop sends up to 1 MiB uncommitted diffs to OpenAI](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-294.md#-chatgpt-desktop-sends-up-to-1-mib-uncommitted-diffs-to-openai) | AI Artists and Creators |
+| 2026-12-31 | [River-1-Base launch 2.66T-parameter model](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-338.md#-river-1-base-launch-266t-parameter-model) | AI Developer Tools |
+| 2026-12-31 | [River-1-Base 2.66T-parameter model with 1M context](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-335.md#-river-1-base-266t-parameter-model-with-1m-context) | CS Academics |
+| 2026-12-31 | [River-1-Base launch with 2.66T parameters and 1M context](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-335.md#-river-1-base-launch-with-266t-parameters-and-1m-context) | CS Academics |
+| 2026-12-31 | [River-1-Base 2.66T-parameter open-weight model released](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-297.md#-river-1-base-266t-parameter-open-weight-model-released) | AI Consulting and Expertise |
+| 2026-12-27 | [Open-weight models run with Claude, GPT, Gemini, Grok](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-303.md#-open-weight-models-run-with-claude-gpt-gemini-grok) | AI Education |
 | 2026-12-24 | [Hy4.1 flash release with 220B parameters and 74.9% OSWorld success](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-337.md#-hy41-flash-release-with-220b-parameters-and-749-osworld-success) | AI Developer Tools |
 | 2026-12-24 | [Agent-Venus released with 125B/6B and 35B/3B MoE agents](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-320.md#-agent-venus-released-with-125b6b-and-35b3b-moe-agents) | AI Organizations and Media |
 | 2026-12-24 | [inclusionAI Uni-merge releases 2B 4B 9B models with 256K context](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-320.md#-inclusionai-uni-merge-releases-2b-4b-9b-models-with-256k-context) | AI Organizations and Media |
@@ -100,9 +106,3 @@ Models whose weights anyone can download. The 100 newest of 380 briefings that m
 | 2026-10-25 | [Fluid Speech Pro #1 on Open ASR benchmark (9 sets)](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-298.md#-fluid-speech-pro-1-on-open-asr-benchmark-9-sets) | AI Developer Tools |
 | 2026-10-25 | [Kimi K3.1 Pro launch, Kernel BF16 double, Cerebras 3T model speed](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-234.md#-kimi-k31-pro-launch-kernel-bf16-double-cerebras-3t-model-speed) | Tech Journalists and VIPs |
 | 2026-10-24 | [Kronos – open-source foundation model for candlestick charts, new model zoo released](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-289.md#-kronos--open-source-foundation-model-for-candlestick-charts-new-model-zoo-released) | AI Leaders and Thinkers |
-| 2026-10-19 | [DeepSeek Search and Fetch API pricing, open weights](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-266.md#-deepseek-search-and-fetch-api-pricing-open-weights) | AI Consulting and Expertise |
-| 2026-10-18 | [DeepSeek v4.1 Flash 1017 is top open-source model](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-274.md#-deepseek-v41-flash-1017-is-top-open-source-model) | AI Holodeck and Virtual Worlds |
-| 2026-10-16 | [Reflection Beam gets Day 0 support on Ray Serve LLM](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-296.md#-reflection-beam-gets-day-0-support-on-ray-serve-llm) | AI Developer Tools |
-| 2026-10-16 | [Meta open-weight AI model runs locally on Mac](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-283.md#-meta-open-weight-ai-model-runs-locally-on-mac) | AI Organizations and Media |
-| 2026-10-16 | [Beam model launch with open weights and partner ecosystem](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-273.md#-beam-model-launch-with-open-weights-and-partner-ecosystem) | AI Holodeck and Virtual Worlds |
-| 2026-10-16 | [pplx-decider-v1.2 and pplx-decider-flash-v1.2 release](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-270.md#-pplx-decider-v12-and-pplx-decider-flash-v12-release) | AI and Robotics Applications |

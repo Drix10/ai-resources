@@ -1,11 +1,12 @@
 # Funding & acquisitions
 
-Rounds, raises and deals. The 100 newest of 1,278 briefings that mention it, from every category, newest first.
+Rounds, raises and deals. The 100 newest of 1,279 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-31 | [Supabase AI tools power 60% of new databases, 600% growth](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-299.md#-supabase-ai-tools-power-60-of-new-databases-600-growth) | AI for Content Creation and Marketing |
 | 2026-12-22 | [Pickle raises $73M and hits 1M MAU in two months](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-326.md#-pickle-raises-73m-and-hits-1m-mau-in-two-months) | VC Firms |
 | 2026-12-22 | [Eclipse shuts down chain after $65M raise, 0 DEX volume](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-325.md#-eclipse-shuts-down-chain-after-65m-raise-0-dex-volume) | Devs, Designers, DevRel |
 | 2026-12-22 | [Hugging Face acquisition announced by NVIDIA](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-325.md#-hugging-face-acquisition-announced-by-nvidia) | Devs, Designers, DevRel |
@@ -105,4 +106,3 @@ Rounds, raises and deals. The 100 newest of 1,278 briefings that mention it, fro
 | 2026-11-03 | [Phare Labs smart smoke alarm launch in USA](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-298.md#-phare-labs-smart-smoke-alarm-launch-in-usa) | VC Firms |
 | 2026-11-03 | [Traversal Series B $120M funding and AI SRE rollout](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-295.md#-traversal-series-b-120m-funding-and-ai-sre-rollout) | AI Companies and Ventures |
 | 2026-11-03 | [Spendrule seed round raises $4M from Radical and ZealVC](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Healthcare%20and%20Science/resources-284.md#-spendrule-seed-round-raises-4m-from-radical-and-zealvc) | AI in Healthcare and Science |
-| 2026-11-03 | [Legora raises $550M; Kleros puts AI agent on trial](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-277.md#-legora-raises-550m-kleros-puts-ai-agent-on-trial) | AI Education |

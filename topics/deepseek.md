@@ -1,11 +1,14 @@
 # DeepSeek
 
-DeepSeek and its open models. The 100 newest of 281 briefings that mention it, from every category, newest first.
+DeepSeek and its open models. The 100 newest of 284 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2027-01-01 | [DeepSeek Pass opening 5k new subs at 15:00 UTC Jan 1](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-338.md#-deepseek-pass-opening-5k-new-subs-at-1500-utc-jan-1) | AI Developer Tools |
+| 2026-12-27 | [DeepSeek V4.1 Flash and Amazon Ergo 1.0 free until Jan 31](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-303.md#-deepseek-v41-flash-and-amazon-ergo-10-free-until-jan-31) | AI Education |
+| 2026-12-27 | [Open-weight models run with Claude, GPT, Gemini, Grok](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-303.md#-open-weight-models-run-with-claude-gpt-gemini-grok) | AI Education |
 | 2026-12-24 | [DeepSeek V4.1 Flash beats GPT-6.3 Astra $0.16 per task](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-297.md#-deepseek-v41-flash-beats-gpt-63-astra-016-per-task) | AI Professionals and Community |
 | 2026-12-24 | [INTELLECT-5-mini automates pretraining, 5.5T tokens](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-285.md#-intellect-5-mini-automates-pretraining-55t-tokens) | The Exponential Future |
 | 2026-12-23 | [AMD MI355X throughput per MW on DeepSeek V4.1 up 2.6x](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-336.md#-amd-mi355x-throughput-per-mw-on-deepseek-v41-up-26x) | AI Developer Tools |
@@ -103,6 +106,3 @@ DeepSeek and its open models. The 100 newest of 281 briefings that mention it, f
 | 2026-04-24 | [DeepSeek Models - Deprecation and V4-Flash Transition](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-179.md#-deepseek-models---deprecation-and-v4-flash-transition) | AI Powered Film and Media |
 | 2026-04-24 | [DeepSeek-V4 - Architectural Enhancements](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-177.md#-deepseek-v4---architectural-enhancements) | AI Organizations and Media |
 | 2026-04-24 | [DeepSeek-V4 - Context Window and Cost Efficiency](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-177.md#-deepseek-v4---context-window-and-cost-efficiency) | AI Organizations and Media |
-| 2026-04-24 | [DeepSeek-V4 - Hybrid Attention Mechanism](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-177.md#-deepseek-v4---hybrid-attention-mechanism) | AI Organizations and Media |
-| 2026-04-24 | [AI Models - DeepSeek V4 Pro](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-174.md#-ai-models---deepseek-v4-pro) | AI and Robotics Applications |
-| 2026-04-24 | [AI Models - DeepSeek V4 Release](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-174.md#-ai-models---deepseek-v4-release) | AI and Robotics Applications |

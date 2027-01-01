@@ -1,11 +1,13 @@
 # Apple
 
-Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 723 briefings that mention it, from every category, newest first.
+Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 725 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-31 | [InstantOBJ – faster parsing, GPU mesh builder, exporter](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-295.md#-instantobj--faster-parsing-gpu-mesh-builder-exporter) | AR VR Companies and Development |
+| 2026-12-31 | [Apple Silicon eGPU - full Metal support, ray tracing, benchmarks](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-266.md#-apple-silicon-egpu---full-metal-support-ray-tracing-benchmarks) | Spatial Computing |
 | 2026-12-24 | [Gentler Streak Apple Watch App 6.2 Update Released](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-327.md#-gentler-streak-apple-watch-app-62-update-released) | Devs, Designers, DevRel |
 | 2026-12-24 | [Apple Metal on reComputer RK3588 achieves 151.0 GFLOP/s FP16 GEMM](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-324.md#-apple-metal-on-recomputer-rk3588-achieves-1510-gflops-fp16-gemm) | AI Companies and Ventures |
 | 2026-12-23 | [visionOS pairs with iOS to film Vision Pro experience](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-265.md#-visionos-pairs-with-ios-to-film-vision-pro-experience) | Spatial Computing |
@@ -104,5 +106,3 @@ Apple Intelligence, Apple silicon and Apple's AI moves. The 100 newest of 723 br
 | 2026-10-09 | [Apple cuts iPhone 18 Pro component orders amid soft demand](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-251.md#-apple-cuts-iphone-18-pro-component-orders-amid-soft-demand) | Interesting Finds |
 | 2026-10-08 | [Vision Pro apps optimized for M2 and M5 models](https://github.com/Drix10/ai-resources/blob/main/Spatial%20Computing/resources-230.md#-vision-pro-apps-optimized-for-m2-and-m5-models) | Spatial Computing |
 | 2026-10-07 | [AI Tools - SynthID Detector](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-300.md#-ai-tools---synthid-detector) | CS Academics |
-| 2026-10-07 | [AI-generated Content - SynthID Detector](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-300.md#-ai-generated-content---synthid-detector) | CS Academics |
-| 2026-10-07 | [Angel investment exit rates by former big‑tech employees](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-228.md#-angel-investment-exit-rates-by-former-bigtech-employees) | Tech Companies and News |

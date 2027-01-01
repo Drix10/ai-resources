@@ -1,11 +1,13 @@
 # Meta AI
 
-Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 699 briefings that mention it, from every category, newest first.
+Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 701 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-31 | [Madison AI agent for Google and Meta ads launched](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-299.md#-madison-ai-agent-for-google-and-meta-ads-launched) | AI for Content Creation and Marketing |
+| 2026-12-30 | [Origami XR launch on Vision OS and Android XR](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-295.md#-origami-xr-launch-on-vision-os-and-android-xr) | AR VR Companies and Development |
 | 2026-12-24 | [Meta photorealistic hologram avatars on Ray-Ban Display](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-294.md#-meta-photorealistic-hologram-avatars-on-ray-ban-display) | AR VR Companies and Development |
 | 2026-12-24 | [Meta smartglasses ban in Netherlands, €100K per day fine capped at €10M](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-287.md#-meta-smartglasses-ban-in-netherlands-100k-per-day-fine-capped-at-10m) | AR VR Professionals and Community |
 | 2026-12-23 | [Anthropic $ANT market cap $1.92T surpasses Broadcom](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-327.md#-anthropic-ant-market-cap-192t-surpasses-broadcom) | VC Firms |
@@ -104,5 +106,3 @@ Meta's AI work: Llama, Meta AI and its research labs. The 100 newest of 699 brie
 | 2026-11-02 | [Meta signs 20-year deal with Constellation, adds 30 MW](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-290.md#-meta-signs-20-year-deal-with-constellation-adds-30-mw) | AI Organizations and Media |
 | 2026-11-02 | [Meta Quest 2 & Quest Pro final OS update March 2027](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-268.md#-meta-quest-2--quest-pro-final-os-update-march-2027) | AR VR Companies and Development |
 | 2026-11-02 | [KAT Walk C3 Ultra launch – larger platform, backward walking](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-267.md#-kat-walk-c3-ultra-launch--larger-platform-backward-walking) | AR VR Companies and Development |
-| 2026-11-02 | [Meta Quest 2 & Pro final OS v2.13 by March 2027](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-267.md#-meta-quest-2--pro-final-os-v213-by-march-2027) | AR VR Companies and Development |
-| 2026-11-02 | [PAYDAY: Aces High launch in Meta Horizon+ on November 5](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-267.md#-payday-aces-high-launch-in-meta-horizon-on-november-5) | AR VR Companies and Development |

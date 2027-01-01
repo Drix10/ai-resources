@@ -1,11 +1,12 @@
 # Perplexity
 
-Perplexity and Comet. The 100 newest of 135 briefings that mention it, from every category, newest first.
+Perplexity and Comet. The 100 newest of 136 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-27 | [DeepSeek V4.1 Flash and Amazon Ergo 1.0 free until Jan 31](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-303.md#-deepseek-v41-flash-and-amazon-ergo-10-free-until-jan-31) | AI Education |
 | 2026-12-23 | [Perplexity Teammates audit for post-quantum readiness](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-298.md#-perplexity-teammates-audit-for-post-quantum-readiness) | AI for Content Creation and Marketing |
 | 2026-12-22 | [Nemotron coalition with Mistral, Perplexity, Cognition](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-284.md#-nemotron-coalition-with-mistral-perplexity-cognition) | The Exponential Future |
 | 2026-12-21 | [Claude Opus 5.6 and Sonnet 5.6 now on Perplexity, Opus 5.6 beats 5.5 by 67%](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-296.md#-claude-opus-56-and-sonnet-56-now-on-perplexity-opus-56-beats-55-by-67) | AI for Content Creation and Marketing |
@@ -105,4 +106,3 @@ Perplexity and Comet. The 100 newest of 135 briefings that mention it, from ever
 |  | [AI Talent Acquisition - Apple & Meta](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-074.md#-ai-talent-acquisition---apple--meta) | AI Organizations and Media |
 |  | [AI Tools - Perplexity AI Map Visualization](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-073.md#-ai-tools---perplexity-ai-map-visualization) | AI Education |
 |  | [AI Podcast Generator - Pathaka AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-067.md#-ai-podcast-generator---pathaka-ai) | AI Generated Music and Audio |
-|  | [AI and Robotics - Weekly Progress Summary](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-066.md#-ai-and-robotics---weekly-progress-summary) | AI Leaders and Thinkers |
