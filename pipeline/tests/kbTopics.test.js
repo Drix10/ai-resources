@@ -113,13 +113,14 @@ test("the blog's topics data matches the Markdown pages: same topics, counts and
   assert.equal(data.timeline.length, pages["TIMELINE.md"].split("\n").filter((l) => l.startsWith("- **")).length, "one entry per timeline line");
 });
 
-test("the signals history is the last weeks as published on each day, newest first, and the blog's copy matches", () => {
+test("the signals history is the last full weeks, newest first, and the blog's copy matches", () => {
   const pages = pagesOf();
   assert.equal(pages["signals/history.json"], pages["blog/lib/signals-history.json"], "the blog's copy is the repository's");
   const history = JSON.parse(pages["signals/history.json"]);
   assert.equal(history.length, 12);
-  assert.equal(history[0].asOf, JSON.parse(pages["signals/signals.json"]).asOf, "this week matches the current signals");
-  assert.equal(history[0].stories, JSON.parse(pages["signals/signals.json"]).stories);
+  assert.equal(new Date(`${history[0].asOf}T00:00:00Z`).getUTCDay(), 0, "a week ends on a Sunday");
+  const running = Date.parse(JSON.parse(pages["signals/signals.json"]).asOf) - Date.parse(history[0].asOf);
+  assert.ok(running > 0 && running <= 7 * 24 * 3600 * 1000, "the newest full week ends within the 7 days before the current signals");
   const days = history.map((h) => Date.parse(`${h.asOf}T00:00:00Z`));
   assert.ok(days.every((d, i) => i === 0 || days[i - 1] - d === 7 * 24 * 3600 * 1000), "one entry a week, newest first");
   for (const h of history) {

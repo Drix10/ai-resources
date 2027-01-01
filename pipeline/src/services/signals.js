@@ -272,15 +272,19 @@ function computeSignals(rows, { asOf = rows.reduce((d, r) => (r.date && dayOf(r.
 }
 
 /**
- * The last `weeks` weeks of signals, newest first, each as it would have been published that day: the rows dated
- * after a week's end are ignored, so an unchanged corpus gives the same history and nothing is stored.
+ * The last `weeks` full weeks of signals (Monday to Sunday), newest first, each as it would have been published
+ * that Sunday: the rows dated after a week's end are ignored, so an unchanged corpus gives the same history and
+ * nothing is stored. Counting back from the newest day instead would move every week's date, and with it every id
+ * in the weekly feed, on each run.
  * Compact: { asOf, stories, rising: [{ name, stage, stories, expected }], mostCovered: [{ name, stories }] }.
  */
 function signalsHistory(rows, weeks = 12) {
   const newest = rows.reduce((d, r) => (r.date && dayOf(r.date) > d ? dayOf(r.date) : d), "");
   if (!newest) return [];
+  const end = new Date(`${newest}T00:00:00Z`);
+  const sunday = end.getTime() - (end.getUTCDay() || 7) * DAY; // a Sunday still being written is not over yet
   return Array.from({ length: weeks }, (_, i) => {
-    const asOf = new Date(Date.parse(`${newest}T00:00:00Z`) - i * 7 * DAY).toISOString().slice(0, 10);
+    const asOf = new Date(sunday - i * 7 * DAY).toISOString().slice(0, 10);
     const s = computeSignals(rows, { asOf });
     return {
       asOf,

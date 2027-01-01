@@ -9,7 +9,7 @@
  * - TIMELINE.md: model and product releases by the labs in config/topics.js, newest first, by month; one line per
  *   story (several accounts posting the same release are one entry).
  * - SIGNALS.md, signals/signals.json and the blog's copy (blog/lib/signals.json): what is accelerating; signals/history.json
- *   (and blog/lib/signals-history.json): the last 12 weeks of it, each as published that week
+ *   (and blog/lib/signals-history.json): the last 12 full weeks of it, each as published that week
  *   (src/services/signals.js). blog/lib/topics.json: the topics and the timeline as data, for the blog.
  *
  * Source: the run branch's tarball, parsed by hfDataset.js (one download, no per-file API calls). Only pages
