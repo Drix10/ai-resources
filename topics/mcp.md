@@ -1,11 +1,13 @@
 # MCP
 
-The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 492 briefings that mention it, from every category, newest first.
+The Model Context Protocol: servers, clients and the tools built on it. The 100 newest of 494 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2027-01-01 | [MCP, Agentverse, ASI:One, AEVS – new 2027 agent stack announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-338.md#-mcp-agentverse-asione-aevs--new-2027-agent-stack-announced) | AI Developer Tools |
+| 2026-12-31 | [Supabase AI tools power 60% of new databases, 600% growth](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-299.md#-supabase-ai-tools-power-60-of-new-databases-600-growth) | AI for Content Creation and Marketing |
 | 2026-12-24 | [Pixel Smoke MCP launches sprite sheet generator for smoke and fire](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-288.md#-pixel-smoke-mcp-launches-sprite-sheet-generator-for-smoke-and-fire) | AI Powered Film and Media |
 | 2026-12-23 | [CapCut MCP now in Dola for chat video creation](https://github.com/Drix10/ai-resources/blob/main/AI%20Holodeck%20and%20Virtual%20Worlds/resources-307.md#-capcut-mcp-now-in-dola-for-chat-video-creation) | AI Holodeck and Virtual Worlds |
 | 2026-12-23 | [Microsoft Agent Resources – collection of tools announced](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-301.md#-microsoft-agent-resources--collection-of-tools-announced) | Tech Infrastructure |
@@ -104,5 +106,3 @@ The Model Context Protocol: servers, clients and the tools built on it. The 100 
 | 2026-10-25 | [SolidPing adds uptime checks to coding-agent sessions](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-298.md#-solidping-adds-uptime-checks-to-coding-agent-sessions) | AI Developer Tools |
 | 2026-10-25 | [Swarms Marketplace 7 New Resources for Builders](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-264.md#-swarms-marketplace-7-new-resources-for-builders) | AI for Content Creation and Marketing |
 | 2026-10-24 | [Home Assistant MCP (Vome) in HOL Guard – 57 tool entries, 56 marked for review](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-288.md#-home-assistant-mcp-vome-in-hol-guard--57-tool-entries-56-marked-for-review) | AI Companies and Ventures |
-| 2026-10-19 | [Audio Studio MCP Windows release adds unlimited AI music generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-271.md#-audio-studio-mcp-windows-release-adds-unlimited-ai-music-generation) | AI Powered Film and Media |
-| 2026-10-18 | [Mercury AI agent access to banking via MCP launch](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-271.md#-mercury-ai-agent-access-to-banking-via-mcp-launch) | AI Education |

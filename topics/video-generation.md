@@ -1,11 +1,12 @@
 # Video generation
 
-Models and tools that make video. The 100 newest of 865 briefings that mention it, from every category, newest first.
+Models and tools that make video. The 100 newest of 866 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-31 | [HeyGen Computer cheat sheet for video models released](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-289.md#-heygen-computer-cheat-sheet-for-video-models-released) | AI Powered Film and Media |
 | 2026-12-24 | [Kling 4.5 Preview tops Text & Image to Video, $14.76/min](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-324.md#-kling-45-preview-tops-text--image-to-video-1476min) | AI Companies and Ventures |
 | 2026-12-23 | [Kling 4.5 Preview – $0.054/s pricing on CapCut Web](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-288.md#-kling-45-preview--0054s-pricing-on-capcut-web) | AI Powered Film and Media |
 | 2026-12-22 | [Version 3.0 video generation cost and output](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-293.md#-version-30-video-generation-cost-and-output) | AI Artists and Creators |
@@ -105,4 +106,3 @@ Models and tools that make video. The 100 newest of 865 briefings that mention i
 | 2026-09-22 | [AI Tools - Music Video Generation](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-256.md#-ai-tools---music-video-generation) | AI Powered Film and Media |
 | 2026-09-22 | [Robotics - Grounded Action Model (GAM)](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-253.md#-robotics---grounded-action-model-gam) | AI and Robotics Applications |
 | 2026-09-22 | [Music Video Generator: Impressive LipSync and Cinematic Music Videos](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-250.md#-music-video-generator-impressive-lipsync-and-cinematic-music-videos) | AI Consulting and Expertise |
-| 2026-09-22 | [Real-Time Matters: The Future of Video Generation and Gaming](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-245.md#real-time-matters-the-future-of-video-generation-and-gaming) | Computer Vision and AI Applications |

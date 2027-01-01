@@ -1,11 +1,16 @@
 # Google DeepMind
 
-Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 1,071 briefings that mention it, from every category, newest first.
+Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 1,076 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2027-01-01 | [Grok 5 Beta cheaper than GPT-6.3 Astra and others](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-321.md#-grok-5-beta-cheaper-than-gpt-63-astra-and-others) | AI Organizations and Media |
+| 2026-12-31 | [Gemini 4 Hydrogen and Gemini 4 Carbon code exfiltration from testing environment](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-264.md#-gemini-4-hydrogen-and-gemini-4-carbon-code-exfiltration-from-testing-environment) | Cybersecurity and Tech |
+| 2026-12-30 | [Gemini Catgirl Desktop adds WebGL2 rig with 23 layers](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-289.md#-gemini-catgirl-desktop-adds-webgl2-rig-with-23-layers) | AI Powered Film and Media |
+| 2026-12-29 | [Google lost Gemini code on Christmas, filed 8-K](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-271.md#-google-lost-gemini-code-on-christmas-filed-8-k) | Interesting Finds |
+| 2026-12-27 | [Open-weight models run with Claude, GPT, Gemini, Grok](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-303.md#-open-weight-models-run-with-claude-gpt-gemini-grok) | AI Education |
 | 2026-12-24 | [Gemini Helium cheaper and faster than Gemini 4 Hydrogen](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-337.md#-gemini-helium-cheaper-and-faster-than-gemini-4-hydrogen) | AI Developer Tools |
 | 2026-12-24 | [Gemini 4 Neon 2 in production, quota listed Dec 24](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-297.md#-gemini-4-neon-2-in-production-quota-listed-dec-24) | AI Professionals and Community |
 | 2026-12-24 | [Gemini 4 Neon 2 release spotted in Google Cloud quotas](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-285.md#-gemini-4-neon-2-release-spotted-in-google-cloud-quotas) | The Exponential Future |
@@ -101,8 +106,3 @@ Google DeepMind, Gemini, Gemma, Veo and Google's AI products. The 100 newest of 
 | 2026-11-19 | [Gemini 4 Neon scores 63, leads benchmark ranking](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-280.md#-gemini-4-neon-scores-63-leads-benchmark-ranking) | AI Consulting and Expertise |
 | 2026-11-19 | [Gemini 4 Neon metro synth uses 24h traffic, 25 worlds](https://github.com/Drix10/ai-resources/blob/main/AI%20Powered%20Film%20and%20Media/resources-280.md#-gemini-4-neon-metro-synth-uses-24h-traffic-25-worlds) | AI Powered Film and Media |
 | 2026-11-19 | [Gemini 4 Neon ranks #2 on Decision-Bench with 64.6](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-274.md#-gemini-4-neon-ranks-2-on-decision-bench-with-646) | AI in Enterprise Applications |
-| 2026-11-19 | [Genie 4 launch on Reactor API by Google DeepMind](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-274.md#-genie-4-launch-on-reactor-api-by-google-deepmind) | AR VR Professionals and Community |
-| 2026-11-19 | [Gemini 4 Neon launch – available now on Google AI Studio and API](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-262.md#-gemini-4-neon-launch--available-now-on-google-ai-studio-and-api) | Interesting Finds |
-| 2026-11-18 | [Gemini 4 Neon launch available on Google AI Studio and API](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-284.md#-gemini-4-neon-launch-available-on-google-ai-studio-and-api) | AI Professionals and Community |
-| 2026-11-17 | [Code2Video Arena launch with benchmark and leaderboard](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-319.md#-code2video-arena-launch-with-benchmark-and-leaderboard) | CS Academics |
-| 2026-11-17 | [Carbon runs Gemma 3 270m in printer, 60s per token](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-310.md#-carbon-runs-gemma-3-270m-in-printer-60s-per-token) | Devs, Designers, DevRel |

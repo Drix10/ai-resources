@@ -2,8 +2,17 @@
 
 Model and product releases by the companies in [topics](topics/README.md), newest first: the latest 200, each linked to its briefing.
 
+## January 2027
+
+- **Jan 1** · [Grok 5 Beta launch after multiple renames and version skips](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-321.md#-grok-5-beta-launch-after-multiple-renames-and-version-skips) <sub>AI Organizations and Media</sub>
+- **Jan 1** · [ACE Music AI Cover upgrade and V1 Flash v0.4.4 release](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-308.md#-ace-music-ai-cover-upgrade-and-v1-flash-v044-release) <sub>AI Generated Music and Audio</sub>
+
 ## December 2026
 
+- **Dec 31** · [Grok 5 launches 29k agents to reconstruct Manhattan](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-326.md#-grok-5-launches-29k-agents-to-reconstruct-manhattan) <sub>Tech VIPs</sub>
+- **Dec 31** · [Madison AI agent for Google and Meta ads launched](https://github.com/Drix10/ai-resources/blob/main/AI%20for%20Content%20Creation%20and%20Marketing/resources-299.md#-madison-ai-agent-for-google-and-meta-ads-launched) <sub>AI for Content Creation and Marketing</sub>
+- **Dec 31** · [Havoc Professional 0.9: Insomniac Release Details](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-264.md#-havoc-professional-09-insomniac-release-details) <sub>Cybersecurity and Tech</sub>
+- **Dec 30** · [Ember 0.8 released with themes, threads page, Mac app](https://github.com/Drix10/ai-resources/blob/main/Interesting%20Finds/resources-271.md#-ember-08-released-with-themes-threads-page-mac-app) <sub>Interesting Finds</sub>
 - **Dec 24** · [Gentler Streak Apple Watch App 6.2 Update Released](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-327.md#-gentler-streak-apple-watch-app-62-update-released) <sub>Devs, Designers, DevRel</sub>
 - **Dec 24** · [Gemini 4 Neon 2 release spotted in Google Cloud quotas](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-285.md#-gemini-4-neon-2-release-spotted-in-google-cloud-quotas) <sub>The Exponential Future</sub>
 - **Dec 23** · [Mistral Vibe Max plan launch – 5× Pro usage, $74.99/mo](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-336.md#-mistral-vibe-max-plan-launch--5-pro-usage-7499mo) <sub>AI Developer Tools</sub>
@@ -204,9 +213,3 @@ Model and product releases by the companies in [topics](topics/README.md), newes
 - **Oct 24** · [Ming-3.0 launch 5 open-source voice AI models MIT](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-272.md#-ming-30-launch-5-open-source-voice-ai-models-mit) <sub>AI Education</sub>
 - **Oct 23** · [FlatOut 4 VR 1.0 Release Early Access ends, new content](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-262.md#-flatout-4-vr-10-release-early-access-ends-new-content) <sub>AR VR Companies and Development</sub>
 - **Oct 23** · [EZ Tools 2026.10 release improves speed and memory](https://github.com/Drix10/ai-resources/blob/main/Cybersecurity%20and%20Tech/resources-235.md#-ez-tools-202610-release-improves-speed-and-memory) <sub>Cybersecurity and Tech</sub>
-- **Oct 19** · [NVIDIA RTX Spark launch – local AI on Windows PCs](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-297.md#-nvidia-rtx-spark-launch--local-ai-on-windows-pcs) <sub>AI Developer Tools</sub>
-- **Oct 19** · [Qwen Go personal assistant launch this month](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-284.md#-qwen-go-personal-assistant-launch-this-month) <sub>AI Organizations and Media</sub>
-- **Oct 19** · [Grok bot introduced for flight booking with payment](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Enterprise%20Applications/resources-259.md#-grok-bot-introduced-for-flight-booking-with-payment) <sub>AI in Enterprise Applications</sub>
-- **Oct 19** · [Microsoft Aurora 1.5 weather model release and public access query](https://github.com/Drix10/ai-resources/blob/main/Climate%20and%20Weather%20Technology/resources-258.md#-microsoft-aurora-15-weather-model-release-and-public-access-query) <sub>Climate and Weather Technology</sub>
-- **Oct 19** · [Anthropic Public Benefit Fund launches with 5% share allocation](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-253.md#-anthropic-public-benefit-fund-launches-with-5-share-allocation) <sub>Decentralized AI</sub>
-- **Oct 18** · [DeepSeek-V4.1-Flash-1017 launch with stronger benchmarks](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-290.md#-deepseek-v41-flash-1017-launch-with-stronger-benchmarks) <sub>VC Firms</sub>

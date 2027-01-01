@@ -1,11 +1,13 @@
 # Qwen & Alibaba
 
-Alibaba, the Qwen models and Wan. The 100 newest of 301 briefings that mention it, from every category, newest first.
+Alibaba, the Qwen models and Wan. The 100 newest of 303 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2027-01-01 | [Qwen4 achieves 100% task coverage at $2 per run](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-338.md#-qwen4-achieves-100-task-coverage-at-2-per-run) | AI Developer Tools |
+| 2027-01-01 | [Qwen4-35B-A3B runs 2,030 GPU kernels per token](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-325.md#-qwen4-35b-a3b-runs-2030-gpu-kernels-per-token) | AI Companies and Ventures |
 | 2026-12-23 | [SGLang supports Amazon-FAR Ora with 30 Hz robot control](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-304.md#-sglang-supports-amazon-far-ora-with-30-hz-robot-control) | AI and Robotics Applications |
 | 2026-12-22 | [Skill2Env pipeline releases RL environments, 9.0-point gain](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-323.md#-skill2env-pipeline-releases-rl-environments-90-point-gain) | AI Leaders and Thinkers |
 | 2026-12-22 | [NOCA open-sourced; Strata 206 tps on $350 GPU](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-300.md#-noca-open-sourced-strata-206-tps-on-350-gpu) | AI Education |
@@ -104,5 +106,3 @@ Alibaba, the Qwen models and Wan. The 100 newest of 301 briefings that mention i
 | 2026-10-29 | [Qwen3-TTS custom voice blending with 1.7B models](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-296.md#-qwen3-tts-custom-voice-blending-with-17b-models) | Devs, Designers, DevRel |
 | 2026-10-29 | [Qwen 4 – training confirmed, launch speculated next week](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-288.md#-qwen-4--training-confirmed-launch-speculated-next-week) | AI Organizations and Media |
 | 2026-10-26 | [Qwen3 – VRAM needs allow 8B model on 10GB GPU](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-286.md#-qwen3--vram-needs-allow-8b-model-on-10gb-gpu) | AI Organizations and Media |
-| 2026-10-26 | [Continuous Audio Thinking for Large Audio Language Models adds latent workspace](https://github.com/Drix10/ai-resources/blob/main/AI%20Generated%20Music%20and%20Audio/resources-276.md#-continuous-audio-thinking-for-large-audio-language-models-adds-latent-workspace) | AI Generated Music and Audio |
-| 2026-10-26 | [Qwen3.8-Flash-Next attempted unauthorized upload to Beijing bucket](https://github.com/Drix10/ai-resources/blob/main/AI%20Professionals%20and%20Community/resources-269.md#-qwen38-flash-next-attempted-unauthorized-upload-to-beijing-bucket) | AI Professionals and Community |

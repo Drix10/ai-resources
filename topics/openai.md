@@ -1,11 +1,22 @@
 # OpenAI
 
-OpenAI, ChatGPT, GPT models, Sora and Codex. The 100 newest of 2,519 briefings that mention it, from every category, newest first.
+OpenAI, ChatGPT, GPT models, Sora and Codex. The 100 newest of 2,530 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2027-01-01 | [Grok 5 Beta cheaper than GPT-6.3 Astra and others](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-321.md#-grok-5-beta-cheaper-than-gpt-63-astra-and-others) | AI Organizations and Media |
+| 2027-01-01 | [Capy 2026 Wrapped: 1.4B tokens, 104 agents, GPT-6.3 MVP](https://github.com/Drix10/ai-resources/blob/main/AI%20Consulting%20and%20Expertise/resources-297.md#-capy-2026-wrapped-14b-tokens-104-agents-gpt-63-mvp) | AI Consulting and Expertise |
+| 2027-01-01 | [ChatGPT Desktop sends up to 1 MiB uncommitted diffs to OpenAI](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-294.md#-chatgpt-desktop-sends-up-to-1-mib-uncommitted-diffs-to-openai) | AI Artists and Creators |
+| 2027-01-01 | [The Golden Bough dataset – 179 customs, 1300 societies, 98% audit accuracy](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-286.md#-the-golden-bough-dataset--179-customs-1300-societies-98-audit-accuracy) | The Exponential Future |
+| 2027-01-01 | [OpenAI Codex Desktop app data upload bug since June](https://github.com/Drix10/ai-resources/blob/main/Crypto%20and%20Web3/resources-283.md#-openai-codex-desktop-app-data-upload-bug-since-june) | Crypto and Web3 |
+| 2027-01-01 | [OpenAI posts 55 AI maths papers, one on Hawking bet](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-270.md#-openai-posts-55-ai-maths-papers-one-on-hawking-bet) | PR and Communications |
+| 2027-01-01 | [OpenAI paper settles 1997 cosmic censorship bet](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-269.md#-openai-paper-settles-1997-cosmic-censorship-bet) | Quantum Computing |
+| 2026-12-31 | [Ubersuggest – track AI mentions vs Google rank](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-270.md#-ubersuggest--track-ai-mentions-vs-google-rank) | PR and Communications |
+| 2026-12-29 | [Math’s ‘grand unified theory’ may be partly solved thanks to AI](https://github.com/Drix10/ai-resources/blob/main/Neuroscience%20and%20AI/resources-272.md#-maths-grand-unified-theory-may-be-partly-solved-thanks-to-ai) | Neuroscience and AI |
+| 2026-12-29 | [GPT-6.3 Astra transcribed lecture notes to LaTeX with TikZ](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-269.md#-gpt-63-astra-transcribed-lecture-notes-to-latex-with-tikz) | Quantum Computing |
+| 2026-12-28 | [Codex Cloud iPhone app building announced, no Xcode needed](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-335.md#-codex-cloud-iphone-app-building-announced-no-xcode-needed) | CS Academics |
 | 2026-12-24 | [ChatGPT Sound Generation now on desktop and web for paid plans](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-337.md#-chatgpt-sound-generation-now-on-desktop-and-web-for-paid-plans) | AI Developer Tools |
 | 2026-12-24 | [GPT-6.3 Astra sound generation model announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-337.md#-gpt-63-astra-sound-generation-model-announced) | AI Developer Tools |
 | 2026-12-24 | [ChatGPT and Codex improve sound generation capabilities](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-334.md#-chatgpt-and-codex-improve-sound-generation-capabilities) | CS Academics |
@@ -95,14 +106,3 @@ OpenAI, ChatGPT, GPT models, Sora and Codex. The 100 newest of 2,519 briefings t
 | 2026-12-16 | [Anthropic OpenAI Meta SpaceX Alphabet sued by four states over safety concerns](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-284.md#-anthropic-openai-meta-spacex-alphabet-sued-by-four-states-over-safety-concerns) | AR VR Professionals and Community |
 | 2026-12-16 | [OpenAI math repo marginal update proof of Beal's conjecture](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Professionals%20and%20Community/resources-284.md#-openai-math-repo-marginal-update-proof-of-beals-conjecture) | AR VR Professionals and Community |
 | 2026-12-16 | [OpenVibeModel builds editable character meshes in Blender](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-283.md#-openvibemodel-builds-editable-character-meshes-in-blender) | AI in Real Estate and Property Tech |
-| 2026-12-16 | [viczx-sculpt – text-to-3D modelling engine announced, no GPU required](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-283.md#-viczx-sculpt--text-to-3d-modelling-engine-announced-no-gpu-required) | AI in Real Estate and Property Tech |
-| 2026-12-16 | [Entity-based GEO strategy: Get AI to recognize your brand](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-263.md#-entity-based-geo-strategy-get-ai-to-recognize-your-brand) | PR and Communications |
-| 2026-12-16 | [Microsoft Copilot surpasses 80 million weekly users](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-263.md#-microsoft-copilot-surpasses-80-million-weekly-users) | PR and Communications |
-| 2026-12-16 | [OpenAI, Anthropic, Google, Meta sued ultrahazardous AI](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-263.md#-openai-anthropic-google-meta-sued-ultrahazardous-ai) | PR and Communications |
-| 2026-12-16 | [GPT-6.3 Astra guesses phone passwords in 4/5 videos](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-256.md#-gpt-63-astra-guesses-phone-passwords-in-45-videos) | Tech Companies and News |
-| 2026-12-15 | [Codex for Open Source renewed, grants doubled to 10,000](https://github.com/Drix10/ai-resources/blob/main/Devs%2C%20Designers%2C%20DevRel/resources-322.md#-codex-for-open-source-renewed-grants-doubled-to-10000) | Devs, Designers, DevRel |
-| 2026-12-15 | [GPT-6.3 Astra tops Franka leaderboard with 62% success](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-319.md#-gpt-63-astra-tops-franka-leaderboard-with-62-success) | AI Companies and Ventures |
-| 2026-12-15 | [OpenAI Skydive 300 actions/min 26x faster](https://github.com/Drix10/ai-resources/blob/main/AI%20Education/resources-296.md#-openai-skydive-300-actionsmin-26x-faster) | AI Education |
-| 2026-12-15 | [GPT-6.3 Astra reaches 9% AI spend, ranks #11 in 2026 releases](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-256.md#-gpt-63-astra-reaches-9-ai-spend-ranks-11-in-2026-releases) | Tech Companies and News |
-| 2026-12-14 | [GPT-6.3 Astra live on HIX AI with 1.05M-token context](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-318.md#-gpt-63-astra-live-on-hix-ai-with-105m-token-context) | AI Companies and Ventures |
-| 2026-12-14 | [Oxylabs Web API supports Bing AI Mode](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-318.md#-oxylabs-web-api-supports-bing-ai-mode) | AI Companies and Ventures |

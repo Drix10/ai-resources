@@ -1,11 +1,21 @@
 # Robotics
 
-Robots, humanoids and robot learning. The 100 newest of 2,628 briefings that mention it, from every category, newest first.
+Robots, humanoids and robot learning. The 100 newest of 2,638 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2027-01-01 | [GRID rebar-tying robots swarm, 10-20 per technician](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-326.md#-grid-rebar-tying-robots-swarm-10-20-per-technician) | AI Leaders and Thinkers |
+| 2027-01-01 | [Seeed AI Robotics 2026 Year in Review reports 305 accessories](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-325.md#-seeed-ai-robotics-2026-year-in-review-reports-305-accessories) | AI Companies and Ventures |
+| 2027-01-01 | [GEODNET builds rails for outdoor robotics, 2027](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-306.md#-geodnet-builds-rails-for-outdoor-robotics-2027) | AI and Robotics Applications |
+| 2027-01-01 | [Heuristic Cross Embodiment 94KB model zero-shot to 4 new robots](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-306.md#-heuristic-cross-embodiment-94kb-model-zero-shot-to-4-new-robots) | AI and Robotics Applications |
+| 2027-01-01 | [MuJoCo, Isaac Sim, Gazebo – best use cases and hardware](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-306.md#-mujoco-isaac-sim-gazebo--best-use-cases-and-hardware) | AI and Robotics Applications |
+| 2027-01-01 | [Optimus third generation unveiled, autonomous demos, 2027 delivery target](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-306.md#-optimus-third-generation-unveiled-autonomous-demos-2027-delivery-target) | AI and Robotics Applications |
+| 2027-01-01 | [Optimus Gen 3 autonomous robot announced by Tesla](https://github.com/Drix10/ai-resources/blob/main/Tech%20Infrastructure/resources-303.md#-optimus-gen-3-autonomous-robot-announced-by-tesla) | Tech Infrastructure |
+| 2027-01-01 | [Optimus Gen 3 – autonomous humanoid, no teleop](https://github.com/Drix10/ai-resources/blob/main/Computer%20Vision%20and%20AI%20Applications/resources-293.md#-optimus-gen-3--autonomous-humanoid-no-teleop) | Computer Vision and AI Applications |
+| 2026-12-29 | [Neo robot 2026 shipping deadline, autonomous chores claim](https://github.com/Drix10/ai-resources/blob/main/AR%20VR%20Companies%20and%20Development/resources-295.md#-neo-robot-2026-shipping-deadline-autonomous-chores-claim) | AR VR Companies and Development |
+| 2026-12-29 | [Image2Mecha workflow creates rigged Blender robots from artwork](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-290.md#-image2mecha-workflow-creates-rigged-blender-robots-from-artwork) | AI in Real Estate and Property Tech |
 | 2026-12-24 | [Vertical robotics funding hits $25.2B in 2026](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-327.md#-vertical-robotics-funding-hits-252b-in-2026) | VC Firms |
 | 2026-12-24 | [Figure_robot The Loop launches with 400 robots](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-305.md#-figure_robot-the-loop-launches-with-400-robots) | AI and Robotics Applications |
 | 2026-12-24 | [free-game-assets-mega-starter-cc0 launches GLB starter pack with 76 assets](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-289.md#-free-game-assets-mega-starter-cc0-launches-glb-starter-pack-with-76-assets) | AI in Real Estate and Property Tech |
@@ -96,13 +106,3 @@ Robots, humanoids and robot learning. The 100 newest of 2,628 briefings that men
 | 2026-11-24 | [ply systems receives CHF 40,000 from Venture Kick](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-314.md#-ply-systems-receives-chf-40000-from-venture-kick) | VC Firms |
 | 2026-11-24 | [Continuous auditing of data center assets with robotic AI](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-311.md#-continuous-auditing-of-data-center-assets-with-robotic-ai) | AI Companies and Ventures |
 | 2026-11-24 | [A Face Robot which Imitates Human Musculoskeletal Skin System – 65 muscles, 47 AUs](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-292.md#-a-face-robot-which-imitates-human-musculoskeletal-skin-system--65-muscles-47-aus) | AI and Robotics Applications |
-| 2026-11-24 | [RoboTrack benchmark, fine-tuned tracker 66.0 AJ](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-292.md#-robotrack-benchmark-fine-tuned-tracker-660-aj) | AI and Robotics Applications |
-| 2026-11-24 | [GPT-6.2 Astra 5x above past two years' trend on robot-control](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-285.md#-gpt-62-astra-5x-above-past-two-years-trend-on-robot-control) | AI Artists and Creators |
-| 2026-11-24 | [Soneium robot skill licensing and payment via peaqOS](https://github.com/Drix10/ai-resources/blob/main/Decentralized%20AI/resources-273.md#-soneium-robot-skill-licensing-and-payment-via-peaqos) | Decentralized AI |
-| 2026-11-24 | [GPT-6.2 Astra on Codex scores 97% on RoboDojo-RC Tier 1](https://github.com/Drix10/ai-resources/blob/main/Tech%20Journalists%20and%20VIPs/resources-253.md#-gpt-62-astra-on-codex-scores-97-on-robodojo-rc-tier-1) | Tech Journalists and VIPs |
-| 2026-11-24 | [Igor desktop factory robot adds force guidance to assembly](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-250.md#-igor-desktop-factory-robot-adds-force-guidance-to-assembly) | Tech Companies and News |
-| 2026-11-23 | [Robotics Summit at Stanford – January 10 2027](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-273.md#-robotics-summit-at-stanford--january-10-2027) | The Exponential Future |
-| 2026-11-22 | [SMURF by ORCAUBOAT autonomous surface-cleaning robot announced](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-291.md#-smurf-by-orcauboat-autonomous-surface-cleaning-robot-announced) | AI and Robotics Applications |
-| 2026-11-22 | [Humble Robotics autonomous cabless truck announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-287.md#-humble-robotics-autonomous-cabless-truck-announced) | AI Driven Vehicles and Transportation |
-| 2026-11-21 | [GPT-6.2 Astra reaches #1 in RoboColosseum SO-101 rankings](https://github.com/Drix10/ai-resources/blob/main/CS%20Academics/resources-322.md#-gpt-62-astra-reaches-1-in-robocolosseum-so-101-rankings) | CS Academics |
-| 2026-11-21 | [DEEP Robotics LYNX 24/7 inspections at cattle farm](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-309.md#-deep-robotics-lynx-247-inspections-at-cattle-farm) | AI Companies and Ventures |

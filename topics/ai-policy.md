@@ -1,11 +1,12 @@
 # AI policy
 
-Laws, regulators and governments on AI. The 100 newest of 960 briefings that mention it, from every category, newest first.
+Laws, regulators and governments on AI. The 100 newest of 961 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2026-12-31 | [AI lobbying organizations grew nearly 5x 2022-2025](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-328.md#-ai-lobbying-organizations-grew-nearly-5x-2022-2025) | VC Firms |
 | 2026-12-23 | [Replit Agentic Finance Summit Washington DC event announced](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-336.md#-replit-agentic-finance-summit-washington-dc-event-announced) | AI Developer Tools |
 | 2026-12-22 | [Hong Kong tells crypto brokers to tighten security](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-325.md#-hong-kong-tells-crypto-brokers-to-tighten-security) | VC Firms |
 | 2026-12-22 | [SEC Gov scraps two decades-old stock trading rules](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-325.md#-sec-gov-scraps-two-decades-old-stock-trading-rules) | VC Firms |
@@ -105,4 +106,3 @@ Laws, regulators and governments on AI. The 100 newest of 960 briefings that men
 | 2026-09-19 | [AI Infrastructure - a16z's Martin Casado](https://github.com/Drix10/ai-resources/blob/main/VC%20Firms/resources-269.md#-ai-infrastructure---a16zs-martin-casado) | VC Firms |
 | 2026-09-19 | [AI Ethics - Longtermism and AI Safety](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-251.md#-ai-ethics---longtermism-and-ai-safety) | AI Policy and Ethical Considerations |
 | 2026-09-19 | [AI Safety - AI Policy and Longtermism](https://github.com/Drix10/ai-resources/blob/main/AI%20Policy%20and%20Ethical%20Considerations/resources-251.md#-ai-safety---ai-policy-and-longtermism) | AI Policy and Ethical Considerations |
-| 2026-09-19 | [Twitter Thread 9: Fentanyl and Regulation](https://github.com/Drix10/ai-resources/blob/main/Founders%20and%20Entrepreneurs/resources-245.md#-twitter-thread-9-fentanyl-and-regulation) | Founders and Entrepreneurs |

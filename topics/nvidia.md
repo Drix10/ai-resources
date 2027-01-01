@@ -1,11 +1,16 @@
 # NVIDIA
 
-NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 897 briefings that mention it, from every category, newest first.
+NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 902 briefings that mention it, from every category, newest first.
 
 <sub>[All topics](README.md) · [Release timeline](../TIMELINE.md) · [All categories](../README.md)</sub>
 
 | Date | Briefing | Category |
 | --- | --- | --- |
+| 2027-01-01 | [Grok 5 trained in 11 days on SpaceX C++ stack with 220,000 Nvidia GB300s](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-326.md#-grok-5-trained-in-11-days-on-spacex-c-stack-with-220000-nvidia-gb300s) | AI Leaders and Thinkers |
+| 2027-01-01 | [Grok 5 training completed in 11 days on 220,000 GPUs](https://github.com/Drix10/ai-resources/blob/main/AI%20Leaders%20and%20Thinkers/resources-326.md#-grok-5-training-completed-in-11-days-on-220000-gpus) | AI Leaders and Thinkers |
+| 2027-01-01 | [LG Onspire at CES 2027, AI Native Mobility platform](https://github.com/Drix10/ai-resources/blob/main/AI%20Companies%20and%20Ventures/resources-325.md#-lg-onspire-at-ces-2027-ai-native-mobility-platform) | AI Companies and Ventures |
+| 2027-01-01 | [Claude Opus 5.6 generates 1080p sci-fi horror cinematics and FPS level](https://github.com/Drix10/ai-resources/blob/main/AI%20Artists%20and%20Creators/resources-294.md#-claude-opus-56-generates-1080p-sci-fi-horror-cinematics-and-fps-level) | AI Artists and Creators |
+| 2026-12-31 | [River-1-Base launch 2.66T-parameter model](https://github.com/Drix10/ai-resources/blob/main/AI%20Developer%20Tools/resources-338.md#-river-1-base-launch-266t-parameter-model) | AI Developer Tools |
 | 2026-12-24 | [GameAsset-Tex-4B texture baking adds 1536-pixel views to 2048×2048 atlas](https://github.com/Drix10/ai-resources/blob/main/AI%20in%20Real%20Estate%20and%20Property%20Tech/resources-289.md#-gameasset-tex-4b-texture-baking-adds-1536-pixel-views-to-20482048-atlas) | AI in Real Estate and Property Tech |
 | 2026-12-24 | [Megaspeed to be criminally charged in Singapore](https://github.com/Drix10/ai-resources/blob/main/World%20News%20and%20Updates/resources-256.md#-megaspeed-to-be-criminally-charged-in-singapore) | World News and Updates |
 | 2026-12-23 | [LangDock builds data centre with Nvidia Vera Rubin](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-319.md#-langdock-builds-data-centre-with-nvidia-vera-rubin) | AI Organizations and Media |
@@ -101,8 +106,3 @@ NVIDIA: GPUs, CUDA, Nemotron and its AI platforms. The 100 newest of 897 briefin
 | 2026-11-12 | [Agile Robots Series F $500M raise at $8.5B valuation](https://github.com/Drix10/ai-resources/blob/main/AI%20and%20Robotics%20Applications/resources-285.md#-agile-robots-series-f-500m-raise-at-85b-valuation) | AI and Robotics Applications |
 | 2026-11-12 | [NVIDIA chip capacity rental by Chinese AI firms amid Huang spy scandal concerns](https://github.com/Drix10/ai-resources/blob/main/AI%20Driven%20Vehicles%20and%20Transportation/resources-281.md#-nvidia-chip-capacity-rental-by-chinese-ai-firms-amid-huang-spy-scandal-concerns) | AI Driven Vehicles and Transportation |
 | 2026-11-12 | [Nvidia suppliers redraw plans as board weighs Huang](https://github.com/Drix10/ai-resources/blob/main/The%20Exponential%20Future/resources-267.md#-nvidia-suppliers-redraw-plans-as-board-weighs-huang) | The Exponential Future |
-| 2026-11-12 | [IonQ hybrid quantum computing shown at SC26 booth 5238](https://github.com/Drix10/ai-resources/blob/main/Quantum%20Computing/resources-252.md#-ionq-hybrid-quantum-computing-shown-at-sc26-booth-5238) | Quantum Computing |
-| 2026-11-12 | [Nvidia board meets, possible removal of Jensen Huang, 88% chance](https://github.com/Drix10/ai-resources/blob/main/PR%20and%20Communications/resources-250.md#-nvidia-board-meets-possible-removal-of-jensen-huang-88-chance) | PR and Communications |
-| 2026-11-12 | [Nvidia – board prepares to oust Jensen Huang, stock down 8% after hours](https://github.com/Drix10/ai-resources/blob/main/Tech%20Companies%20and%20News/resources-243.md#-nvidia--board-prepares-to-oust-jensen-huang-stock-down-8-after-hours) | Tech Companies and News |
-| 2026-11-10 | [NVIDIA Auto Ontology launches ontology layer for agents](https://github.com/Drix10/ai-resources/blob/main/AI%20Organizations%20and%20Media/resources-297.md#-nvidia-auto-ontology-launches-ontology-layer-for-agents) | AI Organizations and Media |
-| 2026-11-09 | [Nvidia tokenized stocks trade 24/7, Binance volume rank](https://github.com/Drix10/ai-resources/blob/main/Tech%20VIPs/resources-305.md#-nvidia-tokenized-stocks-trade-247-binance-volume-rank) | Tech VIPs |
